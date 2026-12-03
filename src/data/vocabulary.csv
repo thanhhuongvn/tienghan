@@ -1,0 +1,31 @@
+id,word,meaning,pos,level,topic,example,translation
+1,봄,mùa xuân,noun,I,nature,봄에 벚꽃이 피어요.,Hoa anh đào nở vào mùa xuân.
+2,벚꽃,hoa anh đào,noun,I,nature,공원에 벚꽃이 많이 피었어요.,Nhiều hoa anh đào đã nở trong công viên.
+3,한옥,nhà truyền thống Hàn Quốc,noun,II,culture,한옥에서 하룻밤을 보냈어요.,Tôi đã qua một đêm trong nhà truyền thống Hàn Quốc.
+4,풍경,phong cảnh,noun,II,nature,산 위에서 아름다운 풍경을 보았어요.,Tôi đã ngắm phong cảnh đẹp từ trên núi.
+5,산책하다,đi dạo,verb,I,daily,저녁마다 강가를 산책해요.,Tối nào tôi cũng đi dạo ven sông.
+6,조용하다,yên tĩnh,adjective,I,daily,도서관이 조용해요.,Thư viện yên tĩnh.
+7,가르치다,dạy,verb,I,study,친구에게 한국어를 가르쳐요.,Tôi dạy tiếng Hàn cho bạn.
+8,배우다,học,verb,I,study,학교에서 한국어를 배워요.,Tôi học tiếng Hàn ở trường.
+9,복습하다,ôn tập,verb,I,study,수업 내용을 집에서 복습해요.,Tôi ôn lại nội dung bài học ở nhà.
+10,발음,phát âm,noun,I,study,이 단어의 발음을 들어 보세요.,Hãy nghe cách phát âm của từ này.
+11,꾸준히,đều đặn,adverb,II,study,매일 단어를 꾸준히 외워요.,Tôi học thuộc từ vựng đều đặn mỗi ngày.
+12,교통,giao thông,noun,I,travel,이곳은 교통이 편리해요.,Giao thông ở đây thuận tiện.
+13,갈아타다,chuyển tuyến,verb,I,travel,다음 역에서 지하철을 갈아타요.,Tôi chuyển tuyến tàu điện ngầm ở ga tiếp theo.
+14,도착하다,đến nơi,verb,I,travel,기차가 서울역에 도착했어요.,Tàu đã đến ga Seoul.
+15,천천히,chậm rãi,adverb,I,daily,조금 더 천천히 말해 주세요.,Xin hãy nói chậm hơn một chút.
+16,따뜻하다,ấm áp,adjective,I,nature,오늘은 날씨가 따뜻해요.,Hôm nay thời tiết ấm áp.
+17,즐겁다,vui vẻ,adjective,I,daily,친구와 함께 공부하면 즐거워요.,Học cùng bạn bè rất vui.
+18,주문하다,gọi món,verb,I,food,식당에서 비빔밥을 주문했어요.,Tôi đã gọi cơm trộn ở nhà hàng.
+19,싱겁다,nhạt,adjective,II,food,이 국은 조금 싱거워요.,Món canh này hơi nhạt.
+20,재료,nguyên liệu,noun,II,food,김밥에 필요한 재료를 샀어요.,Tôi đã mua nguyên liệu cần để làm cơm cuộn.
+21,전통,truyền thống,noun,II,culture,한국의 전통 문화를 배워요.,Tôi học về văn hóa truyền thống Hàn Quốc.
+22,경험,kinh nghiệm,noun,II,daily,여행에서 다양한 경험을 했어요.,Tôi đã có nhiều trải nghiệm khác nhau trong chuyến đi.
+23,비교하다,so sánh,verb,II,study,두 문장의 의미를 비교해 보세요.,Hãy thử so sánh ý nghĩa của hai câu.
+24,적극적으로,một cách chủ động,adverb,II,study,수업에 적극적으로 참여했어요.,Tôi đã chủ động tham gia vào lớp học.
+25,발전하다,phát triển,verb,II,study,기술이 빠르게 발전하고 있어요.,Công nghệ đang phát triển nhanh chóng.
+26,효과적이다,có hiệu quả,adjective,II,study,예문으로 배우는 방법이 효과적이에요.,Phương pháp học bằng câu ví dụ có hiệu quả.
+27,마침내,cuối cùng,adverb,II,daily,마침내 시험에 합격했어요.,Cuối cùng tôi đã thi đỗ.
+28,예약하다,đặt trước,verb,I,travel,여행 전에 숙소를 예약했어요.,Tôi đã đặt chỗ ở trước chuyến đi.
+29,보존하다,bảo tồn,verb,II,culture,오래된 건물을 보존해야 해요.,Cần bảo tồn các tòa nhà cổ.
+30,여유롭다,thong thả,adjective,II,daily,주말 아침은 여유로워요.,Buổi sáng cuối tuần thật thong thả.

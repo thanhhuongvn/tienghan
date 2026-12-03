@@ -1,0 +1,62 @@
+[
+ {
+  "shape": "Narrative Workflow",
+  "theme": "hum",
+  "axes": [
+   "paper",
+   "card stock",
+   "lesson workflow"
+  ],
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "index columns",
+  "imagery": "original Seoul cut-paper SVG",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "ce97fc",
+  "sections": [
+   "home",
+   "about",
+   "study",
+   "topik",
+   "progress"
+  ],
+  "signature": "Seoul cut-paper print with daily vocabulary",
+  "waived": [],
+  "prompt": "Korean and Vietnamese vocabulary and TOPIK learning platform",
+  "date": "2026-12-03",
+  "mode": "build"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Split Studio",
+  "theme": "hum",
+  "axes": [
+   "paper",
+   "spring"
+  ],
+  "hero": "Stage",
+  "nav": "slab",
+  "footer": "letter close",
+  "imagery": "existing Seoul spring illustration",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "609d12",
+  "sections": [
+   "hero",
+   "about",
+   "interests",
+   "projects",
+   "vision",
+   "contact"
+  ],
+  "signature": "torn Seoul spring print",
+  "waived": [
+   "12"
+  ],
+  "prompt": "Korean Hum portfolio redesign",
+  "date": "2026-12-03"
+ }
+]

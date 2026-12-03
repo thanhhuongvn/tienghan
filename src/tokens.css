@@ -1,0 +1,33 @@
+:root {
+  --surface: #fffdfa;
+  --sage: #e6eee4;
+  --success-ink: #315641;
+  --press: #542033;
+  --grid-gap: 1.15rem;
+  --paper: #fffaf5;
+  --ivory: #fffcf8;
+  --blush: #f8e7e9;
+  --pink: #f2c7d2;
+  --pink-edge: #ce879e;
+  --beige: #f4eadf;
+  --sand-edge: #c5a382;
+  --sage-edge: #8b9b86;
+  --ink: #31252a;
+  --muted: #604c54;
+  --accent-ink: #79314d;
+  --focus: #7e3051;
+  --rule: #ddc6c7;
+  --edge: #dcc5bb;
+  --clear: transparent;
+  --font-body: "Noto Sans KR Variable", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --corner: 1.4rem;
+  --stock: .8rem;
+  --pill: 999px;
+  --paper-shadow: drop-shadow(0 2px 2px #492b381c) drop-shadow(4px 16px 18px #492b3821);
+  --soft-shadow: 3px 8px 20px -12px #492b3840;
+  --snap: cubic-bezier(.22, 1, .36, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.79 .54' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath d='M0 0h160v160H0z' filter='url(%23paper)' opacity='.115'/%3E%3C/svg%3E");
+  --torn-band: polygon(0 0, 100% 0, 100% 61%, 97% 70%, 94% 58%, 90% 64%, 86% 60%, 82% 75%, 78% 68%, 74% 72%, 70% 60%, 66% 78%, 62% 72%, 58% 84%, 54% 63%, 50% 72%, 46% 64%, 42% 74%, 39% 65%, 34% 78%, 29% 68%, 25% 73%, 20% 63%, 16% 76%, 12% 69%, 8% 76%, 4% 58%, 0 70%);
+}
