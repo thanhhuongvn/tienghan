@@ -1,0 +1,262 @@
+
+const SUPABASE_URL =
+  'https://kddglbxpgeggbisnyiok.supabase.co'
+
+const SESSION_KEY = 'topik_exam_session_v1'
+
+let memoryToken = null
+
+export function getExamSession() {
+  try {
+    return sessionStorage.getItem(SESSION_KEY) || memoryToken
+  } catch {
+    return memoryToken
+  }
+}
+
+export function setExamSession(token) {
+  if (!/^[0-9a-f]{64}$/.test(token)) {
+    throw new Error('INVALID_SESSION')
+  }
+
+  memoryToken = token
+
+  try {
+    sessionStorage.setItem(SESSION_KEY, token)
+  } catch {
+    // Session remains available in memory.
+  }
+}
+
+export function clearExamSession() {
+  memoryToken = null
+
+  try {
+    sessionStorage.removeItem(SESSION_KEY)
+  } catch {
+    // Storage may be unavailable.
+  }
+}
+
+export class ExamAPIError extends Error {
+  constructor(code, status, retryAfter = 0) {
+    super(code)
+    this.name = 'ExamAPIError'
+    this.code = code
+    this.status = status
+    this.retryAfter = retryAfter
+  }
+}
+
+async function request(functionName, body) {
+  const controller = new AbortController()
+
+  const timeout = setTimeout(
+    () => controller.abort(),
+    30000
+  )
+
+  try {
+    const response = await fetch(
+      `${SUPABASE_URL}/functions/v1/${functionName}`,
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(body),
+        cache: 'no-store',
+        credentials: 'omit',
+        signal: controller.signal,
+      }
+    )
+
+    let data
+
+    try {
+      data = await response.json()
+    } catch {
+      throw new ExamAPIError(
+        'INVALID_SERVER_RESPONSE',
+        response.status
+      )
+    }
+
+    if (!response.ok || data.success === false) {
+      throw new ExamAPIError(
+        data.error || 'SERVICE_UNAVAILABLE',
+        response.status,
+        Number(
+          data.retry_after ||
+          response.headers.get('Retry-After') ||
+          0
+        )
+      )
+    }
+
+    return data
+
+  } catch (error) {
+    if (error instanceof ExamAPIError) {
+      throw error
+    }
+
+    throw new ExamAPIError(
+      error.name === 'AbortError'
+        ? 'REQUEST_TIMEOUT'
+        : 'NETWORK_ERROR',
+      0
+    )
+
+  } finally {
+    clearTimeout(timeout)
+  }
+}
+
+export async function activateExamCode(code) {
+  const accessCode = String(code || '')
+    .trim()
+    .toUpperCase()
+
+  if (!accessCode) {
+    throw new ExamAPIError(
+      'ACCESS_CODE_REQUIRED',
+      400
+    )
+  }
+
+  const data = await request('topik-auth', {
+    action: 'activate',
+    access_code: accessCode,
+  })
+
+  setExamSession(data.session_token)
+
+  return data
+}
+
+export async function validateExamSession() {
+  const token = getExamSession()
+
+  if (!token) return false
+
+  try {
+    const data = await request('topik-auth', {
+      action: 'validate',
+      session_token: token,
+    })
+
+    if (data.valid !== true) {
+      clearExamSession()
+      return false
+    }
+
+    return true
+
+  } catch (error) {
+    if (error.status === 401) {
+      clearExamSession()
+      return false
+    }
+
+    throw error
+  }
+}
+
+export async function examRequest(
+  action,
+  params = {}
+) {
+  const token = getExamSession()
+
+  if (!token) {
+    throw new ExamAPIError(
+      'INVALID_SESSION',
+      401
+    )
+  }
+
+  try {
+    return await request('topik-exam', {
+      ...params,
+      action,
+      session_token: token,
+    })
+
+  } catch (error) {
+    if (
+      error.status === 401 &&
+      getExamSession() === token
+    ) {
+      clearExamSession()
+    }
+
+    throw error
+  }
+}
+
+export const examAPI = {
+  activate: activateExamCode,
+
+  validate: validateExamSession,
+
+  logout: clearExamSession,
+
+  catalog: () =>
+    examRequest('catalog'),
+
+  listExams: (collectionId) =>
+    examRequest('list_exams', {
+      collection_id: collectionId,
+    }),
+
+  listTypes: () =>
+    examRequest('list_types'),
+
+  startExam: (examId) =>
+    examRequest('start_exam', {
+      exam_id: examId,
+    }),
+
+  startPractice: (typeId) =>
+    examRequest('start_practice', {
+      question_type_id: typeId,
+    }),
+
+  getAttempt: (attemptId) =>
+    examRequest('get_attempt', {
+      attempt_id: attemptId,
+    }),
+
+  saveResponses: (attemptId, responses) =>
+    examRequest('save_responses', {
+      attempt_id: attemptId,
+      responses,
+    }),
+
+  submit: (attemptId) =>
+    examRequest('submit_exam', {
+      attempt_id: attemptId,
+    }),
+
+  review: (attemptId) =>
+    examRequest('get_review', {
+      attempt_id: attemptId,
+    }),
+
+  history: (limit = 20, offset = 0) =>
+    examRequest('get_history', {
+      limit,
+      offset,
+    }),
+
+  progress: () =>
+    examRequest('get_progress'),
+
+  media: (attemptId, kind, mediaId) =>
+    examRequest('get_media', {
+      attempt_id: attemptId,
+      media_kind: kind,
+      media_id: mediaId,
+    }),
+}
