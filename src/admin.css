@@ -1,0 +1,71 @@
+:root {
+  font-family: "Noto Sans KR Variable", sans-serif;
+  color: #49363f;
+  background: #fcf6f8;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+.container { max-width: 1280px; margin: auto; padding: 30px 20px; }
+header, .toolbar {
+  display: flex; justify-content: space-between;
+  align-items: center; gap: 16px; flex-wrap: wrap;
+}
+header { margin-bottom: 24px; }
+.eyebrow { font-size: 12px; letter-spacing: 2px; color: #a35376; }
+h1 { color: #914263; margin: 8px 0; }
+h2 { font-size: 19px; margin-top: 0; }
+p { line-height: 1.6; }
+a { color: #914263; }
+.panel, .stats article {
+  background: white; border: 1px solid #eedce4;
+  border-radius: 16px; padding: 22px;
+  box-shadow: 0 4px 18px #81426308;
+}
+.panel { margin-bottom: 20px; }
+#login-panel { max-width: 460px; margin: 40px auto; }
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 7px; font-size: 14px; }
+input, select, button {
+  font: inherit; border-radius: 9px; padding: 11px 14px;
+}
+input, select {
+  width: 100%; border: 1px solid #e4cdd8;
+  background: #fff; color: inherit;
+}
+button {
+  background: #a34e70; color: white;
+  border: 0; cursor: pointer;
+}
+button:disabled { opacity: .5; cursor: wait; }
+button.secondary { background: #f4e5ec; color: #814263; }
+button.danger { background: #a13f48; }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px; margin: 20px 0;
+}
+.stats strong { display: block; font-size: 30px; color: #914263; }
+.filters { display: flex; gap: 10px; margin-bottom: 18px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td {
+  text-align: left; padding: 13px 10px;
+  border-bottom: 1px solid #f0e3e9;
+}
+th { background: #faf0f4; white-space: nowrap; }
+td button { font-size: 12px; margin: 3px; white-space: nowrap; }
+#message { color: #814263; overflow-wrap: anywhere; }
+#message.error { color: #a13f48; }
+#new-code-panel {
+  margin-top: 18px; padding: 16px;
+  background: #faf0f4; border-radius: 10px;
+}
+#new-code { display: block; font-weight: bold; overflow-wrap: anywhere; margin-bottom: 12px; }
+@media (max-width: 600px) {
+  .container { padding: 16px 12px; }
+  .panel { padding: 16px; }
+  .filters { flex-direction: column; }
+  h1 { font-size: 26px; }
+}

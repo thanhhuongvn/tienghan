@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>TOPIK Exam Engine</title>
+</head>
+<body>
+  <header class="exam-header">
+    <a href="/">한국어 학습실 · Trang chủ</a>
+    <button id="logout" hidden>Đăng xuất · 로그아웃</button>
+  </header>
+  <main class="exam-wrap">
+    <section class="exam-hero">
+      <span>한국어능력시험 · TOPIK II</span>
+      <h1>TOPIK Exam Engine</h1>
+      <p>한국어 학습의 새로운 시작</p>
+      <p>Không gian luyện thi tiếng Hàn</p>
+    </section>
+    <p id="notice" role="status"></p>
+    <section id="login" class="panel">
+      <h2>Đăng nhập · 학습자 로그인</h2>
+      <form id="login-form">
+        <label for="code">Mã truy cập · 이용 코드</label>
+        <input id="code" type="password"
+          autocomplete="off" required
+          placeholder="TOPIK-...">
+        <button type="submit">Bắt đầu học · 학습 시작</button>
+      </form>
+    </section>
+    <section id="workspace" hidden>
+      <nav id="navigation">
+        <button id="catalog">Ngân hàng đề · 기출문제</button>
+        <button id="history">Lịch sử · 학습 기록</button>
+        <button id="progress">Tiến độ · 학습 현황</button>
+      </nav>
+      <div id="screen"></div>
+    </section>
+  </main>
+  <script type="module" src="/src/exam.js"></script>
+</body>
+</html>

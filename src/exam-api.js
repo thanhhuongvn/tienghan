@@ -1,6 +1,8 @@
 
 const SUPABASE_URL =
-  'https://kddglbxpgeggbisnyiok.supabase.co'
+  (import.meta.env.DEV
+    ? '/exam-backend'
+    : 'https://kddglbxpgeggbisnyiok.supabase.co')
 
 const SESSION_KEY = 'topik_exam_session_v1'
 
@@ -66,7 +68,7 @@ async function request(functionName, body) {
         },
         body: JSON.stringify(body),
         cache: 'no-store',
-        credentials: 'omit',
+        credentials: import.meta.env.DEV ? 'same-origin' : 'omit',
         signal: controller.signal,
       }
     )

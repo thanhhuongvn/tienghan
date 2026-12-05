@@ -1,3 +1,32 @@
 import { defineConfig } from 'vite'
+import { fileURLToPath } from 'node:url'
 
-export default defineConfig({})
+export default defineConfig({
+  server: {
+    proxy: {
+      '^/exam-backend/functions/v1/(topik-auth|topik-exam)(?:\?.*)?$': {
+        target: 'https://kddglbxpgeggbisnyiok.supabase.co',
+        changeOrigin: true,
+        rewrite: path => path.replace(/^\/exam-backend/, ''),
+        headers: {
+          Origin: 'https://onthitopik.netlify.app'
+        },
+        configure(proxy) {
+          proxy.on('proxyReq', proxyReq => {
+            proxyReq.removeHeader('cookie')
+            proxyReq.removeHeader('authorization')
+          })
+        }
+      }
+    }
+  },
+  build: {
+    rolldownOptions: {
+      input: {
+        main: fileURLToPath(new URL('./index.html', import.meta.url)),
+        admin: fileURLToPath(new URL('./admin.html', import.meta.url)),
+        exam: fileURLToPath(new URL('./exam.html', import.meta.url))
+      }
+    }
+  }
+})

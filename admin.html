@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TOPIK Admin</title>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <span class="eyebrow">TOPIK EXAM ENGINE</span>
+        <h1>관리자 페이지</h1>
+        <p>Hệ thống quản trị học viên</p>
+      </div>
+      <a href="/">Về trang chủ</a>
+    </header>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <section id="login-panel" class="panel">
+      <h2>관리자 로그인 · Đăng nhập Admin</h2>
+      <form id="login-form">
+        <label>Email
+          <input id="email" type="email"
+            autocomplete="username" required>
+        </label>
+        <label>Mật khẩu
+          <input id="password" type="password"
+            autocomplete="current-password" required>
+        </label>
+        <button type="submit">Đăng nhập</button>
+      </form>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="toolbar">
+        <h2>수강생 관리 · Quản lý học viên</h2>
+        <button id="logout" class="secondary">Đăng xuất</button>
+      </div>
+
+      <div class="stats">
+        <article>Tổng số mã<strong id="total">0</strong></article>
+        <article>Đang hoạt động<strong id="active">0</strong></article>
+        <article>Chưa kích hoạt<strong id="pending">0</strong></article>
+        <article>Hết hạn<strong id="expired">0</strong></article>
+        <article>Đã thu hồi<strong id="revoked">0</strong></article>
+      </div>
+
+      <section class="panel">
+        <h2>접속 코드 발급 · Cấp mã truy cập</h2>
+        <form id="create-form">
+          <label>Tên học viên
+            <input id="student" maxlength="120" required>
+          </label>
+          <label>Thời hạn sử dụng
+            <select id="duration">
+              <option value="1">1 tháng</option>
+              <option value="3" selected>3 tháng</option>
+              <option value="6">6 tháng</option>
+              <option value="12">12 tháng</option>
+            </select>
+          </label>
+          <button type="submit">+ Tạo mã truy cập</button>
+        </form>
+        <div id="new-code-panel" hidden>
+          <p>Hãy lưu mã ngay. Mã đầy đủ chỉ được trả về khi tạo.</p>
+          <output id="new-code"></output>
+          <button id="copy-code">Sao chép mã</button>
+          <button id="hide-code" class="secondary">Ẩn mã</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>접속 코드 목록 · Danh sách mã truy cập</h2>
+        <div class="filters">
+          <input id="search" placeholder="Tìm tên học viên..."
+            aria-label="Tìm học viên">
+          <select id="status-filter" aria-label="Lọc trạng thái">
+            <option value="">Tất cả trạng thái</option>
+            <option value="active">Đang hoạt động</option>
+            <option value="not_activated">Chưa kích hoạt</option>
+            <option value="expired">Hết hạn</option>
+            <option value="revoked">Đã thu hồi</option>
+          </select>
+          <button id="refresh" class="secondary">Làm mới</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Học viên</th>
+                <th>Mã</th>
+                <th>Thời hạn</th>
+                <th>Kích hoạt</th>
+                <th>Hết hạn</th>
+                <th>Trạng thái</th>
+                <th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="code-list"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="/src/admin.js"></script>
+</body>
+</html>
