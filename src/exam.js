@@ -345,13 +345,31 @@ function renderQuestion() {
     const b = button(String(i + 1), () => {
       index = i
       renderQuestion()
+      if (window.matchMedia('(max-width: 768px)').matches) {
+        screen.querySelector('.exam-toolbar')
+          ?.scrollIntoView({ block: 'start' })
+      }
     }, answers.get(item.question_id) != null
       ? 'selected' : '')
     b.setAttribute('aria-current',
       i === index ? 'true' : 'false')
     numbers.append(b)
   })
-  bar.append(numbers)
+  const toggle = button(
+    `Danh sách câu (${attempt.questions.length}) ▾`,
+    () => {
+      const opened = bar.classList.toggle('numbers-open')
+      toggle.setAttribute('aria-expanded', String(opened))
+      toggle.textContent = opened
+        ? 'Thu gọn danh sách câu ▴'
+        : `Danh sách câu (${attempt.questions.length}) ▾`
+    },
+    'mobile-number-toggle'
+  )
+  numbers.id = 'exam-question-numbers'
+  toggle.setAttribute('aria-controls', numbers.id)
+  toggle.setAttribute('aria-expanded', 'false')
+  bar.append(toggle, numbers)
   screen.append(bar)
 
   const p = panel(
@@ -401,11 +419,19 @@ function renderQuestion() {
   const prev = button('Câu trước · 이전', () => {
     index--
     renderQuestion()
+    if (window.matchMedia('(max-width: 768px)').matches) {
+      screen.querySelector('.exam-toolbar')
+        ?.scrollIntoView({ block: 'start' })
+    }
   })
   prev.disabled = index === 0
   const next = button('Câu sau · 다음', () => {
     index++
     renderQuestion()
+    if (window.matchMedia('(max-width: 768px)').matches) {
+      screen.querySelector('.exam-toolbar')
+        ?.scrollIntoView({ block: 'start' })
+    }
   })
   next.disabled = index === attempt.questions.length - 1
   actions.append(prev, next,
