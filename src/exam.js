@@ -1,5 +1,6 @@
 import '@fontsource-variable/noto-sans-kr'
 import './exam.css'
+import { rich, setRich, richValue } from './rich-text.js'
 import { examAPI as api } from './exam-api.js'
 
 const $ = id => document.getElementById(id)
@@ -176,7 +177,7 @@ async function catalog() {
     p.append(el('p',
       `Câu ${t.first_question}–${t.last_question} · ${t.question_count} câu`
     ))
-    if (t.strategy_vi) p.append(el('p', t.strategy_vi))
+    if (t.strategy_vi) p.append(rich('p', t.strategy_vi))
     p.append(button('Luyện tập · 연습 시작', async () => {
       await start('practice', t.id)
     }))
@@ -364,26 +365,28 @@ function renderQuestion() {
   )
   if (group) {
     if (group.instruction_ko)
-      p.append(el('p', group.instruction_ko))
+      p.append(rich('p', group.instruction_ko))
     if (group.passage_ko)
-      p.append(el('div', group.passage_ko, 'passage'))
+      p.append(rich('div', group.passage_ko, 'passage'))
     if (group.has_media)
       media(p, attempt.attempt_id, 'group', group.group_id)
   }
   if (q.instruction_ko)
-    p.append(el('p', q.instruction_ko))
+    p.append(rich('p', q.instruction_ko))
   if (q.content_ko)
-    p.append(el('p', q.content_ko, 'question-text'))
+    p.append(rich('p', q.content_ko, 'question-text'))
   if (q.has_media)
     media(p, attempt.attempt_id, 'question', q.question_id)
 
   for (let n = 1; n <= 4; n++) {
     const selected = answers.get(q.question_id) === n
     const b = button(
-      `${['①','②','③','④'][n - 1]} ${q['option_' + n] || ''}`,
+      `${['①','②','③','④'][n - 1]} `,
       () => choose(q.question_id, n),
       `option ${selected ? 'selected' : ''}`
     )
+    setRich(b, q['option_' + n] || '',
+      `${['①','②','③','④'][n - 1]} `)
     b.setAttribute('aria-pressed', String(selected))
     b.disabled = expired() || submitting
     p.append(b)
@@ -459,20 +462,21 @@ async function review(id) {
         g => g.group_id === q.group_id
       )
       if (g?.instruction_ko)
-        p.append(el('p', g.instruction_ko))
+        p.append(rich('p', g.instruction_ko))
       if (g?.passage_ko)
-        p.append(el('p', g.passage_ko, 'passage'))
+        p.append(rich('p', g.passage_ko, 'passage'))
       if (g?.has_media)
         media(p, id, 'group', g.group_id)
-      p.append(el('p', q.instruction_ko || ''))
-      p.append(el('p', q.content_ko || '', 'question-text'))
+      p.append(rich('p', q.instruction_ko || ''))
+      p.append(rich('p', q.content_ko || '', 'question-text'))
       if (q.has_media)
         media(p, id, 'question', q.question_id)
       for (let n = 1; n <= 4; n++) {
-        p.append(el('p',
-          `${['①','②','③','④'][n-1]} ${q['option_'+n] || ''}`,
-          n === r.correct_option ? 'correct' : ''
-        ))
+        const option = rich('div', '',
+          n === r.correct_option ? 'correct' : '')
+        setRich(option, q['option_'+n] || '',
+          `${['①','②','③','④'][n-1]} `)
+        p.append(option)
       }
     }
     p.append(el('p',
@@ -488,10 +492,11 @@ async function review(id) {
     ]) {
       if (r[key]) {
         p.append(el('h3', label))
-        p.append(el('p',
-          typeof r[key] === 'string'
-            ? r[key] : JSON.stringify(r[key], null, 2),
-          'question-text'
+        p.append(richValue(
+          r[key],
+          key === 'explanation_vi'
+            ? 'question-text legacy-explanation'
+            : 'question-text'
         ))
       }
     }

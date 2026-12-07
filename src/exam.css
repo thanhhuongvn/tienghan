@@ -129,3 +129,58 @@ img {
   .panel { padding: 1rem; }
   .exam-hero { padding: 1.5rem 1rem; }
 }
+
+
+/* TOPIK Exam Engine V1.0.1 - Rich Text */
+.exam-rich {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+
+.exam-rich u {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.exam-rich b,
+.exam-rich strong {
+  font-weight: 700;
+}
+
+.exam-rich p {
+  margin: .4em 0;
+}
+
+.exam-rich ul,
+.exam-rich ol {
+  padding-left: 1.5em;
+}
+
+.exam-rich table {
+  border-collapse: collapse;
+  max-width: 100%;
+}
+
+.exam-rich td,
+.exam-rich th {
+  border: 1px solid var(--rule);
+  padding: .4em;
+}
+
+.rich-entry {
+  margin: .4em 0;
+}
+
+.rich-entry > .exam-rich {
+  margin-left: .5em;
+}
+
+.panel > .exam-rich {
+  margin-top: .6em;
+  margin-bottom: .6em;
+}
+
+.option.exam-rich {
+  text-align: left;
+}

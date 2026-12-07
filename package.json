@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@fontsource-variable/noto-sans-kr": "^5.3.1",
-    "@supabase/supabase-js": "^2.120.0"
+    "@supabase/supabase-js": "^2.120.0",
+    "dompurify": "^3.5.1"
   }
 }

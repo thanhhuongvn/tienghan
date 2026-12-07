@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 export default defineConfig({
   server: {
     proxy: {
-      '^/exam-backend/functions/v1/(topik-auth|topik-exam)(?:\?.*)?$': {
+      '^/exam-backend/functions/v1/(topik-auth|topik-exam)(?:[?].*)?$': {
         target: 'https://kddglbxpgeggbisnyiok.supabase.co',
         changeOrigin: true,
         rewrite: path => path.replace(/^\/exam-backend/, ''),
