@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-016",
+  "items": [
+    {
+      "id": "topik-intermediate-1205",
+      "ko": "너머",
+      "ko_original": "너머",
+      "vi": "phía bên kia, bên kia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 379,
+        "number": 1205,
+        "original_values": {
+          "STT": 1205,
+          "Từ vựng": "너머",
+          "Nghĩa tiếng Việt": "phía bên kia, bên kia",
+          "Cụm từ": "산 너머",
+          "Dịch nghĩa": "qua núi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "산 너머",
+      "phrase_vi": "qua núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1206",
+      "ko": "넓이",
+      "ko_original": "넓이",
+      "vi": "chiều rộng, bề rộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 380,
+        "number": 1206,
+        "original_values": {
+          "STT": 1206,
+          "Từ vựng": "넓이",
+          "Nghĩa tiếng Việt": "chiều rộng, bề rộng",
+          "Cụm từ": "넓이를 재다",
+          "Dịch nghĩa": "đo chiều rộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "넓이를 재다",
+      "phrase_vi": "đo chiều rộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1207",
+      "ko": "네모",
+      "ko_original": "네모",
+      "vi": "hình tứ giác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 381,
+        "number": 1207,
+        "original_values": {
+          "STT": 1207,
+          "Từ vựng": "네모",
+          "Nghĩa tiếng Việt": "hình tứ giác",
+          "Cụm từ": "네모를 그리다",
+          "Dịch nghĩa": "vẽ hình tứ giác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "네모를 그리다",
+      "phrase_vi": "vẽ hình tứ giác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1208",
+      "ko": "네티즌",
+      "ko_original": "네티즌",
+      "vi": "dân IT",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 382,
+        "number": 1208,
+        "original_values": {
+          "STT": 1208,
+          "Từ vựng": "네티즌",
+          "Nghĩa tiếng Việt": "dân IT",
+          "Cụm từ": "네티즌으로 활동하다",
+          "Dịch nghĩa": "hoạt động bằng dân IT"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "네티즌으로 활동하다",
+      "phrase_vi": "hoạt động bằng dân IT",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1209",
+      "ko": "노동",
+      "ko_original": "노동03",
+      "vi": "sự lao động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 383,
+        "number": 1209,
+        "original_values": {
+          "STT": 1209,
+          "Từ vựng": "노동03",
+          "Nghĩa tiếng Việt": "sự lao động",
+          "Cụm từ": "노동 시간",
+          "Dịch nghĩa": "thời gian làm việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노동 시간",
+      "phrase_vi": "thời gian làm việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1210",
+      "ko": "노동자",
+      "ko_original": "노동자",
+      "vi": "người lao động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 384,
+        "number": 1210,
+        "original_values": {
+          "STT": 1210,
+          "Từ vựng": "노동자",
+          "Nghĩa tiếng Việt": "người lao động",
+          "Cụm từ": "노동자로 일하다",
+          "Dịch nghĩa": "làm việc bằng người lao động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노동자로 일하다",
+      "phrase_vi": "làm việc bằng người lao động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1211",
+      "ko": "노랑",
+      "ko_original": "노랑01",
+      "vi": "màu vàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 385,
+        "number": 1211,
+        "original_values": {
+          "STT": 1211,
+          "Từ vựng": "노랑01",
+          "Nghĩa tiếng Việt": "màu vàng",
+          "Cụm từ": "노랑으로 칠하다",
+          "Dịch nghĩa": "tô màu vàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노랑으로 칠하다",
+      "phrase_vi": "tô màu vàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1212",
+      "ko": "노선",
+      "ko_original": "노선01",
+      "vi": "tuyến đường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 386,
+        "number": 1212,
+        "original_values": {
+          "STT": 1212,
+          "Từ vựng": "노선01",
+          "Nghĩa tiếng Việt": "tuyến đường",
+          "Cụm từ": "지하철 노선",
+          "Dịch nghĩa": "các tuyến tàu điện ngầm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지하철 노선",
+      "phrase_vi": "các tuyến tàu điện ngầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1213",
+      "ko": "노선도",
+      "ko_original": "노선도",
+      "vi": "bản đồ tuyến xe hay tàu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 387,
+        "number": 1213,
+        "original_values": {
+          "STT": 1213,
+          "Từ vựng": "노선도",
+          "Nghĩa tiếng Việt": "bản đồ tuyến xe hay tàu",
+          "Cụm từ": "버스 노선도",
+          "Dịch nghĩa": "và đường xe buýt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "버스 노선도",
+      "phrase_vi": "và đường xe buýt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1214",
+      "ko": "노약자",
+      "ko_original": "노약자",
+      "vi": "người già yếu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 388,
+        "number": 1214,
+        "original_values": {
+          "STT": 1214,
+          "Từ vựng": "노약자",
+          "Nghĩa tiếng Việt": "người già yếu",
+          "Cụm từ": "노약자를 보호하다",
+          "Dịch nghĩa": "bảo vệ người già yếu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노약자를 보호하다",
+      "phrase_vi": "bảo vệ người già yếu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1215",
+      "ko": "노트북",
+      "ko_original": "노트북",
+      "vi": "máy tính xách tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 389,
+        "number": 1215,
+        "original_values": {
+          "STT": 1215,
+          "Từ vựng": "노트북",
+          "Nghĩa tiếng Việt": "máy tính xách tay",
+          "Cụm từ": "노트북이 고장나다",
+          "Dịch nghĩa": "máy tính xách tay bị hỏng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노트북이 고장나다",
+      "phrase_vi": "máy tính xách tay bị hỏng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1216",
+      "ko": "녹음",
+      "ko_original": "녹음03",
+      "vi": "sự ghi âm, âm ghi âm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 390,
+        "number": 1216,
+        "original_values": {
+          "STT": 1216,
+          "Từ vựng": "녹음03",
+          "Nghĩa tiếng Việt": "sự ghi âm, âm ghi âm",
+          "Cụm từ": "녹음을 듣다",
+          "Dịch nghĩa": "nghe bản ghi âm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "녹음을 듣다",
+      "phrase_vi": "nghe bản ghi âm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1217",
+      "ko": "녹음기",
+      "ko_original": "녹음기",
+      "vi": "máy ghi âm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 391,
+        "number": 1217,
+        "original_values": {
+          "STT": 1217,
+          "Từ vựng": "녹음기",
+          "Nghĩa tiếng Việt": "máy ghi âm",
+          "Cụm từ": "녹음기로 녹음하다",
+          "Dịch nghĩa": "ghi âm bằng máy ghi âm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "녹음기로 녹음하다",
+      "phrase_vi": "ghi âm bằng máy ghi âm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1218",
+      "ko": "녹화",
+      "ko_original": "녹화03",
+      "vi": "ghi hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 392,
+        "number": 1218,
+        "original_values": {
+          "STT": 1218,
+          "Từ vựng": "녹화03",
+          "Nghĩa tiếng Việt": "ghi hình",
+          "Cụm từ": "방송 녹화",
+          "Dịch nghĩa": "ghi hình chương trình phát sóng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "방송 녹화",
+      "phrase_vi": "ghi hình chương trình phát sóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1219",
+      "ko": "논리",
+      "ko_original": "논리",
+      "vi": "luận lý, logic",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 393,
+        "number": 1219,
+        "original_values": {
+          "STT": 1219,
+          "Từ vựng": "논리",
+          "Nghĩa tiếng Việt": "luận lý, logic",
+          "Cụm từ": "논리에 맞다",
+          "Dịch nghĩa": "điều đó rất hợp lý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "논리에 맞다",
+      "phrase_vi": "điều đó rất hợp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1220",
+      "ko": "논의",
+      "ko_original": "논의02",
+      "vi": "việc bàn luận, việc thảo luận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 394,
+        "number": 1220,
+        "original_values": {
+          "STT": 1220,
+          "Từ vựng": "논의02",
+          "Nghĩa tiếng Việt": "việc bàn luận, việc thảo luận",
+          "Cụm từ": "논의를 거치다",
+          "Dịch nghĩa": "thảo luận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "논의를 거치다",
+      "phrase_vi": "thảo luận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1221",
+      "ko": "논쟁",
+      "ko_original": "논쟁",
+      "vi": "sự tranh luận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 395,
+        "number": 1221,
+        "original_values": {
+          "STT": 1221,
+          "Từ vựng": "논쟁",
+          "Nghĩa tiếng Việt": "sự tranh luận",
+          "Cụm từ": "논쟁을 벌이다",
+          "Dịch nghĩa": "hãy tranh luận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "논쟁을 벌이다",
+      "phrase_vi": "hãy tranh luận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1222",
+      "ko": "놀이공원",
+      "ko_original": "놀이공원",
+      "vi": "công viên giải trí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 396,
+        "number": 1222,
+        "original_values": {
+          "STT": 1222,
+          "Từ vựng": "놀이공원",
+          "Nghĩa tiếng Việt": "công viên giải trí",
+          "Cụm từ": "놀이공원에 가다",
+          "Dịch nghĩa": "đi công viên giải trí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "놀이공원에 가다",
+      "phrase_vi": "đi công viên giải trí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1223",
+      "ko": "놀이터",
+      "ko_original": "놀이터",
+      "vi": "sân chơi, khu vui chơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 397,
+        "number": 1223,
+        "original_values": {
+          "STT": 1223,
+          "Từ vựng": "놀이터",
+          "Nghĩa tiếng Việt": "sân chơi, khu vui chơi",
+          "Cụm từ": "놀이터에서 놀다",
+          "Dịch nghĩa": "chơi ở sân chơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "놀이터에서 놀다",
+      "phrase_vi": "chơi ở sân chơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1224",
+      "ko": "농민",
+      "ko_original": "농민",
+      "vi": "nông dân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 398,
+        "number": 1224,
+        "original_values": {
+          "STT": 1224,
+          "Từ vựng": "농민",
+          "Nghĩa tiếng Việt": "nông dân",
+          "Cụm từ": "농민이 경작하다",
+          "Dịch nghĩa": "người nông dân là người nông dân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농민이 경작하다",
+      "phrase_vi": "người nông dân là người nông dân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1225",
+      "ko": "농부",
+      "ko_original": "농부01",
+      "vi": "nông dân, nông phu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 399,
+        "number": 1225,
+        "original_values": {
+          "STT": 1225,
+          "Từ vựng": "농부01",
+          "Nghĩa tiếng Việt": "nông dân, nông phu",
+          "Cụm từ": "농부가 씨를 뿌리다",
+          "Dịch nghĩa": "người nông dân gieo hạt giống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농부가 씨를 뿌리다",
+      "phrase_vi": "người nông dân gieo hạt giống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1226",
+      "ko": "농사",
+      "ko_original": "농사01",
+      "vi": "việc trồng trọt, việc canh tác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 400,
+        "number": 1226,
+        "original_values": {
+          "STT": 1226,
+          "Từ vựng": "농사01",
+          "Nghĩa tiếng Việt": "việc trồng trọt, việc canh tác",
+          "Cụm từ": "농사를 짓다",
+          "Dịch nghĩa": "anh ta là một nông dân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농사를 짓다",
+      "phrase_vi": "anh ta là một nông dân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1227",
+      "ko": "농사일",
+      "ko_original": "농사일",
+      "vi": "việc nông, việc đồng áng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 401,
+        "number": 1227,
+        "original_values": {
+          "STT": 1227,
+          "Từ vựng": "농사일",
+          "Nghĩa tiếng Việt": "việc nông, việc đồng áng",
+          "Cụm từ": "농사일을 돕다",
+          "Dịch nghĩa": "giúp nông nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농사일을 돕다",
+      "phrase_vi": "giúp nông nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1228",
+      "ko": "농산물",
+      "ko_original": "농산물",
+      "vi": "nông sản, nông phẩm, sản phẩm nông nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 402,
+        "number": 1228,
+        "original_values": {
+          "STT": 1228,
+          "Từ vựng": "농산물",
+          "Nghĩa tiếng Việt": "nông sản, nông phẩm, sản phẩm nông nghiệp",
+          "Cụm từ": "농산물을 판매하다",
+          "Dịch nghĩa": "bán nông sản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농산물을 판매하다",
+      "phrase_vi": "bán nông sản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1229",
+      "ko": "농업",
+      "ko_original": "농업",
+      "vi": "nông nghiệp, nghề nông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 403,
+        "number": 1229,
+        "original_values": {
+          "STT": 1229,
+          "Từ vựng": "농업",
+          "Nghĩa tiếng Việt": "nông nghiệp, nghề nông",
+          "Cụm từ": "농업에 종사하다",
+          "Dịch nghĩa": "ông ấy làm nông nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농업에 종사하다",
+      "phrase_vi": "ông ấy làm nông nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

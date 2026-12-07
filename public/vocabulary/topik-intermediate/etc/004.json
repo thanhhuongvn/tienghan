@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-etc-lesson-004",
+  "items": [
+    {
+      "id": "topik-intermediate-3772",
+      "ko": "아무런",
+      "ko_original": "아무런",
+      "vi": "bất kì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 116,
+        "number": 3772,
+        "original_values": {
+          "STT": 3772,
+          "Từ vựng": "아무런",
+          "Nghĩa tiếng Việt": "bất kì",
+          "Cụm từ": "아무런 문제가 없다",
+          "Dịch nghĩa": "không có vấn đề gì"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "아무런 문제가 없다",
+      "phrase_vi": "không có vấn đề gì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3773",
+      "ko": "아이",
+      "ko_original": "아이02",
+      "vi": "ui, ôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 117,
+        "number": 3773,
+        "original_values": {
+          "STT": 3773,
+          "Từ vựng": "아이02",
+          "Nghĩa tiếng Việt": "ui, ôi",
+          "Cụm từ": "아이, 나도 바쁜데",
+          "Dịch nghĩa": "cậu bé, tôi cũng bận"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "아이, 나도 바쁜데",
+      "phrase_vi": "cậu bé, tôi cũng bận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3774",
+      "ko": "아이고",
+      "ko_original": "아이고",
+      "vi": "trời ơi, ôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 118,
+        "number": 3774,
+        "original_values": {
+          "STT": 3774,
+          "Từ vựng": "아이고",
+          "Nghĩa tiếng Việt": "trời ơi, ôi",
+          "Cụm từ": "아이고, 시끄러워",
+          "Dịch nghĩa": "Trời ơi, ồn quá!"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "아이고, 시끄러워",
+      "phrase_vi": "Trời ơi, ồn quá!",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3775",
+      "ko": "아하",
+      "ko_original": "아하",
+      "vi": "a ha!",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 119,
+        "number": 3775,
+        "original_values": {
+          "STT": 3775,
+          "Từ vựng": "아하",
+          "Nghĩa tiếng Việt": "a ha!",
+          "Cụm từ": "아하, 그렇구나",
+          "Dịch nghĩa": "ồ, đúng rồi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "아하, 그렇구나",
+      "phrase_vi": "ồ, đúng rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3776",
+      "ko": "아홉째",
+      "ko_original": "아홉째",
+      "vi": "thứ chín",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 120,
+        "number": 3776,
+        "original_values": {
+          "STT": 3776,
+          "Từ vựng": "아홉째",
+          "Nghĩa tiếng Việt": "thứ chín",
+          "Cụm từ": "아홉째 날",
+          "Dịch nghĩa": "ngày thứ 9"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "아홉째 날",
+      "phrase_vi": "ngày thứ 9",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3777",
+      "ko": "앗",
+      "ko_original": "앗01",
+      "vi": "á, ối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 121,
+        "number": 3777,
+        "original_values": {
+          "STT": 3777,
+          "Từ vựng": "앗01",
+          "Nghĩa tiếng Việt": "á, ối",
+          "Cụm từ": "앗! 깜짝이야.",
+          "Dịch nghĩa": "Ối! Giật cả mình."
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "앗! 깜짝이야.",
+      "phrase_vi": "Ối! Giật cả mình.",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3778",
+      "ko": "양",
+      "ko_original": "양07",
+      "vi": "đôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 122,
+        "number": 3778,
+        "original_values": {
+          "STT": 3778,
+          "Từ vựng": "양07",
+          "Nghĩa tiếng Việt": "đôi",
+          "Cụm từ": "양 무릎",
+          "Dịch nghĩa": "cả hai đầu gối"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "양 무릎",
+      "phrase_vi": "cả hai đầu gối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3779",
+      "ko": "얘",
+      "ko_original": "얘03",
+      "vi": "đứa trẻ này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 123,
+        "number": 3779,
+        "original_values": {
+          "STT": 3779,
+          "Từ vựng": "얘03",
+          "Nghĩa tiếng Việt": "đứa trẻ này",
+          "Cụm từ": "얘를 만나다",
+          "Dịch nghĩa": "gặp ông ấy"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "얘를 만나다",
+      "phrase_vi": "gặp ông ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3781",
+      "ko": "어떡하다",
+      "ko_original": "어떡하다",
+      "vi": "làm sao, làm thế nào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 125,
+        "number": 3781,
+        "original_values": {
+          "STT": 3781,
+          "Từ vựng": "어떡하다",
+          "Nghĩa tiếng Việt": "làm sao, làm thế nào",
+          "Cụm từ": "이제 어떡하지?",
+          "Dịch nghĩa": "Bây giờ làm sao đây?"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "이제 어떡하지?",
+      "phrase_vi": "Bây giờ làm sao đây?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3782",
+      "ko": "어머",
+      "ko_original": "어머",
+      "vi": "ôi, ối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 126,
+        "number": 3782,
+        "original_values": {
+          "STT": 3782,
+          "Từ vựng": "어머",
+          "Nghĩa tiếng Việt": "ôi, ối",
+          "Cụm từ": "어머, 눈이 오네",
+          "Dịch nghĩa": "Ôi, tuyết rơi rồi!"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "어머, 눈이 오네",
+      "phrase_vi": "Ôi, tuyết rơi rồi!",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3783",
+      "ko": "어휴",
+      "ko_original": "어휴",
+      "vi": "ôi, trời ơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 127,
+        "number": 3783,
+        "original_values": {
+          "STT": 3783,
+          "Từ vựng": "어휴",
+          "Nghĩa tiếng Việt": "ôi, trời ơi",
+          "Cụm từ": "어휴, 정신이 없군",
+          "Dịch nghĩa": "Ôi, rối hết cả lên!"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "어휴, 정신이 없군",
+      "phrase_vi": "Ôi, rối hết cả lên!",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3785",
+      "ko": "여덟째",
+      "ko_original": "여덟째",
+      "vi": "thứ tám",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 129,
+        "number": 3785,
+        "original_values": {
+          "STT": 3785,
+          "Từ vựng": "여덟째",
+          "Nghĩa tiếng Việt": "thứ tám",
+          "Cụm từ": "여덟째 날",
+          "Dịch nghĩa": "ngày thứ tám"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "여덟째 날",
+      "phrase_vi": "ngày thứ tám",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3786",
+      "ko": "여보",
+      "ko_original": "여보01",
+      "vi": "mình ơi (vợ chồng gọi nhau)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 130,
+        "number": 3786,
+        "original_values": {
+          "STT": 3786,
+          "Từ vựng": "여보01",
+          "Nghĩa tiếng Việt": "mình ơi (vợ chồng gọi nhau)",
+          "Cụm từ": "여보, 잠깐 와 봐",
+          "Dịch nghĩa": "Mình ơi!"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "여보, 잠깐 와 봐",
+      "phrase_vi": "Mình ơi!",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3787",
+      "ko": "여섯째",
+      "ko_original": "여섯째",
+      "vi": "thứ sáu, lần thứ sáu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 131,
+        "number": 3787,
+        "original_values": {
+          "STT": 3787,
+          "Từ vựng": "여섯째",
+          "Nghĩa tiếng Việt": "thứ sáu, lần thứ sáu",
+          "Cụm từ": "여섯째 날",
+          "Dịch nghĩa": "ngày thứ sáu"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "여섯째 날",
+      "phrase_vi": "ngày thứ sáu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3788",
+      "ko": "역사적",
+      "ko_original": "역사적",
+      "vi": "thuộc về lịch sử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 132,
+        "number": 3788,
+        "original_values": {
+          "STT": 3788,
+          "Từ vựng": "역사적",
+          "Nghĩa tiếng Việt": "thuộc về lịch sử",
+          "Cụm từ": "역사적 기록",
+          "Dịch nghĩa": "lịch sử"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "역사적 기록",
+      "phrase_vi": "lịch sử",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3789",
+      "ko": "열째",
+      "ko_original": "열째",
+      "vi": "thứ mười",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 133,
+        "number": 3789,
+        "original_values": {
+          "STT": 3789,
+          "Từ vựng": "열째",
+          "Nghĩa tiếng Việt": "thứ mười",
+          "Cụm từ": "열째 날",
+          "Dịch nghĩa": "ngày thứ mười"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "열째 날",
+      "phrase_vi": "ngày thứ mười",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3790",
+      "ko": "예술적",
+      "ko_original": "예술적",
+      "vi": "mang tính nghệ thuật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 134,
+        "number": 3790,
+        "original_values": {
+          "STT": 3790,
+          "Từ vựng": "예술적",
+          "Nghĩa tiếng Việt": "mang tính nghệ thuật",
+          "Cụm từ": "예술적 작품",
+          "Dịch nghĩa": "các tác phẩm nghệ thuật"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "예술적 작품",
+      "phrase_vi": "các tác phẩm nghệ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3791",
+      "ko": "오",
+      "ko_original": "오02",
+      "vi": "ồ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 135,
+        "number": 3791,
+        "original_values": {
+          "STT": 3791,
+          "Từ vựng": "오02",
+          "Nghĩa tiếng Việt": "ồ",
+          "Cụm từ": "오! 그래요?",
+          "Dịch nghĩa": "ồ, đúng không?"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "오! 그래요?",
+      "phrase_vi": "ồ, đúng không?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3792",
+      "ko": "오랜",
+      "ko_original": "오랜",
+      "vi": "lâu, lâu dài, lâu đời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 136,
+        "number": 3792,
+        "original_values": {
+          "STT": 3792,
+          "Từ vựng": "오랜",
+          "Nghĩa tiếng Việt": "lâu, lâu dài, lâu đời",
+          "Cụm từ": "오랜 시간",
+          "Dịch nghĩa": "một thời gian dài"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "오랜 시간",
+      "phrase_vi": "một thời gian dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3793",
+      "ko": "온",
+      "ko_original": "온01",
+      "vi": "cả, tất cả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 137,
+        "number": 3793,
+        "original_values": {
+          "STT": 3793,
+          "Từ vựng": "온01",
+          "Nghĩa tiếng Việt": "cả, tất cả",
+          "Cụm từ": "온 집안",
+          "Dịch nghĩa": "cả gia đình"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "온 집안",
+      "phrase_vi": "cả gia đình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3794",
+      "ko": "온갖",
+      "ko_original": "온갖",
+      "vi": "mọi, tất cả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 138,
+        "number": 3794,
+        "original_values": {
+          "STT": 3794,
+          "Từ vựng": "온갖",
+          "Nghĩa tiếng Việt": "mọi, tất cả",
+          "Cụm từ": "온갖 방법",
+          "Dịch nghĩa": "tất cả mọi cách"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "온갖 방법",
+      "phrase_vi": "tất cả mọi cách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3795",
+      "ko": "요",
+      "ko_original": "요03",
+      "vi": "này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 139,
+        "number": 3795,
+        "original_values": {
+          "STT": 3795,
+          "Từ vựng": "요03",
+          "Nghĩa tiếng Việt": "này",
+          "Cụm từ": "요 녀석",
+          "Dịch nghĩa": "ôi Chúa ơi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "요 녀석",
+      "phrase_vi": "ôi Chúa ơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3799",
+      "ko": "웬",
+      "ko_original": "웬01",
+      "vi": "gì, chuyện gì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 143,
+        "number": 3799,
+        "original_values": {
+          "STT": 3799,
+          "Từ vựng": "웬01",
+          "Nghĩa tiếng Việt": "gì, chuyện gì",
+          "Cụm từ": "웬 영문인지",
+          "Dịch nghĩa": "không rõ có chuyện gì"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "웬 영문인지",
+      "phrase_vi": "không rõ có chuyện gì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3800",
+      "ko": "위",
+      "ko_original": "위05",
+      "vi": "hạng, vị trí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 144,
+        "number": 3800,
+        "original_values": {
+          "STT": 3800,
+          "Từ vựng": "위05",
+          "Nghĩa tiếng Việt": "hạng, vị trí",
+          "Cụm từ": "1위",
+          "Dịch nghĩa": "xếp hạng nhất"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "1위",
+      "phrase_vi": "xếp hạng nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3801",
+      "ko": "육체적",
+      "ko_original": "육체적",
+      "vi": "thuộc về thể chất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 145,
+        "number": 3801,
+        "original_values": {
+          "STT": 3801,
+          "Từ vựng": "육체적",
+          "Nghĩa tiếng Việt": "thuộc về thể chất",
+          "Cụm từ": "육체적 피로",
+          "Dịch nghĩa": "máu vật lý"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "육체적 피로",
+      "phrase_vi": "máu vật lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

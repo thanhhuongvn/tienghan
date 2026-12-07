@@ -1,0 +1,733 @@
+{
+  "id": "topik-intermediate-etc-lesson-001",
+  "items": [
+    {
+      "id": "topik-intermediate-3660",
+      "ko": "각",
+      "ko_original": "각01",
+      "vi": "mỗi, từng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 4,
+        "number": 3660,
+        "original_values": {
+          "STT": 3660,
+          "Từ vựng": "각01",
+          "Nghĩa tiếng Việt": "mỗi, từng",
+          "Cụm từ": "각 개인",
+          "Dịch nghĩa": "mỗi cá nhân"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "각 개인",
+      "phrase_vi": "mỗi cá nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3661",
+      "ko": "간",
+      "ko_original": "간10",
+      "vi": "giữa, trong phạm vi giữa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 5,
+        "number": 3661,
+        "original_values": {
+          "STT": 3661,
+          "Từ vựng": "간10",
+          "Nghĩa tiếng Việt": "giữa, trong phạm vi giữa",
+          "Cụm từ": "서울과 부산 간",
+          "Dịch nghĩa": "giữa Seoul và Busan"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "서울과 부산 간",
+      "phrase_vi": "giữa Seoul và Busan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3663",
+      "ko": "간접적",
+      "ko_original": "간접적",
+      "vi": "gián tiếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 7,
+        "number": 3663,
+        "original_values": {
+          "STT": 3663,
+          "Từ vựng": "간접적",
+          "Nghĩa tiếng Việt": "gián tiếp",
+          "Cụm từ": "간접적 영향",
+          "Dịch nghĩa": "ảnh hưởng gián tiếp"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "간접적 영향",
+      "phrase_vi": "ảnh hưởng gián tiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3665",
+      "ko": "감동적",
+      "ko_original": "감동적",
+      "vi": "có tính cảm động, có tính xúc động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 9,
+        "number": 3665,
+        "original_values": {
+          "STT": 3665,
+          "Từ vựng": "감동적",
+          "Nghĩa tiếng Việt": "có tính cảm động, có tính xúc động",
+          "Cụm từ": "감동적 이야기",
+          "Dịch nghĩa": "một câu chuyện cảm động"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "감동적 이야기",
+      "phrase_vi": "một câu chuyện cảm động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3666",
+      "ko": "개인적",
+      "ko_original": "개인적",
+      "vi": "mang tính cá nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 10,
+        "number": 3666,
+        "original_values": {
+          "STT": 3666,
+          "Từ vựng": "개인적",
+          "Nghĩa tiếng Việt": "mang tính cá nhân",
+          "Cụm từ": "개인적 감정",
+          "Dịch nghĩa": "cảm xúc cá nhân"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "개인적 감정",
+      "phrase_vi": "cảm xúc cá nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3668",
+      "ko": "객관적",
+      "ko_original": "객관적",
+      "vi": "mang tính khách quan, khách quan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 12,
+        "number": 3668,
+        "original_values": {
+          "STT": 3668,
+          "Từ vựng": "객관적",
+          "Nghĩa tiếng Việt": "mang tính khách quan, khách quan",
+          "Cụm từ": "객관적 증거",
+          "Dịch nghĩa": "bằng chứng khách quan"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "객관적 증거",
+      "phrase_vi": "bằng chứng khách quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3669",
+      "ko": "걔",
+      "ko_original": "걔",
+      "vi": "đứa đó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 13,
+        "number": 3669,
+        "original_values": {
+          "STT": 3669,
+          "Từ vựng": "걔",
+          "Nghĩa tiếng Việt": "đứa đó",
+          "Cụm từ": "걔를 만나다",
+          "Dịch nghĩa": "gặp ông ấy"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "걔를 만나다",
+      "phrase_vi": "gặp ông ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3670",
+      "ko": "경제적",
+      "ko_original": "경제적",
+      "vi": "mang tính kinh tế, về mặt kinh tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 14,
+        "number": 3670,
+        "original_values": {
+          "STT": 3670,
+          "Từ vựng": "경제적",
+          "Nghĩa tiếng Việt": "mang tính kinh tế, về mặt kinh tế",
+          "Cụm từ": "경제적 능력",
+          "Dịch nghĩa": "khả năng kinh tế"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "경제적 능력",
+      "phrase_vi": "khả năng kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3671",
+      "ko": "공적",
+      "ko_original": "공적01",
+      "vi": "thuộc khu vực công, mang tính công",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 15,
+        "number": 3671,
+        "original_values": {
+          "STT": 3671,
+          "Từ vựng": "공적01",
+          "Nghĩa tiếng Việt": "thuộc khu vực công, mang tính công",
+          "Cụm từ": "공적 제도",
+          "Dịch nghĩa": "cơ chế thuộc khu vực công"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "공적 제도",
+      "phrase_vi": "cơ chế thuộc khu vực công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3672",
+      "ko": "과학적",
+      "ko_original": "과학적",
+      "vi": "thuộc về khoa học, mang tính khoa học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 16,
+        "number": 3672,
+        "original_values": {
+          "STT": 3672,
+          "Từ vựng": "과학적",
+          "Nghĩa tiếng Việt": "thuộc về khoa học, mang tính khoa học",
+          "Cụm từ": "과학적 방법",
+          "Dịch nghĩa": "phương pháp khoa học"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "과학적 방법",
+      "phrase_vi": "phương pháp khoa học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3675",
+      "ko": "교시",
+      "ko_original": "교시03",
+      "vi": "tiết học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 19,
+        "number": 3675,
+        "original_values": {
+          "STT": 3675,
+          "Từ vựng": "교시03",
+          "Nghĩa tiếng Việt": "tiết học",
+          "Cụm từ": "1교시",
+          "Dịch nghĩa": "tiết thứ nhất"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "1교시",
+      "phrase_vi": "tiết thứ nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3676",
+      "ko": "구체적",
+      "ko_original": "구체적",
+      "vi": "mang tính cụ thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 20,
+        "number": 3676,
+        "original_values": {
+          "STT": 3676,
+          "Từ vựng": "구체적",
+          "Nghĩa tiếng Việt": "mang tính cụ thể",
+          "Cụm từ": "구체적 성과",
+          "Dịch nghĩa": "kết quả cụ thể"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "구체적 성과",
+      "phrase_vi": "kết quả cụ thể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3677",
+      "ko": "군데",
+      "ko_original": "군데",
+      "vi": "nơi, chỗ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 21,
+        "number": 3677,
+        "original_values": {
+          "STT": 3677,
+          "Từ vựng": "군데",
+          "Nghĩa tiếng Việt": "nơi, chỗ",
+          "Cụm từ": "여러 군데",
+          "Dịch nghĩa": "ở nhiều nơi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "여러 군데",
+      "phrase_vi": "ở nhiều nơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3679",
+      "ko": "규칙적",
+      "ko_original": "규칙적",
+      "vi": "mang tính quy tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 23,
+        "number": 3679,
+        "original_values": {
+          "STT": 3679,
+          "Từ vựng": "규칙적",
+          "Nghĩa tiếng Việt": "mang tính quy tắc",
+          "Cụm từ": "규칙적 생활",
+          "Dịch nghĩa": "cuộc sống thường xuyên"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "규칙적 생활",
+      "phrase_vi": "cuộc sống thường xuyên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3680",
+      "ko": "그녀",
+      "ko_original": "그녀",
+      "vi": "cô ấy, bà ấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 24,
+        "number": 3680,
+        "original_values": {
+          "STT": 3680,
+          "Từ vựng": "그녀",
+          "Nghĩa tiếng Việt": "cô ấy, bà ấy",
+          "Cụm từ": "그녀를 만나다",
+          "Dịch nghĩa": "gặp cô ấy"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "그녀를 만나다",
+      "phrase_vi": "gặp cô ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3681",
+      "ko": "그대",
+      "ko_original": "그대",
+      "vi": "cậu, em",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 25,
+        "number": 3681,
+        "original_values": {
+          "STT": 3681,
+          "Từ vựng": "그대",
+          "Nghĩa tiếng Việt": "cậu, em",
+          "Cụm từ": "그대를 만나다",
+          "Dịch nghĩa": "gặp cậu"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "그대를 만나다",
+      "phrase_vi": "gặp cậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3682",
+      "ko": "그래도",
+      "ko_original": "그래도",
+      "vi": "dù vậy, dù như thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 26,
+        "number": 3682,
+        "original_values": {
+          "STT": 3682,
+          "Từ vựng": "그래도",
+          "Nghĩa tiếng Việt": "dù vậy, dù như thế",
+          "Cụm từ": "그래도 괜찮다",
+          "Dịch nghĩa": "nhưng không sao đâu"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "그래도 괜찮다",
+      "phrase_vi": "nhưng không sao đâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3683",
+      "ko": "그램",
+      "ko_original": "그램",
+      "vi": "gam, gram",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 27,
+        "number": 3683,
+        "original_values": {
+          "STT": 3683,
+          "Từ vựng": "그램",
+          "Nghĩa tiếng Việt": "gam, gram",
+          "Cụm từ": "몇 그램",
+          "Dịch nghĩa": "một vài gram"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "몇 그램",
+      "phrase_vi": "một vài gram",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3684",
+      "ko": "그렇지",
+      "ko_original": "그렇지",
+      "vi": "thế đấy, đúng thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 28,
+        "number": 3684,
+        "original_values": {
+          "STT": 3684,
+          "Từ vựng": "그렇지",
+          "Nghĩa tiếng Việt": "thế đấy, đúng thế",
+          "Cụm từ": "그렇지, 바로 그거야",
+          "Dịch nghĩa": "ừ, đó là chuyện"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "그렇지, 바로 그거야",
+      "phrase_vi": "ừ, đó là chuyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3685",
+      "ko": "근본적",
+      "ko_original": "근본적",
+      "vi": "mang tính căn bản, mang tính nền móng, mang tính cơ sở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 29,
+        "number": 3685,
+        "original_values": {
+          "STT": 3685,
+          "Từ vựng": "근본적",
+          "Nghĩa tiếng Việt": "mang tính căn bản, mang tính nền móng, mang tính cơ sở",
+          "Cụm từ": "근본적 이유",
+          "Dịch nghĩa": "những lý do cơ bản"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "근본적 이유",
+      "phrase_vi": "những lý do cơ bản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3686",
+      "ko": "긍정적",
+      "ko_original": "긍정적",
+      "vi": "mang tính khẳng định",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 30,
+        "number": 3686,
+        "original_values": {
+          "STT": 3686,
+          "Từ vựng": "긍정적",
+          "Nghĩa tiếng Việt": "mang tính khẳng định",
+          "Cụm từ": "긍정적 태도",
+          "Dịch nghĩa": "một thái độ tích cực"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "긍정적 태도",
+      "phrase_vi": "một thái độ tích cực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3688",
+      "ko": "기본적",
+      "ko_original": "기본적",
+      "vi": "mang tính căn bản, mang tính cơ sở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 32,
+        "number": 3688,
+        "original_values": {
+          "STT": 3688,
+          "Từ vựng": "기본적",
+          "Nghĩa tiếng Việt": "mang tính căn bản, mang tính cơ sở",
+          "Cụm từ": "기본적 권리",
+          "Dịch nghĩa": "quyền cơ bản"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "기본적 권리",
+      "phrase_vi": "quyền cơ bản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3689",
+      "ko": "나름",
+      "ko_original": "나름",
+      "vi": "tùy vào, phụ thuộc vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 33,
+        "number": 3689,
+        "original_values": {
+          "STT": 3689,
+          "Từ vựng": "나름",
+          "Nghĩa tiếng Việt": "tùy vào, phụ thuộc vào",
+          "Cụm từ": "하기 나름",
+          "Dịch nghĩa": "tùy cách làm"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "하기 나름",
+      "phrase_vi": "tùy cách làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3690",
+      "ko": "내",
+      "ko_original": "내09",
+      "vi": "trong",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 34,
+        "number": 3690,
+        "original_values": {
+          "STT": 3690,
+          "Từ vựng": "내09",
+          "Nghĩa tiếng Việt": "trong",
+          "Cụm từ": "기간 내",
+          "Dịch nghĩa": "thời gian của tôi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "기간 내",
+      "phrase_vi": "thời gian của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3691",
+      "ko": "내성적",
+      "ko_original": "내성적",
+      "vi": "tính kín đáo, tính nội tâm, tính nhút nhát, tính dè dặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 35,
+        "number": 3691,
+        "original_values": {
+          "STT": 3691,
+          "Từ vựng": "내성적",
+          "Nghĩa tiếng Việt": "tính kín đáo, tính nội tâm, tính nhút nhát, tính dè dặt",
+          "Cụm từ": "내성적 성격",
+          "Dịch nghĩa": "chân tính nội tâm"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "내성적 성격",
+      "phrase_vi": "chân tính nội tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3692",
+      "ko": "녀석",
+      "ko_original": "녀석",
+      "vi": "thằng, gã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 36,
+        "number": 3692,
+        "original_values": {
+          "STT": 3692,
+          "Từ vựng": "녀석",
+          "Nghĩa tiếng Việt": "thằng, gã",
+          "Cụm từ": "나쁜 녀석",
+          "Dịch nghĩa": "anh ta là kẻ xấu"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "나쁜 녀석",
+      "phrase_vi": "anh ta là kẻ xấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

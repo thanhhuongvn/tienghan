@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-076",
+  "items": [
+    {
+      "id": "topik-intermediate-2709",
+      "ko": "장기간",
+      "ko_original": "장기간",
+      "vi": "trường kỳ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1883,
+        "number": 2709,
+        "original_values": {
+          "STT": 2709,
+          "Từ vựng": "장기간",
+          "Nghĩa tiếng Việt": "trường kỳ",
+          "Cụm từ": "장기간 머물다",
+          "Dịch nghĩa": "ở đây lâu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장기간 머물다",
+      "phrase_vi": "ở đây lâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2710",
+      "ko": "장난",
+      "ko_original": "장난",
+      "vi": "trò đùa, trò nghịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1884,
+        "number": 2710,
+        "original_values": {
+          "STT": 2710,
+          "Từ vựng": "장난",
+          "Nghĩa tiếng Việt": "trò đùa, trò nghịch",
+          "Cụm từ": "장난이 심하다",
+          "Dịch nghĩa": "đùa quá trớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장난이 심하다",
+      "phrase_vi": "đùa quá trớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2711",
+      "ko": "장남",
+      "ko_original": "장남03",
+      "vi": "con trai cả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1885,
+        "number": 2711,
+        "original_values": {
+          "STT": 2711,
+          "Từ vựng": "장남03",
+          "Nghĩa tiếng Việt": "con trai cả",
+          "Cụm từ": "장남과 장녀",
+          "Dịch nghĩa": "con trai cả và con gái cả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장남과 장녀",
+      "phrase_vi": "con trai cả và con gái cả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2712",
+      "ko": "장단점",
+      "ko_original": "장단점",
+      "vi": "ưu điểm và nhược điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1886,
+        "number": 2712,
+        "original_values": {
+          "STT": 2712,
+          "Từ vựng": "장단점",
+          "Nghĩa tiếng Việt": "ưu điểm và nhược điểm",
+          "Cụm từ": "장단점을 파악하다",
+          "Dịch nghĩa": "xác định ưu và nhược điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장단점을 파악하다",
+      "phrase_vi": "xác định ưu và nhược điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2713",
+      "ko": "장래",
+      "ko_original": "장래",
+      "vi": "tương lai",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1887,
+        "number": 2713,
+        "original_values": {
+          "STT": 2713,
+          "Từ vựng": "장래",
+          "Nghĩa tiếng Việt": "tương lai",
+          "Cụm từ": "장래를 준비하다",
+          "Dịch nghĩa": "hãy chuẩn bị cho tương lai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장래를 준비하다",
+      "phrase_vi": "hãy chuẩn bị cho tương lai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2714",
+      "ko": "장례식",
+      "ko_original": "장례식",
+      "vi": "nghi thức tang lễ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1888,
+        "number": 2714,
+        "original_values": {
+          "STT": 2714,
+          "Từ vựng": "장례식",
+          "Nghĩa tiếng Việt": "nghi thức tang lễ",
+          "Cụm từ": "장례식을 치르다",
+          "Dịch nghĩa": "đến đám tang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장례식을 치르다",
+      "phrase_vi": "đến đám tang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2715",
+      "ko": "장르",
+      "ko_original": "장르",
+      "vi": "thể loại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1889,
+        "number": 2715,
+        "original_values": {
+          "STT": 2715,
+          "Từ vựng": "장르",
+          "Nghĩa tiếng Việt": "thể loại",
+          "Cụm từ": "영화 장르",
+          "Dịch nghĩa": "các thể loại phim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영화 장르",
+      "phrase_vi": "các thể loại phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2716",
+      "ko": "장마철",
+      "ko_original": "장마철",
+      "vi": "mùa mưa kéo dài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1890,
+        "number": 2716,
+        "original_values": {
+          "STT": 2716,
+          "Từ vựng": "장마철",
+          "Nghĩa tiếng Việt": "mùa mưa kéo dài",
+          "Cụm từ": "장마철이 다가오다",
+          "Dịch nghĩa": "mùa mưa đang đến gần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장마철이 다가오다",
+      "phrase_vi": "mùa mưa đang đến gần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2717",
+      "ko": "장면",
+      "ko_original": "장면04",
+      "vi": "cảnh, cảnh tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1891,
+        "number": 2717,
+        "original_values": {
+          "STT": 2717,
+          "Từ vựng": "장면04",
+          "Nghĩa tiếng Việt": "cảnh, cảnh tượng",
+          "Cụm từ": "장면을 목격하다",
+          "Dịch nghĩa": "chứng kiến cảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장면을 목격하다",
+      "phrase_vi": "chứng kiến cảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2718",
+      "ko": "장모",
+      "ko_original": "장모01",
+      "vi": "mẹ vợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1892,
+        "number": 2718,
+        "original_values": {
+          "STT": 2718,
+          "Từ vựng": "장모01",
+          "Nghĩa tiếng Việt": "mẹ vợ",
+          "Cụm từ": "장모와 장인",
+          "Dịch nghĩa": "mẹ vợ và bố vợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장모와 장인",
+      "phrase_vi": "mẹ vợ và bố vợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2719",
+      "ko": "장미꽃",
+      "ko_original": "장미꽃",
+      "vi": "hoa hồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1893,
+        "number": 2719,
+        "original_values": {
+          "STT": 2719,
+          "Từ vựng": "장미꽃",
+          "Nghĩa tiếng Việt": "hoa hồng",
+          "Cụm từ": "장미꽃을 받다",
+          "Dịch nghĩa": "nhận hoa hồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장미꽃을 받다",
+      "phrase_vi": "nhận hoa hồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2720",
+      "ko": "장사",
+      "ko_original": "장사01",
+      "vi": "buôn bán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1894,
+        "number": 2720,
+        "original_values": {
+          "STT": 2720,
+          "Từ vựng": "장사01",
+          "Nghĩa tiếng Việt": "buôn bán",
+          "Cụm từ": "장사가 잘되다",
+          "Dịch nghĩa": "buôn bán thuận lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장사가 잘되다",
+      "phrase_vi": "buôn bán thuận lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2721",
+      "ko": "장수",
+      "ko_original": "장수08",
+      "vi": "sự trường thọ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1895,
+        "number": 2721,
+        "original_values": {
+          "STT": 2721,
+          "Từ vựng": "장수08",
+          "Nghĩa tiếng Việt": "sự trường thọ",
+          "Cụm từ": "장수 마을",
+          "Dịch nghĩa": "làng Longhorns"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장수 마을",
+      "phrase_vi": "làng Longhorns",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2722",
+      "ko": "장식",
+      "ko_original": "장식05",
+      "vi": "sự trang trí, đồ trang trí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1896,
+        "number": 2722,
+        "original_values": {
+          "STT": 2722,
+          "Từ vựng": "장식05",
+          "Nghĩa tiếng Việt": "sự trang trí, đồ trang trí",
+          "Cụm từ": "장식을 달다",
+          "Dịch nghĩa": "trang trí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장식을 달다",
+      "phrase_vi": "trang trí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2723",
+      "ko": "장애",
+      "ko_original": "장애02",
+      "vi": "sự cản trở, chướng ngại vật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1897,
+        "number": 2723,
+        "original_values": {
+          "STT": 2723,
+          "Từ vựng": "장애02",
+          "Nghĩa tiếng Việt": "sự cản trở, chướng ngại vật",
+          "Cụm từ": "장애가 되다",
+          "Dịch nghĩa": "đó là một sự cản trở"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장애가 되다",
+      "phrase_vi": "đó là một sự cản trở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2724",
+      "ko": "장애인",
+      "ko_original": "장애인",
+      "vi": "người khuyết tật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1898,
+        "number": 2724,
+        "original_values": {
+          "STT": 2724,
+          "Từ vựng": "장애인",
+          "Nghĩa tiếng Việt": "người khuyết tật",
+          "Cụm từ": "장애인 복지",
+          "Dịch nghĩa": "lợi ích cho người khuyết tật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장애인 복지",
+      "phrase_vi": "lợi ích cho người khuyết tật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2725",
+      "ko": "장인",
+      "ko_original": "장인02",
+      "vi": "bố vợ, cha vợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1899,
+        "number": 2725,
+        "original_values": {
+          "STT": 2725,
+          "Từ vựng": "장인02",
+          "Nghĩa tiếng Việt": "bố vợ, cha vợ",
+          "Cụm từ": "장인과 장모",
+          "Dịch nghĩa": "bố vợ và mẹ vợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장인과 장모",
+      "phrase_vi": "bố vợ và mẹ vợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2726",
+      "ko": "장점",
+      "ko_original": "장점02",
+      "vi": "ưu điểm, điểm mạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1900,
+        "number": 2726,
+        "original_values": {
+          "STT": 2726,
+          "Từ vựng": "장점02",
+          "Nghĩa tiếng Việt": "ưu điểm, điểm mạnh",
+          "Cụm từ": "장점이 많다",
+          "Dịch nghĩa": "có nhiều ưu điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장점이 많다",
+      "phrase_vi": "có nhiều ưu điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2727",
+      "ko": "장학",
+      "ko_original": "장학01",
+      "vi": "khuyến học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1901,
+        "number": 2727,
+        "original_values": {
+          "STT": 2727,
+          "Từ vựng": "장학01",
+          "Nghĩa tiếng Việt": "khuyến học",
+          "Cụm từ": "장학 사업",
+          "Dịch nghĩa": "chương trình khuyến học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장학 사업",
+      "phrase_vi": "chương trình khuyến học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2728",
+      "ko": "장학금",
+      "ko_original": "장학금",
+      "vi": "tiền học bổng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1902,
+        "number": 2728,
+        "original_values": {
+          "STT": 2728,
+          "Từ vựng": "장학금",
+          "Nghĩa tiếng Việt": "tiền học bổng",
+          "Cụm từ": "장학금을 받다",
+          "Dịch nghĩa": "nhận tiền học bổng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장학금을 받다",
+      "phrase_vi": "nhận tiền học bổng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2729",
+      "ko": "재능",
+      "ko_original": "재능",
+      "vi": "tài năng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1903,
+        "number": 2729,
+        "original_values": {
+          "STT": 2729,
+          "Từ vựng": "재능",
+          "Nghĩa tiếng Việt": "tài năng",
+          "Cụm từ": "예술적 재능",
+          "Dịch nghĩa": "tài năng nghệ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예술적 재능",
+      "phrase_vi": "tài năng nghệ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2730",
+      "ko": "재떨이",
+      "ko_original": "재떨이",
+      "vi": "cái gạt tàn thuốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1904,
+        "number": 2730,
+        "original_values": {
+          "STT": 2730,
+          "Từ vựng": "재떨이",
+          "Nghĩa tiếng Việt": "cái gạt tàn thuốc",
+          "Cụm từ": "재떨이에 버리다",
+          "Dịch nghĩa": "thả nó vào thùng rác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재떨이에 버리다",
+      "phrase_vi": "thả nó vào thùng rác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2731",
+      "ko": "재산",
+      "ko_original": "재산",
+      "vi": "tài sản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1905,
+        "number": 2731,
+        "original_values": {
+          "STT": 2731,
+          "Từ vựng": "재산",
+          "Nghĩa tiếng Việt": "tài sản",
+          "Cụm từ": "재산을 모으다",
+          "Dịch nghĩa": "thu gom tài sản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재산을 모으다",
+      "phrase_vi": "thu gom tài sản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2732",
+      "ko": "재생",
+      "ko_original": "재생01",
+      "vi": "chơi lại, hát lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1906,
+        "number": 2732,
+        "original_values": {
+          "STT": 2732,
+          "Từ vựng": "재생01",
+          "Nghĩa tiếng Việt": "chơi lại, hát lại",
+          "Cụm từ": "재생의 기회",
+          "Dịch nghĩa": "cơ hội tái tạo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재생의 기회",
+      "phrase_vi": "cơ hội tái tạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2733",
+      "ko": "재수",
+      "ko_original": "재수03",
+      "vi": "vận may, sự may mắn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1907,
+        "number": 2733,
+        "original_values": {
+          "STT": 2733,
+          "Từ vựng": "재수03",
+          "Nghĩa tiếng Việt": "vận may, sự may mắn",
+          "Cụm từ": "재수가 좋다",
+          "Dịch nghĩa": "vận may tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재수가 좋다",
+      "phrase_vi": "vận may tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

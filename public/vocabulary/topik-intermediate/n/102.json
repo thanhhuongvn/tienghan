@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-102",
+  "items": [
+    {
+      "id": "topik-intermediate-3359",
+      "ko": "화해",
+      "ko_original": "화해02",
+      "vi": "sự hòa giải, sự làm lành, sự làm hòa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2533,
+        "number": 3359,
+        "original_values": {
+          "STT": 3359,
+          "Từ vựng": "화해02",
+          "Nghĩa tiếng Việt": "sự hòa giải, sự làm lành, sự làm hòa",
+          "Cụm từ": "화해를 청하다",
+          "Dịch nghĩa": "muốn hòa giải"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화해를 청하다",
+      "phrase_vi": "muốn hòa giải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3360",
+      "ko": "확대",
+      "ko_original": "확대02",
+      "vi": "mở rộng, phóng to",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2534,
+        "number": 3360,
+        "original_values": {
+          "STT": 3360,
+          "Từ vựng": "확대02",
+          "Nghĩa tiếng Việt": "mở rộng, phóng to",
+          "Cụm từ": "확대와 축소",
+          "Dịch nghĩa": "phóng to và thu nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "확대와 축소",
+      "phrase_vi": "phóng to và thu nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3361",
+      "ko": "확보",
+      "ko_original": "확보01",
+      "vi": "sự đảm bảo, sự bảo đảm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2535,
+        "number": 3361,
+        "original_values": {
+          "STT": 3361,
+          "Từ vựng": "확보01",
+          "Nghĩa tiếng Việt": "sự đảm bảo, sự bảo đảm",
+          "Cụm từ": "인력 확보",
+          "Dịch nghĩa": "thu thập nhân lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인력 확보",
+      "phrase_vi": "thu thập nhân lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3362",
+      "ko": "확산",
+      "ko_original": "확산",
+      "vi": "sự mở rộng, sự phát triển, sự lan rộng, sự lan tỏa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2536,
+        "number": 3362,
+        "original_values": {
+          "STT": 3362,
+          "Từ vựng": "확산",
+          "Nghĩa tiếng Việt": "sự mở rộng, sự phát triển, sự lan rộng, sự lan tỏa",
+          "Cụm từ": "확산을 막다",
+          "Dịch nghĩa": "chặn mở rộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "확산을 막다",
+      "phrase_vi": "chặn mở rộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3363",
+      "ko": "확신",
+      "ko_original": "확신01",
+      "vi": "sự vững tin, sự tin chắc, niềm tin vững chắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2537,
+        "number": 3363,
+        "original_values": {
+          "STT": 3363,
+          "Từ vựng": "확신01",
+          "Nghĩa tiếng Việt": "sự vững tin, sự tin chắc, niềm tin vững chắc",
+          "Cụm từ": "확신이 서다",
+          "Dịch nghĩa": "chắc chắn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "확신이 서다",
+      "phrase_vi": "chắc chắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3364",
+      "ko": "확인",
+      "ko_original": "확인02",
+      "vi": "sự xác nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2538,
+        "number": 3364,
+        "original_values": {
+          "STT": 3364,
+          "Từ vựng": "확인02",
+          "Nghĩa tiếng Việt": "sự xác nhận",
+          "Cụm từ": "확인을 받다",
+          "Dịch nghĩa": "được xác nhận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "확인을 받다",
+      "phrase_vi": "được xác nhận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3365",
+      "ko": "확장",
+      "ko_original": "확장",
+      "vi": "sự mở rộng, sự nới rộng, sự phát triển, sự bành trướng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2539,
+        "number": 3365,
+        "original_values": {
+          "STT": 3365,
+          "Từ vựng": "확장",
+          "Nghĩa tiếng Việt": "sự mở rộng, sự nới rộng, sự phát triển, sự bành trướng",
+          "Cụm từ": "확장 공사",
+          "Dịch nghĩa": "công việc mở rộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "확장 공사",
+      "phrase_vi": "công việc mở rộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3366",
+      "ko": "환경",
+      "ko_original": "환경01",
+      "vi": "môi trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2540,
+        "number": 3366,
+        "original_values": {
+          "STT": 3366,
+          "Từ vựng": "환경01",
+          "Nghĩa tiếng Việt": "môi trường",
+          "Cụm từ": "자연 환경",
+          "Dịch nghĩa": "môi trường tự nhiên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자연 환경",
+      "phrase_vi": "môi trường tự nhiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3367",
+      "ko": "환불",
+      "ko_original": "환불02",
+      "vi": "hoàn tiền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2541,
+        "number": 3367,
+        "original_values": {
+          "STT": 3367,
+          "Từ vựng": "환불02",
+          "Nghĩa tiếng Việt": "hoàn tiền",
+          "Cụm từ": "요금 환불",
+          "Dịch nghĩa": "hoàn lại khoản phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요금 환불",
+      "phrase_vi": "hoàn lại khoản phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3368",
+      "ko": "환상",
+      "ko_original": "환상02",
+      "vi": "ảo tưởng, hoang tưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2542,
+        "number": 3368,
+        "original_values": {
+          "STT": 3368,
+          "Từ vựng": "환상02",
+          "Nghĩa tiếng Việt": "ảo tưởng, hoang tưởng",
+          "Cụm từ": "환상이 깨지다",
+          "Dịch nghĩa": "ảo tưởng vỡ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "환상이 깨지다",
+      "phrase_vi": "ảo tưởng vỡ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3369",
+      "ko": "환승역",
+      "ko_original": "환승역",
+      "vi": "ga chuyển tuyến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2543,
+        "number": 3369,
+        "original_values": {
+          "STT": 3369,
+          "Từ vựng": "환승역",
+          "Nghĩa tiếng Việt": "ga chuyển tuyến",
+          "Cụm từ": "환승역에서 갈아타다",
+          "Dịch nghĩa": "chuyển tuyến ở ga trung chuyển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "환승역에서 갈아타다",
+      "phrase_vi": "chuyển tuyến ở ga trung chuyển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3370",
+      "ko": "환영회",
+      "ko_original": "환영회",
+      "vi": "tiệc chào mừng, tiệc hoan nghênh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2544,
+        "number": 3370,
+        "original_values": {
+          "STT": 3370,
+          "Từ vựng": "환영회",
+          "Nghĩa tiếng Việt": "tiệc chào mừng, tiệc hoan nghênh",
+          "Cụm từ": "환영회를 열다",
+          "Dịch nghĩa": "mở tiệc chào mừng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "환영회를 열다",
+      "phrase_vi": "mở tiệc chào mừng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3371",
+      "ko": "환율",
+      "ko_original": "환율",
+      "vi": "tỷ giá, tỷ giá ngoại tệ, tỷ giá hối đoái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2545,
+        "number": 3371,
+        "original_values": {
+          "STT": 3371,
+          "Từ vựng": "환율",
+          "Nghĩa tiếng Việt": "tỷ giá, tỷ giá ngoại tệ, tỷ giá hối đoái",
+          "Cụm từ": "환율이 오르다",
+          "Dịch nghĩa": "giá hối đoái tăng lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "환율이 오르다",
+      "phrase_vi": "giá hối đoái tăng lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3372",
+      "ko": "활기",
+      "ko_original": "활기02",
+      "vi": "hoạt khí, sinh khí, sức sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2546,
+        "number": 3372,
+        "original_values": {
+          "STT": 3372,
+          "Từ vựng": "활기02",
+          "Nghĩa tiếng Việt": "hoạt khí, sinh khí, sức sống",
+          "Cụm từ": "활기를 띠다",
+          "Dịch nghĩa": "nó còn sống và khỏe mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "활기를 띠다",
+      "phrase_vi": "nó còn sống và khỏe mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3373",
+      "ko": "활동",
+      "ko_original": "활동02",
+      "vi": "hoạt động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2547,
+        "number": 3373,
+        "original_values": {
+          "STT": 3373,
+          "Từ vựng": "활동02",
+          "Nghĩa tiếng Việt": "hoạt động",
+          "Cụm từ": "활동이 어렵다",
+          "Dịch nghĩa": "chuyện khó khăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "활동이 어렵다",
+      "phrase_vi": "chuyện khó khăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3374",
+      "ko": "활용",
+      "ko_original": "활용",
+      "vi": "sự hoạt dụng, sự tận dụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2548,
+        "number": 3374,
+        "original_values": {
+          "STT": 3374,
+          "Từ vựng": "활용",
+          "Nghĩa tiếng Việt": "sự hoạt dụng, sự tận dụng",
+          "Cụm từ": "공간 활용",
+          "Dịch nghĩa": "sử dụng không gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공간 활용",
+      "phrase_vi": "sử dụng không gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3375",
+      "ko": "회",
+      "ko_original": "회13",
+      "vi": "món sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2549,
+        "number": 3375,
+        "original_values": {
+          "STT": 3375,
+          "Từ vựng": "회13",
+          "Nghĩa tiếng Việt": "món sống",
+          "Cụm từ": "회를 먹다",
+          "Dịch nghĩa": "ăn món sống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회를 먹다",
+      "phrase_vi": "ăn món sống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3376",
+      "ko": "회담",
+      "ko_original": "회담",
+      "vi": "sự hội đàm, buổi hội đàm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2550,
+        "number": 3376,
+        "original_values": {
+          "STT": 3376,
+          "Từ vựng": "회담",
+          "Nghĩa tiếng Việt": "sự hội đàm, buổi hội đàm",
+          "Cụm từ": "회담을 열다",
+          "Dịch nghĩa": "mở hội đàm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회담을 열다",
+      "phrase_vi": "mở hội đàm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3377",
+      "ko": "회복",
+      "ko_original": "회복",
+      "vi": "sự phục hồi, sự hồi phục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2551,
+        "number": 3377,
+        "original_values": {
+          "STT": 3377,
+          "Từ vựng": "회복",
+          "Nghĩa tiếng Việt": "sự phục hồi, sự hồi phục",
+          "Cụm từ": "피로 회복",
+          "Dịch nghĩa": "phục hồi máu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "피로 회복",
+      "phrase_vi": "phục hồi máu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3378",
+      "ko": "회비",
+      "ko_original": "회비03",
+      "vi": "hội phí, phí thành viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2552,
+        "number": 3378,
+        "original_values": {
+          "STT": 3378,
+          "Từ vựng": "회비03",
+          "Nghĩa tiếng Việt": "hội phí, phí thành viên",
+          "Cụm từ": "회비를 내다",
+          "Dịch nghĩa": "đóng hội phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회비를 내다",
+      "phrase_vi": "đóng hội phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3379",
+      "ko": "회식",
+      "ko_original": "회식",
+      "vi": "bữa liên hoan của cơ quan, tập thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2553,
+        "number": 3379,
+        "original_values": {
+          "STT": 3379,
+          "Từ vựng": "회식",
+          "Nghĩa tiếng Việt": "bữa liên hoan của cơ quan, tập thể",
+          "Cụm từ": "회식을 하다",
+          "Dịch nghĩa": "đi ăn liên hoan với đồng nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회식을 하다",
+      "phrase_vi": "đi ăn liên hoan với đồng nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3380",
+      "ko": "회의실",
+      "ko_original": "회의실",
+      "vi": "phòng họp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2554,
+        "number": 3380,
+        "original_values": {
+          "STT": 3380,
+          "Từ vựng": "회의실",
+          "Nghĩa tiếng Việt": "phòng họp",
+          "Cụm từ": "회의실에 모이다",
+          "Dịch nghĩa": "gặp tôi ở phòng họp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회의실에 모이다",
+      "phrase_vi": "gặp tôi ở phòng họp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3381",
+      "ko": "회장",
+      "ko_original": "회장07",
+      "vi": "chủ tịch hội, hội trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2555,
+        "number": 3381,
+        "original_values": {
+          "STT": 3381,
+          "Từ vựng": "회장07",
+          "Nghĩa tiếng Việt": "chủ tịch hội, hội trưởng",
+          "Cụm từ": "회장을 뽑다",
+          "Dịch nghĩa": "bầu tổng thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회장을 뽑다",
+      "phrase_vi": "bầu tổng thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3382",
+      "ko": "회화",
+      "ko_original": "회화03",
+      "vi": "việc hội thoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2556,
+        "number": 3382,
+        "original_values": {
+          "STT": 3382,
+          "Từ vựng": "회화03",
+          "Nghĩa tiếng Việt": "việc hội thoại",
+          "Cụm từ": "영어 회화",
+          "Dịch nghĩa": "bức tranh tiếng Anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영어 회화",
+      "phrase_vi": "bức tranh tiếng Anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3383",
+      "ko": "횟수",
+      "ko_original": "횟수",
+      "vi": "số lần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2557,
+        "number": 3383,
+        "original_values": {
+          "STT": 3383,
+          "Từ vựng": "횟수",
+          "Nghĩa tiếng Việt": "số lần",
+          "Cụm từ": "횟수를 세다",
+          "Dịch nghĩa": "đếm số lần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "횟수를 세다",
+      "phrase_vi": "đếm số lần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

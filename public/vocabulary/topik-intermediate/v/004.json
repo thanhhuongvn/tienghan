@@ -1,0 +1,733 @@
+{
+  "id": "topik-intermediate-v-lesson-004",
+  "items": [
+    {
+      "id": "topik-intermediate-79",
+      "ko": "끊기다",
+      "ko_original": "끊기다",
+      "vi": "bị chặn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 80,
+        "number": 79,
+        "original_values": {
+          "STT": 79,
+          "Từ vựng": "끊기다",
+          "Nghĩa tiếng Việt": "bị chặn",
+          "Cụm từ": "다리가 끊기다",
+          "Dịch nghĩa": "chân bị gãy"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "다리가 끊기다",
+      "phrase_vi": "chân bị gãy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-80",
+      "ko": "끊어지다",
+      "ko_original": "끊어지다",
+      "vi": "bị đứt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 81,
+        "number": 80,
+        "original_values": {
+          "STT": 80,
+          "Từ vựng": "끊어지다",
+          "Nghĩa tiếng Việt": "bị đứt",
+          "Cụm từ": "줄이 끊어지다",
+          "Dịch nghĩa": "dây bị đứt"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "줄이 끊어지다",
+      "phrase_vi": "dây bị đứt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-81",
+      "ko": "끌다",
+      "ko_original": "끌다",
+      "vi": "lê, lết, kéo lê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 82,
+        "number": 81,
+        "original_values": {
+          "STT": 81,
+          "Từ vựng": "끌다",
+          "Nghĩa tiếng Việt": "lê, lết, kéo lê",
+          "Cụm từ": "신발을 끌다",
+          "Dịch nghĩa": "anh ta đang kéo giày ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "신발을 끌다",
+      "phrase_vi": "anh ta đang kéo giày ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-82",
+      "ko": "끌리다",
+      "ko_original": "끌리다",
+      "vi": "bị kéo lê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 83,
+        "number": 82,
+        "original_values": {
+          "STT": 82,
+          "Từ vựng": "끌리다",
+          "Nghĩa tiếng Việt": "bị kéo lê",
+          "Cụm từ": "바지가 끌리다",
+          "Dịch nghĩa": "ống quần bị kéo lê"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "바지가 끌리다",
+      "phrase_vi": "ống quần bị kéo lê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-83",
+      "ko": "끌어당기다",
+      "ko_original": "끌어당기다",
+      "vi": "kéo lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 84,
+        "number": 83,
+        "original_values": {
+          "STT": 83,
+          "Từ vựng": "끌어당기다",
+          "Nghĩa tiếng Việt": "kéo lại",
+          "Cụm từ": "의자를 끌어당기다",
+          "Dịch nghĩa": "anh ta đang kéo cái ghế"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "의자를 끌어당기다",
+      "phrase_vi": "anh ta đang kéo cái ghế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-84",
+      "ko": "끌어안다",
+      "ko_original": "끌어안다",
+      "vi": "ôm vào, ôm lấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 85,
+        "number": 84,
+        "original_values": {
+          "STT": 84,
+          "Từ vựng": "끌어안다",
+          "Nghĩa tiếng Việt": "ôm vào, ôm lấy",
+          "Cụm từ": "아기를 끌어안다",
+          "Dịch nghĩa": "kéo đứa bé"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아기를 끌어안다",
+      "phrase_vi": "kéo đứa bé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-85",
+      "ko": "끼다",
+      "ko_original": "끼다02",
+      "vi": "vần tụ, giăng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 86,
+        "number": 85,
+        "original_values": {
+          "STT": 85,
+          "Từ vựng": "끼다02",
+          "Nghĩa tiếng Việt": "vần tụ, giăng",
+          "Cụm từ": "구름이 끼다",
+          "Dịch nghĩa": "có đám mây"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "구름이 끼다",
+      "phrase_vi": "có đám mây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-86",
+      "ko": "끼다",
+      "ko_original": "끼다03",
+      "vi": "cài, gài, nút",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 87,
+        "number": 86,
+        "original_values": {
+          "STT": 86,
+          "Từ vựng": "끼다03",
+          "Nghĩa tiếng Việt": "cài, gài, nút",
+          "Cụm từ": "단추를 끼다",
+          "Dịch nghĩa": "đưa nút lên"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "단추를 끼다",
+      "phrase_vi": "đưa nút lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-87",
+      "ko": "끼어들다",
+      "ko_original": "끼어들다",
+      "vi": "chen vào, xen vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 88,
+        "number": 87,
+        "original_values": {
+          "STT": 87,
+          "Từ vựng": "끼어들다",
+          "Nghĩa tiếng Việt": "chen vào, xen vào",
+          "Cụm từ": "틈으로 끼어들다",
+          "Dịch nghĩa": "chen qua khe hở"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "틈으로 끼어들다",
+      "phrase_vi": "chen qua khe hở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-88",
+      "ko": "끼우다",
+      "ko_original": "끼우다01",
+      "vi": "cài, lắp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 89,
+        "number": 88,
+        "original_values": {
+          "STT": 88,
+          "Từ vựng": "끼우다01",
+          "Nghĩa tiếng Việt": "cài, lắp",
+          "Cụm từ": "단추를 끼우다",
+          "Dịch nghĩa": "cài cúc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "단추를 끼우다",
+      "phrase_vi": "cài cúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-89",
+      "ko": "끼이다",
+      "ko_original": "끼이다01",
+      "vi": "bị kẹt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 90,
+        "number": 89,
+        "original_values": {
+          "STT": 89,
+          "Từ vựng": "끼이다01",
+          "Nghĩa tiếng Việt": "bị kẹt",
+          "Cụm từ": "틈에 끼이다",
+          "Dịch nghĩa": "mắc kẹt trong khe"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "틈에 끼이다",
+      "phrase_vi": "mắc kẹt trong khe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-90",
+      "ko": "끼치다",
+      "ko_original": "끼치다01",
+      "vi": "rùng mình, nổi da gà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 91,
+        "number": 90,
+        "original_values": {
+          "STT": 90,
+          "Từ vựng": "끼치다01",
+          "Nghĩa tiếng Việt": "rùng mình, nổi da gà",
+          "Cụm từ": "소름이 끼치다",
+          "Dịch nghĩa": "nổi da gà"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "소름이 끼치다",
+      "phrase_vi": "nổi da gà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-91",
+      "ko": "끼치다",
+      "ko_original": "끼치다02",
+      "vi": "làm (phiền phức), gây (tổn hại)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 92,
+        "number": 91,
+        "original_values": {
+          "STT": 91,
+          "Từ vựng": "끼치다02",
+          "Nghĩa tiếng Việt": "làm (phiền phức), gây (tổn hại)",
+          "Cụm từ": "걱정을 끼치다",
+          "Dịch nghĩa": "nó làm tôi lo lắng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "걱정을 끼치다",
+      "phrase_vi": "nó làm tôi lo lắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-92",
+      "ko": "나뉘다",
+      "ko_original": "나뉘다",
+      "vi": "được chia ra, được tách ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 93,
+        "number": 92,
+        "original_values": {
+          "STT": 92,
+          "Từ vựng": "나뉘다",
+          "Nghĩa tiếng Việt": "được chia ra, được tách ra",
+          "Cụm từ": "빵이 나뉘다",
+          "Dịch nghĩa": "bánh mì được chia"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "빵이 나뉘다",
+      "phrase_vi": "bánh mì được chia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-93",
+      "ko": "나르다",
+      "ko_original": "나르다01",
+      "vi": "chở, khuân, chuyển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 94,
+        "number": 93,
+        "original_values": {
+          "STT": 93,
+          "Từ vựng": "나르다01",
+          "Nghĩa tiếng Việt": "chở, khuân, chuyển",
+          "Cụm từ": "이삿짐을 나르다",
+          "Dịch nghĩa": "chuyển đồ dọn nhà"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "이삿짐을 나르다",
+      "phrase_vi": "chuyển đồ dọn nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-94",
+      "ko": "나무라다",
+      "ko_original": "나무라다",
+      "vi": "rầy la, trách mắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 95,
+        "number": 94,
+        "original_values": {
+          "STT": 94,
+          "Từ vựng": "나무라다",
+          "Nghĩa tiếng Việt": "rầy la, trách mắng",
+          "Cụm từ": "실수를 나무라다",
+          "Dịch nghĩa": "anh đang phạm sai lầm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "실수를 나무라다",
+      "phrase_vi": "anh đang phạm sai lầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-95",
+      "ko": "나빠지다",
+      "ko_original": "나빠지다",
+      "vi": "xấu đi, tồi tệ đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 96,
+        "number": 95,
+        "original_values": {
+          "STT": 95,
+          "Từ vựng": "나빠지다",
+          "Nghĩa tiếng Việt": "xấu đi, tồi tệ đi",
+          "Cụm từ": "건강이 나빠지다",
+          "Dịch nghĩa": "anh ta có sức khỏe kém"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "건강이 나빠지다",
+      "phrase_vi": "anh ta có sức khỏe kém",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-96",
+      "ko": "나서다",
+      "ko_original": "나서다",
+      "vi": "đứng ra, xuất hiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 97,
+        "number": 96,
+        "original_values": {
+          "STT": 96,
+          "Từ vựng": "나서다",
+          "Nghĩa tiếng Việt": "đứng ra, xuất hiện",
+          "Cụm từ": "거리에 나서다",
+          "Dịch nghĩa": "đi xuống đường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "거리에 나서다",
+      "phrase_vi": "đi xuống đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-97",
+      "ko": "나아가다",
+      "ko_original": "나아가다",
+      "vi": "tiến lên phía trước, đi lên phía trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 98,
+        "number": 97,
+        "original_values": {
+          "STT": 97,
+          "Từ vựng": "나아가다",
+          "Nghĩa tiếng Việt": "tiến lên phía trước, đi lên phía trước",
+          "Cụm từ": "거리로 나아가다",
+          "Dịch nghĩa": "đi xuống đường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "거리로 나아가다",
+      "phrase_vi": "đi xuống đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-98",
+      "ko": "나아지다",
+      "ko_original": "나아지다",
+      "vi": "tốt lên, khá lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 99,
+        "number": 98,
+        "original_values": {
+          "STT": 98,
+          "Từ vựng": "나아지다",
+          "Nghĩa tiếng Việt": "tốt lên, khá lên",
+          "Cụm từ": "건강이 나아지다",
+          "Dịch nghĩa": "sức khỏe của bạn đang được cải thiện"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "건강이 나아지다",
+      "phrase_vi": "sức khỏe của bạn đang được cải thiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-99",
+      "ko": "나타내다",
+      "ko_original": "나타내다",
+      "vi": "xuất hiện, lộ ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 100,
+        "number": 99,
+        "original_values": {
+          "STT": 99,
+          "Từ vựng": "나타내다",
+          "Nghĩa tiếng Việt": "xuất hiện, lộ ra",
+          "Cụm từ": "모습을 나타내다",
+          "Dịch nghĩa": "xuất hiện"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "모습을 나타내다",
+      "phrase_vi": "xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-100",
+      "ko": "날리다",
+      "ko_original": "날리다01",
+      "vi": "bay, tung bay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 101,
+        "number": 100,
+        "original_values": {
+          "STT": 100,
+          "Từ vựng": "날리다01",
+          "Nghĩa tiếng Việt": "bay, tung bay",
+          "Cụm từ": "눈발이 날리다",
+          "Dịch nghĩa": "tuyết bay lất phất"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "눈발이 날리다",
+      "phrase_vi": "tuyết bay lất phất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-101",
+      "ko": "날리다",
+      "ko_original": "날리다02",
+      "vi": "làm bay, cho bay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 102,
+        "number": 101,
+        "original_values": {
+          "STT": 101,
+          "Từ vựng": "날리다02",
+          "Nghĩa tiếng Việt": "làm bay, cho bay",
+          "Cụm từ": "깃발을 날리다",
+          "Dịch nghĩa": "cờ đang bay"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "깃발을 날리다",
+      "phrase_vi": "cờ đang bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-102",
+      "ko": "날아가다",
+      "ko_original": "날아가다",
+      "vi": "bay đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 103,
+        "number": 102,
+        "original_values": {
+          "STT": 102,
+          "Từ vựng": "날아가다",
+          "Nghĩa tiếng Việt": "bay đi",
+          "Cụm từ": "새가 날아가다",
+          "Dịch nghĩa": "con chim đang bay"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "새가 날아가다",
+      "phrase_vi": "con chim đang bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-103",
+      "ko": "날아오다",
+      "ko_original": "날아오다",
+      "vi": "bay đến, bay tới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 104,
+        "number": 103,
+        "original_values": {
+          "STT": 103,
+          "Từ vựng": "날아오다",
+          "Nghĩa tiếng Việt": "bay đến, bay tới",
+          "Cụm từ": "새가 날아오다",
+          "Dịch nghĩa": "một con chim đang bay"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "새가 날아오다",
+      "phrase_vi": "một con chim đang bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-104",
+      "ko": "낮추다",
+      "ko_original": "낮추다",
+      "vi": "hạ xuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 105,
+        "number": 104,
+        "original_values": {
+          "STT": 104,
+          "Từ vựng": "낮추다",
+          "Nghĩa tiếng Việt": "hạ xuống",
+          "Cụm từ": "온도를 낮추다",
+          "Dịch nghĩa": "giảm nhiệt độ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "온도를 낮추다",
+      "phrase_vi": "giảm nhiệt độ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

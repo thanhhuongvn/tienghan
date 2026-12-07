@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-004",
+  "items": [
+    {
+      "id": "topik-intermediate-905",
+      "ko": "건널목",
+      "ko_original": "건널목",
+      "vi": "lối qua đường, đường ngang dân sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 79,
+        "number": 905,
+        "original_values": {
+          "STT": 905,
+          "Từ vựng": "건널목",
+          "Nghĩa tiếng Việt": "lối qua đường, đường ngang dân sinh",
+          "Cụm từ": "건널목을 건너가다",
+          "Dịch nghĩa": "đi qua đường giao thông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건널목을 건너가다",
+      "phrase_vi": "đi qua đường giao thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-906",
+      "ko": "건설",
+      "ko_original": "건설",
+      "vi": "sự xây dựng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 80,
+        "number": 906,
+        "original_values": {
+          "STT": 906,
+          "Từ vựng": "건설",
+          "Nghĩa tiếng Việt": "sự xây dựng",
+          "Cụm từ": "아파트 건설",
+          "Dịch nghĩa": "xây dựng căn hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아파트 건설",
+      "phrase_vi": "xây dựng căn hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-907",
+      "ko": "건전지",
+      "ko_original": "건전지",
+      "vi": "pin, viên pin, cục pin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 81,
+        "number": 907,
+        "original_values": {
+          "STT": 907,
+          "Từ vựng": "건전지",
+          "Nghĩa tiếng Việt": "pin, viên pin, cục pin",
+          "Cụm từ": "건전지를 갈다",
+          "Dịch nghĩa": "đến bệnh viện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건전지를 갈다",
+      "phrase_vi": "đến bệnh viện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-908",
+      "ko": "건조",
+      "ko_original": "건조04",
+      "vi": "sự khô ráo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 82,
+        "number": 908,
+        "original_values": {
+          "STT": 908,
+          "Từ vựng": "건조04",
+          "Nghĩa tiếng Việt": "sự khô ráo",
+          "Cụm từ": "건조 기후",
+          "Dịch nghĩa": "khí hậu khô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건조 기후",
+      "phrase_vi": "khí hậu khô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-909",
+      "ko": "건축",
+      "ko_original": "건축01",
+      "vi": "kiến trúc, xây dựng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 83,
+        "number": 909,
+        "original_values": {
+          "STT": 909,
+          "Từ vựng": "건축01",
+          "Nghĩa tiếng Việt": "kiến trúc, xây dựng",
+          "Cụm từ": "건축 공사",
+          "Dịch nghĩa": "công trình xây dựng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건축 공사",
+      "phrase_vi": "công trình xây dựng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-910",
+      "ko": "걸레",
+      "ko_original": "걸레01",
+      "vi": "giẻ lau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 84,
+        "number": 910,
+        "original_values": {
+          "STT": 910,
+          "Từ vựng": "걸레01",
+          "Nghĩa tiếng Việt": "giẻ lau",
+          "Cụm từ": "걸레로 닦다",
+          "Dịch nghĩa": "lau giẻ lau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "걸레로 닦다",
+      "phrase_vi": "lau giẻ lau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-911",
+      "ko": "검사",
+      "ko_original": "검사02",
+      "vi": "kiểm sát viên, công tố viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 85,
+        "number": 911,
+        "original_values": {
+          "STT": 911,
+          "Từ vựng": "검사02",
+          "Nghĩa tiếng Việt": "kiểm sát viên, công tố viên",
+          "Cụm từ": "판사와 검사",
+          "Dịch nghĩa": "thẩm phán và thẩm phán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "판사와 검사",
+      "phrase_vi": "thẩm phán và thẩm phán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-912",
+      "ko": "검색",
+      "ko_original": "검색",
+      "vi": "sự tìm kiếm, sự tra cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 86,
+        "number": 912,
+        "original_values": {
+          "STT": 912,
+          "Từ vựng": "검색",
+          "Nghĩa tiếng Việt": "sự tìm kiếm, sự tra cứu",
+          "Cụm từ": "인터넷 검색",
+          "Dịch nghĩa": "tìm kiếm trên Internet"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인터넷 검색",
+      "phrase_vi": "tìm kiếm trên Internet",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-913",
+      "ko": "검토",
+      "ko_original": "검토",
+      "vi": "xem xét, rà soát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 87,
+        "number": 913,
+        "original_values": {
+          "STT": 913,
+          "Từ vựng": "검토",
+          "Nghĩa tiếng Việt": "xem xét, rà soát",
+          "Cụm từ": "서류 검토",
+          "Dịch nghĩa": "xem xét hồ sơ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서류 검토",
+      "phrase_vi": "xem xét hồ sơ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-914",
+      "ko": "겁",
+      "ko_original": "겁05",
+      "vi": "nỗi sợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 88,
+        "number": 914,
+        "original_values": {
+          "STT": 914,
+          "Từ vựng": "겁05",
+          "Nghĩa tiếng Việt": "nỗi sợ",
+          "Cụm từ": "겁을 먹다",
+          "Dịch nghĩa": "ăn nỗi sợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "겁을 먹다",
+      "phrase_vi": "ăn nỗi sợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-915",
+      "ko": "겉모습",
+      "ko_original": "겉모습",
+      "vi": "vẻ ngoài, bề ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 89,
+        "number": 915,
+        "original_values": {
+          "STT": 915,
+          "Từ vựng": "겉모습",
+          "Nghĩa tiếng Việt": "vẻ ngoài, bề ngoài",
+          "Cụm từ": "겉모습만 보다",
+          "Dịch nghĩa": "không chỉ là vẻ ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "겉모습만 보다",
+      "phrase_vi": "không chỉ là vẻ ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-916",
+      "ko": "겉옷",
+      "ko_original": "겉옷",
+      "vi": "áo ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 90,
+        "number": 916,
+        "original_values": {
+          "STT": 916,
+          "Từ vựng": "겉옷",
+          "Nghĩa tiếng Việt": "áo ngoài",
+          "Cụm từ": "겉옷을 벗다",
+          "Dịch nghĩa": "cởi áo khoác đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "겉옷을 벗다",
+      "phrase_vi": "cởi áo khoác đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-917",
+      "ko": "게",
+      "ko_original": "게01",
+      "vi": "cua, ghẹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 91,
+        "number": 917,
+        "original_values": {
+          "STT": 917,
+          "Từ vựng": "게01",
+          "Nghĩa tiếng Việt": "cua, ghẹ",
+          "Cụm từ": "게를 먹다",
+          "Dịch nghĩa": "ăn cua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "게를 먹다",
+      "phrase_vi": "ăn cua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-918",
+      "ko": "게시",
+      "ko_original": "게시02",
+      "vi": "đăng, niêm yết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 92,
+        "number": 918,
+        "original_values": {
+          "STT": 918,
+          "Từ vựng": "게시02",
+          "Nghĩa tiếng Việt": "đăng, niêm yết",
+          "Cụm từ": "안내문 게시",
+          "Dịch nghĩa": "đăng thông báo hướng dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안내문 게시",
+      "phrase_vi": "đăng thông báo hướng dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-919",
+      "ko": "게시판",
+      "ko_original": "게시판",
+      "vi": "bảng thông báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 93,
+        "number": 919,
+        "original_values": {
+          "STT": 919,
+          "Từ vựng": "게시판",
+          "Nghĩa tiếng Việt": "bảng thông báo",
+          "Cụm từ": "게시판에 붙이다",
+          "Dịch nghĩa": "dán lên bảng thông báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "게시판에 붙이다",
+      "phrase_vi": "dán lên bảng thông báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-920",
+      "ko": "겨울철",
+      "ko_original": "겨울철",
+      "vi": "mùa đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 94,
+        "number": 920,
+        "original_values": {
+          "STT": 920,
+          "Từ vựng": "겨울철",
+          "Nghĩa tiếng Việt": "mùa đông",
+          "Cụm từ": "겨울철을 보내다",
+          "Dịch nghĩa": "gửi mùa đông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "겨울철을 보내다",
+      "phrase_vi": "gửi mùa đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-921",
+      "ko": "격려",
+      "ko_original": "격려",
+      "vi": "sự khích lệ, sự động viên, sự khuyến khích, sự cổ vũ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 95,
+        "number": 921,
+        "original_values": {
+          "STT": 921,
+          "Từ vựng": "격려",
+          "Nghĩa tiếng Việt": "sự khích lệ, sự động viên, sự khuyến khích, sự cổ vũ",
+          "Cụm từ": "격려를 보내다",
+          "Dịch nghĩa": "gửi lời khuyến khích cho anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "격려를 보내다",
+      "phrase_vi": "gửi lời khuyến khích cho anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-922",
+      "ko": "견학",
+      "ko_original": "견학",
+      "vi": "tham quan, đi thực tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 96,
+        "number": 922,
+        "original_values": {
+          "STT": 922,
+          "Từ vựng": "견학",
+          "Nghĩa tiếng Việt": "tham quan, đi thực tế",
+          "Cụm từ": "박물관 견학",
+          "Dịch nghĩa": "tham quan bảo tàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "박물관 견학",
+      "phrase_vi": "tham quan bảo tàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-923",
+      "ko": "견해",
+      "ko_original": "견해02",
+      "vi": "quan điểm, cái nhìn, cách nhìn nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 97,
+        "number": 923,
+        "original_values": {
+          "STT": 923,
+          "Từ vựng": "견해02",
+          "Nghĩa tiếng Việt": "quan điểm, cái nhìn, cách nhìn nhận",
+          "Cụm từ": "견해 차이",
+          "Dịch nghĩa": "sự khác biệt quan điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "견해 차이",
+      "phrase_vi": "sự khác biệt quan điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-924",
+      "ko": "결근",
+      "ko_original": "결근",
+      "vi": "nghỉ làm, vắng mặt ở chỗ làm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 98,
+        "number": 924,
+        "original_values": {
+          "STT": 924,
+          "Từ vựng": "결근",
+          "Nghĩa tiếng Việt": "nghỉ làm, vắng mặt ở chỗ làm",
+          "Cụm từ": "병으로 결근하다",
+          "Dịch nghĩa": "nghỉ làm vì bị ốm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "병으로 결근하다",
+      "phrase_vi": "nghỉ làm vì bị ốm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-925",
+      "ko": "결론",
+      "ko_original": "결론02",
+      "vi": "kết luận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 99,
+        "number": 925,
+        "original_values": {
+          "STT": 925,
+          "Từ vựng": "결론02",
+          "Nghĩa tiếng Việt": "kết luận",
+          "Cụm từ": "결론을 내리다",
+          "Dịch nghĩa": "kết luận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "결론을 내리다",
+      "phrase_vi": "kết luận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-926",
+      "ko": "결승",
+      "ko_original": "결승01",
+      "vi": "sự phân thắng bại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 100,
+        "number": 926,
+        "original_values": {
+          "STT": 926,
+          "Từ vựng": "결승01",
+          "Nghĩa tiếng Việt": "sự phân thắng bại",
+          "Cụm từ": "결승 경기",
+          "Dịch nghĩa": "trận chung kết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "결승 경기",
+      "phrase_vi": "trận chung kết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-927",
+      "ko": "결제",
+      "ko_original": "결제01",
+      "vi": "thanh toán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 101,
+        "number": 927,
+        "original_values": {
+          "STT": 927,
+          "Từ vựng": "결제01",
+          "Nghĩa tiếng Việt": "thanh toán",
+          "Cụm từ": "카드 결제",
+          "Dịch nghĩa": "thanh toán bằng thẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "카드 결제",
+      "phrase_vi": "thanh toán bằng thẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-928",
+      "ko": "결합",
+      "ko_original": "결합",
+      "vi": "sự kết hợp, sự hoà hợp, sự hợp nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 102,
+        "number": 928,
+        "original_values": {
+          "STT": 928,
+          "Từ vựng": "결합",
+          "Nghĩa tiếng Việt": "sự kết hợp, sự hoà hợp, sự hợp nhất",
+          "Cụm từ": "결합을 이루다",
+          "Dịch nghĩa": "kết hợp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "결합을 이루다",
+      "phrase_vi": "kết hợp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-929",
+      "ko": "결혼식장",
+      "ko_original": "결혼식장",
+      "vi": "nhà hàng tiệc cưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 103,
+        "number": 929,
+        "original_values": {
+          "STT": 929,
+          "Từ vựng": "결혼식장",
+          "Nghĩa tiếng Việt": "nhà hàng tiệc cưới",
+          "Cụm từ": "야외 결혼식장",
+          "Dịch nghĩa": "một đám cưới ngoài trời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야외 결혼식장",
+      "phrase_vi": "một đám cưới ngoài trời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

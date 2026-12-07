@@ -1,0 +1,655 @@
+{
+  "id": "topik-1500-n-lesson-012",
+  "items": [
+    {
+      "id": "topik-1500-976",
+      "ko": "법",
+      "ko_original": "법",
+      "vi": "pháp luật",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 287,
+        "number": 976,
+        "original_values": {
+          "STT": 976,
+          "Từ tiếng Hàn": "법",
+          "Nghĩa tiếng Việt": "pháp luật"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-977",
+      "ko": "변경",
+      "ko_original": "변경",
+      "vi": "thay đổi",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 288,
+        "number": 977,
+        "original_values": {
+          "STT": 977,
+          "Từ tiếng Hàn": "변경",
+          "Nghĩa tiếng Việt": "thay đổi"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-978",
+      "ko": "변명",
+      "ko_original": "변명",
+      "vi": "biện minh",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 289,
+        "number": 978,
+        "original_values": {
+          "STT": 978,
+          "Từ tiếng Hàn": "변명",
+          "Nghĩa tiếng Việt": "biện minh"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-979",
+      "ko": "변화",
+      "ko_original": "변화",
+      "vi": "biến đổi",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 290,
+        "number": 979,
+        "original_values": {
+          "STT": 979,
+          "Từ tiếng Hàn": "변화",
+          "Nghĩa tiếng Việt": "biến đổi"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-980",
+      "ko": "별명",
+      "ko_original": "별명",
+      "vi": "biệt danh",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 291,
+        "number": 980,
+        "original_values": {
+          "STT": 980,
+          "Từ tiếng Hàn": "별명",
+          "Nghĩa tiếng Việt": "biệt danh"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-981",
+      "ko": "별일",
+      "ko_original": "별일",
+      "vi": "việc đặc biệt",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 292,
+        "number": 981,
+        "original_values": {
+          "STT": 981,
+          "Từ tiếng Hàn": "별일",
+          "Nghĩa tiếng Việt": "việc đặc biệt"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-982",
+      "ko": "보고",
+      "ko_original": "보고",
+      "vi": "báo cáo",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 293,
+        "number": 982,
+        "original_values": {
+          "STT": 982,
+          "Từ tiếng Hàn": "보고",
+          "Nghĩa tiếng Việt": "báo cáo"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-983",
+      "ko": "보관",
+      "ko_original": "보관",
+      "vi": "bảo quản",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 294,
+        "number": 983,
+        "original_values": {
+          "STT": 983,
+          "Từ tiếng Hàn": "보관",
+          "Nghĩa tiếng Việt": "bảo quản"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-984",
+      "ko": "보람",
+      "ko_original": "보람",
+      "vi": "niềm vui có ý nghĩa",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 295,
+        "number": 984,
+        "original_values": {
+          "STT": 984,
+          "Từ tiếng Hàn": "보람",
+          "Nghĩa tiếng Việt": "niềm vui có ý nghĩa"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-985",
+      "ko": "보물",
+      "ko_original": "보물",
+      "vi": "kho báu",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 296,
+        "number": 985,
+        "original_values": {
+          "STT": 985,
+          "Từ tiếng Hàn": "보물",
+          "Nghĩa tiếng Việt": "kho báu"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-986",
+      "ko": "보충",
+      "ko_original": "보충",
+      "vi": "bổ sung",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 297,
+        "number": 986,
+        "original_values": {
+          "STT": 986,
+          "Từ tiếng Hàn": "보충",
+          "Nghĩa tiếng Việt": "bổ sung"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-987",
+      "ko": "보호",
+      "ko_original": "보호",
+      "vi": "bảo vệ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 298,
+        "number": 987,
+        "original_values": {
+          "STT": 987,
+          "Từ tiếng Hàn": "보호",
+          "Nghĩa tiếng Việt": "bảo vệ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-988",
+      "ko": "복",
+      "ko_original": "복",
+      "vi": "phúc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 299,
+        "number": 988,
+        "original_values": {
+          "STT": 988,
+          "Từ tiếng Hàn": "복",
+          "Nghĩa tiếng Việt": "phúc"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-989",
+      "ko": "봉사",
+      "ko_original": "봉사",
+      "vi": "phục vụ, tình nguyện",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 300,
+        "number": 989,
+        "original_values": {
+          "STT": 989,
+          "Từ tiếng Hàn": "봉사",
+          "Nghĩa tiếng Việt": "phục vụ, tình nguyện"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-990",
+      "ko": "부담",
+      "ko_original": "부담",
+      "vi": "gánh nặng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 301,
+        "number": 990,
+        "original_values": {
+          "STT": 990,
+          "Từ tiếng Hàn": "부담",
+          "Nghĩa tiếng Việt": "gánh nặng"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-991",
+      "ko": "부분",
+      "ko_original": "부분",
+      "vi": "bộ phận",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 302,
+        "number": 991,
+        "original_values": {
+          "STT": 991,
+          "Từ tiếng Hàn": "부분",
+          "Nghĩa tiếng Việt": "bộ phận"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-992",
+      "ko": "부상",
+      "ko_original": "부상",
+      "vi": "chấn thương",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 303,
+        "number": 992,
+        "original_values": {
+          "STT": 992,
+          "Từ tiếng Hàn": "부상",
+          "Nghĩa tiếng Việt": "chấn thương"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-993",
+      "ko": "부상자",
+      "ko_original": "부상자",
+      "vi": "người bị thương",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 304,
+        "number": 993,
+        "original_values": {
+          "STT": 993,
+          "Từ tiếng Hàn": "부상자",
+          "Nghĩa tiếng Việt": "người bị thương"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-994",
+      "ko": "부서",
+      "ko_original": "부서",
+      "vi": "phòng ban",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 305,
+        "number": 994,
+        "original_values": {
+          "STT": 994,
+          "Từ tiếng Hàn": "부서",
+          "Nghĩa tiếng Việt": "phòng ban"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-995",
+      "ko": "부자",
+      "ko_original": "부자",
+      "vi": "người giàu",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 306,
+        "number": 995,
+        "original_values": {
+          "STT": 995,
+          "Từ tiếng Hàn": "부자",
+          "Nghĩa tiếng Việt": "người giàu"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-996",
+      "ko": "부작용",
+      "ko_original": "부작용",
+      "vi": "tác dụng phụ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 307,
+        "number": 996,
+        "original_values": {
+          "STT": 996,
+          "Từ tiếng Hàn": "부작용",
+          "Nghĩa tiếng Việt": "tác dụng phụ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-997",
+      "ko": "부잣집",
+      "ko_original": "부잣집",
+      "vi": "gia đình giàu có",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 308,
+        "number": 997,
+        "original_values": {
+          "STT": 997,
+          "Từ tiếng Hàn": "부잣집",
+          "Nghĩa tiếng Việt": "gia đình giàu có"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-998",
+      "ko": "부장",
+      "ko_original": "부장",
+      "vi": "trưởng phòng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 309,
+        "number": 998,
+        "original_values": {
+          "STT": 998,
+          "Từ tiếng Hàn": "부장",
+          "Nghĩa tiếng Việt": "trưởng phòng"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-999",
+      "ko": "부정적",
+      "ko_original": "부정적",
+      "vi": "tiêu cực",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 310,
+        "number": 999,
+        "original_values": {
+          "STT": 999,
+          "Từ tiếng Hàn": "부정적",
+          "Nghĩa tiếng Việt": "tiêu cực"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1000",
+      "ko": "부주의",
+      "ko_original": "부주의",
+      "vi": "bất cẩn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 311,
+        "number": 1000,
+        "original_values": {
+          "STT": 1000,
+          "Từ tiếng Hàn": "부주의",
+          "Nghĩa tiếng Việt": "bất cẩn"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

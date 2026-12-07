@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-096",
+  "items": [
+    {
+      "id": "topik-intermediate-3209",
+      "ko": "포함",
+      "ko_original": "포함02",
+      "vi": "sự bao gồm, việc gộp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2383,
+        "number": 3209,
+        "original_values": {
+          "STT": 3209,
+          "Từ vựng": "포함02",
+          "Nghĩa tiếng Việt": "sự bao gồm, việc gộp",
+          "Cụm từ": "세금 포함",
+          "Dịch nghĩa": "bao gồm thuế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "세금 포함",
+      "phrase_vi": "bao gồm thuế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3210",
+      "ko": "폭력",
+      "ko_original": "폭력",
+      "vi": "bạo lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2384,
+        "number": 3210,
+        "original_values": {
+          "STT": 3210,
+          "Từ vựng": "폭력",
+          "Nghĩa tiếng Việt": "bạo lực",
+          "Cụm từ": "폭력을 쓰다",
+          "Dịch nghĩa": "sử dụng bạo lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "폭력을 쓰다",
+      "phrase_vi": "sử dụng bạo lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3211",
+      "ko": "폭발",
+      "ko_original": "폭발01",
+      "vi": "sự bùng phát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2385,
+        "number": 3211,
+        "original_values": {
+          "STT": 3211,
+          "Từ vựng": "폭발01",
+          "Nghĩa tiếng Việt": "sự bùng phát",
+          "Cụm từ": "감정 폭발",
+          "Dịch nghĩa": "sự bùng nổ cảm xúc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감정 폭발",
+      "phrase_vi": "sự bùng nổ cảm xúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3212",
+      "ko": "폭설",
+      "ko_original": "폭설02",
+      "vi": "bão tuyết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2386,
+        "number": 3212,
+        "original_values": {
+          "STT": 3212,
+          "Từ vựng": "폭설02",
+          "Nghĩa tiếng Việt": "bão tuyết",
+          "Cụm từ": "폭설이 내리다",
+          "Dịch nghĩa": "có một cuộc bạo loạn đang diễn ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "폭설이 내리다",
+      "phrase_vi": "có một cuộc bạo loạn đang diễn ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3213",
+      "ko": "폭우",
+      "ko_original": "폭우",
+      "vi": "trận mưa to, trận mưa lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2387,
+        "number": 3213,
+        "original_values": {
+          "STT": 3213,
+          "Từ vựng": "폭우",
+          "Nghĩa tiếng Việt": "trận mưa to, trận mưa lớn",
+          "Cụm từ": "폭우가 내리다",
+          "Dịch nghĩa": "mưa đang rơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "폭우가 내리다",
+      "phrase_vi": "mưa đang rơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3214",
+      "ko": "폭포",
+      "ko_original": "폭포01",
+      "vi": "thác nước, nước từ trên thác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2388,
+        "number": 3214,
+        "original_values": {
+          "STT": 3214,
+          "Từ vựng": "폭포01",
+          "Nghĩa tiếng Việt": "thác nước, nước từ trên thác",
+          "Cụm từ": "폭포를 구경하다",
+          "Dịch nghĩa": "nhìn xuống thác nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "폭포를 구경하다",
+      "phrase_vi": "nhìn xuống thác nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3215",
+      "ko": "표",
+      "ko_original": "표02",
+      "vi": "bảng, bảng biểu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2389,
+        "number": 3215,
+        "original_values": {
+          "STT": 3215,
+          "Từ vựng": "표02",
+          "Nghĩa tiếng Việt": "bảng, bảng biểu",
+          "Cụm từ": "표로 나타내다",
+          "Dịch nghĩa": "nó được biểu thị theo bảng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표로 나타내다",
+      "phrase_vi": "nó được biểu thị theo bảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3216",
+      "ko": "표면",
+      "ko_original": "표면",
+      "vi": "bề mặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2390,
+        "number": 3216,
+        "original_values": {
+          "STT": 3216,
+          "Từ vựng": "표면",
+          "Nghĩa tiếng Việt": "bề mặt",
+          "Cụm từ": "표면이 거칠다",
+          "Dịch nghĩa": "bề mặt rất thô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표면이 거칠다",
+      "phrase_vi": "bề mặt rất thô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3217",
+      "ko": "표시",
+      "ko_original": "표시02",
+      "vi": "sự biểu hiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2391,
+        "number": 3217,
+        "original_values": {
+          "STT": 3217,
+          "Từ vựng": "표시02",
+          "Nghĩa tiếng Việt": "sự biểu hiện",
+          "Cụm từ": "가격 표시",
+          "Dịch nghĩa": "chỉ số giá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가격 표시",
+      "phrase_vi": "chỉ số giá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3218",
+      "ko": "표정",
+      "ko_original": "표정03",
+      "vi": "sự biểu lộ, vẻ mặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2392,
+        "number": 3218,
+        "original_values": {
+          "STT": 3218,
+          "Từ vựng": "표정03",
+          "Nghĩa tiếng Việt": "sự biểu lộ, vẻ mặt",
+          "Cụm từ": "표정이 밝다",
+          "Dịch nghĩa": "nhìn vẻ mặt của cô ấy rất sáng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표정이 밝다",
+      "phrase_vi": "nhìn vẻ mặt của cô ấy rất sáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3219",
+      "ko": "표준",
+      "ko_original": "표준01",
+      "vi": "chuẩn, tiêu chuẩn, chuẩn mực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2393,
+        "number": 3219,
+        "original_values": {
+          "STT": 3219,
+          "Từ vựng": "표준01",
+          "Nghĩa tiếng Việt": "chuẩn, tiêu chuẩn, chuẩn mực",
+          "Cụm từ": "표준 시간",
+          "Dịch nghĩa": "thời gian tiêu chuẩn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표준 시간",
+      "phrase_vi": "thời gian tiêu chuẩn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3220",
+      "ko": "표준어",
+      "ko_original": "표준어",
+      "vi": "ngôn ngữ chuẩn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2394,
+        "number": 3220,
+        "original_values": {
+          "STT": 3220,
+          "Từ vựng": "표준어",
+          "Nghĩa tiếng Việt": "ngôn ngữ chuẩn",
+          "Cụm từ": "표준어를 사용하다",
+          "Dịch nghĩa": "sử dụng ngôn ngữ chuẩn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표준어를 사용하다",
+      "phrase_vi": "sử dụng ngôn ngữ chuẩn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3221",
+      "ko": "표지",
+      "ko_original": "표지01",
+      "vi": "bìa (sách, vở)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2395,
+        "number": 3221,
+        "original_values": {
+          "STT": 3221,
+          "Từ vựng": "표지01",
+          "Nghĩa tiếng Việt": "bìa (sách, vở)",
+          "Cụm từ": "표지를 싸다",
+          "Dịch nghĩa": "bọc bìa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표지를 싸다",
+      "phrase_vi": "bọc bìa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3222",
+      "ko": "표지판",
+      "ko_original": "표지판",
+      "vi": "biển báo, bảng chỉ dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2396,
+        "number": 3222,
+        "original_values": {
+          "STT": 3222,
+          "Từ vựng": "표지판",
+          "Nghĩa tiếng Việt": "biển báo, bảng chỉ dẫn",
+          "Cụm từ": "표지판을 세우다",
+          "Dịch nghĩa": "dựng biển báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표지판을 세우다",
+      "phrase_vi": "dựng biển báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3223",
+      "ko": "표현",
+      "ko_original": "표현",
+      "vi": "sự biểu hiện, sự thể hiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2397,
+        "number": 3223,
+        "original_values": {
+          "STT": 3223,
+          "Từ vựng": "표현",
+          "Nghĩa tiếng Việt": "sự biểu hiện, sự thể hiện",
+          "Cụm từ": "표현을 쓰다",
+          "Dịch nghĩa": "sử dụng biểu hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "표현을 쓰다",
+      "phrase_vi": "sử dụng biểu hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3224",
+      "ko": "풀",
+      "ko_original": "풀01",
+      "vi": "hồ dán, keo dán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2398,
+        "number": 3224,
+        "original_values": {
+          "STT": 3224,
+          "Từ vựng": "풀01",
+          "Nghĩa tiếng Việt": "hồ dán, keo dán",
+          "Cụm từ": "풀로 붙이다",
+          "Dịch nghĩa": "dán bằng hồ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "풀로 붙이다",
+      "phrase_vi": "dán bằng hồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3225",
+      "ko": "풀",
+      "ko_original": "풀02",
+      "vi": "cỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2399,
+        "number": 3225,
+        "original_values": {
+          "STT": 3225,
+          "Từ vựng": "풀02",
+          "Nghĩa tiếng Việt": "cỏ",
+          "Cụm từ": "풀이 자라다",
+          "Dịch nghĩa": "cỏ phát triển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "풀이 자라다",
+      "phrase_vi": "cỏ phát triển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3226",
+      "ko": "품",
+      "ko_original": "품01",
+      "vi": "bề rộng thân áo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2400,
+        "number": 3226,
+        "original_values": {
+          "STT": 3226,
+          "Từ vựng": "품01",
+          "Nghĩa tiếng Việt": "bề rộng thân áo",
+          "Cụm từ": "품이 넉넉하다",
+          "Dịch nghĩa": "thân áo rộng rãi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "품이 넉넉하다",
+      "phrase_vi": "thân áo rộng rãi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3227",
+      "ko": "품질",
+      "ko_original": "품질03",
+      "vi": "chất lượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2401,
+        "number": 3227,
+        "original_values": {
+          "STT": 3227,
+          "Từ vựng": "품질03",
+          "Nghĩa tiếng Việt": "chất lượng",
+          "Cụm từ": "품질이 뛰어나다",
+          "Dịch nghĩa": "chất lượng rất tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "품질이 뛰어나다",
+      "phrase_vi": "chất lượng rất tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3228",
+      "ko": "풍선",
+      "ko_original": "풍선02",
+      "vi": "bóng bay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2402,
+        "number": 3228,
+        "original_values": {
+          "STT": 3228,
+          "Từ vựng": "풍선02",
+          "Nghĩa tiếng Việt": "bóng bay",
+          "Cụm từ": "풍선을 띄우다",
+          "Dịch nghĩa": "thả bóng bay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "풍선을 띄우다",
+      "phrase_vi": "thả bóng bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3229",
+      "ko": "풍속",
+      "ko_original": "풍속01",
+      "vi": "phong tục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2403,
+        "number": 3229,
+        "original_values": {
+          "STT": 3229,
+          "Từ vựng": "풍속01",
+          "Nghĩa tiếng Việt": "phong tục",
+          "Cụm từ": "세시 풍속",
+          "Dịch nghĩa": "phong tục theo mùa, lễ tiết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "세시 풍속",
+      "phrase_vi": "phong tục theo mùa, lễ tiết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3230",
+      "ko": "풍습",
+      "ko_original": "풍습01",
+      "vi": "phong tục tập quán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2404,
+        "number": 3230,
+        "original_values": {
+          "STT": 3230,
+          "Từ vựng": "풍습01",
+          "Nghĩa tiếng Việt": "phong tục tập quán",
+          "Cụm từ": "풍습을 지키다",
+          "Dịch nghĩa": "giữ phong tục tập quán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "풍습을 지키다",
+      "phrase_vi": "giữ phong tục tập quán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3231",
+      "ko": "프로",
+      "ko_original": "프로03",
+      "vi": "chuyên nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2405,
+        "number": 3231,
+        "original_values": {
+          "STT": 3231,
+          "Từ vựng": "프로03",
+          "Nghĩa tiếng Việt": "chuyên nghiệp",
+          "Cụm từ": "프로 야구",
+          "Dịch nghĩa": "bóng chày chuyên nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "프로 야구",
+      "phrase_vi": "bóng chày chuyên nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3232",
+      "ko": "프린터",
+      "ko_original": "프린터",
+      "vi": "máy in",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2406,
+        "number": 3232,
+        "original_values": {
+          "STT": 3232,
+          "Từ vựng": "프린터",
+          "Nghĩa tiếng Việt": "máy in",
+          "Cụm từ": "프린터를 연결하다",
+          "Dịch nghĩa": "kết nối máy in"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "프린터를 연결하다",
+      "phrase_vi": "kết nối máy in",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3233",
+      "ko": "플라스틱",
+      "ko_original": "플라스틱",
+      "vi": "nhựa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2407,
+        "number": 3233,
+        "original_values": {
+          "STT": 3233,
+          "Từ vựng": "플라스틱",
+          "Nghĩa tiếng Việt": "nhựa",
+          "Cụm từ": "플라스틱 용기",
+          "Dịch nghĩa": "đồ chứa nhựa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "플라스틱 용기",
+      "phrase_vi": "đồ chứa nhựa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

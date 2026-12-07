@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-072",
+  "items": [
+    {
+      "id": "topik-intermediate-2609",
+      "ko": "인심",
+      "ko_original": "인심01",
+      "vi": "nhân tâm, lòng người",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1783,
+        "number": 2609,
+        "original_values": {
+          "STT": 2609,
+          "Từ vựng": "인심01",
+          "Nghĩa tiếng Việt": "nhân tâm, lòng người",
+          "Cụm từ": "인심이 변하다",
+          "Dịch nghĩa": "tâm lý thay đổi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인심이 변하다",
+      "phrase_vi": "tâm lý thay đổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2610",
+      "ko": "인연",
+      "ko_original": "인연03",
+      "vi": "duyên, mối duyên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1784,
+        "number": 2610,
+        "original_values": {
+          "STT": 2610,
+          "Từ vựng": "인연03",
+          "Nghĩa tiếng Việt": "duyên, mối duyên",
+          "Cụm từ": "인연을 맺다",
+          "Dịch nghĩa": "kết duyên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인연을 맺다",
+      "phrase_vi": "kết duyên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2611",
+      "ko": "인용",
+      "ko_original": "인용02",
+      "vi": "sự trích dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1785,
+        "number": 2611,
+        "original_values": {
+          "STT": 2611,
+          "Từ vựng": "인용02",
+          "Nghĩa tiếng Việt": "sự trích dẫn",
+          "Cụm từ": "인용 문구",
+          "Dịch nghĩa": "câu trích dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인용 문구",
+      "phrase_vi": "câu trích dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2612",
+      "ko": "인원",
+      "ko_original": "인원",
+      "vi": "số người, thành viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1786,
+        "number": 2612,
+        "original_values": {
+          "STT": 2612,
+          "Từ vựng": "인원",
+          "Nghĩa tiếng Việt": "số người, thành viên",
+          "Cụm từ": "인원이 남다",
+          "Dịch nghĩa": "có một đội còn lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인원이 남다",
+      "phrase_vi": "có một đội còn lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2613",
+      "ko": "인재",
+      "ko_original": "인재02",
+      "vi": "nhân tài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1787,
+        "number": 2613,
+        "original_values": {
+          "STT": 2613,
+          "Từ vựng": "인재02",
+          "Nghĩa tiếng Việt": "nhân tài",
+          "Cụm từ": "인재를 기르다",
+          "Dịch nghĩa": "nuôi nhân tài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인재를 기르다",
+      "phrase_vi": "nuôi nhân tài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2614",
+      "ko": "인정",
+      "ko_original": "인정04",
+      "vi": "tình người, tình cảm giữa người với người",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1788,
+        "number": 2614,
+        "original_values": {
+          "STT": 2614,
+          "Từ vựng": "인정04",
+          "Nghĩa tiếng Việt": "tình người, tình cảm giữa người với người",
+          "Cụm từ": "인정이 넘치다",
+          "Dịch nghĩa": "chan chứa tình người"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인정이 넘치다",
+      "phrase_vi": "chan chứa tình người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2615",
+      "ko": "인정",
+      "ko_original": "인정08",
+      "vi": "sự thừa nhận, sự công nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1789,
+        "number": 2615,
+        "original_values": {
+          "STT": 2615,
+          "Từ vựng": "인정08",
+          "Nghĩa tiếng Việt": "sự thừa nhận, sự công nhận",
+          "Cụm từ": "인정을 받다",
+          "Dịch nghĩa": "nó được công nhận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인정을 받다",
+      "phrase_vi": "nó được công nhận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2616",
+      "ko": "인체",
+      "ko_original": "인체",
+      "vi": "cơ thể người",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1790,
+        "number": 2616,
+        "original_values": {
+          "STT": 2616,
+          "Từ vựng": "인체",
+          "Nghĩa tiếng Việt": "cơ thể người",
+          "Cụm từ": "인체를 해부하다",
+          "Dịch nghĩa": "giải phẫu cơ thể người"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인체를 해부하다",
+      "phrase_vi": "giải phẫu cơ thể người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2617",
+      "ko": "인터뷰",
+      "ko_original": "인터뷰",
+      "vi": "sự phỏng vấn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1791,
+        "number": 2617,
+        "original_values": {
+          "STT": 2617,
+          "Từ vựng": "인터뷰",
+          "Nghĩa tiếng Việt": "sự phỏng vấn",
+          "Cụm từ": "인터뷰 기사",
+          "Dịch nghĩa": "bài báo phỏng vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인터뷰 기사",
+      "phrase_vi": "bài báo phỏng vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2618",
+      "ko": "인하",
+      "ko_original": "인하01",
+      "vi": "sự hạ, sự giảm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1792,
+        "number": 2618,
+        "original_values": {
+          "STT": 2618,
+          "Từ vựng": "인하01",
+          "Nghĩa tiếng Việt": "sự hạ, sự giảm",
+          "Cụm từ": "가격 인하",
+          "Dịch nghĩa": "giảm giá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가격 인하",
+      "phrase_vi": "giảm giá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2619",
+      "ko": "일",
+      "ko_original": "일06",
+      "vi": "Chủ nhật (dạng viết tắt)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1793,
+        "number": 2619,
+        "original_values": {
+          "STT": 2619,
+          "Từ vựng": "일06",
+          "Nghĩa tiếng Việt": "Chủ nhật (dạng viết tắt)",
+          "Cụm từ": "일요일",
+          "Dịch nghĩa": "Chủ nhật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일요일",
+      "phrase_vi": "Chủ nhật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2620",
+      "ko": "일교차",
+      "ko_original": "일교차",
+      "vi": "sự chênh lệch nhiệt độ trong ngày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1794,
+        "number": 2620,
+        "original_values": {
+          "STT": 2620,
+          "Từ vựng": "일교차",
+          "Nghĩa tiếng Việt": "sự chênh lệch nhiệt độ trong ngày",
+          "Cụm từ": "일교차가 크다",
+          "Dịch nghĩa": "chênh lệch nhiệt độ trong ngày lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일교차가 크다",
+      "phrase_vi": "chênh lệch nhiệt độ trong ngày lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2621",
+      "ko": "일대",
+      "ko_original": "일대03",
+      "vi": "khu vực, vùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1795,
+        "number": 2621,
+        "original_values": {
+          "STT": 2621,
+          "Từ vựng": "일대03",
+          "Nghĩa tiếng Việt": "khu vực, vùng",
+          "Cụm từ": "서울 일대",
+          "Dịch nghĩa": "khu vực Seoul"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서울 일대",
+      "phrase_vi": "khu vực Seoul",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2622",
+      "ko": "일등",
+      "ko_original": "일등",
+      "vi": "hạng nhất, hàng đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1796,
+        "number": 2622,
+        "original_values": {
+          "STT": 2622,
+          "Từ vựng": "일등",
+          "Nghĩa tiếng Việt": "hạng nhất, hàng đầu",
+          "Cụm từ": "일등 신랑",
+          "Dịch nghĩa": "chú rể lý tưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일등 신랑",
+      "phrase_vi": "chú rể lý tưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2623",
+      "ko": "일반",
+      "ko_original": "일반02",
+      "vi": "bình thường, người thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1797,
+        "number": 2623,
+        "original_values": {
+          "STT": 2623,
+          "Từ vựng": "일반02",
+          "Nghĩa tiếng Việt": "bình thường, người thường",
+          "Cụm từ": "일반 국민",
+          "Dịch nghĩa": "người bình thường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일반 국민",
+      "phrase_vi": "người bình thường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2624",
+      "ko": "일반인",
+      "ko_original": "일반인",
+      "vi": "người dân nói chung, người bình thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1798,
+        "number": 2624,
+        "original_values": {
+          "STT": 2624,
+          "Từ vựng": "일반인",
+          "Nghĩa tiếng Việt": "người dân nói chung, người bình thường",
+          "Cụm từ": "일반인 대상",
+          "Dịch nghĩa": "dành cho công chúng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일반인 대상",
+      "phrase_vi": "dành cho công chúng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2625",
+      "ko": "일본어",
+      "ko_original": "일본어",
+      "vi": "tiếng Nhật, Nhật ngữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1799,
+        "number": 2625,
+        "original_values": {
+          "STT": 2625,
+          "Từ vựng": "일본어",
+          "Nghĩa tiếng Việt": "tiếng Nhật, Nhật ngữ",
+          "Cụm từ": "일본어로 말하다",
+          "Dịch nghĩa": "anh ta nói tiếng Nhật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일본어로 말하다",
+      "phrase_vi": "anh ta nói tiếng Nhật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2626",
+      "ko": "일본인",
+      "ko_original": "일본인",
+      "vi": "người Nhật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1800,
+        "number": 2626,
+        "original_values": {
+          "STT": 2626,
+          "Từ vựng": "일본인",
+          "Nghĩa tiếng Việt": "người Nhật",
+          "Cụm từ": "일본인을 만나다",
+          "Dịch nghĩa": "gặp một người Nhật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일본인을 만나다",
+      "phrase_vi": "gặp một người Nhật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2627",
+      "ko": "일부분",
+      "ko_original": "일부분",
+      "vi": "một phần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1801,
+        "number": 2627,
+        "original_values": {
+          "STT": 2627,
+          "Từ vựng": "일부분",
+          "Nghĩa tiếng Việt": "một phần",
+          "Cụm từ": "일부분에 속하다",
+          "Dịch nghĩa": "đó là một phần của nó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일부분에 속하다",
+      "phrase_vi": "đó là một phần của nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2628",
+      "ko": "일상",
+      "ko_original": "일상04",
+      "vi": "cuộc sống thường nhật, cuộc sống hàng ngày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1802,
+        "number": 2628,
+        "original_values": {
+          "STT": 2628,
+          "Từ vựng": "일상04",
+          "Nghĩa tiếng Việt": "cuộc sống thường nhật, cuộc sống hàng ngày",
+          "Cụm từ": "일상에 만족하다",
+          "Dịch nghĩa": "hài lòng với ngày hôm nay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일상에 만족하다",
+      "phrase_vi": "hài lòng với ngày hôm nay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2629",
+      "ko": "일상생활",
+      "ko_original": "일상생활",
+      "vi": "sinh hoạt đời thường, cuộc sống bình thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1803,
+        "number": 2629,
+        "original_values": {
+          "STT": 2629,
+          "Từ vựng": "일상생활",
+          "Nghĩa tiếng Việt": "sinh hoạt đời thường, cuộc sống bình thường",
+          "Cụm từ": "일상생활에서 사용하다",
+          "Dịch nghĩa": "nó được sử dụng trong cuộc sống hàng ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일상생활에서 사용하다",
+      "phrase_vi": "nó được sử dụng trong cuộc sống hàng ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2630",
+      "ko": "일생",
+      "ko_original": "일생01",
+      "vi": "một đời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1804,
+        "number": 2630,
+        "original_values": {
+          "STT": 2630,
+          "Từ vựng": "일생01",
+          "Nghĩa tiếng Việt": "một đời",
+          "Cụm từ": "일생을 살다",
+          "Dịch nghĩa": "anh sống cả cuộc đời mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일생을 살다",
+      "phrase_vi": "anh sống cả cuộc đời mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2631",
+      "ko": "일석이조",
+      "ko_original": "일석이조",
+      "vi": "một công đôi việc, nhất cử lưỡng tiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1805,
+        "number": 2631,
+        "original_values": {
+          "STT": 2631,
+          "Từ vựng": "일석이조",
+          "Nghĩa tiếng Việt": "một công đôi việc, nhất cử lưỡng tiện",
+          "Cụm từ": "일석이조를 노리다",
+          "Dịch nghĩa": "nhắm đến việc một công đôi việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일석이조를 노리다",
+      "phrase_vi": "nhắm đến việc một công đôi việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2632",
+      "ko": "일손",
+      "ko_original": "일손",
+      "vi": "tay làm việc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1806,
+        "number": 2632,
+        "original_values": {
+          "STT": 2632,
+          "Từ vựng": "일손",
+          "Nghĩa tiếng Việt": "tay làm việc",
+          "Cụm từ": "일손을 구하다",
+          "Dịch nghĩa": "cứu một tay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일손을 구하다",
+      "phrase_vi": "cứu một tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2633",
+      "ko": "일시",
+      "ko_original": "일시03",
+      "vi": "ngày giờ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1807,
+        "number": 2633,
+        "original_values": {
+          "STT": 2633,
+          "Từ vựng": "일시03",
+          "Nghĩa tiếng Việt": "ngày giờ",
+          "Cụm từ": "모임 일시",
+          "Dịch nghĩa": "ngày giờ buổi gặp mặt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모임 일시",
+      "phrase_vi": "ngày giờ buổi gặp mặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

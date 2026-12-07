@@ -1,0 +1,655 @@
+{
+  "id": "topik-1500-n-lesson-013",
+  "items": [
+    {
+      "id": "topik-1500-1001",
+      "ko": "분량",
+      "ko_original": "분량",
+      "vi": "khối lượng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 312,
+        "number": 1001,
+        "original_values": {
+          "STT": 1001,
+          "Từ tiếng Hàn": "분량",
+          "Nghĩa tiếng Việt": "khối lượng"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1002",
+      "ko": "분리수거",
+      "ko_original": "분리수거",
+      "vi": "phân loại rác",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 313,
+        "number": 1002,
+        "original_values": {
+          "STT": 1002,
+          "Từ tiếng Hàn": "분리수거",
+          "Nghĩa tiếng Việt": "phân loại rác"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1003",
+      "ko": "분실",
+      "ko_original": "분실",
+      "vi": "thất lạc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 314,
+        "number": 1003,
+        "original_values": {
+          "STT": 1003,
+          "Từ tiếng Hàn": "분실",
+          "Nghĩa tiếng Việt": "thất lạc"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1004",
+      "ko": "분위기",
+      "ko_original": "분위기",
+      "vi": "bầu không khí",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 315,
+        "number": 1004,
+        "original_values": {
+          "STT": 1004,
+          "Từ tiếng Hàn": "분위기",
+          "Nghĩa tiếng Việt": "bầu không khí"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1005",
+      "ko": "불경기",
+      "ko_original": "불경기",
+      "vi": "suy thoái kinh tế",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 316,
+        "number": 1005,
+        "original_values": {
+          "STT": 1005,
+          "Từ tiếng Hàn": "불경기",
+          "Nghĩa tiếng Việt": "suy thoái kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1006",
+      "ko": "불만",
+      "ko_original": "불만",
+      "vi": "bất mãn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 317,
+        "number": 1006,
+        "original_values": {
+          "STT": 1006,
+          "Từ tiếng Hàn": "불만",
+          "Nghĩa tiếng Việt": "bất mãn"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1007",
+      "ko": "불면증",
+      "ko_original": "불면증",
+      "vi": "chứng mất ngủ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 318,
+        "number": 1007,
+        "original_values": {
+          "STT": 1007,
+          "Từ tiếng Hàn": "불면증",
+          "Nghĩa tiếng Việt": "chứng mất ngủ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1008",
+      "ko": "불빛",
+      "ko_original": "불빛",
+      "vi": "ánh sáng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 319,
+        "number": 1008,
+        "original_values": {
+          "STT": 1008,
+          "Từ tiếng Hàn": "불빛",
+          "Nghĩa tiếng Việt": "ánh sáng"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1009",
+      "ko": "불안",
+      "ko_original": "불안",
+      "vi": "bất an",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 320,
+        "number": 1009,
+        "original_values": {
+          "STT": 1009,
+          "Từ tiếng Hàn": "불안",
+          "Nghĩa tiếng Việt": "bất an"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1010",
+      "ko": "불안감",
+      "ko_original": "불안감",
+      "vi": "cảm giác bất an",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 321,
+        "number": 1010,
+        "original_values": {
+          "STT": 1010,
+          "Từ tiếng Hàn": "불안감",
+          "Nghĩa tiếng Việt": "cảm giác bất an"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1011",
+      "ko": "불평",
+      "ko_original": "불평",
+      "vi": "phàn nàn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 322,
+        "number": 1011,
+        "original_values": {
+          "STT": 1011,
+          "Từ tiếng Hàn": "불평",
+          "Nghĩa tiếng Việt": "phàn nàn"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1012",
+      "ko": "불행",
+      "ko_original": "불행",
+      "vi": "bất hạnh",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 323,
+        "number": 1012,
+        "original_values": {
+          "STT": 1012,
+          "Từ tiếng Hàn": "불행",
+          "Nghĩa tiếng Việt": "bất hạnh"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1013",
+      "ko": "비교",
+      "ko_original": "비교",
+      "vi": "so sánh",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 324,
+        "number": 1013,
+        "original_values": {
+          "STT": 1013,
+          "Từ tiếng Hàn": "비교",
+          "Nghĩa tiếng Việt": "so sánh"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1014",
+      "ko": "비교적",
+      "ko_original": "비교적",
+      "vi": "tương đối",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 325,
+        "number": 1014,
+        "original_values": {
+          "STT": 1014,
+          "Từ tiếng Hàn": "비교적",
+          "Nghĩa tiếng Việt": "tương đối"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1015",
+      "ko": "비만",
+      "ko_original": "비만",
+      "vi": "béo phì",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 326,
+        "number": 1015,
+        "original_values": {
+          "STT": 1015,
+          "Từ tiếng Hàn": "비만",
+          "Nghĩa tiếng Việt": "béo phì"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1016",
+      "ko": "비용",
+      "ko_original": "비용",
+      "vi": "chi phí",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 327,
+        "number": 1016,
+        "original_values": {
+          "STT": 1016,
+          "Từ tiếng Hàn": "비용",
+          "Nghĩa tiếng Việt": "chi phí"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1017",
+      "ko": "빚",
+      "ko_original": "빚",
+      "vi": "nợ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 328,
+        "number": 1017,
+        "original_values": {
+          "STT": 1017,
+          "Từ tiếng Hàn": "빚",
+          "Nghĩa tiếng Việt": "nợ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1018",
+      "ko": "사건",
+      "ko_original": "사건",
+      "vi": "vụ việc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 329,
+        "number": 1018,
+        "original_values": {
+          "STT": 1018,
+          "Từ tiếng Hàn": "사건",
+          "Nghĩa tiếng Việt": "vụ việc"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1019",
+      "ko": "사고방식",
+      "ko_original": "사고방식",
+      "vi": "cách suy nghĩ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 330,
+        "number": 1019,
+        "original_values": {
+          "STT": 1019,
+          "Từ tiếng Hàn": "사고방식",
+          "Nghĩa tiếng Việt": "cách suy nghĩ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1020",
+      "ko": "사교적",
+      "ko_original": "사교적",
+      "vi": "hòa đồng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 331,
+        "number": 1020,
+        "original_values": {
+          "STT": 1020,
+          "Từ tiếng Hàn": "사교적",
+          "Nghĩa tiếng Việt": "hòa đồng"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1021",
+      "ko": "사막",
+      "ko_original": "사막",
+      "vi": "sa mạc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 332,
+        "number": 1021,
+        "original_values": {
+          "STT": 1021,
+          "Từ tiếng Hàn": "사막",
+          "Nghĩa tiếng Việt": "sa mạc"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1022",
+      "ko": "사망",
+      "ko_original": "사망",
+      "vi": "tử vong",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 333,
+        "number": 1022,
+        "original_values": {
+          "STT": 1022,
+          "Từ tiếng Hàn": "사망",
+          "Nghĩa tiếng Việt": "tử vong"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1023",
+      "ko": "사생활",
+      "ko_original": "사생활",
+      "vi": "đời tư",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 334,
+        "number": 1023,
+        "original_values": {
+          "STT": 1023,
+          "Từ tiếng Hàn": "사생활",
+          "Nghĩa tiếng Việt": "đời tư"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1024",
+      "ko": "사실",
+      "ko_original": "사실",
+      "vi": "sự thật",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 335,
+        "number": 1024,
+        "original_values": {
+          "STT": 1024,
+          "Từ tiếng Hàn": "사실",
+          "Nghĩa tiếng Việt": "sự thật"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1025",
+      "ko": "사업",
+      "ko_original": "사업",
+      "vi": "kinh doanh",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 336,
+        "number": 1025,
+        "original_values": {
+          "STT": 1025,
+          "Từ tiếng Hàn": "사업",
+          "Nghĩa tiếng Việt": "kinh doanh"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-005",
+  "items": [
+    {
+      "id": "topik-intermediate-930",
+      "ko": "겸손",
+      "ko_original": "겸손",
+      "vi": "sự khiêm tốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 104,
+        "number": 930,
+        "original_values": {
+          "STT": 930,
+          "Từ vựng": "겸손",
+          "Nghĩa tiếng Việt": "sự khiêm tốn",
+          "Cụm từ": "겸손의 말",
+          "Dịch nghĩa": "lời khiêm nhường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "겸손의 말",
+      "phrase_vi": "lời khiêm nhường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-931",
+      "ko": "경계",
+      "ko_original": "경계04",
+      "vi": "ranh giới, biên giới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 105,
+        "number": 931,
+        "original_values": {
+          "STT": 931,
+          "Từ vựng": "경계04",
+          "Nghĩa tiếng Việt": "ranh giới, biên giới",
+          "Cụm từ": "경계를 짓다",
+          "Dịch nghĩa": "xây dựng ranh giới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경계를 짓다",
+      "phrase_vi": "xây dựng ranh giới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-932",
+      "ko": "경고",
+      "ko_original": "경고04",
+      "vi": "sự cảnh báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 106,
+        "number": 932,
+        "original_values": {
+          "STT": 932,
+          "Từ vựng": "경고04",
+          "Nghĩa tiếng Việt": "sự cảnh báo",
+          "Cụm từ": "경고를 주다",
+          "Dịch nghĩa": "cảnh báo cô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경고를 주다",
+      "phrase_vi": "cảnh báo cô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-933",
+      "ko": "경기",
+      "ko_original": "경기05",
+      "vi": "tình hình kinh tế, nền kinh tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 107,
+        "number": 933,
+        "original_values": {
+          "STT": 933,
+          "Từ vựng": "경기05",
+          "Nghĩa tiếng Việt": "tình hình kinh tế, nền kinh tế",
+          "Cụm từ": "경기가 회복되다",
+          "Dịch nghĩa": "tình hình kinh tế phục hồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경기가 회복되다",
+      "phrase_vi": "tình hình kinh tế phục hồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-934",
+      "ko": "경기장",
+      "ko_original": "경기장",
+      "vi": "sân vận động, trường đua, đấu trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 108,
+        "number": 934,
+        "original_values": {
+          "STT": 934,
+          "Từ vựng": "경기장",
+          "Nghĩa tiếng Việt": "sân vận động, trường đua, đấu trường",
+          "Cụm từ": "실내 경기장",
+          "Dịch nghĩa": "sân vận động trong nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실내 경기장",
+      "phrase_vi": "sân vận động trong nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-935",
+      "ko": "경력",
+      "ko_original": "경력02",
+      "vi": "kinh nghiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 109,
+        "number": 935,
+        "original_values": {
+          "STT": 935,
+          "Từ vựng": "경력02",
+          "Nghĩa tiếng Việt": "kinh nghiệm",
+          "Cụm từ": "경력을 쌓다",
+          "Dịch nghĩa": "xây dựng sự nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경력을 쌓다",
+      "phrase_vi": "xây dựng sự nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-936",
+      "ko": "경복궁",
+      "ko_original": "경복궁",
+      "vi": "Cung Gyeongbok (Cung Cảnh Phúc)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 110,
+        "number": 936,
+        "original_values": {
+          "STT": 936,
+          "Từ vựng": "경복궁",
+          "Nghĩa tiếng Việt": "Cung Gyeongbok (Cung Cảnh Phúc)",
+          "Cụm từ": "경복궁을 둘러보다",
+          "Dịch nghĩa": "tham quan Cung Gyeongbok"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경복궁을 둘러보다",
+      "phrase_vi": "tham quan Cung Gyeongbok",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-937",
+      "ko": "경비",
+      "ko_original": "경비02",
+      "vi": "kinh phí, chi phí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 111,
+        "number": 937,
+        "original_values": {
+          "STT": 937,
+          "Từ vựng": "경비02",
+          "Nghĩa tiếng Việt": "kinh phí, chi phí",
+          "Cụm từ": "여행 경비",
+          "Dịch nghĩa": "chi phí du lịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여행 경비",
+      "phrase_vi": "chi phí du lịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-938",
+      "ko": "경비실",
+      "ko_original": "경비실",
+      "vi": "phòng bảo vệ, phòng canh gác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 112,
+        "number": 938,
+        "original_values": {
+          "STT": 938,
+          "Từ vựng": "경비실",
+          "Nghĩa tiếng Việt": "phòng bảo vệ, phòng canh gác",
+          "Cụm từ": "아파트 경비실",
+          "Dịch nghĩa": "cảnh sát căn hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아파트 경비실",
+      "phrase_vi": "cảnh sát căn hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-939",
+      "ko": "경영",
+      "ko_original": "경영02",
+      "vi": "điều hành, quản lý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 113,
+        "number": 939,
+        "original_values": {
+          "STT": 939,
+          "Từ vựng": "경영02",
+          "Nghĩa tiếng Việt": "điều hành, quản lý",
+          "Cụm từ": "회사 경영",
+          "Dịch nghĩa": "điều hành công ty"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회사 경영",
+      "phrase_vi": "điều hành công ty",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-940",
+      "ko": "경우",
+      "ko_original": "경우02",
+      "vi": "trường hợp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 114,
+        "number": 940,
+        "original_values": {
+          "STT": 940,
+          "Từ vựng": "경우02",
+          "Nghĩa tiếng Việt": "trường hợp",
+          "Cụm từ": "그런 경우",
+          "Dịch nghĩa": "trong trường hợp đó,"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "그런 경우",
+      "phrase_vi": "trong trường hợp đó,",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-941",
+      "ko": "경쟁",
+      "ko_original": "경쟁",
+      "vi": "sự cạnh tranh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 115,
+        "number": 941,
+        "original_values": {
+          "STT": 941,
+          "Từ vựng": "경쟁",
+          "Nghĩa tiếng Việt": "sự cạnh tranh",
+          "Cụm từ": "경쟁 상대",
+          "Dịch nghĩa": "đối thủ cạnh tranh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경쟁 상대",
+      "phrase_vi": "đối thủ cạnh tranh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-942",
+      "ko": "경쟁력",
+      "ko_original": "경쟁력",
+      "vi": "sức cạnh tranh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 116,
+        "number": 942,
+        "original_values": {
+          "STT": 942,
+          "Từ vựng": "경쟁력",
+          "Nghĩa tiếng Việt": "sức cạnh tranh",
+          "Cụm từ": "경쟁력을 키우다",
+          "Dịch nghĩa": "nuôi sức cạnh tranh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경쟁력을 키우다",
+      "phrase_vi": "nuôi sức cạnh tranh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-943",
+      "ko": "경제",
+      "ko_original": "경제04",
+      "vi": "kinh tế, nền kinh tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 117,
+        "number": 943,
+        "original_values": {
+          "STT": 943,
+          "Từ vựng": "경제04",
+          "Nghĩa tiếng Việt": "kinh tế, nền kinh tế",
+          "Cụm từ": "경제 개발",
+          "Dịch nghĩa": "phát triển kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경제 개발",
+      "phrase_vi": "phát triển kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-944",
+      "ko": "경제력",
+      "ko_original": "경제력",
+      "vi": "năng lực kinh tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 118,
+        "number": 944,
+        "original_values": {
+          "STT": 944,
+          "Từ vựng": "경제력",
+          "Nghĩa tiếng Việt": "năng lực kinh tế",
+          "Cụm từ": "경제력이 있다",
+          "Dịch nghĩa": "nó có sức mạnh kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경제력이 있다",
+      "phrase_vi": "nó có sức mạnh kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-945",
+      "ko": "경찰관",
+      "ko_original": "경찰관",
+      "vi": "viên cảnh sát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 119,
+        "number": 945,
+        "original_values": {
+          "STT": 945,
+          "Từ vựng": "경찰관",
+          "Nghĩa tiếng Việt": "viên cảnh sát",
+          "Cụm từ": "교통 경찰관",
+          "Dịch nghĩa": "cảnh sát giao thông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교통 경찰관",
+      "phrase_vi": "cảnh sát giao thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-946",
+      "ko": "경향",
+      "ko_original": "경향02",
+      "vi": "khuynh hướng, xu hướng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 120,
+        "number": 946,
+        "original_values": {
+          "STT": 946,
+          "Từ vựng": "경향02",
+          "Nghĩa tiếng Việt": "khuynh hướng, xu hướng",
+          "Cụm từ": "새로운 경향",
+          "Dịch nghĩa": "xu hướng mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "새로운 경향",
+      "phrase_vi": "xu hướng mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-947",
+      "ko": "곁",
+      "ko_original": "곁01",
+      "vi": "kề bên, bên cạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 121,
+        "number": 947,
+        "original_values": {
+          "STT": 947,
+          "Từ vựng": "곁01",
+          "Nghĩa tiếng Việt": "kề bên, bên cạnh",
+          "Cụm từ": "곁에 있다",
+          "Dịch nghĩa": "nó ở ngay đó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "곁에 있다",
+      "phrase_vi": "nó ở ngay đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-948",
+      "ko": "계곡",
+      "ko_original": "계곡01",
+      "vi": "thung lũng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 122,
+        "number": 948,
+        "original_values": {
+          "STT": 948,
+          "Từ vựng": "계곡01",
+          "Nghĩa tiếng Việt": "thung lũng",
+          "Cụm từ": "계곡에 가다",
+          "Dịch nghĩa": "đi vào thung lũng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계곡에 가다",
+      "phrase_vi": "đi vào thung lũng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-949",
+      "ko": "계기",
+      "ko_original": "계기04",
+      "vi": "nguyên do, cơ duyên, bước ngoặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 123,
+        "number": 949,
+        "original_values": {
+          "STT": 949,
+          "Từ vựng": "계기04",
+          "Nghĩa tiếng Việt": "nguyên do, cơ duyên, bước ngoặt",
+          "Cụm từ": "사건의 계기",
+          "Dịch nghĩa": "nguyên do dẫn đến sự việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사건의 계기",
+      "phrase_vi": "nguyên do dẫn đến sự việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-950",
+      "ko": "계산기",
+      "ko_original": "계산기",
+      "vi": "máy tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 124,
+        "number": 950,
+        "original_values": {
+          "STT": 950,
+          "Từ vựng": "계산기",
+          "Nghĩa tiếng Việt": "máy tính",
+          "Cụm từ": "계산기로 계산하다",
+          "Dịch nghĩa": "tính toán bằng máy tính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계산기로 계산하다",
+      "phrase_vi": "tính toán bằng máy tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-951",
+      "ko": "계산대",
+      "ko_original": "계산대",
+      "vi": "quầy tính tiền, quầy thu ngân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 125,
+        "number": 951,
+        "original_values": {
+          "STT": 951,
+          "Từ vựng": "계산대",
+          "Nghĩa tiếng Việt": "quầy tính tiền, quầy thu ngân",
+          "Cụm từ": "계산대에서 계산하다",
+          "Dịch nghĩa": "xét từ máy tính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계산대에서 계산하다",
+      "phrase_vi": "xét từ máy tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-952",
+      "ko": "계약",
+      "ko_original": "계약",
+      "vi": "việc lập khế ước, việc hợp đồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 126,
+        "number": 952,
+        "original_values": {
+          "STT": 952,
+          "Từ vựng": "계약",
+          "Nghĩa tiếng Việt": "việc lập khế ước, việc hợp đồng",
+          "Cụm từ": "계약을 체결하다",
+          "Dịch nghĩa": "ký hợp đồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계약을 체결하다",
+      "phrase_vi": "ký hợp đồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-953",
+      "ko": "계약금",
+      "ko_original": "계약금",
+      "vi": "tiền đặt cọc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 127,
+        "number": 953,
+        "original_values": {
+          "STT": 953,
+          "Từ vựng": "계약금",
+          "Nghĩa tiếng Việt": "tiền đặt cọc",
+          "Cụm từ": "계약금을 받다",
+          "Dịch nghĩa": "nhận tiền đặt cọc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계약금을 받다",
+      "phrase_vi": "nhận tiền đặt cọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-954",
+      "ko": "계약서",
+      "ko_original": "계약서",
+      "vi": "bản hợp đồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 128,
+        "number": 954,
+        "original_values": {
+          "STT": 954,
+          "Từ vựng": "계약서",
+          "Nghĩa tiếng Việt": "bản hợp đồng",
+          "Cụm từ": "계약서를 쓰다",
+          "Dịch nghĩa": "viết bản hợp đồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계약서를 쓰다",
+      "phrase_vi": "viết bản hợp đồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

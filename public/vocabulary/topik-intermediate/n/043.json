@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-043",
+  "items": [
+    {
+      "id": "topik-intermediate-1881",
+      "ko": "상",
+      "ko_original": "상02",
+      "vi": "thượng, thượng cấp, thượng đẳng, thượng đỉnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1055,
+        "number": 1881,
+        "original_values": {
+          "STT": 1881,
+          "Từ vựng": "상02",
+          "Nghĩa tiếng Việt": "thượng, thượng cấp, thượng đẳng, thượng đỉnh",
+          "Cụm từ": "상으로 매기다",
+          "Dịch nghĩa": "đó là một giải thưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상으로 매기다",
+      "phrase_vi": "đó là một giải thưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1882",
+      "ko": "상",
+      "ko_original": "상04",
+      "vi": "bàn ăn, mâm cơm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1056,
+        "number": 1882,
+        "original_values": {
+          "STT": 1882,
+          "Từ vựng": "상04",
+          "Nghĩa tiếng Việt": "bàn ăn, mâm cơm",
+          "Cụm từ": "상을 차리다",
+          "Dịch nghĩa": "dọn mâm cơm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상을 차리다",
+      "phrase_vi": "dọn mâm cơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1883",
+      "ko": "상가",
+      "ko_original": "상가07",
+      "vi": "khu thương mại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1057,
+        "number": 1883,
+        "original_values": {
+          "STT": 1883,
+          "Từ vựng": "상가07",
+          "Nghĩa tiếng Việt": "khu thương mại",
+          "Cụm từ": "상가에서 사다",
+          "Dịch nghĩa": "mua ở cửa hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상가에서 사다",
+      "phrase_vi": "mua ở cửa hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1884",
+      "ko": "상관",
+      "ko_original": "상관03",
+      "vi": "sự tương quan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1058,
+        "number": 1884,
+        "original_values": {
+          "STT": 1884,
+          "Từ vựng": "상관03",
+          "Nghĩa tiếng Việt": "sự tương quan",
+          "Cụm từ": "상관이 없다",
+          "Dịch nghĩa": "không có tương quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상관이 없다",
+      "phrase_vi": "không có tương quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1885",
+      "ko": "상금",
+      "ko_original": "상금04",
+      "vi": "tiền thưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1059,
+        "number": 1885,
+        "original_values": {
+          "STT": 1885,
+          "Từ vựng": "상금04",
+          "Nghĩa tiếng Việt": "tiền thưởng",
+          "Cụm từ": "상금을 받다",
+          "Dịch nghĩa": "nhận tiền thưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상금을 받다",
+      "phrase_vi": "nhận tiền thưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1886",
+      "ko": "상담",
+      "ko_original": "상담01",
+      "vi": "sự tư vấn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1060,
+        "number": 1886,
+        "original_values": {
+          "STT": 1886,
+          "Từ vựng": "상담01",
+          "Nghĩa tiếng Việt": "sự tư vấn",
+          "Cụm từ": "상담을 받다",
+          "Dịch nghĩa": "nhận tư vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상담을 받다",
+      "phrase_vi": "nhận tư vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1887",
+      "ko": "상담실",
+      "ko_original": "상담실",
+      "vi": "phòng tư vấn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1061,
+        "number": 1887,
+        "original_values": {
+          "STT": 1887,
+          "Từ vựng": "상담실",
+          "Nghĩa tiếng Việt": "phòng tư vấn",
+          "Cụm từ": "고객 상담실",
+          "Dịch nghĩa": "phòng tư vấn khách hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고객 상담실",
+      "phrase_vi": "phòng tư vấn khách hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1888",
+      "ko": "상담원",
+      "ko_original": "상담원",
+      "vi": "nhân viên tư vấn, tư vấn viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1062,
+        "number": 1888,
+        "original_values": {
+          "STT": 1888,
+          "Từ vựng": "상담원",
+          "Nghĩa tiếng Việt": "nhân viên tư vấn, tư vấn viên",
+          "Cụm từ": "상담원으로 일하다",
+          "Dịch nghĩa": "làm việc bằng nhân viên tư vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상담원으로 일하다",
+      "phrase_vi": "làm việc bằng nhân viên tư vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1889",
+      "ko": "상대",
+      "ko_original": "상대04",
+      "vi": "sự đối mặt, đối diện, đối tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1063,
+        "number": 1889,
+        "original_values": {
+          "STT": 1889,
+          "Từ vựng": "상대04",
+          "Nghĩa tiếng Việt": "sự đối mặt, đối diện, đối tượng",
+          "Cụm từ": "상대를 대하다",
+          "Dịch nghĩa": "đối mặt với kẻ thù"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상대를 대하다",
+      "phrase_vi": "đối mặt với kẻ thù",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1890",
+      "ko": "상대방",
+      "ko_original": "상대방02",
+      "vi": "đối tác, đối phương",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1064,
+        "number": 1890,
+        "original_values": {
+          "STT": 1890,
+          "Từ vựng": "상대방02",
+          "Nghĩa tiếng Việt": "đối tác, đối phương",
+          "Cụm từ": "상대방을 바라보다",
+          "Dịch nghĩa": "nhìn đối tác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상대방을 바라보다",
+      "phrase_vi": "nhìn đối tác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1891",
+      "ko": "상대편",
+      "ko_original": "상대편",
+      "vi": "phía đối phương",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1065,
+        "number": 1891,
+        "original_values": {
+          "STT": 1891,
+          "Từ vựng": "상대편",
+          "Nghĩa tiếng Việt": "phía đối phương",
+          "Cụm từ": "상대편을 이해하다",
+          "Dịch nghĩa": "hiểu bên kia"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상대편을 이해하다",
+      "phrase_vi": "hiểu bên kia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1892",
+      "ko": "상류",
+      "ko_original": "상류",
+      "vi": "thượng nguồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1066,
+        "number": 1892,
+        "original_values": {
+          "STT": 1892,
+          "Từ vựng": "상류",
+          "Nghĩa tiếng Việt": "thượng nguồn",
+          "Cụm từ": "상류에서 떠내려오다",
+          "Dịch nghĩa": "trôi từ thượng nguồn xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상류에서 떠내려오다",
+      "phrase_vi": "trôi từ thượng nguồn xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1893",
+      "ko": "상반기",
+      "ko_original": "상반기",
+      "vi": "sáu tháng đầu năm, hai quý đầu năm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1067,
+        "number": 1893,
+        "original_values": {
+          "STT": 1893,
+          "Từ vựng": "상반기",
+          "Nghĩa tiếng Việt": "sáu tháng đầu năm, hai quý đầu năm",
+          "Cụm từ": "상반기 소득",
+          "Dịch nghĩa": "thu nhập nửa đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상반기 소득",
+      "phrase_vi": "thu nhập nửa đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1894",
+      "ko": "상사",
+      "ko_original": "상사05",
+      "vi": "cấp trên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1068,
+        "number": 1894,
+        "original_values": {
+          "STT": 1894,
+          "Từ vựng": "상사05",
+          "Nghĩa tiếng Việt": "cấp trên",
+          "Cụm từ": "직장 상사",
+          "Dịch nghĩa": "cấp trên ở chỗ làm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "직장 상사",
+      "phrase_vi": "cấp trên ở chỗ làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1895",
+      "ko": "상상",
+      "ko_original": "상상07",
+      "vi": "sự tưởng tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1069,
+        "number": 1895,
+        "original_values": {
+          "STT": 1895,
+          "Từ vựng": "상상07",
+          "Nghĩa tiếng Việt": "sự tưởng tượng",
+          "Cụm từ": "상상을 뛰어넘다",
+          "Dịch nghĩa": "nó vượt quá trí tưởng tượng của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상상을 뛰어넘다",
+      "phrase_vi": "nó vượt quá trí tưởng tượng của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1896",
+      "ko": "상상력",
+      "ko_original": "상상력01",
+      "vi": "sức tưởng tượng, trí tưởng tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1070,
+        "number": 1896,
+        "original_values": {
+          "STT": 1896,
+          "Từ vựng": "상상력01",
+          "Nghĩa tiếng Việt": "sức tưởng tượng, trí tưởng tượng",
+          "Cụm từ": "상상력이 풍부하다",
+          "Dịch nghĩa": "anh ta có rất nhiều trí tưởng tượng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상상력이 풍부하다",
+      "phrase_vi": "anh ta có rất nhiều trí tưởng tượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1897",
+      "ko": "상승",
+      "ko_original": "상승01",
+      "vi": "sự tăng lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1071,
+        "number": 1897,
+        "original_values": {
+          "STT": 1897,
+          "Từ vựng": "상승01",
+          "Nghĩa tiếng Việt": "sự tăng lên",
+          "Cụm từ": "물가 상승",
+          "Dịch nghĩa": "nước đang tăng lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물가 상승",
+      "phrase_vi": "nước đang tăng lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1898",
+      "ko": "상식",
+      "ko_original": "상식06",
+      "vi": "thường thức, kiến thức thông thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1072,
+        "number": 1898,
+        "original_values": {
+          "STT": 1898,
+          "Từ vựng": "상식06",
+          "Nghĩa tiếng Việt": "thường thức, kiến thức thông thường",
+          "Cụm từ": "상식에 어긋나다",
+          "Dịch nghĩa": "không hợp lý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상식에 어긋나다",
+      "phrase_vi": "không hợp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1899",
+      "ko": "상업",
+      "ko_original": "상업02",
+      "vi": "kinh doanh, buôn bán, thương nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1073,
+        "number": 1899,
+        "original_values": {
+          "STT": 1899,
+          "Từ vựng": "상업02",
+          "Nghĩa tiếng Việt": "kinh doanh, buôn bán, thương nghiệp",
+          "Cụm từ": "상업에 종사하다",
+          "Dịch nghĩa": "làm việc trong ngành kinh doanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상업에 종사하다",
+      "phrase_vi": "làm việc trong ngành kinh doanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1900",
+      "ko": "상영",
+      "ko_original": "상영01",
+      "vi": "sự trình chiếu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1074,
+        "number": 1900,
+        "original_values": {
+          "STT": 1900,
+          "Từ vựng": "상영01",
+          "Nghĩa tiếng Việt": "sự trình chiếu",
+          "Cụm từ": "영화 상영",
+          "Dịch nghĩa": "tiếp thị phim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영화 상영",
+      "phrase_vi": "tiếp thị phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1901",
+      "ko": "상점",
+      "ko_original": "상점",
+      "vi": "tiệm bán hàng, cửa hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1075,
+        "number": 1901,
+        "original_values": {
+          "STT": 1901,
+          "Từ vựng": "상점",
+          "Nghĩa tiếng Việt": "tiệm bán hàng, cửa hàng",
+          "Cụm từ": "상점을 운영하다",
+          "Dịch nghĩa": "điều hành một cửa hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상점을 운영하다",
+      "phrase_vi": "điều hành một cửa hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1902",
+      "ko": "상징",
+      "ko_original": "상징",
+      "vi": "biểu tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1076,
+        "number": 1902,
+        "original_values": {
+          "STT": 1902,
+          "Từ vựng": "상징",
+          "Nghĩa tiếng Việt": "biểu tượng",
+          "Cụm từ": "상징이 되다",
+          "Dịch nghĩa": "trở thành biểu tượng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상징이 되다",
+      "phrase_vi": "trở thành biểu tượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1903",
+      "ko": "상태",
+      "ko_original": "상태01",
+      "vi": "trạng thái, tình hình, hiện trạng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1077,
+        "number": 1903,
+        "original_values": {
+          "STT": 1903,
+          "Từ vựng": "상태01",
+          "Nghĩa tiếng Việt": "trạng thái, tình hình, hiện trạng",
+          "Cụm từ": "상태를 점검하다",
+          "Dịch nghĩa": "kiểm tra tình trạng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상태를 점검하다",
+      "phrase_vi": "kiểm tra tình trạng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1904",
+      "ko": "상하",
+      "ko_original": "상하01",
+      "vi": "trên dưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1078,
+        "number": 1904,
+        "original_values": {
+          "STT": 1904,
+          "Từ vựng": "상하01",
+          "Nghĩa tiếng Việt": "trên dưới",
+          "Cụm từ": "상하를 바꾸다",
+          "Dịch nghĩa": "đổi trên dưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상하를 바꾸다",
+      "phrase_vi": "đổi trên dưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1905",
+      "ko": "상황",
+      "ko_original": "상황02",
+      "vi": "tình hình, hoàn cảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1079,
+        "number": 1905,
+        "original_values": {
+          "STT": 1905,
+          "Từ vựng": "상황02",
+          "Nghĩa tiếng Việt": "tình hình, hoàn cảnh",
+          "Cụm từ": "상황이 불리하다",
+          "Dịch nghĩa": "tình hình bất lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상황이 불리하다",
+      "phrase_vi": "tình hình bất lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-adv-lesson-008",
+  "items": [
+    {
+      "id": "topik-intermediate-3584",
+      "ko": "워낙",
+      "ko_original": "워낙",
+      "vi": "rất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 177,
+        "number": 3584,
+        "original_values": {
+          "STT": 3584,
+          "Từ vựng": "워낙",
+          "Nghĩa tiếng Việt": "rất",
+          "Cụm từ": "워낙 비싸다",
+          "Dịch nghĩa": "thật đắt tiền"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "워낙 비싸다",
+      "phrase_vi": "thật đắt tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3585",
+      "ko": "유난히",
+      "ko_original": "유난히",
+      "vi": "một cách cường điệu, một cách khác thường, một cách đặc biệt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 178,
+        "number": 3585,
+        "original_values": {
+          "STT": 3585,
+          "Từ vựng": "유난히",
+          "Nghĩa tiếng Việt": "một cách cường điệu, một cách khác thường, một cách đặc biệt",
+          "Cụm từ": "유난히 작다",
+          "Dịch nghĩa": "nó rất nhỏ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "유난히 작다",
+      "phrase_vi": "nó rất nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3586",
+      "ko": "으악",
+      "ko_original": "으악",
+      "vi": "ọe, ụa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 179,
+        "number": 3586,
+        "original_values": {
+          "STT": 3586,
+          "Từ vựng": "으악",
+          "Nghĩa tiếng Việt": "ọe, ụa",
+          "Cụm từ": "으악 하고 토하다",
+          "Dịch nghĩa": "ọe rồi nôn"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "으악 하고 토하다",
+      "phrase_vi": "ọe rồi nôn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3587",
+      "ko": "이내",
+      "ko_original": "이내03",
+      "vi": "tức thì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 180,
+        "number": 3587,
+        "original_values": {
+          "STT": 3587,
+          "Từ vựng": "이내03",
+          "Nghĩa tiếng Việt": "tức thì",
+          "Cụm từ": "이내 잠이 들다",
+          "Dịch nghĩa": "đi ngủ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이내 잠이 들다",
+      "phrase_vi": "đi ngủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3588",
+      "ko": "이대로",
+      "ko_original": "이대로",
+      "vi": "như thế này, nguyên thế này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 181,
+        "number": 3588,
+        "original_values": {
+          "STT": 3588,
+          "Từ vựng": "이대로",
+          "Nghĩa tiếng Việt": "như thế này, nguyên thế này",
+          "Cụm từ": "이대로 두다",
+          "Dịch nghĩa": "cứ để nguyên như thế này"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이대로 두다",
+      "phrase_vi": "cứ để nguyên như thế này",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3589",
+      "ko": "이따",
+      "ko_original": "이따01",
+      "vi": "lát nữa, chút nữa, chốc nữa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 182,
+        "number": 3589,
+        "original_values": {
+          "STT": 3589,
+          "Từ vựng": "이따01",
+          "Nghĩa tiếng Việt": "lát nữa, chút nữa, chốc nữa",
+          "Cụm từ": "이따 만나요",
+          "Dịch nghĩa": "gặp anh sau nhé"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이따 만나요",
+      "phrase_vi": "gặp anh sau nhé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3590",
+      "ko": "이른바",
+      "ko_original": "이른바",
+      "vi": "cái gọi là, được gọi là",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 183,
+        "number": 3590,
+        "original_values": {
+          "STT": 3590,
+          "Từ vựng": "이른바",
+          "Nghĩa tiếng Việt": "cái gọi là, được gọi là",
+          "Cụm từ": "이른바 디지털 시대",
+          "Dịch nghĩa": "cái gọi là thời đại kỹ thuật số"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이른바 디지털 시대",
+      "phrase_vi": "cái gọi là thời đại kỹ thuật số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3591",
+      "ko": "이리",
+      "ko_original": "이리03",
+      "vi": "lối này, bên này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 184,
+        "number": 3591,
+        "original_values": {
+          "STT": 3591,
+          "Từ vựng": "이리03",
+          "Nghĩa tiếng Việt": "lối này, bên này",
+          "Cụm từ": "이리 오다",
+          "Dịch nghĩa": "đến đây đi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이리 오다",
+      "phrase_vi": "đến đây đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3592",
+      "ko": "이리저리",
+      "ko_original": "이리저리02",
+      "vi": "chỗ này chỗ nọ, qua lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 185,
+        "number": 3592,
+        "original_values": {
+          "STT": 3592,
+          "Từ vựng": "이리저리02",
+          "Nghĩa tiếng Việt": "chỗ này chỗ nọ, qua lại",
+          "Cụm từ": "이리저리 돌아다니다",
+          "Dịch nghĩa": "đi lại khắp chỗ này chỗ nọ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이리저리 돌아다니다",
+      "phrase_vi": "đi lại khắp chỗ này chỗ nọ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3593",
+      "ko": "이만",
+      "ko_original": "이만02",
+      "vi": "đến mức này, chừng này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 186,
+        "number": 3593,
+        "original_values": {
+          "STT": 3593,
+          "Từ vựng": "이만02",
+          "Nghĩa tiếng Việt": "đến mức này, chừng này",
+          "Cụm từ": "이만 줄이다",
+          "Dịch nghĩa": "giảm xuống đến mức này"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이만 줄이다",
+      "phrase_vi": "giảm xuống đến mức này",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3594",
+      "ko": "이만큼",
+      "ko_original": "이만큼",
+      "vi": "bằng chừng này, đến mức này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 187,
+        "number": 3594,
+        "original_values": {
+          "STT": 3594,
+          "Từ vựng": "이만큼",
+          "Nghĩa tiếng Việt": "bằng chừng này, đến mức này",
+          "Cụm từ": "이만큼 달라지다",
+          "Dịch nghĩa": "nó rất khác"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이만큼 달라지다",
+      "phrase_vi": "nó rất khác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3595",
+      "ko": "이어",
+      "ko_original": "이어01",
+      "vi": "tiếp theo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 188,
+        "number": 3595,
+        "original_values": {
+          "STT": 3595,
+          "Từ vựng": "이어01",
+          "Nghĩa tiếng Việt": "tiếp theo",
+          "Cụm từ": "이어 말하다",
+          "Dịch nghĩa": "nói cho anh biết điều gì"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이어 말하다",
+      "phrase_vi": "nói cho anh biết điều gì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3596",
+      "ko": "이윽고",
+      "ko_original": "이윽고",
+      "vi": "cuối cùng thì, sau hết thì, rốt cuộc thì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 189,
+        "number": 3596,
+        "original_values": {
+          "STT": 3596,
+          "Từ vựng": "이윽고",
+          "Nghĩa tiếng Việt": "cuối cùng thì, sau hết thì, rốt cuộc thì",
+          "Cụm từ": "이윽고 밤이 되다",
+          "Dịch nghĩa": "sẽ là đêm"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이윽고 밤이 되다",
+      "phrase_vi": "sẽ là đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3597",
+      "ko": "이제야",
+      "ko_original": "이제야",
+      "vi": "giờ đây mới, phải đến bây giờ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 190,
+        "number": 3597,
+        "original_values": {
+          "STT": 3597,
+          "Từ vựng": "이제야",
+          "Nghĩa tiếng Việt": "giờ đây mới, phải đến bây giờ",
+          "Cụm từ": "이제야 알다",
+          "Dịch nghĩa": "giờ tôi biết rồi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "이제야 알다",
+      "phrase_vi": "giờ tôi biết rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3598",
+      "ko": "일단",
+      "ko_original": "일단01",
+      "vi": "trước hết, tạm thời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 191,
+        "number": 3598,
+        "original_values": {
+          "STT": 3598,
+          "Từ vựng": "일단01",
+          "Nghĩa tiếng Việt": "trước hết, tạm thời",
+          "Cụm từ": "일단 기다리다",
+          "Dịch nghĩa": "trước hết hãy chờ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "일단 기다리다",
+      "phrase_vi": "trước hết hãy chờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3599",
+      "ko": "일부러",
+      "ko_original": "일부러",
+      "vi": "cố ý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 192,
+        "number": 3599,
+        "original_values": {
+          "STT": 3599,
+          "Từ vựng": "일부러",
+          "Nghĩa tiếng Việt": "cố ý",
+          "Cụm từ": "일부러 오다",
+          "Dịch nghĩa": "cố ý đến đây"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "일부러 오다",
+      "phrase_vi": "cố ý đến đây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3600",
+      "ko": "일일이",
+      "ko_original": "일일이02",
+      "vi": "từng cái, từng thứ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 193,
+        "number": 3600,
+        "original_values": {
+          "STT": 3600,
+          "Từ vựng": "일일이02",
+          "Nghĩa tiếng Việt": "từng cái, từng thứ",
+          "Cụm từ": "일일이 검사하다",
+          "Dịch nghĩa": "kiểm tra hàng ngày"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "일일이 검사하다",
+      "phrase_vi": "kiểm tra hàng ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3601",
+      "ko": "일찍이",
+      "ko_original": "일찍이",
+      "vi": "sớm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 194,
+        "number": 3601,
+        "original_values": {
+          "STT": 3601,
+          "Từ vựng": "일찍이",
+          "Nghĩa tiếng Việt": "sớm",
+          "Cụm từ": "일찍이 나서다",
+          "Dịch nghĩa": "dậy sớm"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "일찍이 나서다",
+      "phrase_vi": "dậy sớm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3602",
+      "ko": "자꾸만",
+      "ko_original": "자꾸만",
+      "vi": "cứ, cứ tiếp tục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 195,
+        "number": 3602,
+        "original_values": {
+          "STT": 3602,
+          "Từ vựng": "자꾸만",
+          "Nghĩa tiếng Việt": "cứ, cứ tiếp tục",
+          "Cụm từ": "자꾸만 귀찮게 하다",
+          "Dịch nghĩa": "anh cứ làm tôi phiền"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "자꾸만 귀찮게 하다",
+      "phrase_vi": "anh cứ làm tôi phiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3603",
+      "ko": "자연히",
+      "ko_original": "자연히",
+      "vi": "một cách tự nhiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 196,
+        "number": 3603,
+        "original_values": {
+          "STT": 3603,
+          "Từ vựng": "자연히",
+          "Nghĩa tiếng Việt": "một cách tự nhiên",
+          "Cụm từ": "자연히 없어지다",
+          "Dịch nghĩa": "nó tự nhiên biến mất"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "자연히 없어지다",
+      "phrase_vi": "nó tự nhiên biến mất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3604",
+      "ko": "잔뜩",
+      "ko_original": "잔뜩",
+      "vi": "một cách đầy đủ, một cách tràn đầy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 197,
+        "number": 3604,
+        "original_values": {
+          "STT": 3604,
+          "Từ vựng": "잔뜩",
+          "Nghĩa tiếng Việt": "một cách đầy đủ, một cách tràn đầy",
+          "Cụm từ": "잔뜩 사다",
+          "Dịch nghĩa": "mua rất nhiều"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "잔뜩 사다",
+      "phrase_vi": "mua rất nhiều",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3605",
+      "ko": "재빨리",
+      "ko_original": "재빨리",
+      "vi": "nhanh, mau lẹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 198,
+        "number": 3605,
+        "original_values": {
+          "STT": 3605,
+          "Từ vựng": "재빨리",
+          "Nghĩa tiếng Việt": "nhanh, mau lẹ",
+          "Cụm từ": "재빨리 도망치다",
+          "Dịch nghĩa": "nhanh chóng bỏ chạy"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "재빨리 도망치다",
+      "phrase_vi": "nhanh chóng bỏ chạy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3606",
+      "ko": "저리",
+      "ko_original": "저리01",
+      "vi": "đằng kia, phía kia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 199,
+        "number": 3606,
+        "original_values": {
+          "STT": 3606,
+          "Từ vựng": "저리01",
+          "Nghĩa tiếng Việt": "đằng kia, phía kia",
+          "Cụm từ": "저리 가라",
+          "Dịch nghĩa": "Đi chỗ khác đi!"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "저리 가라",
+      "phrase_vi": "Đi chỗ khác đi!",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3607",
+      "ko": "저마다",
+      "ko_original": "저마다",
+      "vi": "mỗi người, mỗi cái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 200,
+        "number": 3607,
+        "original_values": {
+          "STT": 3607,
+          "Từ vựng": "저마다",
+          "Nghĩa tiếng Việt": "mỗi người, mỗi cái",
+          "Cụm từ": "저마다 다르다",
+          "Dịch nghĩa": "khác nhau"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "저마다 다르다",
+      "phrase_vi": "khác nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3608",
+      "ko": "저만큼",
+      "ko_original": "저만큼",
+      "vi": "như thế, bằng thế, giống thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 201,
+        "number": 3608,
+        "original_values": {
+          "STT": 3608,
+          "Từ vựng": "저만큼",
+          "Nghĩa tiếng Việt": "như thế, bằng thế, giống thế",
+          "Cụm từ": "저만큼 느끼다",
+          "Dịch nghĩa": "anh ấy cũng cảm thấy như tôi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "저만큼 느끼다",
+      "phrase_vi": "anh ấy cũng cảm thấy như tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-029",
+  "items": [
+    {
+      "id": "topik-hanja-952",
+      "ko": "실험",
+      "ko_original": "실험",
+      "vi": "sự thực nghiệm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 953,
+        "number": 952,
+        "original_values": {
+          "STT": 952,
+          "Từ vựng": "실험",
+          "Chữ Hán": "實驗",
+          "Âm Hán–Việt": "thực nghiệm",
+          "Nghĩa tiếng Việt": "sự thực nghiệm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2189
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實驗",
+      "han_viet": "thực nghiệm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-953",
+      "ko": "실현",
+      "ko_original": "실현",
+      "vi": "sự thực hiện",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 954,
+        "number": 953,
+        "original_values": {
+          "STT": 953,
+          "Từ vựng": "실현",
+          "Chữ Hán": "實現",
+          "Âm Hán–Việt": "thực hiện",
+          "Nghĩa tiếng Việt": "sự thực hiện",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2190
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實現",
+      "han_viet": "thực hiện",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-954",
+      "ko": "심리",
+      "ko_original": "심리01",
+      "vi": "tâm lý",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 955,
+        "number": 954,
+        "original_values": {
+          "STT": 954,
+          "Từ vựng": "심리01",
+          "Chữ Hán": "心理",
+          "Âm Hán–Việt": "tâm lý",
+          "Nghĩa tiếng Việt": "tâm lý",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2192
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "心理",
+      "han_viet": "tâm lý",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-955",
+      "ko": "심사",
+      "ko_original": "심사08",
+      "vi": "sự thẩm định",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 956,
+        "number": 955,
+        "original_values": {
+          "STT": 955,
+          "Từ vựng": "심사08",
+          "Chữ Hán": "審査",
+          "Âm Hán–Việt": "thẩm tra",
+          "Nghĩa tiếng Việt": "sự thẩm định",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2194
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "審査",
+      "han_viet": "thẩm tra",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-956",
+      "ko": "심장",
+      "ko_original": "심장02",
+      "vi": "tim",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 957,
+        "number": 956,
+        "original_values": {
+          "STT": 956,
+          "Từ vựng": "심장02",
+          "Chữ Hán": "心臟",
+          "Âm Hán–Việt": "tâm tạng",
+          "Nghĩa tiếng Việt": "tim",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2195
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "心臟",
+      "han_viet": "tâm tạng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-957",
+      "ko": "심정",
+      "ko_original": "심정01",
+      "vi": "tâm trạng, tâm tư",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 958,
+        "number": 957,
+        "original_values": {
+          "STT": 957,
+          "Từ vựng": "심정01",
+          "Chữ Hán": "心情",
+          "Âm Hán–Việt": "tâm tình",
+          "Nghĩa tiếng Việt": "tâm trạng, tâm tư",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2196
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "心情",
+      "han_viet": "tâm tình",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-958",
+      "ko": "심판",
+      "ko_original": "심판02",
+      "vi": "phán xét, xét xử",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 959,
+        "number": 958,
+        "original_values": {
+          "STT": 958,
+          "Từ vựng": "심판02",
+          "Chữ Hán": "審判",
+          "Âm Hán–Việt": "thẩm phán",
+          "Nghĩa tiếng Việt": "phán xét, xét xử",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2197
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "審判",
+      "han_viet": "thẩm phán",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-960",
+      "ko": "아동",
+      "ko_original": "아동02",
+      "vi": "nhi đồng, trẻ em",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 961,
+        "number": 960,
+        "original_values": {
+          "STT": 960,
+          "Từ vựng": "아동02",
+          "Chữ Hán": "兒童",
+          "Âm Hán–Việt": "nhi đồng",
+          "Nghĩa tiếng Việt": "nhi đồng, trẻ em",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2210
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "兒童",
+      "han_viet": "nhi đồng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-962",
+      "ko": "악몽",
+      "ko_original": "악몽",
+      "vi": "ác mộng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 963,
+        "number": 962,
+        "original_values": {
+          "STT": 962,
+          "Từ vựng": "악몽",
+          "Chữ Hán": "惡夢",
+          "Âm Hán–Việt": "ác mộng",
+          "Nghĩa tiếng Việt": "ác mộng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2222
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "惡夢",
+      "han_viet": "ác mộng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-963",
+      "ko": "악수",
+      "ko_original": "악수06",
+      "vi": "sự bắt tay",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 964,
+        "number": 963,
+        "original_values": {
+          "STT": 963,
+          "Từ vựng": "악수06",
+          "Chữ Hán": "握手",
+          "Âm Hán–Việt": "ác thủ",
+          "Nghĩa tiếng Việt": "sự bắt tay",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2223
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "握手",
+      "han_viet": "ác thủ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-964",
+      "ko": "악취",
+      "ko_original": "악취01",
+      "vi": "mùi hôi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 965,
+        "number": 964,
+        "original_values": {
+          "STT": 964,
+          "Từ vựng": "악취01",
+          "Chữ Hán": "惡臭",
+          "Âm Hán–Việt": "ác xú",
+          "Nghĩa tiếng Việt": "mùi hôi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2224
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "惡臭",
+      "han_viet": "ác xú",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-965",
+      "ko": "악화",
+      "ko_original": "악화01",
+      "vi": "sự xấu đi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 966,
+        "number": 965,
+        "original_values": {
+          "STT": 965,
+          "Từ vựng": "악화01",
+          "Chữ Hán": "惡化",
+          "Âm Hán–Việt": "ác hóa",
+          "Nghĩa tiếng Việt": "sự xấu đi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2225
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "惡化",
+      "han_viet": "ác hóa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-967",
+      "ko": "안과",
+      "ko_original": "안과02",
+      "vi": "nhãn khoa, bệnh viện mắt",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 968,
+        "number": 967,
+        "original_values": {
+          "STT": 967,
+          "Từ vựng": "안과02",
+          "Chữ Hán": "眼科",
+          "Âm Hán–Việt": "nhãn khoa",
+          "Nghĩa tiếng Việt": "nhãn khoa, bệnh viện mắt",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2226
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "眼科",
+      "han_viet": "nhãn khoa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-970",
+      "ko": "안부",
+      "ko_original": "안부01",
+      "vi": "tin tức sức khỏe, lời hỏi thăm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 971,
+        "number": 970,
+        "original_values": {
+          "STT": 970,
+          "Từ vựng": "안부01",
+          "Chữ Hán": "安否",
+          "Âm Hán–Việt": "an phủ",
+          "Nghĩa tiếng Việt": "tin tức sức khỏe, lời hỏi thăm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2232
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "安否",
+      "han_viet": "an phủ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-971",
+      "ko": "안색",
+      "ko_original": "안색",
+      "vi": "sắc mặt",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 972,
+        "number": 971,
+        "original_values": {
+          "STT": 971,
+          "Từ vựng": "안색",
+          "Chữ Hán": "顔色",
+          "Âm Hán–Việt": "nhan sắc",
+          "Nghĩa tiếng Việt": "sắc mặt",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2233
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "顔色",
+      "han_viet": "nhan sắc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-972",
+      "ko": "안심",
+      "ko_original": "안심04",
+      "vi": "sự an tâm, sự yên tâm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 973,
+        "number": 972,
+        "original_values": {
+          "STT": 972,
+          "Từ vựng": "안심04",
+          "Chữ Hán": "安心",
+          "Âm Hán–Việt": "an tâm",
+          "Nghĩa tiếng Việt": "sự an tâm, sự yên tâm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2234
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "安心",
+      "han_viet": "an tâm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-973",
+      "ko": "안약",
+      "ko_original": "안약",
+      "vi": "thuốc nhỏ mắt, thuốc tra mắt",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 974,
+        "number": 973,
+        "original_values": {
+          "STT": 973,
+          "Từ vựng": "안약",
+          "Chữ Hán": "眼藥",
+          "Âm Hán–Việt": "nhãn dược",
+          "Nghĩa tiếng Việt": "thuốc nhỏ mắt, thuốc tra mắt",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2235
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "眼藥",
+      "han_viet": "nhãn dược",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-975",
+      "ko": "안정",
+      "ko_original": "안정01",
+      "vi": "sự ổn định",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 976,
+        "number": 975,
+        "original_values": {
+          "STT": 975,
+          "Từ vựng": "안정01",
+          "Chữ Hán": "安定",
+          "Âm Hán–Việt": "an định",
+          "Nghĩa tiếng Việt": "sự ổn định",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2237
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "安定",
+      "han_viet": "an định",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-976",
+      "ko": "안주",
+      "ko_original": "안주04",
+      "vi": "đồ nhậu, đồ nhắm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 977,
+        "number": 976,
+        "original_values": {
+          "STT": 976,
+          "Từ vựng": "안주04",
+          "Chữ Hán": "按酒",
+          "Âm Hán–Việt": "án tửu",
+          "Nghĩa tiếng Việt": "đồ nhậu, đồ nhắm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2238
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "按酒",
+      "han_viet": "án tửu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-977",
+      "ko": "암기",
+      "ko_original": "암기02",
+      "vi": "học thuộc lòng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 978,
+        "number": 977,
+        "original_values": {
+          "STT": 977,
+          "Từ vựng": "암기02",
+          "Chữ Hán": "暗記",
+          "Âm Hán–Việt": "ám ký",
+          "Nghĩa tiếng Việt": "học thuộc lòng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2243
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "暗記",
+      "han_viet": "ám ký",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-978",
+      "ko": "압력",
+      "ko_original": "압력",
+      "vi": "áp lực",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 979,
+        "number": 978,
+        "original_values": {
+          "STT": 978,
+          "Từ vựng": "압력",
+          "Chữ Hán": "壓力",
+          "Âm Hán–Việt": "áp lực",
+          "Nghĩa tiếng Việt": "áp lực",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2244
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "壓力",
+      "han_viet": "áp lực",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-980",
+      "ko": "애정",
+      "ko_original": "애정02",
+      "vi": "tình cảm, ái tình",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 981,
+        "number": 980,
+        "original_values": {
+          "STT": 980,
+          "Từ vựng": "애정02",
+          "Chữ Hán": "愛情",
+          "Âm Hán–Việt": "ái tình",
+          "Nghĩa tiếng Việt": "tình cảm, ái tình",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2254
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "愛情",
+      "han_viet": "ái tình",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-981",
+      "ko": "액수",
+      "ko_original": "액수03",
+      "vi": "số tiền",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 982,
+        "number": 981,
+        "original_values": {
+          "STT": 981,
+          "Từ vựng": "액수03",
+          "Chữ Hán": "額數",
+          "Âm Hán–Việt": "ngạch số",
+          "Nghĩa tiếng Việt": "số tiền",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2256
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "額數",
+      "han_viet": "ngạch số",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-982",
+      "ko": "액자",
+      "ko_original": "액자01",
+      "vi": "khung ảnh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 983,
+        "number": 982,
+        "original_values": {
+          "STT": 982,
+          "Từ vựng": "액자01",
+          "Chữ Hán": "額子",
+          "Âm Hán–Việt": "ngạch tử",
+          "Nghĩa tiếng Việt": "khung ảnh",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2257
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "額子",
+      "han_viet": "ngạch tử",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-983",
+      "ko": "야간",
+      "ko_original": "야간",
+      "vi": "ban đêm, đêm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 984,
+        "number": 983,
+        "original_values": {
+          "STT": 983,
+          "Từ vựng": "야간",
+          "Chữ Hán": "夜間",
+          "Âm Hán–Việt": "dạ gian",
+          "Nghĩa tiếng Việt": "ban đêm, đêm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2258
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "夜間",
+      "han_viet": "dạ gian",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

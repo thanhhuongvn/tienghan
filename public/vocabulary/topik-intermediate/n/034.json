@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-034",
+  "items": [
+    {
+      "id": "topik-intermediate-1656",
+      "ko": "벌",
+      "ko_original": "벌06",
+      "vi": "hình phạt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 830,
+        "number": 1656,
+        "original_values": {
+          "STT": 1656,
+          "Từ vựng": "벌06",
+          "Nghĩa tiếng Việt": "hình phạt",
+          "Cụm từ": "벌을 받다",
+          "Dịch nghĩa": "nhận hình phạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벌을 받다",
+      "phrase_vi": "nhận hình phạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1657",
+      "ko": "벌금",
+      "ko_original": "벌금",
+      "vi": "tiền phạt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 831,
+        "number": 1657,
+        "original_values": {
+          "STT": 1657,
+          "Từ vựng": "벌금",
+          "Nghĩa tiếng Việt": "tiền phạt",
+          "Cụm từ": "벌금을 부과하다",
+          "Dịch nghĩa": "áp mức phạt tiền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벌금을 부과하다",
+      "phrase_vi": "áp mức phạt tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1658",
+      "ko": "벌레",
+      "ko_original": "벌레01",
+      "vi": "sâu bọ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 832,
+        "number": 1658,
+        "original_values": {
+          "STT": 1658,
+          "Từ vựng": "벌레01",
+          "Nghĩa tiếng Việt": "sâu bọ",
+          "Cụm từ": "벌레를 잡다",
+          "Dịch nghĩa": "bắt sâu bọ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벌레를 잡다",
+      "phrase_vi": "bắt sâu bọ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1659",
+      "ko": "범위",
+      "ko_original": "범위",
+      "vi": "phạm vi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 833,
+        "number": 1659,
+        "original_values": {
+          "STT": 1659,
+          "Từ vựng": "범위",
+          "Nghĩa tiếng Việt": "phạm vi",
+          "Cụm từ": "범위가 넓다",
+          "Dịch nghĩa": "chúng có phạm vi rộng lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "범위가 넓다",
+      "phrase_vi": "chúng có phạm vi rộng lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1660",
+      "ko": "범인",
+      "ko_original": "범인02",
+      "vi": "phạm nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 834,
+        "number": 1660,
+        "original_values": {
+          "STT": 1660,
+          "Từ vựng": "범인02",
+          "Nghĩa tiếng Việt": "phạm nhân",
+          "Cụm từ": "범인을 체포하다",
+          "Dịch nghĩa": "bắt kẻ giết người"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "범인을 체포하다",
+      "phrase_vi": "bắt kẻ giết người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1661",
+      "ko": "범죄",
+      "ko_original": "범죄",
+      "vi": "sự phạm tội",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 835,
+        "number": 1661,
+        "original_values": {
+          "STT": 1661,
+          "Từ vựng": "범죄",
+          "Nghĩa tiếng Việt": "sự phạm tội",
+          "Cụm từ": "범죄를 저지르다",
+          "Dịch nghĩa": "phạm phạm tội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "범죄를 저지르다",
+      "phrase_vi": "phạm phạm tội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1662",
+      "ko": "법",
+      "ko_original": "법01",
+      "vi": "luật, pháp luật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 836,
+        "number": 1662,
+        "original_values": {
+          "STT": 1662,
+          "Từ vựng": "법01",
+          "Nghĩa tiếng Việt": "luật, pháp luật",
+          "Cụm từ": "법을 지키다",
+          "Dịch nghĩa": "giữ luật pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "법을 지키다",
+      "phrase_vi": "giữ luật pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1663",
+      "ko": "법률",
+      "ko_original": "법률",
+      "vi": "pháp luật, quy định của pháp luật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 837,
+        "number": 1663,
+        "original_values": {
+          "STT": 1663,
+          "Từ vựng": "법률",
+          "Nghĩa tiếng Việt": "pháp luật, quy định của pháp luật",
+          "Cụm từ": "법률을 위반하다",
+          "Dịch nghĩa": "vi phạm luật pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "법률을 위반하다",
+      "phrase_vi": "vi phạm luật pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1664",
+      "ko": "법원",
+      "ko_original": "법원01",
+      "vi": "tòa án",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 838,
+        "number": 1664,
+        "original_values": {
+          "STT": 1664,
+          "Từ vựng": "법원01",
+          "Nghĩa tiếng Việt": "tòa án",
+          "Cụm từ": "법원에 가다",
+          "Dịch nghĩa": "đi đến tòa án"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "법원에 가다",
+      "phrase_vi": "đi đến tòa án",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1665",
+      "ko": "법칙",
+      "ko_original": "법칙",
+      "vi": "phép tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 839,
+        "number": 1665,
+        "original_values": {
+          "STT": 1665,
+          "Từ vựng": "법칙",
+          "Nghĩa tiếng Việt": "phép tắc",
+          "Cụm từ": "법칙을 지키다",
+          "Dịch nghĩa": "giữ phép tắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "법칙을 지키다",
+      "phrase_vi": "giữ phép tắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1666",
+      "ko": "베개",
+      "ko_original": "베개",
+      "vi": "gối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 840,
+        "number": 1666,
+        "original_values": {
+          "STT": 1666,
+          "Từ vựng": "베개",
+          "Nghĩa tiếng Việt": "gối",
+          "Cụm từ": "베개를 베다",
+          "Dịch nghĩa": "cắt gối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "베개를 베다",
+      "phrase_vi": "cắt gối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1667",
+      "ko": "베란다",
+      "ko_original": "베란다",
+      "vi": "ban công, hiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 841,
+        "number": 1667,
+        "original_values": {
+          "STT": 1667,
+          "Từ vựng": "베란다",
+          "Nghĩa tiếng Việt": "ban công, hiên",
+          "Cụm từ": "베란다로 나가다",
+          "Dịch nghĩa": "đi ra ban công"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "베란다로 나가다",
+      "phrase_vi": "đi ra ban công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1668",
+      "ko": "벤치",
+      "ko_original": "벤치",
+      "vi": "ghế dài, băng ghế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 842,
+        "number": 1668,
+        "original_values": {
+          "STT": 1668,
+          "Từ vựng": "벤치",
+          "Nghĩa tiếng Việt": "ghế dài, băng ghế",
+          "Cụm từ": "벤치에 앉다",
+          "Dịch nghĩa": "ngồi trên băng ghế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벤치에 앉다",
+      "phrase_vi": "ngồi trên băng ghế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1669",
+      "ko": "벨",
+      "ko_original": "벨02",
+      "vi": "chuông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 843,
+        "number": 1669,
+        "original_values": {
+          "STT": 1669,
+          "Từ vựng": "벨02",
+          "Nghĩa tiếng Việt": "chuông",
+          "Cụm từ": "벨을 누르다",
+          "Dịch nghĩa": "ấn chuông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벨을 누르다",
+      "phrase_vi": "ấn chuông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1670",
+      "ko": "벨트",
+      "ko_original": "벨트",
+      "vi": "thắt lưng, dây lưng, đai lưng, dây nịt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 844,
+        "number": 1670,
+        "original_values": {
+          "STT": 1670,
+          "Từ vựng": "벨트",
+          "Nghĩa tiếng Việt": "thắt lưng, dây lưng, đai lưng, dây nịt",
+          "Cụm từ": "벨트를 매다",
+          "Dịch nghĩa": "buộc thắt lưng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벨트를 매다",
+      "phrase_vi": "buộc thắt lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1671",
+      "ko": "벼",
+      "ko_original": "벼01",
+      "vi": "lúa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 845,
+        "number": 1671,
+        "original_values": {
+          "STT": 1671,
+          "Từ vựng": "벼01",
+          "Nghĩa tiếng Việt": "lúa",
+          "Cụm từ": "벼를 베다",
+          "Dịch nghĩa": "gặt lúa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벼를 베다",
+      "phrase_vi": "gặt lúa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1672",
+      "ko": "벽시계",
+      "ko_original": "벽시계",
+      "vi": "đồng hồ treo tường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 846,
+        "number": 1672,
+        "original_values": {
+          "STT": 1672,
+          "Từ vựng": "벽시계",
+          "Nghĩa tiếng Việt": "đồng hồ treo tường",
+          "Cụm từ": "벽시계를 걸다",
+          "Dịch nghĩa": "chạy đồng hồ tường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벽시계를 걸다",
+      "phrase_vi": "chạy đồng hồ tường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1673",
+      "ko": "벽지",
+      "ko_original": "벽지02",
+      "vi": "giấy dán tường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 847,
+        "number": 1673,
+        "original_values": {
+          "STT": 1673,
+          "Từ vựng": "벽지02",
+          "Nghĩa tiếng Việt": "giấy dán tường",
+          "Cụm từ": "벽지를 바르다",
+          "Dịch nghĩa": "dán giấy dán tường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벽지를 바르다",
+      "phrase_vi": "dán giấy dán tường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1674",
+      "ko": "변경",
+      "ko_original": "변경04",
+      "vi": "sự thay đổi, sự biến đổi, sự chuyển đổi, sự chỉnh sửa, sự điều chỉnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 848,
+        "number": 1674,
+        "original_values": {
+          "STT": 1674,
+          "Từ vựng": "변경04",
+          "Nghĩa tiếng Việt": "sự thay đổi, sự biến đổi, sự chuyển đổi, sự chỉnh sửa, sự điều chỉnh",
+          "Cụm từ": "계획 변경",
+          "Dịch nghĩa": "thay đổi kế hoạch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계획 변경",
+      "phrase_vi": "thay đổi kế hoạch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1675",
+      "ko": "변동",
+      "ko_original": "변동",
+      "vi": "sự biến động, sự dao động, sự thay đổi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 849,
+        "number": 1675,
+        "original_values": {
+          "STT": 1675,
+          "Từ vựng": "변동",
+          "Nghĩa tiếng Việt": "sự biến động, sự dao động, sự thay đổi",
+          "Cụm từ": "변동이 심하다",
+          "Dịch nghĩa": "biến động nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "변동이 심하다",
+      "phrase_vi": "biến động nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1676",
+      "ko": "변명",
+      "ko_original": "변명01",
+      "vi": "lời biện hộ, lời bao biện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 850,
+        "number": 1676,
+        "original_values": {
+          "STT": 1676,
+          "Từ vựng": "변명01",
+          "Nghĩa tiếng Việt": "lời biện hộ, lời bao biện",
+          "Cụm từ": "변명을 늘어놓다",
+          "Dịch nghĩa": "đưa ra một loạt lời biện hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "변명을 늘어놓다",
+      "phrase_vi": "đưa ra một loạt lời biện hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1677",
+      "ko": "변비",
+      "ko_original": "변비01",
+      "vi": "chứng táo bón",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 851,
+        "number": 1677,
+        "original_values": {
+          "STT": 1677,
+          "Từ vựng": "변비01",
+          "Nghĩa tiếng Việt": "chứng táo bón",
+          "Cụm từ": "변비가 심하다",
+          "Dịch nghĩa": "chứng táo bón nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "변비가 심하다",
+      "phrase_vi": "chứng táo bón nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1678",
+      "ko": "변화",
+      "ko_original": "변화",
+      "vi": "sự biến hóa, sự biến đổi, sự thay đổi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 852,
+        "number": 1678,
+        "original_values": {
+          "STT": 1678,
+          "Từ vựng": "변화",
+          "Nghĩa tiếng Việt": "sự biến hóa, sự biến đổi, sự thay đổi",
+          "Cụm từ": "변화를 겪다",
+          "Dịch nghĩa": "trải qua một sự thay đổi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "변화를 겪다",
+      "phrase_vi": "trải qua một sự thay đổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1679",
+      "ko": "별도",
+      "ko_original": "별도01",
+      "vi": "riêng biệt, riêng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 853,
+        "number": 1679,
+        "original_values": {
+          "STT": 1679,
+          "Từ vựng": "별도01",
+          "Nghĩa tiếng Việt": "riêng biệt, riêng",
+          "Cụm từ": "별도로 마련하다",
+          "Dịch nghĩa": "chuẩn bị riêng biệt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "별도로 마련하다",
+      "phrase_vi": "chuẩn bị riêng biệt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1680",
+      "ko": "별말씀",
+      "ko_original": "별말씀",
+      "vi": "lời đặc biệt, ý kiến gì thêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 854,
+        "number": 1680,
+        "original_values": {
+          "STT": 1680,
+          "Từ vựng": "별말씀",
+          "Nghĩa tiếng Việt": "lời đặc biệt, ý kiến gì thêm",
+          "Cụm từ": "별말씀이 없으시다",
+          "Dịch nghĩa": "không nói thêm gì đặc biệt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "별말씀이 없으시다",
+      "phrase_vi": "không nói thêm gì đặc biệt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

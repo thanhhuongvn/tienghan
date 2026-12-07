@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-084",
+  "items": [
+    {
+      "id": "topik-intermediate-2909",
+      "ko": "중순",
+      "ko_original": "중순",
+      "vi": "trung tuần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2083,
+        "number": 2909,
+        "original_values": {
+          "STT": 2909,
+          "Từ vựng": "중순",
+          "Nghĩa tiếng Việt": "trung tuần",
+          "Cụm từ": "내달 중순",
+          "Dịch nghĩa": "đến giữa tháng tới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "내달 중순",
+      "phrase_vi": "đến giữa tháng tới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2910",
+      "ko": "중식",
+      "ko_original": "중식",
+      "vi": "món ăn Trung Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2084,
+        "number": 2910,
+        "original_values": {
+          "STT": 2910,
+          "Từ vựng": "중식",
+          "Nghĩa tiếng Việt": "món ăn Trung Quốc",
+          "Cụm từ": "중식 전문점",
+          "Dịch nghĩa": "nhà hàng món Trung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중식 전문점",
+      "phrase_vi": "nhà hàng món Trung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2911",
+      "ko": "중심지",
+      "ko_original": "중심지",
+      "vi": "khu vực trung tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2085,
+        "number": 2911,
+        "original_values": {
+          "STT": 2911,
+          "Từ vựng": "중심지",
+          "Nghĩa tiếng Việt": "khu vực trung tâm",
+          "Cụm từ": "경제의 중심지",
+          "Dịch nghĩa": "trung tâm của nền kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경제의 중심지",
+      "phrase_vi": "trung tâm của nền kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2912",
+      "ko": "중요성",
+      "ko_original": "중요성",
+      "vi": "tính quan trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2086,
+        "number": 2912,
+        "original_values": {
+          "STT": 2912,
+          "Từ vựng": "중요성",
+          "Nghĩa tiếng Việt": "tính quan trọng",
+          "Cụm từ": "중요성을 지니다",
+          "Dịch nghĩa": "nó mất tầm quan trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중요성을 지니다",
+      "phrase_vi": "nó mất tầm quan trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2913",
+      "ko": "중형차",
+      "ko_original": "중형차",
+      "vi": "xe cỡ trung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2087,
+        "number": 2913,
+        "original_values": {
+          "STT": 2913,
+          "Từ vựng": "중형차",
+          "Nghĩa tiếng Việt": "xe cỡ trung",
+          "Cụm từ": "중형차를 운전하다",
+          "Dịch nghĩa": "lái xe tải nặng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중형차를 운전하다",
+      "phrase_vi": "lái xe tải nặng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2914",
+      "ko": "쥐",
+      "ko_original": "쥐02",
+      "vi": "hiện tượng chuột rút",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2088,
+        "number": 2914,
+        "original_values": {
+          "STT": 2914,
+          "Từ vựng": "쥐02",
+          "Nghĩa tiếng Việt": "hiện tượng chuột rút",
+          "Cụm từ": "쥐 한 마리",
+          "Dịch nghĩa": "một con chuột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "쥐 한 마리",
+      "phrase_vi": "một con chuột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2915",
+      "ko": "즉석",
+      "ko_original": "즉석",
+      "vi": "tại chỗ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2089,
+        "number": 2915,
+        "original_values": {
+          "STT": 2915,
+          "Từ vựng": "즉석",
+          "Nghĩa tiếng Việt": "tại chỗ",
+          "Cụm từ": "즉석으로 만들다",
+          "Dịch nghĩa": "làm tại chỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "즉석으로 만들다",
+      "phrase_vi": "làm tại chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2916",
+      "ko": "즉시",
+      "ko_original": "즉시",
+      "vi": "tức thì, lập tức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2090,
+        "number": 2916,
+        "original_values": {
+          "STT": 2916,
+          "Từ vựng": "즉시",
+          "Nghĩa tiếng Việt": "tức thì, lập tức",
+          "Cụm từ": "즉시 시작하다",
+          "Dịch nghĩa": "bắt đầu ngay lập tức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "즉시 시작하다",
+      "phrase_vi": "bắt đầu ngay lập tức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2917",
+      "ko": "즐거움",
+      "ko_original": "즐거움",
+      "vi": "sự vui vẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2091,
+        "number": 2917,
+        "original_values": {
+          "STT": 2917,
+          "Từ vựng": "즐거움",
+          "Nghĩa tiếng Việt": "sự vui vẻ",
+          "Cụm từ": "즐거움을 느끼다",
+          "Dịch nghĩa": "cảm thấy vui vẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "즐거움을 느끼다",
+      "phrase_vi": "cảm thấy vui vẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2918",
+      "ko": "증가",
+      "ko_original": "증가01",
+      "vi": "sự gia tăng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2092,
+        "number": 2918,
+        "original_values": {
+          "STT": 2918,
+          "Từ vựng": "증가01",
+          "Nghĩa tiếng Việt": "sự gia tăng",
+          "Cụm từ": "인구 증가",
+          "Dịch nghĩa": "sự gia tăng dân số"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인구 증가",
+      "phrase_vi": "sự gia tăng dân số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2919",
+      "ko": "증거",
+      "ko_original": "증거",
+      "vi": "chứng cứ, căn cứ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2093,
+        "number": 2919,
+        "original_values": {
+          "STT": 2919,
+          "Từ vựng": "증거",
+          "Nghĩa tiếng Việt": "chứng cứ, căn cứ",
+          "Cụm từ": "증거를 찾다",
+          "Dịch nghĩa": "tìm kiếm bằng chứng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "증거를 찾다",
+      "phrase_vi": "tìm kiếm bằng chứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2920",
+      "ko": "증명",
+      "ko_original": "증명",
+      "vi": "chứng minh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2094,
+        "number": 2920,
+        "original_values": {
+          "STT": 2920,
+          "Từ vựng": "증명",
+          "Nghĩa tiếng Việt": "chứng minh",
+          "Cụm từ": "증명을 하다",
+          "Dịch nghĩa": "chứng minh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "증명을 하다",
+      "phrase_vi": "chứng minh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2921",
+      "ko": "증명서",
+      "ko_original": "증명서",
+      "vi": "giấy chứng nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2095,
+        "number": 2921,
+        "original_values": {
+          "STT": 2921,
+          "Từ vựng": "증명서",
+          "Nghĩa tiếng Việt": "giấy chứng nhận",
+          "Cụm từ": "증명서를 발급하다",
+          "Dịch nghĩa": "cấp giấy chứng nhận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "증명서를 발급하다",
+      "phrase_vi": "cấp giấy chứng nhận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2922",
+      "ko": "증상",
+      "ko_original": "증상01",
+      "vi": "triệu chứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2096,
+        "number": 2922,
+        "original_values": {
+          "STT": 2922,
+          "Từ vựng": "증상01",
+          "Nghĩa tiếng Việt": "triệu chứng",
+          "Cụm từ": "감기 증상",
+          "Dịch nghĩa": "các triệu chứng của cảm lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감기 증상",
+      "phrase_vi": "các triệu chứng của cảm lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2923",
+      "ko": "증세",
+      "ko_original": "증세01",
+      "vi": "triệu chứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2097,
+        "number": 2923,
+        "original_values": {
+          "STT": 2923,
+          "Từ vựng": "증세01",
+          "Nghĩa tiếng Việt": "triệu chứng",
+          "Cụm từ": "증세가 악화되다",
+          "Dịch nghĩa": "các triệu chứng ngày càng tồi tệ hơn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "증세가 악화되다",
+      "phrase_vi": "các triệu chứng ngày càng tồi tệ hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2924",
+      "ko": "지각",
+      "ko_original": "지각04",
+      "vi": "sự nhận thức, khả năng nhận thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2098,
+        "number": 2924,
+        "original_values": {
+          "STT": 2924,
+          "Từ vựng": "지각04",
+          "Nghĩa tiếng Việt": "sự nhận thức, khả năng nhận thức",
+          "Cụm từ": "지각이 들다",
+          "Dịch nghĩa": "nhận thức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지각이 들다",
+      "phrase_vi": "nhận thức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2925",
+      "ko": "지구",
+      "ko_original": "지구04",
+      "vi": "địa cầu, trái đất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2099,
+        "number": 2925,
+        "original_values": {
+          "STT": 2925,
+          "Từ vựng": "지구04",
+          "Nghĩa tiếng Việt": "địa cầu, trái đất",
+          "Cụm từ": "지구에 살다",
+          "Dịch nghĩa": "sống trên trái đất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지구에 살다",
+      "phrase_vi": "sống trên trái đất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2926",
+      "ko": "지급",
+      "ko_original": "지급01",
+      "vi": "việc chi trả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2100,
+        "number": 2926,
+        "original_values": {
+          "STT": 2926,
+          "Từ vựng": "지급01",
+          "Nghĩa tiếng Việt": "việc chi trả",
+          "Cụm từ": "이자 지급",
+          "Dịch nghĩa": "việc thanh toán lãi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이자 지급",
+      "phrase_vi": "việc thanh toán lãi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2927",
+      "ko": "지난날",
+      "ko_original": "지난날",
+      "vi": "ngày qua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2101,
+        "number": 2927,
+        "original_values": {
+          "STT": 2927,
+          "Từ vựng": "지난날",
+          "Nghĩa tiếng Việt": "ngày qua",
+          "Cụm từ": "지난날을 기억하다",
+          "Dịch nghĩa": "nhớ ngày hôm qua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지난날을 기억하다",
+      "phrase_vi": "nhớ ngày hôm qua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2928",
+      "ko": "지능",
+      "ko_original": "지능",
+      "vi": "trí năng, khả năng hiểu biết, trí óc, trí thông minh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2102,
+        "number": 2928,
+        "original_values": {
+          "STT": 2928,
+          "Từ vựng": "지능",
+          "Nghĩa tiếng Việt": "trí năng, khả năng hiểu biết, trí óc, trí thông minh",
+          "Cụm từ": "지능이 높다",
+          "Dịch nghĩa": "trí năng cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지능이 높다",
+      "phrase_vi": "trí năng cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2929",
+      "ko": "지도",
+      "ko_original": "지도09",
+      "vi": "sự chỉ đạo, sự hướng dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2103,
+        "number": 2929,
+        "original_values": {
+          "STT": 2929,
+          "Từ vựng": "지도09",
+          "Nghĩa tiếng Việt": "sự chỉ đạo, sự hướng dẫn",
+          "Cụm từ": "지도를 받다",
+          "Dịch nghĩa": "nhận chỉ đạo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지도를 받다",
+      "phrase_vi": "nhận chỉ đạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2930",
+      "ko": "지도자",
+      "ko_original": "지도자",
+      "vi": "nhà lãnh đạo, người dẫn dắt, người hướng dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2104,
+        "number": 2930,
+        "original_values": {
+          "STT": 2930,
+          "Từ vựng": "지도자",
+          "Nghĩa tiếng Việt": "nhà lãnh đạo, người dẫn dắt, người hướng dẫn",
+          "Cụm từ": "지도자를 뽑다",
+          "Dịch nghĩa": "chọn người lãnh đạo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지도자를 뽑다",
+      "phrase_vi": "chọn người lãnh đạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2931",
+      "ko": "지름길",
+      "ko_original": "지름길",
+      "vi": "đường tắt, đường ngắn nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2105,
+        "number": 2931,
+        "original_values": {
+          "STT": 2931,
+          "Từ vựng": "지름길",
+          "Nghĩa tiếng Việt": "đường tắt, đường ngắn nhất",
+          "Cụm từ": "지름길로 가다",
+          "Dịch nghĩa": "đi đến đường tắt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지름길로 가다",
+      "phrase_vi": "đi đến đường tắt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2932",
+      "ko": "지방",
+      "ko_original": "지방09",
+      "vi": "mỡ, chất béo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2106,
+        "number": 2932,
+        "original_values": {
+          "STT": 2932,
+          "Từ vựng": "지방09",
+          "Nghĩa tiếng Việt": "mỡ, chất béo",
+          "Cụm từ": "식물성 지방",
+          "Dịch nghĩa": "chất béo thực vật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식물성 지방",
+      "phrase_vi": "chất béo thực vật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2933",
+      "ko": "지불",
+      "ko_original": "지불02",
+      "vi": "sự chi trả, sự thanh toán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2107,
+        "number": 2933,
+        "original_values": {
+          "STT": 2933,
+          "Từ vựng": "지불02",
+          "Nghĩa tiếng Việt": "sự chi trả, sự thanh toán",
+          "Cụm từ": "비용 지불",
+          "Dịch nghĩa": "chi phí thanh toán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비용 지불",
+      "phrase_vi": "chi phí thanh toán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "id": "topik-intermediate-a-lesson-007",
+  "items": [
+    {
+      "id": "topik-intermediate-780",
+      "ko": "웬만하다",
+      "ko_original": "웬만하다",
+      "vi": "khá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 147,
+        "number": 780,
+        "original_values": {
+          "STT": 780,
+          "Từ vựng": "웬만하다",
+          "Nghĩa tiếng Việt": "khá",
+          "Cụm từ": "가격이 웬만하다",
+          "Dịch nghĩa": "giá cả quá cao"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "가격이 웬만하다",
+      "phrase_vi": "giá cả quá cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-781",
+      "ko": "위대하다",
+      "ko_original": "위대하다01",
+      "vi": "vĩ đại, to lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 148,
+        "number": 781,
+        "original_values": {
+          "STT": 781,
+          "Từ vựng": "위대하다01",
+          "Nghĩa tiếng Việt": "vĩ đại, to lớn",
+          "Cụm từ": "업적이 위대하다",
+          "Dịch nghĩa": "có công lao to lớn"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "업적이 위대하다",
+      "phrase_vi": "có công lao to lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-782",
+      "ko": "유창하다",
+      "ko_original": "유창하다",
+      "vi": "lưu loát, trôi chảy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 149,
+        "number": 782,
+        "original_values": {
+          "STT": 782,
+          "Từ vựng": "유창하다",
+          "Nghĩa tiếng Việt": "lưu loát, trôi chảy",
+          "Cụm từ": "영어가 유창하다",
+          "Dịch nghĩa": "anh nói tiếng Anh tốt"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "영어가 유창하다",
+      "phrase_vi": "anh nói tiếng Anh tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-783",
+      "ko": "유치하다",
+      "ko_original": "유치하다01",
+      "vi": "ấu trĩ, trẻ con",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 150,
+        "number": 783,
+        "original_values": {
+          "STT": 783,
+          "Từ vựng": "유치하다01",
+          "Nghĩa tiếng Việt": "ấu trĩ, trẻ con",
+          "Cụm từ": "생각이 유치하다",
+          "Dịch nghĩa": "suy nghĩ ấu trĩ"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "생각이 유치하다",
+      "phrase_vi": "suy nghĩ ấu trĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-784",
+      "ko": "이롭다",
+      "ko_original": "이롭다02",
+      "vi": "có lợi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 151,
+        "number": 784,
+        "original_values": {
+          "STT": 784,
+          "Từ vựng": "이롭다02",
+          "Nghĩa tiếng Việt": "có lợi",
+          "Cụm từ": "건강에 이롭다",
+          "Dịch nghĩa": "nó có lợi cho sức khỏe"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "건강에 이롭다",
+      "phrase_vi": "nó có lợi cho sức khỏe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-785",
+      "ko": "익다",
+      "ko_original": "익다02",
+      "vi": "quen tay, quen thuộc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 152,
+        "number": 785,
+        "original_values": {
+          "STT": 785,
+          "Từ vựng": "익다02",
+          "Nghĩa tiếng Việt": "quen tay, quen thuộc",
+          "Cụm từ": "손에 익다",
+          "Dịch nghĩa": "quen tay"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "손에 익다",
+      "phrase_vi": "quen tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-786",
+      "ko": "자랑스럽다",
+      "ko_original": "자랑스럽다",
+      "vi": "đáng tự hào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 153,
+        "number": 786,
+        "original_values": {
+          "STT": 786,
+          "Từ vựng": "자랑스럽다",
+          "Nghĩa tiếng Việt": "đáng tự hào",
+          "Cụm từ": "아들이 자랑스럽다",
+          "Dịch nghĩa": "con trai tôi rất tự hào"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "아들이 자랑스럽다",
+      "phrase_vi": "con trai tôi rất tự hào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-787",
+      "ko": "자세하다",
+      "ko_original": "자세하다01",
+      "vi": "tỉ mỉ, chi tiết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 154,
+        "number": 787,
+        "original_values": {
+          "STT": 787,
+          "Từ vựng": "자세하다01",
+          "Nghĩa tiếng Việt": "tỉ mỉ, chi tiết",
+          "Cụm từ": "설명이 자세하다",
+          "Dịch nghĩa": "một lời giải thích rất chi tiết"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "설명이 자세하다",
+      "phrase_vi": "một lời giải thích rất chi tiết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-788",
+      "ko": "자연스럽다",
+      "ko_original": "자연스럽다",
+      "vi": "tự nhiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 155,
+        "number": 788,
+        "original_values": {
+          "STT": 788,
+          "Từ vựng": "자연스럽다",
+          "Nghĩa tiếng Việt": "tự nhiên",
+          "Cụm từ": "표정이 자연스럽다",
+          "Dịch nghĩa": "nhìn là tự nhiên"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "표정이 자연스럽다",
+      "phrase_vi": "nhìn là tự nhiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-789",
+      "ko": "자유롭다",
+      "ko_original": "자유롭다",
+      "vi": "tự do",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 156,
+        "number": 789,
+        "original_values": {
+          "STT": 789,
+          "Từ vựng": "자유롭다",
+          "Nghĩa tiếng Việt": "tự do",
+          "Cụm từ": "활동이 자유롭다",
+          "Dịch nghĩa": "các hoạt động là miễn phí"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "활동이 자유롭다",
+      "phrase_vi": "các hoạt động là miễn phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-790",
+      "ko": "잘나다",
+      "ko_original": "잘나다",
+      "vi": "ưa nhìn, đẹp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 157,
+        "number": 790,
+        "original_values": {
+          "STT": 790,
+          "Từ vựng": "잘나다",
+          "Nghĩa tiếng Việt": "ưa nhìn, đẹp",
+          "Cụm từ": "외모가 잘나다",
+          "Dịch nghĩa": "có ngoại hình ưa nhìn"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "외모가 잘나다",
+      "phrase_vi": "có ngoại hình ưa nhìn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-791",
+      "ko": "장하다",
+      "ko_original": "장하다01",
+      "vi": "tài giỏi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 158,
+        "number": 791,
+        "original_values": {
+          "STT": 791,
+          "Từ vựng": "장하다01",
+          "Nghĩa tiếng Việt": "tài giỏi",
+          "Cụm từ": "아들이 장하다",
+          "Dịch nghĩa": "con trai tôi rất dũng cảm"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "아들이 장하다",
+      "phrase_vi": "con trai tôi rất dũng cảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-792",
+      "ko": "저렴하다",
+      "ko_original": "저렴하다",
+      "vi": "rẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 159,
+        "number": 792,
+        "original_values": {
+          "STT": 792,
+          "Từ vựng": "저렴하다",
+          "Nghĩa tiếng Việt": "rẻ",
+          "Cụm từ": "비용이 저렴하다",
+          "Dịch nghĩa": "nó rẻ lắm"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "비용이 저렴하다",
+      "phrase_vi": "nó rẻ lắm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-793",
+      "ko": "적절하다",
+      "ko_original": "적절하다",
+      "vi": "thích hợp, thích đáng, đúng chỗ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 160,
+        "number": 793,
+        "original_values": {
+          "STT": 793,
+          "Từ vựng": "적절하다",
+          "Nghĩa tiếng Việt": "thích hợp, thích đáng, đúng chỗ",
+          "Cụm từ": "상황이 적절하다",
+          "Dịch nghĩa": "tình hình là hợp lý"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "상황이 적절하다",
+      "phrase_vi": "tình hình là hợp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-794",
+      "ko": "점잖다",
+      "ko_original": "점잖다",
+      "vi": "điềm đạm, đứng đắn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 161,
+        "number": 794,
+        "original_values": {
+          "STT": 794,
+          "Từ vựng": "점잖다",
+          "Nghĩa tiếng Việt": "điềm đạm, đứng đắn",
+          "Cụm từ": "말투가 점잖다",
+          "Dịch nghĩa": "giọng điệu điềm đạm"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "말투가 점잖다",
+      "phrase_vi": "giọng điệu điềm đạm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-795",
+      "ko": "정신없다",
+      "ko_original": "정신없다",
+      "vi": "tối mày tối mặt, tối mắt tối mũi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 162,
+        "number": 795,
+        "original_values": {
+          "STT": 795,
+          "Từ vựng": "정신없다",
+          "Nghĩa tiếng Việt": "tối mày tối mặt, tối mắt tối mũi",
+          "Cụm từ": "게임에 정신없다",
+          "Dịch nghĩa": "không điên về trò chơi"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "게임에 정신없다",
+      "phrase_vi": "không điên về trò chơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-796",
+      "ko": "조그맣다",
+      "ko_original": "조그맣다",
+      "vi": "nho nhỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 163,
+        "number": 796,
+        "original_values": {
+          "STT": 796,
+          "Từ vựng": "조그맣다",
+          "Nghĩa tiếng Việt": "nho nhỏ",
+          "Cụm từ": "얼굴이 조그맣다",
+          "Dịch nghĩa": "hắn có khuôn mặt nhỏ bé"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "얼굴이 조그맣다",
+      "phrase_vi": "hắn có khuôn mặt nhỏ bé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-797",
+      "ko": "조심스럽다",
+      "ko_original": "조심스럽다",
+      "vi": "cẩn trọng, dè dặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 164,
+        "number": 797,
+        "original_values": {
+          "STT": 797,
+          "Từ vựng": "조심스럽다",
+          "Nghĩa tiếng Việt": "cẩn trọng, dè dặt",
+          "Cụm từ": "말이 조심스럽다",
+          "Dịch nghĩa": "thận trọng lời nói"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "말이 조심스럽다",
+      "phrase_vi": "thận trọng lời nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-798",
+      "ko": "지겹다",
+      "ko_original": "지겹다",
+      "vi": "chán ngắt, buồn tẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 165,
+        "number": 798,
+        "original_values": {
+          "STT": 798,
+          "Từ vựng": "지겹다",
+          "Nghĩa tiếng Việt": "chán ngắt, buồn tẻ",
+          "Cụm từ": "공부가 지겹다",
+          "Dịch nghĩa": "mệt mỏi với việc học"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "공부가 지겹다",
+      "phrase_vi": "mệt mỏi với việc học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-799",
+      "ko": "지나치다",
+      "ko_original": "지나치다",
+      "vi": "quá, quá thái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 166,
+        "number": 799,
+        "original_values": {
+          "STT": 799,
+          "Từ vựng": "지나치다",
+          "Nghĩa tiếng Việt": "quá, quá thái",
+          "Cụm từ": "욕심이 지나치다",
+          "Dịch nghĩa": "nó quá tham lam"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "욕심이 지나치다",
+      "phrase_vi": "nó quá tham lam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-800",
+      "ko": "지저분하다",
+      "ko_original": "지저분하다",
+      "vi": "bẩn, bừa bộn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 167,
+        "number": 800,
+        "original_values": {
+          "STT": 800,
+          "Từ vựng": "지저분하다",
+          "Nghĩa tiếng Việt": "bẩn, bừa bộn",
+          "Cụm từ": "길이 지저분하다",
+          "Dịch nghĩa": "đường phố bẩn"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "길이 지저분하다",
+      "phrase_vi": "đường phố bẩn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-801",
+      "ko": "지혜롭다",
+      "ko_original": "지혜롭다",
+      "vi": "đầy trí tuệ, khôn ngoan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 168,
+        "number": 801,
+        "original_values": {
+          "STT": 801,
+          "Từ vựng": "지혜롭다",
+          "Nghĩa tiếng Việt": "đầy trí tuệ, khôn ngoan",
+          "Cụm từ": "생각이 지혜롭다",
+          "Dịch nghĩa": "suy nghĩ là khôn ngoan"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "생각이 지혜롭다",
+      "phrase_vi": "suy nghĩ là khôn ngoan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-802",
+      "ko": "진정하다",
+      "ko_original": "진정하다01",
+      "vi": "chân thành, thực sự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 169,
+        "number": 802,
+        "original_values": {
+          "STT": 802,
+          "Từ vựng": "진정하다01",
+          "Nghĩa tiếng Việt": "chân thành, thực sự",
+          "Cụm từ": "진정한 친구",
+          "Dịch nghĩa": "người bạn đích thực"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "진정한 친구",
+      "phrase_vi": "người bạn đích thực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-803",
+      "ko": "진지하다",
+      "ko_original": "진지하다",
+      "vi": "nghiêm túc, đứng đắn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 170,
+        "number": 803,
+        "original_values": {
+          "STT": 803,
+          "Từ vựng": "진지하다",
+          "Nghĩa tiếng Việt": "nghiêm túc, đứng đắn",
+          "Cụm từ": "태도가 진지하다",
+          "Dịch nghĩa": "thái độ nghiêm túc"
+        }
+      },
+      "pos": "A",
+      "level": "Trung cấp",
+      "phrase_ko": "태도가 진지하다",
+      "phrase_vi": "thái độ nghiêm túc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

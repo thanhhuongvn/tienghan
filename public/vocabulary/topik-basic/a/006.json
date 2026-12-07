@@ -1,0 +1,649 @@
+{
+  "id": "topik-basic-a-lesson-006",
+  "items": [
+    {
+      "id": "topik-basic-408",
+      "ko": "지루하다",
+      "ko_original": "지루하다01",
+      "vi": "buồn tẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 120,
+        "number": 408,
+        "original_values": {
+          "STT": 408,
+          "Từ vựng": "지루하다01",
+          "Nghĩa tiếng Việt": "buồn tẻ",
+          "Cụm từ": "수업이 지루하다",
+          "Dịch nghĩa": "buổi học buồn tẻ"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "수업이 지루하다",
+      "phrase_vi": "buổi học buồn tẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-409",
+      "ko": "진하다",
+      "ko_original": "진하다01",
+      "vi": "đậm, dày đặc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 121,
+        "number": 409,
+        "original_values": {
+          "STT": 409,
+          "Từ vựng": "진하다01",
+          "Nghĩa tiếng Việt": "đậm, dày đặc",
+          "Cụm từ": "안개가 진하다",
+          "Dịch nghĩa": "sương mù dày đặc"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "안개가 진하다",
+      "phrase_vi": "sương mù dày đặc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-410",
+      "ko": "짜다",
+      "ko_original": "짜다03",
+      "vi": "mặn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 122,
+        "number": 410,
+        "original_values": {
+          "STT": 410,
+          "Từ vựng": "짜다03",
+          "Nghĩa tiếng Việt": "mặn",
+          "Cụm từ": "맛이 짜다",
+          "Dịch nghĩa": "có vị mặn"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "맛이 짜다",
+      "phrase_vi": "có vị mặn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-411",
+      "ko": "짧다",
+      "ko_original": "짧다",
+      "vi": "ngắn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 123,
+        "number": 411,
+        "original_values": {
+          "STT": 411,
+          "Từ vựng": "짧다",
+          "Nghĩa tiếng Việt": "ngắn",
+          "Cụm từ": "다리가 짧다",
+          "Dịch nghĩa": "chân ngắn"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "다리가 짧다",
+      "phrase_vi": "chân ngắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-412",
+      "ko": "차갑다",
+      "ko_original": "차갑다",
+      "vi": "lạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 124,
+        "number": 412,
+        "original_values": {
+          "STT": 412,
+          "Từ vựng": "차갑다",
+          "Nghĩa tiếng Việt": "lạnh",
+          "Cụm từ": "물이 차갑다",
+          "Dịch nghĩa": "nước lạnh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "물이 차갑다",
+      "phrase_vi": "nước lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-413",
+      "ko": "차다",
+      "ko_original": "차다04",
+      "vi": "lạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 125,
+        "number": 413,
+        "original_values": {
+          "STT": 413,
+          "Từ vựng": "차다04",
+          "Nghĩa tiếng Việt": "lạnh",
+          "Cụm từ": "바람이 차다",
+          "Dịch nghĩa": "gió lạnh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "바람이 차다",
+      "phrase_vi": "gió lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-414",
+      "ko": "착하다",
+      "ko_original": "착하다",
+      "vi": "hiền lành, tốt bụng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 126,
+        "number": 414,
+        "original_values": {
+          "STT": 414,
+          "Từ vựng": "착하다",
+          "Nghĩa tiếng Việt": "hiền lành, tốt bụng",
+          "Cụm từ": "마음이 착하다",
+          "Dịch nghĩa": "tấm lòng nhân hậu"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "마음이 착하다",
+      "phrase_vi": "tấm lòng nhân hậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-415",
+      "ko": "춥다",
+      "ko_original": "춥다",
+      "vi": "lạnh (thời tiết)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 127,
+        "number": 415,
+        "original_values": {
+          "STT": 415,
+          "Từ vựng": "춥다",
+          "Nghĩa tiếng Việt": "lạnh (thời tiết)",
+          "Cụm từ": "날씨가 춥다",
+          "Dịch nghĩa": "trời lạnh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "날씨가 춥다",
+      "phrase_vi": "trời lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-416",
+      "ko": "충분하다",
+      "ko_original": "충분하다01",
+      "vi": "đủ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 128,
+        "number": 416,
+        "original_values": {
+          "STT": 416,
+          "Từ vựng": "충분하다01",
+          "Nghĩa tiếng Việt": "đủ",
+          "Cụm từ": "시간이 충분하다",
+          "Dịch nghĩa": "có đủ thời gian"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "시간이 충분하다",
+      "phrase_vi": "có đủ thời gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-417",
+      "ko": "친하다",
+      "ko_original": "친하다",
+      "vi": "thân, thân thiết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 129,
+        "number": 417,
+        "original_values": {
+          "STT": 417,
+          "Từ vựng": "친하다",
+          "Nghĩa tiếng Việt": "thân, thân thiết",
+          "Cụm từ": "친구와 친하다",
+          "Dịch nghĩa": "thân với bạn"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구와 친하다",
+      "phrase_vi": "thân với bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-418",
+      "ko": "크다",
+      "ko_original": "크다01",
+      "vi": "to, lớn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 130,
+        "number": 418,
+        "original_values": {
+          "STT": 418,
+          "Từ vựng": "크다01",
+          "Nghĩa tiếng Việt": "to, lớn",
+          "Cụm từ": "크기가 크다",
+          "Dịch nghĩa": "kích thước lớn"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "크기가 크다",
+      "phrase_vi": "kích thước lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-419",
+      "ko": "특별하다",
+      "ko_original": "특별하다",
+      "vi": "đặc biệt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 131,
+        "number": 419,
+        "original_values": {
+          "STT": 419,
+          "Từ vựng": "특별하다",
+          "Nghĩa tiếng Việt": "đặc biệt",
+          "Cụm từ": "특별한 관심",
+          "Dịch nghĩa": "dành sự quan tâm đặc biệt"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "특별한 관심",
+      "phrase_vi": "dành sự quan tâm đặc biệt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-420",
+      "ko": "튼튼하다",
+      "ko_original": "튼튼하다",
+      "vi": "khỏe mạnh, chắc chắn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 132,
+        "number": 420,
+        "original_values": {
+          "STT": 420,
+          "Từ vựng": "튼튼하다",
+          "Nghĩa tiếng Việt": "khỏe mạnh, chắc chắn",
+          "Cụm từ": "몸이 튼튼하다",
+          "Dịch nghĩa": "cơ thể khỏe mạnh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "몸이 튼튼하다",
+      "phrase_vi": "cơ thể khỏe mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-421",
+      "ko": "파랗다",
+      "ko_original": "파랗다",
+      "vi": "xanh dương",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 133,
+        "number": 421,
+        "original_values": {
+          "STT": 421,
+          "Từ vựng": "파랗다",
+          "Nghĩa tiếng Việt": "xanh dương",
+          "Cụm từ": "하늘이 파랗다",
+          "Dịch nghĩa": "bầu trời xanh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "하늘이 파랗다",
+      "phrase_vi": "bầu trời xanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-422",
+      "ko": "편찮다",
+      "ko_original": "편찮다",
+      "vi": "không khỏe (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 134,
+        "number": 422,
+        "original_values": {
+          "STT": 422,
+          "Từ vựng": "편찮다",
+          "Nghĩa tiếng Việt": "không khỏe (kính ngữ)",
+          "Cụm từ": "할아버지께서 편찮으시다",
+          "Dịch nghĩa": "ông không khỏe"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "할아버지께서 편찮으시다",
+      "phrase_vi": "ông không khỏe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-423",
+      "ko": "편하다",
+      "ko_original": "편하다",
+      "vi": "thoải mái, nhẹ nhõm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 135,
+        "number": 423,
+        "original_values": {
+          "STT": 423,
+          "Từ vựng": "편하다",
+          "Nghĩa tiếng Việt": "thoải mái, nhẹ nhõm",
+          "Cụm từ": "마음이 편하다",
+          "Dịch nghĩa": "cảm thấy nhẹ nhõm"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "마음이 편하다",
+      "phrase_vi": "cảm thấy nhẹ nhõm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-424",
+      "ko": "푸르다",
+      "ko_original": "푸르다",
+      "vi": "xanh, xanh tươi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 136,
+        "number": 424,
+        "original_values": {
+          "STT": 424,
+          "Từ vựng": "푸르다",
+          "Nghĩa tiếng Việt": "xanh, xanh tươi",
+          "Cụm từ": "나무가 푸르다",
+          "Dịch nghĩa": "cây xanh tươi"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "나무가 푸르다",
+      "phrase_vi": "cây xanh tươi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-425",
+      "ko": "하얗다",
+      "ko_original": "하얗다",
+      "vi": "trắng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 137,
+        "number": 425,
+        "original_values": {
+          "STT": 425,
+          "Từ vựng": "하얗다",
+          "Nghĩa tiếng Việt": "trắng",
+          "Cụm từ": "눈이 하얗다",
+          "Dịch nghĩa": "tuyết trắng"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈이 하얗다",
+      "phrase_vi": "tuyết trắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-426",
+      "ko": "한가하다",
+      "ko_original": "한가하다02",
+      "vi": "rảnh rang, thư thái",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 138,
+        "number": 426,
+        "original_values": {
+          "STT": 426,
+          "Từ vựng": "한가하다02",
+          "Nghĩa tiếng Việt": "rảnh rang, thư thái",
+          "Cụm từ": "한가한 오후",
+          "Dịch nghĩa": "buổi chiều thảnh thơi"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "한가한 오후",
+      "phrase_vi": "buổi chiều thảnh thơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-427",
+      "ko": "화려하다",
+      "ko_original": "화려하다",
+      "vi": "lộng lẫy, rực rỡ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 139,
+        "number": 427,
+        "original_values": {
+          "STT": 427,
+          "Từ vựng": "화려하다",
+          "Nghĩa tiếng Việt": "lộng lẫy, rực rỡ",
+          "Cụm từ": "보석이 화려하다",
+          "Dịch nghĩa": "trang sức lộng lẫy"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "보석이 화려하다",
+      "phrase_vi": "trang sức lộng lẫy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-428",
+      "ko": "훌륭하다",
+      "ko_original": "훌륭하다",
+      "vi": "xuất sắc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 140,
+        "number": 428,
+        "original_values": {
+          "STT": 428,
+          "Từ vựng": "훌륭하다",
+          "Nghĩa tiếng Việt": "xuất sắc",
+          "Cụm từ": "작품이 훌륭하다",
+          "Dịch nghĩa": "tác phẩm xuất sắc"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "작품이 훌륭하다",
+      "phrase_vi": "tác phẩm xuất sắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-429",
+      "ko": "흐리다",
+      "ko_original": "흐리다02",
+      "vi": "mờ, đục",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 141,
+        "number": 429,
+        "original_values": {
+          "STT": 429,
+          "Từ vựng": "흐리다02",
+          "Nghĩa tiếng Việt": "mờ, đục",
+          "Cụm từ": "공기가 흐리다",
+          "Dịch nghĩa": "không khí mờ đục"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "공기가 흐리다",
+      "phrase_vi": "không khí mờ đục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-430",
+      "ko": "힘들다",
+      "ko_original": "힘들다",
+      "vi": "vất vả, khó khăn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 142,
+        "number": 430,
+        "original_values": {
+          "STT": 430,
+          "Từ vựng": "힘들다",
+          "Nghĩa tiếng Việt": "vất vả, khó khăn",
+          "Cụm từ": "일이 힘들다",
+          "Dịch nghĩa": "công việc vất vả"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "일이 힘들다",
+      "phrase_vi": "công việc vất vả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-045",
+  "items": [
+    {
+      "id": "topik-intermediate-1931",
+      "ko": "선거",
+      "ko_original": "선거04",
+      "vi": "cuộc tuyển cử, cuộc bầu cử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1105,
+        "number": 1931,
+        "original_values": {
+          "STT": 1931,
+          "Từ vựng": "선거04",
+          "Nghĩa tiếng Việt": "cuộc tuyển cử, cuộc bầu cử",
+          "Cụm từ": "대통령 선거",
+          "Dịch nghĩa": "cuộc bầu cử tổng thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대통령 선거",
+      "phrase_vi": "cuộc bầu cử tổng thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1932",
+      "ko": "선글라스",
+      "ko_original": "선글라스",
+      "vi": "kính mát, kính râm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1106,
+        "number": 1932,
+        "original_values": {
+          "STT": 1932,
+          "Từ vựng": "선글라스",
+          "Nghĩa tiếng Việt": "kính mát, kính râm",
+          "Cụm từ": "선글라스를 끼다",
+          "Dịch nghĩa": "đeo kính râm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선글라스를 끼다",
+      "phrase_vi": "đeo kính râm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1933",
+      "ko": "선약",
+      "ko_original": "선약02",
+      "vi": "sự đã có hẹn rồi, cái hẹn trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1107,
+        "number": 1933,
+        "original_values": {
+          "STT": 1933,
+          "Từ vựng": "선약02",
+          "Nghĩa tiếng Việt": "sự đã có hẹn rồi, cái hẹn trước",
+          "Cụm từ": "선약이 있다",
+          "Dịch nghĩa": "có một manh mối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선약이 있다",
+      "phrase_vi": "có một manh mối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1934",
+      "ko": "선전",
+      "ko_original": "선전03",
+      "vi": "sự tuyên truyền, sự quảng bá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1108,
+        "number": 1934,
+        "original_values": {
+          "STT": 1934,
+          "Từ vựng": "선전03",
+          "Nghĩa tiếng Việt": "sự tuyên truyền, sự quảng bá",
+          "Cụm từ": "선전을 보다",
+          "Dịch nghĩa": "nó giống như một chiến dịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선전을 보다",
+      "phrase_vi": "nó giống như một chiến dịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1935",
+      "ko": "선정",
+      "ko_original": "선정07",
+      "vi": "sự tuyển chọn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1109,
+        "number": 1935,
+        "original_values": {
+          "STT": 1935,
+          "Từ vựng": "선정07",
+          "Nghĩa tiếng Việt": "sự tuyển chọn",
+          "Cụm từ": "수상자 선정",
+          "Dịch nghĩa": "sự lựa chọn của người chiến thắng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "수상자 선정",
+      "phrase_vi": "sự lựa chọn của người chiến thắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1936",
+      "ko": "선진",
+      "ko_original": "선진03",
+      "vi": "sự tiên tiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1110,
+        "number": 1936,
+        "original_values": {
+          "STT": 1936,
+          "Từ vựng": "선진03",
+          "Nghĩa tiếng Việt": "sự tiên tiến",
+          "Cụm từ": "선진 국가",
+          "Dịch nghĩa": "các quốc gia phát triển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선진 국가",
+      "phrase_vi": "các quốc gia phát triển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1937",
+      "ko": "선진국",
+      "ko_original": "선진국",
+      "vi": "nước tiên tiến, nước phát triển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1111,
+        "number": 1937,
+        "original_values": {
+          "STT": 1937,
+          "Từ vựng": "선진국",
+          "Nghĩa tiếng Việt": "nước tiên tiến, nước phát triển",
+          "Cụm từ": "선진국으로 성장하다",
+          "Dịch nghĩa": "trở thành một quốc gia phát triển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선진국으로 성장하다",
+      "phrase_vi": "trở thành một quốc gia phát triển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1938",
+      "ko": "선호",
+      "ko_original": "선호03",
+      "vi": "sự ưa thích hơn, sự sính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1112,
+        "number": 1938,
+        "original_values": {
+          "STT": 1938,
+          "Từ vựng": "선호03",
+          "Nghĩa tiếng Việt": "sự ưa thích hơn, sự sính",
+          "Cụm từ": "선호 직업",
+          "Dịch nghĩa": "công việc ưa thích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선호 직업",
+      "phrase_vi": "công việc ưa thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1939",
+      "ko": "설",
+      "ko_original": "설01",
+      "vi": "thuyết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1113,
+        "number": 1939,
+        "original_values": {
+          "STT": 1939,
+          "Từ vựng": "설01",
+          "Nghĩa tiếng Việt": "thuyết",
+          "Cụm từ": "설을 맞이하다",
+          "Dịch nghĩa": "chào mừng năm mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "설을 맞이하다",
+      "phrase_vi": "chào mừng năm mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1940",
+      "ko": "설득",
+      "ko_original": "설득",
+      "vi": "sự thuyết phục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1114,
+        "number": 1940,
+        "original_values": {
+          "STT": 1940,
+          "Từ vựng": "설득",
+          "Nghĩa tiếng Việt": "sự thuyết phục",
+          "Cụm từ": "설득을 당하다",
+          "Dịch nghĩa": "bị thuyết phục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "설득을 당하다",
+      "phrase_vi": "bị thuyết phục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1941",
+      "ko": "설립",
+      "ko_original": "설립02",
+      "vi": "sự thiết lập, sự thành lập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1115,
+        "number": 1941,
+        "original_values": {
+          "STT": 1941,
+          "Từ vựng": "설립02",
+          "Nghĩa tiếng Việt": "sự thiết lập, sự thành lập",
+          "Cụm từ": "회사 설립",
+          "Dịch nghĩa": "công ty thành lập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회사 설립",
+      "phrase_vi": "công ty thành lập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1942",
+      "ko": "설명서",
+      "ko_original": "설명서",
+      "vi": "sách hướng dẫn, bản hướng dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1116,
+        "number": 1942,
+        "original_values": {
+          "STT": 1942,
+          "Từ vựng": "설명서",
+          "Nghĩa tiếng Việt": "sách hướng dẫn, bản hướng dẫn",
+          "Cụm từ": "설명서를 읽다",
+          "Dịch nghĩa": "đọc hướng dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "설명서를 읽다",
+      "phrase_vi": "đọc hướng dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1943",
+      "ko": "설문",
+      "ko_original": "설문01",
+      "vi": "sự khảo sát, việc điều tra thông tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1117,
+        "number": 1943,
+        "original_values": {
+          "STT": 1943,
+          "Từ vựng": "설문01",
+          "Nghĩa tiếng Việt": "sự khảo sát, việc điều tra thông tin",
+          "Cụm từ": "설문에 답하다",
+          "Dịch nghĩa": "trả lời câu hỏi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "설문에 답하다",
+      "phrase_vi": "trả lời câu hỏi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1944",
+      "ko": "설문지",
+      "ko_original": "설문지",
+      "vi": "bảng hỏi, phiếu thăm dò, phiếu khảo sát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1118,
+        "number": 1944,
+        "original_values": {
+          "STT": 1944,
+          "Từ vựng": "설문지",
+          "Nghĩa tiếng Việt": "bảng hỏi, phiếu thăm dò, phiếu khảo sát",
+          "Cụm từ": "설문지를 작성하다",
+          "Dịch nghĩa": "soạn bảng hỏi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "설문지를 작성하다",
+      "phrase_vi": "soạn bảng hỏi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1945",
+      "ko": "설사",
+      "ko_original": "설사01",
+      "vi": "sự tiêu chảy, phân loãng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1119,
+        "number": 1945,
+        "original_values": {
+          "STT": 1945,
+          "Từ vựng": "설사01",
+          "Nghĩa tiếng Việt": "sự tiêu chảy, phân loãng",
+          "Cụm từ": "설사가 멈추다",
+          "Dịch nghĩa": "tiêu chảy dừng lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "설사가 멈추다",
+      "phrase_vi": "tiêu chảy dừng lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1946",
+      "ko": "설정",
+      "ko_original": "설정02",
+      "vi": "sự thành lập, sự thiết lập, sự tạo thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1120,
+        "number": 1946,
+        "original_values": {
+          "STT": 1946,
+          "Từ vựng": "설정02",
+          "Nghĩa tiếng Việt": "sự thành lập, sự thiết lập, sự tạo thành",
+          "Cụm từ": "상황 설정",
+          "Dịch nghĩa": "cài đặt tình huống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상황 설정",
+      "phrase_vi": "cài đặt tình huống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1947",
+      "ko": "설치",
+      "ko_original": "설치02",
+      "vi": "việc lắp đặt, việc xây dựng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1121,
+        "number": 1947,
+        "original_values": {
+          "STT": 1947,
+          "Từ vựng": "설치02",
+          "Nghĩa tiếng Việt": "việc lắp đặt, việc xây dựng",
+          "Cụm từ": "인터넷 설치",
+          "Dịch nghĩa": "thiết lập Internet"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인터넷 설치",
+      "phrase_vi": "thiết lập Internet",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1948",
+      "ko": "섭씨",
+      "ko_original": "섭씨",
+      "vi": "độ C",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1122,
+        "number": 1948,
+        "original_values": {
+          "STT": 1948,
+          "Từ vựng": "섭씨",
+          "Nghĩa tiếng Việt": "độ C",
+          "Cụm từ": "섭씨 영 도",
+          "Dịch nghĩa": "không độ C"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "섭씨 영 도",
+      "phrase_vi": "không độ C",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1949",
+      "ko": "성과",
+      "ko_original": "성과01",
+      "vi": "thành quả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1123,
+        "number": 1949,
+        "original_values": {
+          "STT": 1949,
+          "Từ vựng": "성과01",
+          "Nghĩa tiếng Việt": "thành quả",
+          "Cụm từ": "성과를 올리다",
+          "Dịch nghĩa": "đạt được thành quả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성과를 올리다",
+      "phrase_vi": "đạt được thành quả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1950",
+      "ko": "성당",
+      "ko_original": "성당03",
+      "vi": "thánh đường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1124,
+        "number": 1950,
+        "original_values": {
+          "STT": 1950,
+          "Từ vựng": "성당03",
+          "Nghĩa tiếng Việt": "thánh đường",
+          "Cụm từ": "성당에 다니다",
+          "Dịch nghĩa": "đến nhà nguyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성당에 다니다",
+      "phrase_vi": "đến nhà nguyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1951",
+      "ko": "성명",
+      "ko_original": "성명03",
+      "vi": "họ tên, danh tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1125,
+        "number": 1951,
+        "original_values": {
+          "STT": 1951,
+          "Từ vựng": "성명03",
+          "Nghĩa tiếng Việt": "họ tên, danh tính",
+          "Cụm từ": "성명을 부르다",
+          "Dịch nghĩa": "gọi tên anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성명을 부르다",
+      "phrase_vi": "gọi tên anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1952",
+      "ko": "성별",
+      "ko_original": "성별01",
+      "vi": "sự phân biệt giới tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1126,
+        "number": 1952,
+        "original_values": {
+          "STT": 1952,
+          "Từ vựng": "성별01",
+          "Nghĩa tiếng Việt": "sự phân biệt giới tính",
+          "Cụm từ": "성별을 구분하다",
+          "Dịch nghĩa": "sự phân biệt giới tính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성별을 구분하다",
+      "phrase_vi": "sự phân biệt giới tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1953",
+      "ko": "성숙",
+      "ko_original": "성숙",
+      "vi": "sự chín mùi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1127,
+        "number": 1953,
+        "original_values": {
+          "STT": 1953,
+          "Từ vựng": "성숙",
+          "Nghĩa tiếng Việt": "sự chín mùi",
+          "Cụm từ": "성숙이 늦다",
+          "Dịch nghĩa": "đã quá muộn để trưởng thành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성숙이 늦다",
+      "phrase_vi": "đã quá muộn để trưởng thành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1954",
+      "ko": "성실",
+      "ko_original": "성실02",
+      "vi": "thành thật, tận tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1128,
+        "number": 1954,
+        "original_values": {
+          "STT": 1954,
+          "Từ vựng": "성실02",
+          "Nghĩa tiếng Việt": "thành thật, tận tâm",
+          "Cụm từ": "약속을 성실하게 지키다",
+          "Dịch nghĩa": "tận tâm thực hiện cam kết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약속을 성실하게 지키다",
+      "phrase_vi": "tận tâm thực hiện cam kết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1955",
+      "ko": "성인",
+      "ko_original": "성인01",
+      "vi": "người trưởng thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1129,
+        "number": 1955,
+        "original_values": {
+          "STT": 1955,
+          "Từ vựng": "성인01",
+          "Nghĩa tiếng Việt": "người trưởng thành",
+          "Cụm từ": "성인 여성",
+          "Dịch nghĩa": "phụ nữ trưởng thành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성인 여성",
+      "phrase_vi": "phụ nữ trưởng thành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

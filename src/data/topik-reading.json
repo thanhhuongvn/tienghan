@@ -286,19 +286,6 @@
             "audio_url": null
           },
           {
-            "id": "topik-ii-doc-traffic-21",
-            "topic": "Giao thông",
-            "subtopic": "Lái xe và an toàn",
-            "ko": "반사 성능을 강화하다",
-            "vi": "tăng khả năng phản quang",
-            "example_ko": "유리알을 섞어 차선 도료의 반사 성능을 강화할 수 있어요.",
-            "example_vi": "Có thể trộn hạt thủy tinh để tăng khả năng phản quang của sơn kẻ đường.",
-            "source": "35 39",
-            "evidence": "반사 성능을 더욱 강화하고자",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
             "id": "topik-ii-doc-traffic-22",
             "topic": "Giao thông",
             "subtopic": "Lái xe và an toàn",
@@ -530,32 +517,6 @@
             "audio_url": null
           },
           {
-            "id": "topik-ii-doc-traffic-39",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "교통 혼잡이 심화되다",
-            "vi": "tình trạng ùn tắc trở nên nghiêm trọng hơn",
-            "example_ko": "새 쇼핑몰이 문을 연 뒤 교통 혼잡이 심화됐어요.",
-            "example_vi": "Sau khi trung tâm mua sắm mới mở cửa, tình trạng ùn tắc trở nên nghiêm trọng hơn.",
-            "source": "96 48–50",
-            "evidence": "교통 혼잡 문제가 심화되면서",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
-            "id": "topik-ii-doc-traffic-40",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "교통 혼잡을 유발하다",
-            "vi": "gây ùn tắc giao thông",
-            "example_ko": "불법 주차는 좁은 도로에서 교통 혼잡을 유발할 수 있어요.",
-            "example_vi": "Đỗ xe trái phép có thể gây ùn tắc trên đường hẹp.",
-            "source": "96 48–50",
-            "evidence": "교통 혼잡을 유발하는",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
             "id": "topik-ii-doc-traffic-41",
             "topic": "Giao thông",
             "subtopic": "Ùn tắc và điều tiết",
@@ -569,32 +530,6 @@
             "audio_url": null
           },
           {
-            "id": "topik-ii-doc-traffic-42",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "주변 교통량을 감축하다",
-            "vi": "giảm lưu lượng giao thông quanh khu vực",
-            "example_ko": "버스 이용을 늘려 주변 교통량을 감축했어요.",
-            "example_vi": "Việc tăng sử dụng xe buýt đã giảm lưu lượng giao thông quanh khu vực.",
-            "source": "96 49",
-            "evidence": "주변 교통량을 감축한",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
-            "id": "topik-ii-doc-traffic-43",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "교통 영향 평가를 받다",
-            "vi": "được đánh giá tác động giao thông",
-            "example_ko": "새 건축물은 착공 전에 교통 영향 평가를 받아야 해요.",
-            "example_vi": "Công trình mới phải được đánh giá tác động giao thông trước khi khởi công.",
-            "source": "96 48–50",
-            "evidence": "교통 영향 평가를 받도록",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
             "id": "topik-ii-doc-traffic-44",
             "topic": "Giao thông",
             "subtopic": "Ùn tắc và điều tiết",
@@ -604,45 +539,6 @@
             "example_vi": "Việc xây lối chuyển tuyến đã tăng kết nối giữa ga tàu điện ngầm và trạm xe buýt.",
             "source": "96 48–50",
             "evidence": "연계성을 높여",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
-            "id": "topik-ii-doc-traffic-45",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "대중교통 이용을 유도하다",
-            "vi": "khuyến khích sử dụng phương tiện công cộng",
-            "example_ko": "시는 환승 할인을 통해 대중교통 이용을 유도하고 있어요.",
-            "example_vi": "Thành phố khuyến khích dùng phương tiện công cộng bằng ưu đãi khi chuyển tuyến.",
-            "source": "96 48–50",
-            "evidence": "대중교통 이용을 유도함으로써",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
-            "id": "topik-ii-doc-traffic-46",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "교통 유발 부담금을 부과하다",
-            "vi": "áp khoản phí đối với cơ sở gây ùn tắc",
-            "example_ko": "시는 교통 혼잡을 유발하는 시설의 소유자에게 교통 유발 부담금을 부과해요.",
-            "example_vi": "Thành phố thu khoản phí gây ùn tắc giao thông từ chủ cơ sở làm phát sinh ùn tắc.",
-            "source": "96 48–50",
-            "evidence": "교통 유발 부담금을 부과하는",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
-            "id": "topik-ii-doc-traffic-47",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "주차장 규모를 확대하다",
-            "vi": "mở rộng quy mô bãi đỗ xe",
-            "example_ko": "방문객이 늘자 건물 관리자가 주차장 규모를 확대했어요.",
-            "example_vi": "Khi khách đến tăng, người quản lý tòa nhà đã mở rộng bãi đỗ xe.",
-            "source": "96 49",
-            "evidence": "주차장 규모를 확대하는",
             "source_ids": [],
             "audio_url": null
           },
@@ -669,19 +565,6 @@
             "example_vi": "Thành phố đang chỉnh trang mạng lưới đường, tập trung vào những đoạn thường xảy ra tai nạn.",
             "source": "96 48–50",
             "evidence": "도로망을 정비하는",
-            "source_ids": [],
-            "audio_url": null
-          },
-          {
-            "id": "topik-ii-doc-traffic-50",
-            "topic": "Giao thông",
-            "subtopic": "Ùn tắc và điều tiết",
-            "ko": "교통 환경을 개선하다",
-            "vi": "cải thiện điều kiện giao thông",
-            "example_ko": "보행로를 넓히고 버스 노선을 조정해 교통 환경을 개선했어요.",
-            "example_vi": "Việc mở rộng lối đi bộ và điều chỉnh tuyến xe buýt đã cải thiện điều kiện giao thông.",
-            "source": "96 48–50",
-            "evidence": "교통 환경을 점차 개선해",
             "source_ids": [],
             "audio_url": null
           },
@@ -1170,16 +1053,6 @@
             "example_vi": "Lực lượng cứu hỏa đã tiến hành cứu người tại hiện trường tai nạn."
           },
           {
-            "id": "topik-ii-doc-extra-68",
-            "ko": "일정한 시간에 출퇴근하다",
-            "vi": "đi làm và tan sở đúng giờ cố định",
-            "source": "K102 C40",
-            "evidence": "일정한 시간에 출퇴근하고",
-            "source_ids": [],
-            "example_ko": "그는 일정한 시간에 출퇴근하기 위해 매일 같은 열차를 타요.",
-            "example_vi": "Anh ấy đi cùng một chuyến tàu mỗi ngày để đi làm và tan sở vào giờ cố định."
-          },
-          {
             "id": "topik-ii-doc-extra-69",
             "ko": "자가용",
             "vi": "ô tô riêng",
@@ -1198,16 +1071,6 @@
             "source_ids": [],
             "example_ko": "시는 사고를 줄이기 위해 도로 시설과 운전자 교육을 전방위적으로 개선하고 있어요.",
             "example_vi": "Thành phố đang cải thiện hạ tầng đường bộ và đào tạo lái xe trên nhiều phương diện để giảm tai nạn."
-          },
-          {
-            "id": "topik-ii-doc-extra-78",
-            "ko": "착한 운전 마일리지 제도",
-            "vi": "chế độ tích điểm lái xe tốt",
-            "source": "K36 C14",
-            "evidence": "착한 운전 마일리지 제도",
-            "source_ids": [],
-            "example_ko": "그는 안전 운전을 실천하기 위해 착한 운전 마일리지 제도에 참여했어요.",
-            "example_vi": "Anh ấy tham gia chế độ tích điểm lái xe tốt để thực hành lái xe an toàn."
           },
           {
             "id": "topik-ii-doc-extra-86",
@@ -3304,16 +3167,6 @@
             "source_ids": [],
             "example_ko": "훌륭한 예술가는 작품 활동을 하다가 벽에 부딪히면 돌파구를 찾아낸다.",
             "example_vi": "Một nghệ sĩ giỏi sẽ tìm ra lối thoát khi gặp bế tắc trong lúc sáng tác."
-          },
-          {
-            "id": "topik-ii-doc-extra-778",
-            "ko": "복제품 전시임을 밝히다",
-            "vi": "nói rõ là triển lãm bản sao",
-            "source": "K91 C22",
-            "evidence": "복제품 전시임을 밝히지",
-            "source_ids": [],
-            "example_ko": "박물관은 안내문에 이번 행사가 복제품 전시임을 밝혔다.",
-            "example_vi": "Trong thông báo, bảo tàng nói rõ sự kiện lần này là triển lãm bản sao."
           },
           {
             "id": "topik-ii-doc-extra-780",
@@ -14325,16 +14178,6 @@
             "example_vi": "Ngày nay, khi chuyển đổi số tăng tốc và nhu cầu dữ liệu tăng mạnh, cần nhớ rằng số tuyến cáp biển nắm giữ sẽ quyết định ai giữ vai trò chủ chốt trong mạng viễn thông toàn cầu."
           },
           {
-            "id": "topik-ii-doc-extra-213",
-            "ko": "로봇 과학자가 되기를 희망하다",
-            "vi": "mong trở thành nhà khoa học robot",
-            "source": "K96 C11",
-            "evidence": "로봇 과학자가 되기를 희망하는",
-            "source_ids": [],
-            "example_ko": "로봇 과학자가 되기를 희망하는 학생들은 프로젝트의 시작 단계에서 간단한 모형을 만들었다.",
-            "example_vi": "Các học sinh mong trở thành nhà khoa học về robot làm một mô hình đơn giản ở giai đoạn khởi đầu của dự án."
-          },
-          {
             "id": "topik-ii-doc-extra-215",
             "ko": "맛과 향",
             "vi": "vị và hương",
@@ -14583,16 +14426,6 @@
             "source_ids": [],
             "example_ko": "의견을 모으는 과정이 행사 취지에 부합해야 하며, 자칫하면 좋은 취지를 훼손할 수 있다.",
             "example_vi": "Quá trình tập hợp ý kiến phải phù hợp với mục đích sự kiện, vì nếu sơ suất có thể làm tổn hại mục đích tốt đẹp ban đầu."
-          },
-          {
-            "id": "topik-ii-doc-extra-258",
-            "ko": "작년에 이어 올해에도",
-            "vi": "tiếp nối năm ngoái, năm nay cũng",
-            "source": "K96 C11",
-            "evidence": "작년에 이어 올해에도",
-            "source_ids": [],
-            "example_ko": "인주로봇연구소는 작년에 이어 올해에도 겨울 방학을 맞은 인주시 초등학생들을 대상으로 교육 프로그램을 운영한다.",
-            "example_vi": "Tiếp nối năm ngoái, Viện Nghiên cứu Robot Inju tiếp tục tổ chức chương trình giáo dục cho học sinh tiểu học ở thành phố Inju trong kỳ nghỉ đông năm nay."
           },
           {
             "id": "topik-ii-doc-extra-260",
@@ -16294,18 +16127,6 @@
             "meanings": "giống",
             "example_ko": "일반 품종에 비해 잎을 많이 쓴다.",
             "example_vi": "So với giống thông thường, giống này được dùng lá nhiều hơn."
-          },
-          {
-            "id": "topik-ii-doc-C0185",
-            "ko": "프로그램을 운영하다",
-            "vi": "vận hành chương trình",
-            "source": "96 11",
-            "source_ids": [
-              "C0185"
-            ],
-            "meanings": "",
-            "example_ko": "다음 달에 프로그램을 운영할 계획이다.",
-            "example_vi": "Dự định vận hành chương trình vào tháng sau."
           },
           {
             "id": "topik-ii-doc-W3099",
@@ -18030,16 +17851,6 @@
             "source_ids": [],
             "example_ko": "보건소는 주변 종합병원의 진료 과목을 종합해 안내했다.",
             "example_vi": "Trạm y tế tổng hợp và giới thiệu các chuyên khoa của những bệnh viện đa khoa gần đó."
-          },
-          {
-            "id": "topik-ii-doc-extra-598",
-            "ko": "차량이 산길에서 미끄러지다",
-            "vi": "xe trượt trên đường núi",
-            "source": "K96 C12",
-            "evidence": "차량이 산길에서 미끄러지는",
-            "source_ids": [],
-            "example_ko": "지난 23일, 한 차량이 산길에서 미끄러지는 사고가 발생했다.",
-            "example_vi": "Ngày 23 vừa qua, một xe bị trượt trên đường núi và gặp tai nạn."
           },
           {
             "id": "topik-ii-doc-extra-600",
@@ -26139,16 +25950,6 @@
             "example_vi": "Theo nghĩa đó, chính sách tăng trưởng do thu nhập dẫn dắt của chính phủ hiện nay, hướng đến cân bằng tăng trưởng và phân phối, có thể xem là đúng lúc."
           },
           {
-            "id": "topik-ii-doc-extra-369",
-            "ko": "시장 경제를 조절하다",
-            "vi": "điều tiết kinh tế thị trường",
-            "source": "K52 C46",
-            "evidence": "시장 경제를 조절하는",
-            "source_ids": [],
-            "example_ko": "토론에서는 시장 경제를 조절하는 방식에 따라 침체된 시장이 살아날 수 있는지 논의했다.",
-            "example_vi": "Buổi thảo luận bàn xem thị trường trì trệ có thể hồi phục tùy theo cách điều tiết kinh tế thị trường hay không."
-          },
-          {
             "id": "topik-ii-doc-extra-370",
             "ko": "시장 점유율",
             "vi": "thị phần",
@@ -26157,16 +25958,6 @@
             "source_ids": [],
             "example_ko": "소비자의 요구를 반영한 제품은 소비자 선정 상을 받았고 시장 점유율도 높아졌다.",
             "example_vi": "Sản phẩm đáp ứng nhu cầu khách hàng đã nhận giải do người tiêu dùng bình chọn và tăng thị phần."
-          },
-          {
-            "id": "topik-ii-doc-extra-371",
-            "ko": "시장의 자율에 맡기다",
-            "vi": "để thị trường tự điều tiết",
-            "source": "K52 C46,47",
-            "evidence": "시장의 자율에 맡기고",
-            "source_ids": [],
-            "example_ko": "시장의 자율에 맡기기보다 개입해야 한다.",
-            "example_vi": "Cần can thiệp thay vì để thị trường tự điều tiết."
           },
           {
             "id": "topik-ii-doc-extra-372",
@@ -26507,16 +26298,6 @@
             "source_ids": [],
             "example_ko": "초기에는 생활비를 마련하려고 시간제 아르바이트를 했다.",
             "example_vi": "Ban đầu tôi làm thêm bán thời gian để trang trải sinh hoạt phí."
-          },
-          {
-            "id": "topik-ii-doc-extra-421",
-            "ko": "측정 체계를 구축하다",
-            "vi": "xây dựng hệ thống đo",
-            "source": "K37 C46,47",
-            "evidence": "측정 체계를 구축하여",
-            "source_ids": [],
-            "example_ko": "두 도로의 교차 지점에 통행량 측정 체계를 구축했다.",
-            "example_vi": "Họ xây dựng hệ thống đo lưu lượng giao thông tại điểm giao nhau của hai con đường."
           },
           {
             "id": "topik-ii-doc-extra-423",
@@ -35232,16 +35013,6 @@
             "example_vi": "Hội đồng có người từ mọi tầng lớp đánh giá mức đóng góp xã hội của các tổ chức qua việc xem họ hỗ trợ nhu cầu sống cơ bản của người dân đến đâu."
           },
           {
-            "id": "topik-ii-doc-extra-870",
-            "ko": "사회 변화에 부합하다",
-            "vi": "phù hợp thay đổi xã hội",
-            "source": "K96 C38",
-            "evidence": "사회 변화에 부합하는",
-            "source_ids": [],
-            "example_ko": "그는 사회 변화에 부합하도록 제도를 정비하고 세대 간 대화를 통해 사회를 통합해야 한다고 말했다.",
-            "example_vi": "Ông cho rằng cần kiện toàn cơ chế cho phù hợp với thay đổi xã hội và gắn kết xã hội qua đối thoại giữa các thế hệ."
-          },
-          {
             "id": "topik-ii-doc-extra-871",
             "ko": "사회 전반",
             "vi": "toàn xã hội",
@@ -35420,16 +35191,6 @@
             "source_ids": [],
             "example_ko": "지원이 축소되자 시는 정부 보조금 지급 기준을 일부 사업에만 제한적으로 적용했다.",
             "example_vi": "Khi hỗ trợ bị thu hẹp, thành phố chỉ áp dụng có giới hạn tiêu chuẩn chi trợ cấp nhà nước cho một số dự án."
-          },
-          {
-            "id": "topik-ii-doc-extra-897",
-            "ko": "정책 수립을 주도하다",
-            "vi": "dẫn dắt lập chính sách",
-            "source": "K83 C46,47",
-            "evidence": "정책 수립을 주도하고",
-            "source_ids": [],
-            "example_ko": "예술인의 권리 보호를 위한 정부 대책을 마련하는 과정에서 관련 부처가 정책 수립을 주도했다.",
-            "example_vi": "Khi xây dựng biện pháp của chính phủ nhằm bảo vệ quyền nghệ sĩ, cơ quan liên quan dẫn dắt việc lập chính sách."
           },
           {
             "id": "topik-ii-doc-extra-898",
@@ -43183,16 +42944,6 @@
             "example_vi": "Giáo viên bảo đọc theo kiểu tìm kiếm để tìm thuật ngữ và khái niệm, rồi giải thích bằng ngôn ngữ hằng ngày."
           },
           {
-            "id": "topik-ii-doc-extra-144",
-            "ko": "게임 방식을 도입하다",
-            "vi": "đưa hình thức trò chơi vào",
-            "source": "K60 C28",
-            "evidence": "게임 방식을 도입하면",
-            "source_ids": [],
-            "example_ko": "초등학생들을 대상으로 하는 수업에 게임 방식을 도입하자 아이들이 적극적으로 참여했다.",
-            "example_vi": "Khi đưa hình thức trò chơi vào lớp dành cho học sinh tiểu học, các em tham gia tích cực."
-          },
-          {
             "id": "topik-ii-doc-extra-146",
             "ko": "구조 현장",
             "vi": "hiện trường cứu hộ",
@@ -43431,16 +43182,6 @@
             "source_ids": [],
             "example_ko": "직업 교육은 기존 인력에게 재교육의 장이 될 수 있도록 진행되었다.",
             "example_vi": "Chương trình đào tạo nghề được tiến hành để tạo cơ hội đào tạo lại cho nhân lực hiện có."
-          },
-          {
-            "id": "topik-ii-doc-extra-177",
-            "ko": "초등학생들을 대상으로",
-            "vi": "dành cho học sinh tiểu học",
-            "source": "K96 C11",
-            "evidence": "초등학생들을 대상으로",
-            "source_ids": [],
-            "example_ko": "초등학생들을 대상으로 하는 수업에 게임 방식을 도입하자 아이들이 적극적으로 참여했다.",
-            "example_vi": "Khi đưa hình thức trò chơi vào lớp dành cho học sinh tiểu học, các em tham gia tích cực."
           },
           {
             "id": "topik-ii-doc-extra-178",
@@ -71496,16 +71237,6 @@
             "example_vi": "Anh chăm con lớn bằng tấm lòng cha mẹ và bày tỏ tình thương."
           },
           {
-            "id": "topik-ii-doc-extra-667",
-            "ko": "사랑하는 마음을 표현하다",
-            "vi": "bày tỏ tình thương",
-            "source": "K47 C19",
-            "evidence": "사랑하는 마음을 표현하는",
-            "source_ids": [],
-            "example_ko": "그는 부모의 마음으로 큰애를 돌보며 사랑하는 마음을 표현했다.",
-            "example_vi": "Anh chăm con lớn bằng tấm lòng cha mẹ và bày tỏ tình thương."
-          },
-          {
             "id": "topik-ii-doc-extra-670",
             "ko": "서러움을 이해받다",
             "vi": "được thấu hiểu nỗi tủi",
@@ -72166,16 +71897,6 @@
             "example_vi": "Người phụ trách liên lạc với khách và nói sẽ chuyển thư cảm ơn cho nhân viên đã cung cấp đồ ăn nhẹ."
           },
           {
-            "id": "topik-ii-doc-extra-1008",
-            "ko": "감사의 인사를 전하다",
-            "vi": "nói lời cảm ơn",
-            "source": "K60 C14",
-            "evidence": "감사의 인사를 전하는",
-            "source_ids": [],
-            "example_ko": "감사의 인사를 전하는 나에게 아주머니는 환하게 웃어 주셨다.",
-            "example_vi": "Khi tôi nói lời cảm ơn, người phụ nữ mỉm cười rạng rỡ với tôi."
-          },
-          {
             "id": "topik-ii-doc-extra-1010",
             "ko": "강물이 높아지다",
             "vi": "nước sông dâng",
@@ -72244,16 +71965,6 @@
             "source_ids": [],
             "example_ko": "경제 범죄의 다양한 수법을 객관적으로 분석하고 있다.",
             "example_vi": "Tác giả đang phân tích khách quan các thủ đoạn đa dạng của tội phạm kinh tế."
-          },
-          {
-            "id": "topik-ii-doc-extra-1022",
-            "ko": "거대한 돌을 운반하다",
-            "vi": "vận chuyển đá khổng lồ",
-            "source": "K102 C18",
-            "evidence": "거대한 돌을 운반하고",
-            "source_ids": [],
-            "example_ko": "건물 배치가 결정되자 작업자들은 거대한 돌을 운반해 거대한 바위 옆에 쌓았다.",
-            "example_vi": "Khi bố trí công trình được quyết định, công nhân vận chuyển các khối đá lớn và xếp bên tảng đá khổng lồ."
           },
           {
             "id": "topik-ii-doc-extra-1023",
@@ -72686,16 +72397,6 @@
             "example_vi": "Tác giả đi quanh Gwanghwamun và ghi lại như đang quan sát những cảnh thay đổi tùy nơi."
           },
           {
-            "id": "topik-ii-doc-extra-1099",
-            "ko": "광범위하게 적용되다",
-            "vi": "được áp dụng rộng rãi",
-            "source": "K37 C19",
-            "evidence": "광범위하게 적용되고",
-            "source_ids": [],
-            "example_ko": "과거에는 뜻이 모호했지만 개념이 정립된 뒤에는 광범위하게 적용되었다.",
-            "example_vi": "Trong quá khứ ý nghĩa còn mơ hồ, nhưng sau khi khái niệm được xác lập, nó được áp dụng rộng rãi."
-          },
-          {
             "id": "topik-ii-doc-extra-1101",
             "ko": "광화문 주변",
             "vi": "khu vực quanh Gwanghwamun",
@@ -72936,16 +72637,6 @@
             "example_vi": "Họ bơm khí vào bình để thiết bị duy trì chức năng ngay cả khi thời tiết thay đổi."
           },
           {
-            "id": "topik-ii-doc-extra-1145",
-            "ko": "기대에 미치지 못하다",
-            "vi": "không đạt kỳ vọng",
-            "source": "K83 C19",
-            "evidence": "기대에 미치지 못하는",
-            "source_ids": [],
-            "example_ko": "기자 간담회에서 회사는 금융 거래 서비스의 이용률이 기대에 미치지 못했다고 밝혔다.",
-            "example_vi": "Trong buổi gặp báo chí, công ty cho biết tỷ lệ sử dụng dịch vụ giao dịch tài chính không đạt kỳ vọng."
-          },
-          {
             "id": "topik-ii-doc-extra-1148",
             "ko": "기발한 생각",
             "vi": "ý tưởng độc đáo",
@@ -73014,16 +72705,6 @@
             "source_ids": [],
             "example_ko": "수필 속 기혼 직장 여성은 늦은 나이에 새 일을 시작하며 다시 태어나는 느낌을 받았다.",
             "example_vi": "Người phụ nữ đã kết hôn và đi làm trong bài tùy bút cảm thấy như được tái sinh khi bắt đầu công việc mới ở tuổi đã lớn."
-          },
-          {
-            "id": "topik-ii-doc-extra-1158",
-            "ko": "긴급 상황에 대처하다",
-            "vi": "ứng phó tình trạng khẩn",
-            "source": "K47 C35",
-            "evidence": "긴급 상황에 대처하는",
-            "source_ids": [],
-            "example_ko": "과거의 통신 수단으로는 국가적 긴급 상황에 대처하기 어려웠다.",
-            "example_vi": "Trước đây, các phương tiện liên lạc khó ứng phó với tình huống khẩn cấp cấp quốc gia."
           },
           {
             "id": "topik-ii-doc-extra-1159",
@@ -73986,16 +73667,6 @@
             "example_vi": "Tuy nhiên, ngày càng có nhiều trường hợp thiết bị bị lạm dụng để lén quay cơ thể người khác, trái với mục đích ban đầu."
           },
           {
-            "id": "topik-ii-doc-extra-1346",
-            "ko": "무기를 가지고 다니다",
-            "vi": "mang theo vũ khí",
-            "source": "K60 C16",
-            "evidence": "무기를 가지고 다니다가",
-            "source_ids": [],
-            "example_ko": "중세 시대의 기사들은 칼과 같은 무기를 가지고 다니다가 적과 싸울 때 꺼내 들었다.",
-            "example_vi": "Hiệp sĩ thời Trung cổ mang theo vũ khí như kiếm và rút ra khi chiến đấu với kẻ địch."
-          },
-          {
             "id": "topik-ii-doc-extra-1348",
             "ko": "무렵",
             "vi": "khoảng thời điểm",
@@ -74434,16 +74105,6 @@
             "source_ids": [],
             "example_ko": "본선 참가자가 공개되자 방청 신청이 늘었고, 제작진은 이를 예고편의 방영 효과로 보았다.",
             "example_vi": "Khi danh sách người vào chung kết được công bố, số người đăng ký dự khán tăng, và ê-kíp xem đó là hiệu ứng phát sóng đoạn giới thiệu."
-          },
-          {
-            "id": "topik-ii-doc-extra-1443",
-            "ko": "봉사 활동에 참여하다",
-            "vi": "tham gia tình nguyện",
-            "source": "K91 C3",
-            "evidence": "봉사 활동에 참여하고",
-            "source_ids": [],
-            "example_ko": "주민들은 보호 기금을 조성하고 복구를 의무화하자고 제안하며 봉사 활동에 참여했다.",
-            "example_vi": "Người dân tham gia tình nguyện, đồng thời đề xuất lập quỹ bảo vệ và bắt buộc phục hồi khu bị hư hại."
           },
           {
             "id": "topik-ii-doc-extra-1444",
@@ -77066,16 +76727,6 @@
             "example_vi": "Doanh nhân giàu tự thân ấy tận dụng thương mại tự do để đưa công ty ra nước ngoài."
           },
           {
-            "id": "topik-ii-doc-extra-1913",
-            "ko": "자신의 사진이 들어간 우표",
-            "vi": "tem có in ảnh mình",
-            "source": "K102 C11",
-            "evidence": "자신의 사진이 들어간 우표도",
-            "source_ids": [],
-            "example_ko": "아이는 호기심에 자신의 사진이 들어간 우표와 향기 나는 우표를 비교했다.",
-            "example_vi": "Vì tò mò, em nhỏ so sánh tem in ảnh mình với tem có mùi thơm."
-          },
-          {
             "id": "topik-ii-doc-extra-1914",
             "ko": "자신의 일처럼",
             "vi": "như chuyện của mình",
@@ -77134,16 +76785,6 @@
             "source_ids": [],
             "example_ko": "자율근무제를 도입하고 자전거 타기 생활화를 장려하면 출퇴근 시간의 차량 통행을 분산할 수 있다.",
             "example_vi": "Áp dụng giờ làm tự chủ và khuyến khích đạp xe thành thói quen có thể phân tán lưu lượng xe giờ đi làm."
-          },
-          {
-            "id": "topik-ii-doc-extra-1920",
-            "ko": "자주 사용하지 않는 손",
-            "vi": "tay ít dùng",
-            "source": "K41 C12",
-            "evidence": "자주 사용하지 않는 손을",
-            "source_ids": [],
-            "example_ko": "교사는 자주 사용하지 않는 손으로 자판을 누르는 활동을 집중력 향상 연습으로 활용했다.",
-            "example_vi": "Giáo viên dùng hoạt động ấn phím bằng tay ít dùng làm bài tập rèn khả năng tập trung."
           },
           {
             "id": "topik-ii-doc-extra-1921",
@@ -77494,16 +77135,6 @@
             "source_ids": [],
             "example_ko": "담당자는 판매 상품의 재고 사항을 제품별로 정리했다.",
             "example_vi": "Người phụ trách tổng hợp tình trạng tồn kho của hàng bán theo từng sản phẩm."
-          },
-          {
-            "id": "topik-ii-doc-extra-1984",
-            "ko": "제품을 직접 소개하다",
-            "vi": "giới thiệu trực tiếp sản phẩm",
-            "source": "K37 C13",
-            "evidence": "제품을 직접 소개하지",
-            "source_ids": [],
-            "example_ko": "회사는 제품을 직접 소개하는 홍보 자료를 전략적으로 배포했다.",
-            "example_vi": "Công ty phân phối có chiến lược tài liệu quảng bá trực tiếp giới thiệu sản phẩm."
           },
           {
             "id": "topik-ii-doc-extra-1987",

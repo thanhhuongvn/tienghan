@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-v-lesson-004",
+  "items": [
+    {
+      "id": "topik-basic-80",
+      "ko": "데려오다",
+      "ko_original": "데려오다",
+      "vi": "dẫn đến, đưa đến",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 81,
+        "number": 80,
+        "original_values": {
+          "STT": 80,
+          "Từ vựng": "데려오다",
+          "Nghĩa tiếng Việt": "dẫn đến, đưa đến",
+          "Cụm từ": "친구를 데려오다",
+          "Dịch nghĩa": "dẫn bạn đến"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구를 데려오다",
+      "phrase_vi": "dẫn bạn đến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-81",
+      "ko": "도와주다",
+      "ko_original": "도와주다",
+      "vi": "giúp đỡ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 82,
+        "number": 81,
+        "original_values": {
+          "STT": 81,
+          "Từ vựng": "도와주다",
+          "Nghĩa tiếng Việt": "giúp đỡ",
+          "Cụm từ": "일을 도와주다",
+          "Dịch nghĩa": "giúp làm việc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "일을 도와주다",
+      "phrase_vi": "giúp làm việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-82",
+      "ko": "돌다",
+      "ko_original": "돌다",
+      "vi": "quay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 83,
+        "number": 82,
+        "original_values": {
+          "STT": 82,
+          "Từ vựng": "돌다",
+          "Nghĩa tiếng Việt": "quay",
+          "Cụm từ": "바퀴가 돌다",
+          "Dịch nghĩa": "bánh xe quay"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "바퀴가 돌다",
+      "phrase_vi": "bánh xe quay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-83",
+      "ko": "돌려주다",
+      "ko_original": "돌려주다",
+      "vi": "trả lại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 84,
+        "number": 83,
+        "original_values": {
+          "STT": 83,
+          "Từ vựng": "돌려주다",
+          "Nghĩa tiếng Việt": "trả lại",
+          "Cụm từ": "책을 돌려주다",
+          "Dịch nghĩa": "trả lại sách"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "책을 돌려주다",
+      "phrase_vi": "trả lại sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-84",
+      "ko": "돌리다",
+      "ko_original": "돌리다04",
+      "vi": "xoay, quay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 85,
+        "number": 84,
+        "original_values": {
+          "STT": 84,
+          "Từ vựng": "돌리다04",
+          "Nghĩa tiếng Việt": "xoay, quay",
+          "Cụm từ": "바퀴를 돌리다",
+          "Dịch nghĩa": "quay bánh xe"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "바퀴를 돌리다",
+      "phrase_vi": "quay bánh xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-85",
+      "ko": "돌아가다",
+      "ko_original": "돌아가다",
+      "vi": "quay, xoay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 86,
+        "number": 85,
+        "original_values": {
+          "STT": 85,
+          "Từ vựng": "돌아가다",
+          "Nghĩa tiếng Việt": "quay, xoay",
+          "Cụm từ": "바퀴가 돌아가다",
+          "Dịch nghĩa": "bánh xe quay"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "바퀴가 돌아가다",
+      "phrase_vi": "bánh xe quay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-86",
+      "ko": "돌아오다",
+      "ko_original": "돌아오다",
+      "vi": "trở về",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 87,
+        "number": 86,
+        "original_values": {
+          "STT": 86,
+          "Từ vựng": "돌아오다",
+          "Nghĩa tiếng Việt": "trở về",
+          "Cụm từ": "학교에서 돌아오다",
+          "Dịch nghĩa": "trở về từ trường"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "학교에서 돌아오다",
+      "phrase_vi": "trở về từ trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-87",
+      "ko": "돕다",
+      "ko_original": "돕다",
+      "vi": "giúp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 88,
+        "number": 87,
+        "original_values": {
+          "STT": 87,
+          "Từ vựng": "돕다",
+          "Nghĩa tiếng Việt": "giúp",
+          "Cụm từ": "아버지를 돕다",
+          "Dịch nghĩa": "giúp bố"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "아버지를 돕다",
+      "phrase_vi": "giúp bố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-88",
+      "ko": "되다",
+      "ko_original": "되다01",
+      "vi": "trở thành",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 89,
+        "number": 88,
+        "original_values": {
+          "STT": 88,
+          "Từ vựng": "되다01",
+          "Nghĩa tiếng Việt": "trở thành",
+          "Cụm từ": "배우가 되다",
+          "Dịch nghĩa": "trở thành diễn viên"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "배우가 되다",
+      "phrase_vi": "trở thành diễn viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-89",
+      "ko": "두다",
+      "ko_original": "두다01",
+      "vi": "đặt, để",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 90,
+        "number": 89,
+        "original_values": {
+          "STT": 89,
+          "Từ vựng": "두다01",
+          "Nghĩa tiếng Việt": "đặt, để",
+          "Cụm từ": "책상 위에 두다",
+          "Dịch nghĩa": "đặt trên bàn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "책상 위에 두다",
+      "phrase_vi": "đặt trên bàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-90",
+      "ko": "드리다",
+      "ko_original": "드리다01",
+      "vi": "biếu, đưa (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 91,
+        "number": 90,
+        "original_values": {
+          "STT": 90,
+          "Từ vựng": "드리다01",
+          "Nghĩa tiếng Việt": "biếu, đưa (kính ngữ)",
+          "Cụm từ": "용돈을 드리다",
+          "Dịch nghĩa": "biếu tiền tiêu vặt"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "용돈을 드리다",
+      "phrase_vi": "biếu tiền tiêu vặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-91",
+      "ko": "듣다",
+      "ko_original": "듣다01",
+      "vi": "nghe",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 92,
+        "number": 91,
+        "original_values": {
+          "STT": 91,
+          "Từ vựng": "듣다01",
+          "Nghĩa tiếng Việt": "nghe",
+          "Cụm từ": "음악을 듣다",
+          "Dịch nghĩa": "nghe nhạc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "음악을 듣다",
+      "phrase_vi": "nghe nhạc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-92",
+      "ko": "들다",
+      "ko_original": "들다01",
+      "vi": "tốn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 93,
+        "number": 92,
+        "original_values": {
+          "STT": 92,
+          "Từ vựng": "들다01",
+          "Nghĩa tiếng Việt": "tốn",
+          "Cụm từ": "돈이 들다",
+          "Dịch nghĩa": "tốn tiền"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "돈이 들다",
+      "phrase_vi": "tốn tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-93",
+      "ko": "들다",
+      "ko_original": "들다04",
+      "vi": "cầm, xách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 94,
+        "number": 93,
+        "original_values": {
+          "STT": 93,
+          "Từ vựng": "들다04",
+          "Nghĩa tiếng Việt": "cầm, xách",
+          "Cụm từ": "가방을 들다",
+          "Dịch nghĩa": "xách túi"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "가방을 들다",
+      "phrase_vi": "xách túi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-94",
+      "ko": "들르다",
+      "ko_original": "들르다",
+      "vi": "ghé qua",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 95,
+        "number": 94,
+        "original_values": {
+          "STT": 94,
+          "Từ vựng": "들르다",
+          "Nghĩa tiếng Việt": "ghé qua",
+          "Cụm từ": "서점에 들르다",
+          "Dịch nghĩa": "ghé hiệu sách"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "서점에 들르다",
+      "phrase_vi": "ghé hiệu sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-95",
+      "ko": "들리다",
+      "ko_original": "들리다03",
+      "vi": "nghe thấy, vọng đến",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 96,
+        "number": 95,
+        "original_values": {
+          "STT": 95,
+          "Từ vựng": "들리다03",
+          "Nghĩa tiếng Việt": "nghe thấy, vọng đến",
+          "Cụm từ": "소리가 들리다",
+          "Dịch nghĩa": "nghe thấy âm thanh"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "소리가 들리다",
+      "phrase_vi": "nghe thấy âm thanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-96",
+      "ko": "들어가다",
+      "ko_original": "들어가다01",
+      "vi": "đi vào",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 97,
+        "number": 96,
+        "original_values": {
+          "STT": 96,
+          "Từ vựng": "들어가다01",
+          "Nghĩa tiếng Việt": "đi vào",
+          "Cụm từ": "방으로 들어가다",
+          "Dịch nghĩa": "đi vào phòng"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "방으로 들어가다",
+      "phrase_vi": "đi vào phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-97",
+      "ko": "들어오다",
+      "ko_original": "들어오다",
+      "vi": "đi vào, vào đây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 98,
+        "number": 97,
+        "original_values": {
+          "STT": 97,
+          "Từ vựng": "들어오다",
+          "Nghĩa tiếng Việt": "đi vào, vào đây",
+          "Cụm từ": "학교로 들어오다",
+          "Dịch nghĩa": "đi vào trường"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "학교로 들어오다",
+      "phrase_vi": "đi vào trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-98",
+      "ko": "떠나다",
+      "ko_original": "떠나다",
+      "vi": "rời đi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 99,
+        "number": 98,
+        "original_values": {
+          "STT": 98,
+          "Từ vựng": "떠나다",
+          "Nghĩa tiếng Việt": "rời đi",
+          "Cụm từ": "어디론가 떠나다",
+          "Dịch nghĩa": "đi đến một nơi nào đó"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "어디론가 떠나다",
+      "phrase_vi": "đi đến một nơi nào đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-99",
+      "ko": "떠들다",
+      "ko_original": "떠들다01",
+      "vi": "làm ồn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 100,
+        "number": 99,
+        "original_values": {
+          "STT": 99,
+          "Từ vựng": "떠들다01",
+          "Nghĩa tiếng Việt": "làm ồn",
+          "Cụm từ": "시끄럽게 떠들다",
+          "Dịch nghĩa": "ồn ào"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "시끄럽게 떠들다",
+      "phrase_vi": "ồn ào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-101",
+      "ko": "뛰다",
+      "ko_original": "뛰다02",
+      "vi": "chạy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 102,
+        "number": 101,
+        "original_values": {
+          "STT": 101,
+          "Từ vựng": "뛰다02",
+          "Nghĩa tiếng Việt": "chạy",
+          "Cụm từ": "운동장을 뛰다",
+          "Dịch nghĩa": "chạy trên sân"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "운동장을 뛰다",
+      "phrase_vi": "chạy trên sân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-103",
+      "ko": "뜨다",
+      "ko_original": "뜨다05",
+      "vi": "mở (mắt)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 104,
+        "number": 103,
+        "original_values": {
+          "STT": 103,
+          "Từ vựng": "뜨다05",
+          "Nghĩa tiếng Việt": "mở (mắt)",
+          "Cụm từ": "눈을 뜨다",
+          "Dịch nghĩa": "mở mắt"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈을 뜨다",
+      "phrase_vi": "mở mắt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-104",
+      "ko": "마르다",
+      "ko_original": "마르다01",
+      "vi": "khô",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 105,
+        "number": 104,
+        "original_values": {
+          "STT": 104,
+          "Từ vựng": "마르다01",
+          "Nghĩa tiếng Việt": "khô",
+          "Cụm từ": "물기가 마르다",
+          "Dịch nghĩa": "hơi ẩm khô đi"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물기가 마르다",
+      "phrase_vi": "hơi ẩm khô đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-105",
+      "ko": "마시다",
+      "ko_original": "마시다",
+      "vi": "uống",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 106,
+        "number": 105,
+        "original_values": {
+          "STT": 105,
+          "Từ vựng": "마시다",
+          "Nghĩa tiếng Việt": "uống",
+          "Cụm từ": "물을 마시다",
+          "Dịch nghĩa": "uống nước"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물을 마시다",
+      "phrase_vi": "uống nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-106",
+      "ko": "마치다",
+      "ko_original": "마치다02",
+      "vi": "hoàn thành",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 107,
+        "number": 106,
+        "original_values": {
+          "STT": 106,
+          "Từ vựng": "마치다02",
+          "Nghĩa tiếng Việt": "hoàn thành",
+          "Cụm từ": "일을 마치다",
+          "Dịch nghĩa": "hoàn thành công việc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "일을 마치다",
+      "phrase_vi": "hoàn thành công việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-039",
+  "items": [
+    {
+      "id": "topik-basic-1415",
+      "ko": "치료",
+      "ko_original": "치료",
+      "vi": "việc điều trị",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 986,
+        "number": 1415,
+        "original_values": {
+          "STT": 1415,
+          "Từ vựng": "치료",
+          "Nghĩa tiếng Việt": "việc điều trị",
+          "Cụm từ": "치료를 받다",
+          "Dịch nghĩa": "được điều trị"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "치료를 받다",
+      "phrase_vi": "được điều trị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1416",
+      "ko": "치마",
+      "ko_original": "치마01",
+      "vi": "váy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 987,
+        "number": 1416,
+        "original_values": {
+          "STT": 1416,
+          "Từ vựng": "치마01",
+          "Nghĩa tiếng Việt": "váy",
+          "Cụm từ": "치마를 입다",
+          "Dịch nghĩa": "mặc váy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "치마를 입다",
+      "phrase_vi": "mặc váy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1417",
+      "ko": "치약",
+      "ko_original": "치약",
+      "vi": "kem đánh răng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 988,
+        "number": 1417,
+        "original_values": {
+          "STT": 1417,
+          "Từ vựng": "치약",
+          "Nghĩa tiếng Việt": "kem đánh răng",
+          "Cụm từ": "치약을 짜다",
+          "Dịch nghĩa": "bóp kem đánh răng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "치약을 짜다",
+      "phrase_vi": "bóp kem đánh răng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1418",
+      "ko": "치킨",
+      "ko_original": "치킨",
+      "vi": "gà rán",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 989,
+        "number": 1418,
+        "original_values": {
+          "STT": 1418,
+          "Từ vựng": "치킨",
+          "Nghĩa tiếng Việt": "gà rán",
+          "Cụm từ": "치킨을 먹다",
+          "Dịch nghĩa": "ăn gà rán"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "치킨을 먹다",
+      "phrase_vi": "ăn gà rán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1419",
+      "ko": "친구",
+      "ko_original": "친구02",
+      "vi": "bạn bè",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 990,
+        "number": 1419,
+        "original_values": {
+          "STT": 1419,
+          "Từ vựng": "친구02",
+          "Nghĩa tiếng Việt": "bạn bè",
+          "Cụm từ": "친구를 만나다",
+          "Dịch nghĩa": "gặp bạn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구를 만나다",
+      "phrase_vi": "gặp bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1420",
+      "ko": "친절",
+      "ko_original": "친절",
+      "vi": "sự tử tế, thân thiện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 991,
+        "number": 1420,
+        "original_values": {
+          "STT": 1420,
+          "Từ vựng": "친절",
+          "Nghĩa tiếng Việt": "sự tử tế, thân thiện",
+          "Cụm từ": "친절을 베풀다",
+          "Dịch nghĩa": "đối xử tử tế"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "친절을 베풀다",
+      "phrase_vi": "đối xử tử tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1421",
+      "ko": "친척",
+      "ko_original": "친척",
+      "vi": "họ hàng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 992,
+        "number": 1421,
+        "original_values": {
+          "STT": 1421,
+          "Từ vựng": "친척",
+          "Nghĩa tiếng Việt": "họ hàng",
+          "Cụm từ": "친척이 모이다",
+          "Dịch nghĩa": "họ hàng tụ họp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "친척이 모이다",
+      "phrase_vi": "họ hàng tụ họp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1422",
+      "ko": "칠월",
+      "ko_original": "칠월",
+      "vi": "tháng bảy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 993,
+        "number": 1422,
+        "original_values": {
+          "STT": 1422,
+          "Từ vựng": "칠월",
+          "Nghĩa tiếng Việt": "tháng bảy",
+          "Cụm từ": "칠월 날씨",
+          "Dịch nghĩa": "thời tiết tháng bảy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "칠월 날씨",
+      "phrase_vi": "thời tiết tháng bảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1423",
+      "ko": "칠판",
+      "ko_original": "칠판",
+      "vi": "bảng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 994,
+        "number": 1423,
+        "original_values": {
+          "STT": 1423,
+          "Từ vựng": "칠판",
+          "Nghĩa tiếng Việt": "bảng",
+          "Cụm từ": "칠판에 쓰다",
+          "Dịch nghĩa": "viết lên bảng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "칠판에 쓰다",
+      "phrase_vi": "viết lên bảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1424",
+      "ko": "침대",
+      "ko_original": "침대02",
+      "vi": "giường",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 995,
+        "number": 1424,
+        "original_values": {
+          "STT": 1424,
+          "Từ vựng": "침대02",
+          "Nghĩa tiếng Việt": "giường",
+          "Cụm từ": "침대에 눕다",
+          "Dịch nghĩa": "nằm trên giường"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "침대에 눕다",
+      "phrase_vi": "nằm trên giường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1425",
+      "ko": "침실",
+      "ko_original": "침실",
+      "vi": "phòng ngủ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 996,
+        "number": 1425,
+        "original_values": {
+          "STT": 1425,
+          "Từ vựng": "침실",
+          "Nghĩa tiếng Việt": "phòng ngủ",
+          "Cụm từ": "침실에서 자다",
+          "Dịch nghĩa": "ngủ trong phòng ngủ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "침실에서 자다",
+      "phrase_vi": "ngủ trong phòng ngủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1426",
+      "ko": "칫솔",
+      "ko_original": "칫솔",
+      "vi": "bàn chải đánh răng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 997,
+        "number": 1426,
+        "original_values": {
+          "STT": 1426,
+          "Từ vựng": "칫솔",
+          "Nghĩa tiếng Việt": "bàn chải đánh răng",
+          "Cụm từ": "칫솔로 이를 닦다",
+          "Dịch nghĩa": "đánh răng bằng bàn chải"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "칫솔로 이를 닦다",
+      "phrase_vi": "đánh răng bằng bàn chải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1427",
+      "ko": "칭찬",
+      "ko_original": "칭찬",
+      "vi": "lời khen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 998,
+        "number": 1427,
+        "original_values": {
+          "STT": 1427,
+          "Từ vựng": "칭찬",
+          "Nghĩa tiếng Việt": "lời khen",
+          "Cụm từ": "칭찬을 듣다",
+          "Dịch nghĩa": "được khen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "칭찬을 듣다",
+      "phrase_vi": "được khen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1428",
+      "ko": "카드",
+      "ko_original": "카드",
+      "vi": "thẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 999,
+        "number": 1428,
+        "original_values": {
+          "STT": 1428,
+          "Từ vựng": "카드",
+          "Nghĩa tiếng Việt": "thẻ",
+          "Cụm từ": "카드를 쓰다",
+          "Dịch nghĩa": "dùng thẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "카드를 쓰다",
+      "phrase_vi": "dùng thẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1429",
+      "ko": "카레",
+      "ko_original": "카레",
+      "vi": "cà ri",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1000,
+        "number": 1429,
+        "original_values": {
+          "STT": 1429,
+          "Từ vựng": "카레",
+          "Nghĩa tiếng Việt": "cà ri",
+          "Cụm từ": "카레를 먹다",
+          "Dịch nghĩa": "ăn cà ri"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "카레를 먹다",
+      "phrase_vi": "ăn cà ri",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1430",
+      "ko": "카메라",
+      "ko_original": "카메라",
+      "vi": "máy ảnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1001,
+        "number": 1430,
+        "original_values": {
+          "STT": 1430,
+          "Từ vựng": "카메라",
+          "Nghĩa tiếng Việt": "máy ảnh",
+          "Cụm từ": "카메라로 찍다",
+          "Dịch nghĩa": "chụp bằng máy ảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "카메라로 찍다",
+      "phrase_vi": "chụp bằng máy ảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1431",
+      "ko": "카페",
+      "ko_original": "카페",
+      "vi": "quán cà phê",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1002,
+        "number": 1431,
+        "original_values": {
+          "STT": 1431,
+          "Từ vựng": "카페",
+          "Nghĩa tiếng Việt": "quán cà phê",
+          "Cụm từ": "카페에서 만나다",
+          "Dịch nghĩa": "gặp nhau ở quán cà phê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "카페에서 만나다",
+      "phrase_vi": "gặp nhau ở quán cà phê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1432",
+      "ko": "칼",
+      "ko_original": "칼01",
+      "vi": "dao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1003,
+        "number": 1432,
+        "original_values": {
+          "STT": 1432,
+          "Từ vựng": "칼01",
+          "Nghĩa tiếng Việt": "dao",
+          "Cụm từ": "칼로 자르다",
+          "Dịch nghĩa": "cắt bằng dao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "칼로 자르다",
+      "phrase_vi": "cắt bằng dao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1433",
+      "ko": "칼국수",
+      "ko_original": "칼국수",
+      "vi": "mì sợi cắt bằng dao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1004,
+        "number": 1433,
+        "original_values": {
+          "STT": 1433,
+          "Từ vựng": "칼국수",
+          "Nghĩa tiếng Việt": "mì sợi cắt bằng dao",
+          "Cụm từ": "칼국수를 먹다",
+          "Dịch nghĩa": "ăn mì kalguksu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "칼국수를 먹다",
+      "phrase_vi": "ăn mì kalguksu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1434",
+      "ko": "캐나다",
+      "ko_original": "캐나다",
+      "vi": "Canada",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1005,
+        "number": 1434,
+        "original_values": {
+          "STT": 1434,
+          "Từ vựng": "캐나다",
+          "Nghĩa tiếng Việt": "Canada",
+          "Cụm từ": "캐나다에 가다",
+          "Dịch nghĩa": "đi Canada"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "캐나다에 가다",
+      "phrase_vi": "đi Canada",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1435",
+      "ko": "커피",
+      "ko_original": "커피",
+      "vi": "cà phê",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1006,
+        "number": 1435,
+        "original_values": {
+          "STT": 1435,
+          "Từ vựng": "커피",
+          "Nghĩa tiếng Việt": "cà phê",
+          "Cụm từ": "커피를 마시다",
+          "Dịch nghĩa": "uống cà phê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "커피를 마시다",
+      "phrase_vi": "uống cà phê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1436",
+      "ko": "커피숍",
+      "ko_original": "커피숍",
+      "vi": "quán cà phê",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1007,
+        "number": 1436,
+        "original_values": {
+          "STT": 1436,
+          "Từ vựng": "커피숍",
+          "Nghĩa tiếng Việt": "quán cà phê",
+          "Cụm từ": "커피숍에서 만나다",
+          "Dịch nghĩa": "gặp nhau ở quán cà phê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "커피숍에서 만나다",
+      "phrase_vi": "gặp nhau ở quán cà phê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1437",
+      "ko": "컴퓨터",
+      "ko_original": "컴퓨터",
+      "vi": "máy tính",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1008,
+        "number": 1437,
+        "original_values": {
+          "STT": 1437,
+          "Từ vựng": "컴퓨터",
+          "Nghĩa tiếng Việt": "máy tính",
+          "Cụm từ": "컴퓨터 게임",
+          "Dịch nghĩa": "trò chơi trên máy tính"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "컴퓨터 게임",
+      "phrase_vi": "trò chơi trên máy tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1438",
+      "ko": "컵",
+      "ko_original": "컵",
+      "vi": "cốc, ly",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1009,
+        "number": 1438,
+        "original_values": {
+          "STT": 1438,
+          "Từ vựng": "컵",
+          "Nghĩa tiếng Việt": "cốc, ly",
+          "Cụm từ": "컵을 닦다",
+          "Dịch nghĩa": "lau cốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "컵을 닦다",
+      "phrase_vi": "lau cốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1439",
+      "ko": "케이크",
+      "ko_original": "케이크",
+      "vi": "bánh kem, bánh ngọt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1010,
+        "number": 1439,
+        "original_values": {
+          "STT": 1439,
+          "Từ vựng": "케이크",
+          "Nghĩa tiếng Việt": "bánh kem, bánh ngọt",
+          "Cụm từ": "케이크를 먹다",
+          "Dịch nghĩa": "ăn bánh kem"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "케이크를 먹다",
+      "phrase_vi": "ăn bánh kem",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

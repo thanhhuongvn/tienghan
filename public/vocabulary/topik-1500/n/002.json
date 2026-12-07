@@ -1,0 +1,681 @@
+{
+  "id": "topik-1500-n-lesson-002",
+  "items": [
+    {
+      "id": "topik-1500-717",
+      "ko": "개발",
+      "ko_original": "개발",
+      "vi": "phát triển",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 28,
+        "number": 717,
+        "original_values": {
+          "STT": 717,
+          "Từ tiếng Hàn": "개발",
+          "Nghĩa tiếng Việt": "phát triển"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-718",
+      "ko": "개방적",
+      "ko_original": "개방적",
+      "vi": "cởi mở",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 29,
+        "number": 718,
+        "original_values": {
+          "STT": 718,
+          "Từ tiếng Hàn": "개방적",
+          "Nghĩa tiếng Việt": "cởi mở"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-719",
+      "ko": "개선",
+      "ko_original": "개선",
+      "vi": "cải thiện",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 30,
+        "number": 719,
+        "original_values": {
+          "STT": 719,
+          "Từ tiếng Hàn": "개선",
+          "Nghĩa tiếng Việt": "cải thiện"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-720",
+      "ko": "개성",
+      "ko_original": "개성",
+      "vi": "cá tính",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 31,
+        "number": 720,
+        "original_values": {
+          "STT": 720,
+          "Từ tiếng Hàn": "개성",
+          "Nghĩa tiếng Việt": "cá tính"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-721",
+      "ko": "개인적",
+      "ko_original": "개인적",
+      "vi": "mang tính cá nhân",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 32,
+        "number": 721,
+        "original_values": {
+          "STT": 721,
+          "Từ tiếng Hàn": "개인적",
+          "Nghĩa tiếng Việt": "mang tính cá nhân"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-722",
+      "ko": "개최",
+      "ko_original": "개최",
+      "vi": "tổ chức",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 33,
+        "number": 722,
+        "original_values": {
+          "STT": 722,
+          "Từ tiếng Hàn": "개최",
+          "Nghĩa tiếng Việt": "tổ chức"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-723",
+      "ko": "객관적",
+      "ko_original": "객관적",
+      "vi": "khách quan",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 34,
+        "number": 723,
+        "original_values": {
+          "STT": 723,
+          "Từ tiếng Hàn": "객관적",
+          "Nghĩa tiếng Việt": "khách quan"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-724",
+      "ko": "거래",
+      "ko_original": "거래",
+      "vi": "giao dịch",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 35,
+        "number": 724,
+        "original_values": {
+          "STT": 724,
+          "Từ tiếng Hàn": "거래",
+          "Nghĩa tiếng Việt": "giao dịch"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-725",
+      "ko": "거품",
+      "ko_original": "거품",
+      "vi": "bọt",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 36,
+        "number": 725,
+        "original_values": {
+          "STT": 725,
+          "Từ tiếng Hàn": "거품",
+          "Nghĩa tiếng Việt": "bọt"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-726",
+      "ko": "건강식품",
+      "ko_original": "건강식품",
+      "vi": "thực phẩm sức khỏe",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 37,
+        "number": 726,
+        "original_values": {
+          "STT": 726,
+          "Từ tiếng Hàn": "건강식품",
+          "Nghĩa tiếng Việt": "thực phẩm sức khỏe"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-727",
+      "ko": "건망증",
+      "ko_original": "건망증",
+      "vi": "chứng hay quên",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 38,
+        "number": 727,
+        "original_values": {
+          "STT": 727,
+          "Từ tiếng Hàn": "건망증",
+          "Nghĩa tiếng Việt": "chứng hay quên"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-728",
+      "ko": "건설",
+      "ko_original": "건설",
+      "vi": "xây dựng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 39,
+        "number": 728,
+        "original_values": {
+          "STT": 728,
+          "Từ tiếng Hàn": "건설",
+          "Nghĩa tiếng Việt": "xây dựng"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-729",
+      "ko": "건축",
+      "ko_original": "건축",
+      "vi": "kiến trúc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 40,
+        "number": 729,
+        "original_values": {
+          "STT": 729,
+          "Từ tiếng Hàn": "건축",
+          "Nghĩa tiếng Việt": "kiến trúc"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-730",
+      "ko": "걸음",
+      "ko_original": "걸음",
+      "vi": "bước chân",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 41,
+        "number": 730,
+        "original_values": {
+          "STT": 730,
+          "Từ tiếng Hàn": "걸음",
+          "Nghĩa tiếng Việt": "bước chân"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-731",
+      "ko": "검사",
+      "ko_original": "검사",
+      "vi": "kiểm tra",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 42,
+        "number": 731,
+        "original_values": {
+          "STT": 731,
+          "Từ tiếng Hàn": "검사",
+          "Nghĩa tiếng Việt": "kiểm tra"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-732",
+      "ko": "검색",
+      "ko_original": "검색",
+      "vi": "tìm kiếm",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 43,
+        "number": 732,
+        "original_values": {
+          "STT": 732,
+          "Từ tiếng Hàn": "검색",
+          "Nghĩa tiếng Việt": "tìm kiếm"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-733",
+      "ko": "겁",
+      "ko_original": "겁",
+      "vi": "nỗi sợ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 44,
+        "number": 733,
+        "original_values": {
+          "STT": 733,
+          "Từ tiếng Hàn": "겁",
+          "Nghĩa tiếng Việt": "nỗi sợ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-734",
+      "ko": "겉모습",
+      "ko_original": "겉모습",
+      "vi": "vẻ bề ngoài",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 45,
+        "number": 734,
+        "original_values": {
+          "STT": 734,
+          "Từ tiếng Hàn": "겉모습",
+          "Nghĩa tiếng Việt": "vẻ bề ngoài"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-735",
+      "ko": "격려",
+      "ko_original": "격려",
+      "vi": "khích lệ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 46,
+        "number": 735,
+        "original_values": {
+          "STT": 735,
+          "Từ tiếng Hàn": "격려",
+          "Nghĩa tiếng Việt": "khích lệ"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-736",
+      "ko": "결과",
+      "ko_original": "결과",
+      "vi": "kết quả",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 47,
+        "number": 736,
+        "original_values": {
+          "STT": 736,
+          "Từ tiếng Hàn": "결과",
+          "Nghĩa tiếng Việt": "kết quả"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-737",
+      "ko": "결론",
+      "ko_original": "결론",
+      "vi": "kết luận",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 48,
+        "number": 737,
+        "original_values": {
+          "STT": 737,
+          "Từ tiếng Hàn": "결론",
+          "Nghĩa tiếng Việt": "kết luận"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-738",
+      "ko": "결말",
+      "ko_original": "결말",
+      "vi": "kết cục",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 49,
+        "number": 738,
+        "original_values": {
+          "STT": 738,
+          "Từ tiếng Hàn": "결말",
+          "Nghĩa tiếng Việt": "kết cục"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-739",
+      "ko": "결승",
+      "ko_original": "결승",
+      "vi": "chung kết",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 50,
+        "number": 739,
+        "original_values": {
+          "STT": 739,
+          "Từ tiếng Hàn": "결승",
+          "Nghĩa tiếng Việt": "chung kết"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-740",
+      "ko": "겸손",
+      "ko_original": "겸손",
+      "vi": "khiêm tốn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 51,
+        "number": 740,
+        "original_values": {
+          "STT": 740,
+          "Từ tiếng Hàn": "겸손",
+          "Nghĩa tiếng Việt": "khiêm tốn"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-741",
+      "ko": "경고",
+      "ko_original": "경고",
+      "vi": "cảnh báo",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 52,
+        "number": 741,
+        "original_values": {
+          "STT": 741,
+          "Từ tiếng Hàn": "경고",
+          "Nghĩa tiếng Việt": "cảnh báo"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-742",
+      "ko": "경력",
+      "ko_original": "경력",
+      "vi": "kinh nghiệm làm việc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "N - Danh từ",
+        "row": 53,
+        "number": 742,
+        "original_values": {
+          "STT": 742,
+          "Từ tiếng Hàn": "경력",
+          "Nghĩa tiếng Việt": "kinh nghiệm làm việc"
+        }
+      },
+      "pos": "N",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

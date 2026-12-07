@@ -1,0 +1,48 @@
+import {hanjaQuiz, relatedHanja} from './hanja.js';
+import {speakKorean} from './speech.js';
+export const STORAGE_KEY='topik_v2_new_progress_1';
+export const normalize=s=>String(s??'').normalize('NFC').trim().replace(/\s+/g,' ');
+export function loadProgress(storage){try{return JSON.parse(storage.getItem(STORAGE_KEY)||'{}')||{}}catch{return {}}}
+export function record(progress,id,correct,now=Date.now()){
+ const old=progress[id]||{};const streak=correct?(old.streak||0)+1:0;
+ return {...progress,[id]:{streak,wrong:!correct,attempts:(old.attempts||0)+1,due:now+(correct?[1,3,7,14,30][Math.min(streak-1,4)]*86400000:600000)}};
+}
+export function quizOptions(item,items,reverse=false,random=Math.random){
+ const key=reverse?'ko':'vi', prompt=reverse?'vi':'ko';
+ const answer=normalize(item[key]);const seen=new Set([answer]);const options=[];
+ const candidates=items.filter(x=>normalize(x[prompt])!==normalize(item[prompt]));
+ for(let i=candidates.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[candidates[i],candidates[j]]=[candidates[j],candidates[i]];}
+ for(const x of candidates){const v=normalize(x[key]);if(v&&!seen.has(v)){seen.add(v);options.push(v);if(options.length===3)break;}}
+ options.push(answer);for(let i=options.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[options[i],options[j]]=[options[j],options[i]];}return {answer,options};
+}
+export function mountStudy(root,lesson,vi){
+ const tr=(k,v)=>vi?v:k;const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
+ const btn=(text,fn)=>{const b=el('button',text,'v2-study-button');b.type='button';b.onclick=fn;return b};
+ let storage;try{storage=globalThis.localStorage}catch{} let progress=loadProgress(storage),mode='list',reverse=false,index=0,flipped=false,filter='all',query='',rate=1,auto=false;
+ const shell=el('section','','v2-study'),toolbar=el('div','','v2-study-controls'),status=el('p'),body=el('div');status.setAttribute('role','status');root.append(shell);shell.append(toolbar,status,body);
+ const save=(item,correct)=>{progress=record(progress,item.id,correct);try{storage.setItem(STORAGE_KEY,JSON.stringify(progress));return true}catch{return false}};
+ const speak=text=>{if(!speakKorean(text,rate))status.textContent=tr('한국어 음성을 사용할 수 없습니다.','Chưa có giọng Hàn trên thiết bị. Hãy thử lại hoặc cài giọng tiếng Hàn.');};
+ const items=()=>lesson.items.filter(x=>(filter==='all'||(filter==='wrong'?progress[x.id]?.wrong:progress[x.id]?.due<=Date.now()))&&[x.ko,x.vi,x.hanja,x.han_viet].some(v=>normalize(v).toLowerCase().includes(query.toLowerCase())));
+ const reset=()=>{index=0;flipped=false;render()};
+ const details=(card,x)=>{for(const [k,v] of [['ko','vi'],['phrase_ko','phrase_vi'],['example_ko','example_vi']])if(x[k]){const line=el('div','','v2-study-line');line.append(el('strong',x[k]),btn('🔊',()=>speak(x[k])),el('span',x[v]||''));card.append(line)}if(x.hanja)card.append(el('p',`${x.hanja} · ${x.han_viet||''}`));if(x.pos)card.append(el('small',x.pos));};
+ for(const [m,k,v] of [['list','목록','Danh sách'],['flash','카드','Flashcard'],['quiz','퀴즈','Quiz'],['typing','쓰기','Gõ từ']])toolbar.append(btn(tr(k,v),()=>{mode=m;reset()}));
+ if(lesson.items.some(x=>x.hanja&&x.han_viet)){for(const [m,k,v] of [['hanja-ko','한자 → 한글','Chữ Hán → Hangul'],['hanja-vi','한글 → 한자음','Hangul → Âm Hán Việt'],['hanja-family','같은 한자','Nhóm cùng chữ Hán']])toolbar.append(btn(tr(k,v),()=>{mode=m;reset()}));}
+ toolbar.append(btn(tr('방향 전환','Đổi chiều Hàn–Việt'),()=>{reverse=!reverse;reset()}),btn(tr('속도 변경','Đổi tốc độ 1x / 0.8x'),()=>{rate=rate===1?.8:1;render()}));
+ const search=el('input');search.type='search';search.placeholder=tr('검색','Tìm trong bài');search.setAttribute('aria-label',search.placeholder);search.oninput=()=>{query=search.value;reset()};toolbar.append(search);
+ const select=el('select');select.setAttribute('aria-label',tr('복습 범위','Phạm vi ôn tập'));for(const [v,k,t] of [['all','전체','Tất cả'],['wrong','오답','Từ sai'],['due','복습 예정','Đến hạn SRS']]){const o=el('option',tr(k,t));o.value=v;select.append(o)}select.onchange=()=>{filter=select.value;reset()};toolbar.append(select);
+ const autoLabel=el('label',tr('자동 발음','Tự động đọc'));const check=el('input');check.type='checkbox';check.onchange=()=>{auto=check.checked};autoLabel.prepend(check);toolbar.append(autoLabel);
+ function render(){const pool=items();index=Math.min(index,Math.max(0,pool.length-1));body.replaceChildren();status.textContent=`${lesson.items.filter(x=>progress[x.id]?.streak>0).length}/${lesson.items.length} ${tr('학습','đã nhớ')} · ${pool.length} ${tr('개','từ')} · ${rate}x`;
+ if(!pool.length){body.append(el('p',tr('어휘가 없습니다.','Không có từ phù hợp.')));return;}
+ if(mode==='list'){const grid=el('div','','v2-library-grid');for(const x of pool){const card=el('article','','v2-library-card');details(card,x);grid.append(card)}body.append(grid);return;}
+ const x=pool[index],card=el('article','','v2-library-card');body.append(card);card.append(el('small',`${index+1}/${pool.length}`));
+ const next=delta=>{index=(index+delta+pool.length)%pool.length;flipped=false;render();if(auto&&!reverse&&['flash','quiz'].includes(mode))speak(items()[index]?.ko)};
+ const grade=correct=>{const persisted=save(x,correct);status.textContent=(correct?tr('정답','Chính xác'):tr('오답','Chưa đúng'))+(!persisted?tr(' · 저장 불가',' · Không lưu được tiến độ'):'');};
+ if(mode==='flash'){card.append(el('h3',flipped?(reverse?x.ko:x.vi):(reverse?x.vi:x.ko)),btn(tr('뒤집기','Lật thẻ'),()=>{flipped=!flipped;render()}));if(flipped){details(card,x);card.append(btn(tr('알아요','Đã nhớ'),()=>{grade(true);next(1)}),btn(tr('다시 공부','Chưa nhớ'),()=>{grade(false);next(1)}));}else if(!reverse)card.append(btn('🔊',()=>speak(x.ko)));}
+ else if(mode==='hanja-family'){card.append(el('h3',x.hanja||''));details(card,x);const related=relatedHanja(x,lesson.items);card.append(el('h4',tr('같은 한자 (이 과)','Cùng chữ Hán (trong bài)')));if(!related.length)card.append(el('p',tr('없음','Không có từ liên quan trong bài.')));for(const y of related)details(card,y);}
+ else if(mode==='hanja-ko'||mode==='hanja-vi'){const q=hanjaQuiz(x,lesson.items,mode);card.append(el('h3',q.prompt));const answers=el('div','','v2-study-controls');for(const a of q.options){answers.append(btn(a,()=>{for(const b of answers.children)b.disabled=true;grade(a===q.answer);card.append(el('p',`${tr('정답','Đáp án')}: ${q.answer}`));details(card,x)}))}card.append(answers);}
+ else if(mode==='quiz'){const q=quizOptions(x,lesson.items,reverse);card.append(el('h3',reverse?x.vi:x.ko));const answers=el('div','','v2-study-controls');for(const a of q.options){const b=btn(a,()=>{for(const child of answers.children)child.disabled=true;grade(a===q.answer);card.append(el('p',`${tr('정답','Đáp án')}: ${q.answer}`));details(card,x)});answers.append(b)}card.append(answers);}
+ else{card.append(el('h3',x.vi));const input=el('input');input.lang='ko';input.autocomplete='off';input.setAttribute('aria-label',tr('한국어 입력','Nhập tiếng Hàn'));const submit=btn(tr('확인','Kiểm tra'),()=>{if(!normalize(input.value))return;grade(normalize(input.value)===normalize(x.ko));submit.disabled=true;input.disabled=true;details(card,x)});input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&!submit.disabled)submit.click()};card.append(input,submit);}
+ card.append(btn(tr('이전','Trước'),()=>next(-1)),btn(tr('다음','Tiếp'),()=>next(1)));
+ }
+ render();
+}

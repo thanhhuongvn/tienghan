@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-031",
+  "items": [
+    {
+      "id": "topik-hanja-1020",
+      "ko": "여고",
+      "ko_original": "여고01",
+      "vi": "trường trung học phổ thông nữ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1021,
+        "number": 1020,
+        "original_values": {
+          "STT": 1020,
+          "Từ vựng": "여고01",
+          "Chữ Hán": "女高",
+          "Âm Hán–Việt": "nữ cao",
+          "Nghĩa tiếng Việt": "trường trung học phổ thông nữ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2307
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "女高",
+      "han_viet": "nữ cao",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1021",
+      "ko": "여관",
+      "ko_original": "여관03",
+      "vi": "nhà nghỉ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1022,
+        "number": 1021,
+        "original_values": {
+          "STT": 1021,
+          "Từ vựng": "여관03",
+          "Chữ Hán": "旅館",
+          "Âm Hán–Việt": "lữ quán",
+          "Nghĩa tiếng Việt": "nhà nghỉ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2308
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "旅館",
+      "han_viet": "lữ quán",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1023",
+      "ko": "여부",
+      "ko_original": "여부01",
+      "vi": "có hay không",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1024,
+        "number": 1023,
+        "original_values": {
+          "STT": 1023,
+          "Từ vựng": "여부01",
+          "Chữ Hán": "與否",
+          "Âm Hán–Việt": "dữ phủ",
+          "Nghĩa tiếng Việt": "có hay không",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2313
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "與否",
+      "han_viet": "dữ phủ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1025",
+      "ko": "여유",
+      "ko_original": "여유",
+      "vi": "sự dư dả, sự thư thả",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1026,
+        "number": 1025,
+        "original_values": {
+          "STT": 1025,
+          "Từ vựng": "여유",
+          "Chữ Hán": "餘裕",
+          "Âm Hán–Việt": "dư dụ",
+          "Nghĩa tiếng Việt": "sự dư dả, sự thư thả",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2314
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "餘裕",
+      "han_viet": "dư dụ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1026",
+      "ko": "여인",
+      "ko_original": "여인01",
+      "vi": "phụ nữ, nữ giới",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1027,
+        "number": 1026,
+        "original_values": {
+          "STT": 1026,
+          "Từ vựng": "여인01",
+          "Chữ Hán": "女人",
+          "Âm Hán–Việt": "nữ nhân",
+          "Nghĩa tiếng Việt": "phụ nữ, nữ giới",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2315
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "女人",
+      "han_viet": "nữ nhân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1031",
+      "ko": "역할",
+      "ko_original": "역할",
+      "vi": "vai trò, nhiệm vụ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1032,
+        "number": 1031,
+        "original_values": {
+          "STT": 1031,
+          "Từ vựng": "역할",
+          "Chữ Hán": "役割",
+          "Âm Hán–Việt": "dịch cát",
+          "Nghĩa tiếng Việt": "vai trò, nhiệm vụ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2319
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "役割",
+      "han_viet": "dịch cát",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1032",
+      "ko": "연간",
+      "ko_original": "연간02",
+      "vi": "trong một năm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1033,
+        "number": 1032,
+        "original_values": {
+          "STT": 1032,
+          "Từ vựng": "연간02",
+          "Chữ Hán": "年間",
+          "Âm Hán–Việt": "niên gian",
+          "Nghĩa tiếng Việt": "trong một năm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2321
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "年間",
+      "han_viet": "niên gian",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1034",
+      "ko": "연고",
+      "ko_original": "연고04",
+      "vi": "thuốc mỡ, thuốc bôi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1035,
+        "number": 1034,
+        "original_values": {
+          "STT": 1034,
+          "Từ vựng": "연고04",
+          "Chữ Hán": "軟膏",
+          "Âm Hán–Việt": "nhuyễn cao",
+          "Nghĩa tiếng Việt": "thuốc mỡ, thuốc bôi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2322
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "軟膏",
+      "han_viet": "nhuyễn cao",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1035",
+      "ko": "연관",
+      "ko_original": "연관06",
+      "vi": "sự liên hệ, sự liên quan",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1036,
+        "number": 1035,
+        "original_values": {
+          "STT": 1035,
+          "Từ vựng": "연관06",
+          "Chữ Hán": "聯關",
+          "Âm Hán–Việt": "liên quan",
+          "Nghĩa tiếng Việt": "sự liên hệ, sự liên quan",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2323
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "聯關",
+      "han_viet": "liên quan",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1036",
+      "ko": "연구",
+      "ko_original": "연구03",
+      "vi": "sự nghiên cứu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1037,
+        "number": 1036,
+        "original_values": {
+          "STT": 1036,
+          "Từ vựng": "연구03",
+          "Chữ Hán": "硏究",
+          "Âm Hán–Việt": "nghiên cứu",
+          "Nghĩa tiếng Việt": "sự nghiên cứu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2324
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "硏究",
+      "han_viet": "nghiên cứu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1038",
+      "ko": "연기",
+      "ko_original": "연기05",
+      "vi": "hoãn, dời lại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1039,
+        "number": 1038,
+        "original_values": {
+          "STT": 1038,
+          "Từ vựng": "연기05",
+          "Chữ Hán": "延期",
+          "Âm Hán–Việt": "diên kỳ",
+          "Nghĩa tiếng Việt": "hoãn, dời lại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2330
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "延期",
+      "han_viet": "diên kỳ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1039",
+      "ko": "연기",
+      "ko_original": "연기09",
+      "vi": "khói",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1040,
+        "number": 1039,
+        "original_values": {
+          "STT": 1039,
+          "Từ vựng": "연기09",
+          "Chữ Hán": "煙氣",
+          "Âm Hán–Việt": "yên khí",
+          "Nghĩa tiếng Việt": "khói",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2331
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "煙氣",
+      "han_viet": "yên khí",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1040",
+      "ko": "연기",
+      "ko_original": "연기10",
+      "vi": "diễn xuất",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1041,
+        "number": 1040,
+        "original_values": {
+          "STT": 1040,
+          "Từ vựng": "연기10",
+          "Chữ Hán": "演技",
+          "Âm Hán–Việt": "diễn kỹ",
+          "Nghĩa tiếng Việt": "diễn xuất",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2332
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "演技",
+      "han_viet": "diễn kỹ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1041",
+      "ko": "연도",
+      "ko_original": "연도01",
+      "vi": "năm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1042,
+        "number": 1041,
+        "original_values": {
+          "STT": 1041,
+          "Từ vựng": "연도01",
+          "Chữ Hán": "年度",
+          "Âm Hán–Việt": "niên độ",
+          "Nghĩa tiếng Việt": "năm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2334
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "年度",
+      "han_viet": "niên độ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1043",
+      "ko": "연령",
+      "ko_original": "연령01",
+      "vi": "độ tuổi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1044,
+        "number": 1043,
+        "original_values": {
+          "STT": 1043,
+          "Từ vựng": "연령01",
+          "Chữ Hán": "年齡",
+          "Âm Hán–Việt": "niên linh",
+          "Nghĩa tiếng Việt": "độ tuổi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2336
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "年齡",
+      "han_viet": "niên linh",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1045",
+      "ko": "연봉",
+      "ko_original": "연봉02",
+      "vi": "lương hàng năm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1046,
+        "number": 1045,
+        "original_values": {
+          "STT": 1045,
+          "Từ vựng": "연봉02",
+          "Chữ Hán": "年俸",
+          "Âm Hán–Việt": "niên bổng",
+          "Nghĩa tiếng Việt": "lương hàng năm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2338
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "年俸",
+      "han_viet": "niên bổng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1046",
+      "ko": "연설",
+      "ko_original": "연설02",
+      "vi": "sự diễn thuyết, sự phát biểu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1047,
+        "number": 1046,
+        "original_values": {
+          "STT": 1046,
+          "Từ vựng": "연설02",
+          "Chữ Hán": "演說",
+          "Âm Hán–Việt": "diễn thuyết",
+          "Nghĩa tiếng Việt": "sự diễn thuyết, sự phát biểu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2339
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "演說",
+      "han_viet": "diễn thuyết",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1048",
+      "ko": "연속",
+      "ko_original": "연속02",
+      "vi": "sự liên tục",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1049,
+        "number": 1048,
+        "original_values": {
+          "STT": 1048,
+          "Từ vựng": "연속02",
+          "Chữ Hán": "連續",
+          "Âm Hán–Việt": "liên tục",
+          "Nghĩa tiếng Việt": "sự liên tục",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2340
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "連續",
+      "han_viet": "liên tục",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1050",
+      "ko": "연애",
+      "ko_original": "연애05",
+      "vi": "sự yêu đương",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1051,
+        "number": 1050,
+        "original_values": {
+          "STT": 1050,
+          "Từ vựng": "연애05",
+          "Chữ Hán": "戀愛",
+          "Âm Hán–Việt": "luyến ái",
+          "Nghĩa tiếng Việt": "sự yêu đương",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2341
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "戀愛",
+      "han_viet": "luyến ái",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1051",
+      "ko": "연인",
+      "ko_original": "연인06",
+      "vi": "người yêu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1052,
+        "number": 1051,
+        "original_values": {
+          "STT": 1051,
+          "Từ vựng": "연인06",
+          "Chữ Hán": "戀人",
+          "Âm Hán–Việt": "luyến nhân",
+          "Nghĩa tiếng Việt": "người yêu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2342
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "戀人",
+      "han_viet": "luyến nhân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1052",
+      "ko": "연장",
+      "ko_original": "연장05",
+      "vi": "sự gia hạn, sự thêm, sự tăng cường thêm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1053,
+        "number": 1052,
+        "original_values": {
+          "STT": 1052,
+          "Từ vựng": "연장05",
+          "Chữ Hán": "延長",
+          "Âm Hán–Việt": "diên trường",
+          "Nghĩa tiếng Việt": "sự gia hạn, sự thêm, sự tăng cường thêm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2343
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "延長",
+      "han_viet": "diên trường",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1053",
+      "ko": "연주",
+      "ko_original": "연주06",
+      "vi": "biểu diễn, trình diễn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1054,
+        "number": 1053,
+        "original_values": {
+          "STT": 1053,
+          "Từ vựng": "연주06",
+          "Chữ Hán": "演奏",
+          "Âm Hán–Việt": "diễn tấu",
+          "Nghĩa tiếng Việt": "biểu diễn, trình diễn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2344
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "演奏",
+      "han_viet": "diễn tấu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1054",
+      "ko": "연체",
+      "ko_original": "연체01",
+      "vi": "sự quá hạn, sự khất nợ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1055,
+        "number": 1054,
+        "original_values": {
+          "STT": 1054,
+          "Từ vựng": "연체01",
+          "Chữ Hán": "延滯",
+          "Âm Hán–Việt": "diên trệ",
+          "Nghĩa tiếng Việt": "sự quá hạn, sự khất nợ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2346
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "延滯",
+      "han_viet": "diên trệ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1055",
+      "ko": "연출",
+      "ko_original": "연출02",
+      "vi": "sự đạo diễn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1056,
+        "number": 1055,
+        "original_values": {
+          "STT": 1055,
+          "Từ vựng": "연출02",
+          "Chữ Hán": "演出",
+          "Âm Hán–Việt": "diễn xuất",
+          "Nghĩa tiếng Việt": "sự đạo diễn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2348
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "演出",
+      "han_viet": "diễn xuất",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1056",
+      "ko": "연탄",
+      "ko_original": "연탄03",
+      "vi": "than tổ ong",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1057,
+        "number": 1056,
+        "original_values": {
+          "STT": 1056,
+          "Từ vựng": "연탄03",
+          "Chữ Hán": "煉炭",
+          "Âm Hán–Việt": "luyện thán",
+          "Nghĩa tiếng Việt": "than tổ ong",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2349
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "煉炭",
+      "han_viet": "luyện thán",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

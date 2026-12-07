@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-009",
+  "items": [
+    {
+      "id": "topik-intermediate-1030",
+      "ko": "관객",
+      "ko_original": "관객",
+      "vi": "khán giả, người xem, quan khách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 204,
+        "number": 1030,
+        "original_values": {
+          "STT": 1030,
+          "Từ vựng": "관객",
+          "Nghĩa tiếng Việt": "khán giả, người xem, quan khách",
+          "Cụm từ": "관객이 모여들다",
+          "Dịch nghĩa": "khán giả đang tụ tập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "관객이 모여들다",
+      "phrase_vi": "khán giả đang tụ tập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1031",
+      "ko": "관계자",
+      "ko_original": "관계자",
+      "vi": "người có liên quan, người có phận sự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 205,
+        "number": 1031,
+        "original_values": {
+          "STT": 1031,
+          "Từ vựng": "관계자",
+          "Nghĩa tiếng Việt": "người có liên quan, người có phận sự",
+          "Cụm từ": "관계자를 만나다",
+          "Dịch nghĩa": "gặp người có liên quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "관계자를 만나다",
+      "phrase_vi": "gặp người có liên quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1032",
+      "ko": "관람",
+      "ko_original": "관람",
+      "vi": "xem, thưởng thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 206,
+        "number": 1032,
+        "original_values": {
+          "STT": 1032,
+          "Từ vựng": "관람",
+          "Nghĩa tiếng Việt": "xem, thưởng thức",
+          "Cụm từ": "연극 관람",
+          "Dịch nghĩa": "xem kịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연극 관람",
+      "phrase_vi": "xem kịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1033",
+      "ko": "관람객",
+      "ko_original": "관람객",
+      "vi": "khách tham quan, người xem",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 207,
+        "number": 1033,
+        "original_values": {
+          "STT": 1033,
+          "Từ vựng": "관람객",
+          "Nghĩa tiếng Việt": "khách tham quan, người xem",
+          "Cụm từ": "영화 관람객",
+          "Dịch nghĩa": "người xem phim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영화 관람객",
+      "phrase_vi": "người xem phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1034",
+      "ko": "관련",
+      "ko_original": "관련",
+      "vi": "sự liên quan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 208,
+        "number": 1034,
+        "original_values": {
+          "STT": 1034,
+          "Từ vựng": "관련",
+          "Nghĩa tiếng Việt": "sự liên quan",
+          "Cụm từ": "관련이 있다",
+          "Dịch nghĩa": "có liên quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "관련이 있다",
+      "phrase_vi": "có liên quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1035",
+      "ko": "관리",
+      "ko_original": "관리04",
+      "vi": "quản lý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 209,
+        "number": 1035,
+        "original_values": {
+          "STT": 1035,
+          "Từ vựng": "관리04",
+          "Nghĩa tiếng Việt": "quản lý",
+          "Cụm từ": "학생 관리",
+          "Dịch nghĩa": "quản lý học sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "학생 관리",
+      "phrase_vi": "quản lý học sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1036",
+      "ko": "관심사",
+      "ko_original": "관심사",
+      "vi": "mối quan tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 210,
+        "number": 1036,
+        "original_values": {
+          "STT": 1036,
+          "Từ vựng": "관심사",
+          "Nghĩa tiếng Việt": "mối quan tâm",
+          "Cụm từ": "관심사가 다르다",
+          "Dịch nghĩa": "mối quan tâm khác nhau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "관심사가 다르다",
+      "phrase_vi": "mối quan tâm khác nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1037",
+      "ko": "관점",
+      "ko_original": "관점02",
+      "vi": "quan điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 211,
+        "number": 1037,
+        "original_values": {
+          "STT": 1037,
+          "Từ vựng": "관점02",
+          "Nghĩa tiếng Việt": "quan điểm",
+          "Cụm từ": "관점이 다르다",
+          "Dịch nghĩa": "có quan điểm khác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "관점이 다르다",
+      "phrase_vi": "có quan điểm khác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1038",
+      "ko": "관찰",
+      "ko_original": "관찰01",
+      "vi": "sự quan sát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 212,
+        "number": 1038,
+        "original_values": {
+          "STT": 1038,
+          "Từ vựng": "관찰01",
+          "Nghĩa tiếng Việt": "sự quan sát",
+          "Cụm từ": "식물 관찰",
+          "Dịch nghĩa": "quan sát thực vật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식물 관찰",
+      "phrase_vi": "quan sát thực vật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1039",
+      "ko": "광경",
+      "ko_original": "광경",
+      "vi": "quang cảnh, cảnh tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 213,
+        "number": 1039,
+        "original_values": {
+          "STT": 1039,
+          "Từ vựng": "광경",
+          "Nghĩa tiếng Việt": "quang cảnh, cảnh tượng",
+          "Cụm từ": "광경을 보다",
+          "Dịch nghĩa": "nhìn cảnh tượng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "광경을 보다",
+      "phrase_vi": "nhìn cảnh tượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1040",
+      "ko": "괴로움",
+      "ko_original": "괴로움",
+      "vi": "nỗi khổ, sự đau khổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 214,
+        "number": 1040,
+        "original_values": {
+          "STT": 1040,
+          "Từ vựng": "괴로움",
+          "Nghĩa tiếng Việt": "nỗi khổ, sự đau khổ",
+          "Cụm từ": "괴로움을 당하다",
+          "Dịch nghĩa": "chịu khổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "괴로움을 당하다",
+      "phrase_vi": "chịu khổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1041",
+      "ko": "교내",
+      "ko_original": "교내01",
+      "vi": "trong trường học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 215,
+        "number": 1041,
+        "original_values": {
+          "STT": 1041,
+          "Từ vựng": "교내01",
+          "Nghĩa tiếng Việt": "trong trường học",
+          "Cụm từ": "교내 방송",
+          "Dịch nghĩa": "phát thanh trong trường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교내 방송",
+      "phrase_vi": "phát thanh trong trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1042",
+      "ko": "교대",
+      "ko_original": "교대01",
+      "vi": "ca, phiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 216,
+        "number": 1042,
+        "original_values": {
+          "STT": 1042,
+          "Từ vựng": "교대01",
+          "Nghĩa tiếng Việt": "ca, phiên",
+          "Cụm từ": "교대 근무",
+          "Dịch nghĩa": "làm việc theo ca luân phiên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교대 근무",
+      "phrase_vi": "làm việc theo ca luân phiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1043",
+      "ko": "교류",
+      "ko_original": "교류01",
+      "vi": "sự giao lưu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 217,
+        "number": 1043,
+        "original_values": {
+          "STT": 1043,
+          "Từ vựng": "교류01",
+          "Nghĩa tiếng Việt": "sự giao lưu",
+          "Cụm từ": "문화 교류",
+          "Dịch nghĩa": "sự trao đổi văn hóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문화 교류",
+      "phrase_vi": "sự trao đổi văn hóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1044",
+      "ko": "교복",
+      "ko_original": "교복01",
+      "vi": "đồng phục học sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 218,
+        "number": 1044,
+        "original_values": {
+          "STT": 1044,
+          "Từ vựng": "교복01",
+          "Nghĩa tiếng Việt": "đồng phục học sinh",
+          "Cụm từ": "교복을 입다",
+          "Dịch nghĩa": "mặc đồng phục học sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교복을 입다",
+      "phrase_vi": "mặc đồng phục học sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1045",
+      "ko": "교양",
+      "ko_original": "교양02",
+      "vi": "học thức, tri thức, học vấn, kiến thức đại cương, kiến thức chung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 219,
+        "number": 1045,
+        "original_values": {
+          "STT": 1045,
+          "Từ vựng": "교양02",
+          "Nghĩa tiếng Việt": "học thức, tri thức, học vấn, kiến thức đại cương, kiến thức chung",
+          "Cụm từ": "교양을 쌓다",
+          "Dịch nghĩa": "xây dựng nền giáo dục của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교양을 쌓다",
+      "phrase_vi": "xây dựng nền giáo dục của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1046",
+      "ko": "교외",
+      "ko_original": "교외01",
+      "vi": "vùng ngoại ô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 220,
+        "number": 1046,
+        "original_values": {
+          "STT": 1046,
+          "Từ vựng": "교외01",
+          "Nghĩa tiếng Việt": "vùng ngoại ô",
+          "Cụm từ": "교외로 나가다",
+          "Dịch nghĩa": "đến vùng ngoại ô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교외로 나가다",
+      "phrase_vi": "đến vùng ngoại ô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1047",
+      "ko": "교육비",
+      "ko_original": "교육비",
+      "vi": "phí giáo dục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 221,
+        "number": 1047,
+        "original_values": {
+          "STT": 1047,
+          "Từ vựng": "교육비",
+          "Nghĩa tiếng Việt": "phí giáo dục",
+          "Cụm từ": "교육비로 지출하다",
+          "Dịch nghĩa": "chi phí giáo dục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교육비로 지출하다",
+      "phrase_vi": "chi phí giáo dục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1048",
+      "ko": "교육자",
+      "ko_original": "교육자",
+      "vi": "nhà giáo, nhà giáo dục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 222,
+        "number": 1048,
+        "original_values": {
+          "STT": 1048,
+          "Từ vựng": "교육자",
+          "Nghĩa tiếng Việt": "nhà giáo, nhà giáo dục",
+          "Cụm từ": "교육자를 배출하다",
+          "Dịch nghĩa": "đào tạo các nhà giáo dục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교육자를 배출하다",
+      "phrase_vi": "đào tạo các nhà giáo dục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1049",
+      "ko": "교장",
+      "ko_original": "교장03",
+      "vi": "hiệu trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 223,
+        "number": 1049,
+        "original_values": {
+          "STT": 1049,
+          "Từ vựng": "교장03",
+          "Nghĩa tiếng Việt": "hiệu trưởng",
+          "Cụm từ": "초등학교 교장",
+          "Dịch nghĩa": "giám đốc trường tiểu học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초등학교 교장",
+      "phrase_vi": "giám đốc trường tiểu học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1050",
+      "ko": "교재",
+      "ko_original": "교재01",
+      "vi": "giáo trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 224,
+        "number": 1050,
+        "original_values": {
+          "STT": 1050,
+          "Từ vựng": "교재01",
+          "Nghĩa tiếng Việt": "giáo trình",
+          "Cụm từ": "학습 교재",
+          "Dịch nghĩa": "tài liệu học tập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "학습 교재",
+      "phrase_vi": "tài liệu học tập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1051",
+      "ko": "교체",
+      "ko_original": "교체01",
+      "vi": "sự thay thế, sự thay đổi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 225,
+        "number": 1051,
+        "original_values": {
+          "STT": 1051,
+          "Từ vựng": "교체01",
+          "Nghĩa tiếng Việt": "sự thay thế, sự thay đổi",
+          "Cụm từ": "건전지 교체",
+          "Dịch nghĩa": "thay thế nhà vệ sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건전지 교체",
+      "phrase_vi": "thay thế nhà vệ sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1052",
+      "ko": "교통수단",
+      "ko_original": "교통수단",
+      "vi": "phương tiện giao thông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 226,
+        "number": 1052,
+        "original_values": {
+          "STT": 1052,
+          "Từ vựng": "교통수단",
+          "Nghĩa tiếng Việt": "phương tiện giao thông",
+          "Cụm từ": "교통수단을 이용하다",
+          "Dịch nghĩa": "sử dụng phương tiện giao thông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교통수단을 이용하다",
+      "phrase_vi": "sử dụng phương tiện giao thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1053",
+      "ko": "교통편",
+      "ko_original": "교통편",
+      "vi": "phương tiện giao thông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 227,
+        "number": 1053,
+        "original_values": {
+          "STT": 1053,
+          "Từ vựng": "교통편",
+          "Nghĩa tiếng Việt": "phương tiện giao thông",
+          "Cụm từ": "교통편을 예약하다",
+          "Dịch nghĩa": "đặt vé"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교통편을 예약하다",
+      "phrase_vi": "đặt vé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1054",
+      "ko": "교포",
+      "ko_original": "교포02",
+      "vi": "kiều bào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 228,
+        "number": 1054,
+        "original_values": {
+          "STT": 1054,
+          "Từ vựng": "교포02",
+          "Nghĩa tiếng Việt": "kiều bào",
+          "Cụm từ": "재일 교포",
+          "Dịch nghĩa": "kiều bào Hàn Quốc tại Nhật Bản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재일 교포",
+      "phrase_vi": "kiều bào Hàn Quốc tại Nhật Bản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

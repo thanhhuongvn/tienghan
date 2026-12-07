@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-052",
+  "items": [
+    {
+      "id": "topik-intermediate-2107",
+      "ko": "시내버스",
+      "ko_original": "시내버스",
+      "vi": "xe buýt nội thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1281,
+        "number": 2107,
+        "original_values": {
+          "STT": 2107,
+          "Từ vựng": "시내버스",
+          "Nghĩa tiếng Việt": "xe buýt nội thành",
+          "Cụm từ": "시내버스를 타다",
+          "Dịch nghĩa": "đi bằng xe buýt nội thành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시내버스를 타다",
+      "phrase_vi": "đi bằng xe buýt nội thành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2108",
+      "ko": "시대",
+      "ko_original": "시대02",
+      "vi": "thời đại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1282,
+        "number": 2108,
+        "original_values": {
+          "STT": 2108,
+          "Từ vựng": "시대02",
+          "Nghĩa tiếng Việt": "thời đại",
+          "Cụm từ": "조선 시대",
+          "Dịch nghĩa": "thời đại thủy thuyền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조선 시대",
+      "phrase_vi": "thời đại thủy thuyền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2109",
+      "ko": "시댁",
+      "ko_original": "시댁",
+      "vi": "nhà chồng, gia đình bên chồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1283,
+        "number": 2109,
+        "original_values": {
+          "STT": 2109,
+          "Từ vựng": "시댁",
+          "Nghĩa tiếng Việt": "nhà chồng, gia đình bên chồng",
+          "Cụm từ": "시댁에 가다",
+          "Dịch nghĩa": "đi đến nhà chồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시댁에 가다",
+      "phrase_vi": "đi đến nhà chồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2110",
+      "ko": "시도",
+      "ko_original": "시도07",
+      "vi": "sự thử nghiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1284,
+        "number": 2110,
+        "original_values": {
+          "STT": 2110,
+          "Từ vựng": "시도07",
+          "Nghĩa tiếng Việt": "sự thử nghiệm",
+          "Cụm từ": "시도가 성공하다",
+          "Dịch nghĩa": "cố gắng thành công"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시도가 성공하다",
+      "phrase_vi": "cố gắng thành công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2111",
+      "ko": "시디",
+      "ko_original": "시디01",
+      "vi": "đĩa CD",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1285,
+        "number": 2111,
+        "original_values": {
+          "STT": 2111,
+          "Từ vựng": "시디01",
+          "Nghĩa tiếng Việt": "đĩa CD",
+          "Cụm từ": "시디를 굽다",
+          "Dịch nghĩa": "làm một đĩa CD"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시디를 굽다",
+      "phrase_vi": "làm một đĩa CD",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2112",
+      "ko": "시력",
+      "ko_original": "시력01",
+      "vi": "thị lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1286,
+        "number": 2112,
+        "original_values": {
+          "STT": 2112,
+          "Từ vựng": "시력01",
+          "Nghĩa tiếng Việt": "thị lực",
+          "Cụm từ": "시력이 좋다",
+          "Dịch nghĩa": "cô ấy có thị lực tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시력이 좋다",
+      "phrase_vi": "cô ấy có thị lực tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2113",
+      "ko": "시리즈",
+      "ko_original": "시리즈",
+      "vi": "sê ri",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1287,
+        "number": 2113,
+        "original_values": {
+          "STT": 2113,
+          "Từ vựng": "시리즈",
+          "Nghĩa tiếng Việt": "sê ri",
+          "Cụm từ": "시리즈로 방영되다",
+          "Dịch nghĩa": "nó được phát sóng như một bộ phim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시리즈로 방영되다",
+      "phrase_vi": "nó được phát sóng như một bộ phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2114",
+      "ko": "시멘트",
+      "ko_original": "시멘트",
+      "vi": "xi măng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1288,
+        "number": 2114,
+        "original_values": {
+          "STT": 2114,
+          "Từ vựng": "시멘트",
+          "Nghĩa tiếng Việt": "xi măng",
+          "Cụm từ": "시멘트가 굳다",
+          "Dịch nghĩa": "chất xăng cứng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시멘트가 굳다",
+      "phrase_vi": "chất xăng cứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2115",
+      "ko": "시부모",
+      "ko_original": "시부모",
+      "vi": "bố mẹ chồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1289,
+        "number": 2115,
+        "original_values": {
+          "STT": 2115,
+          "Từ vựng": "시부모",
+          "Nghĩa tiếng Việt": "bố mẹ chồng",
+          "Cụm từ": "시부모에게 효도하다",
+          "Dịch nghĩa": "hiếu thảo với bố mẹ chồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시부모에게 효도하다",
+      "phrase_vi": "hiếu thảo với bố mẹ chồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2116",
+      "ko": "시선",
+      "ko_original": "시선03",
+      "vi": "ánh mắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1290,
+        "number": 2116,
+        "original_values": {
+          "STT": 2116,
+          "Từ vựng": "시선03",
+          "Nghĩa tiếng Việt": "ánh mắt",
+          "Cụm từ": "시선이 마주치다",
+          "Dịch nghĩa": "ánh mắt chạm nhau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시선이 마주치다",
+      "phrase_vi": "ánh mắt chạm nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2117",
+      "ko": "시설",
+      "ko_original": "시설03",
+      "vi": "công trình, trang thiết bị, việc lắp đặt công trình, việc xây dựng công trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1291,
+        "number": 2117,
+        "original_values": {
+          "STT": 2117,
+          "Từ vựng": "시설03",
+          "Nghĩa tiếng Việt": "công trình, trang thiết bị, việc lắp đặt công trình, việc xây dựng công trình",
+          "Cụm từ": "시설에 투자하다",
+          "Dịch nghĩa": "đầu tư vào công trình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시설에 투자하다",
+      "phrase_vi": "đầu tư vào công trình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2118",
+      "ko": "시스템",
+      "ko_original": "시스템",
+      "vi": "hệ thống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1292,
+        "number": 2118,
+        "original_values": {
+          "STT": 2118,
+          "Từ vựng": "시스템",
+          "Nghĩa tiếng Việt": "hệ thống",
+          "Cụm từ": "시스템을 개선하다",
+          "Dịch nghĩa": "cải thiện hệ thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시스템을 개선하다",
+      "phrase_vi": "cải thiện hệ thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2119",
+      "ko": "시아버지",
+      "ko_original": "시아버지",
+      "vi": "bố chồng, cha chồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1293,
+        "number": 2119,
+        "original_values": {
+          "STT": 2119,
+          "Từ vựng": "시아버지",
+          "Nghĩa tiếng Việt": "bố chồng, cha chồng",
+          "Cụm từ": "시아버지를 모시다",
+          "Dịch nghĩa": "chăm sóc bố chồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시아버지를 모시다",
+      "phrase_vi": "chăm sóc bố chồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2120",
+      "ko": "시야",
+      "ko_original": "시야03",
+      "vi": "tầm nhìn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1294,
+        "number": 2120,
+        "original_values": {
+          "STT": 2120,
+          "Từ vựng": "시야03",
+          "Nghĩa tiếng Việt": "tầm nhìn",
+          "Cụm từ": "시야를 가리다",
+          "Dịch nghĩa": "che khuất tầm nhìn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시야를 가리다",
+      "phrase_vi": "che khuất tầm nhìn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2121",
+      "ko": "시외",
+      "ko_original": "시외01",
+      "vi": "ngoại ô, ngoại thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1295,
+        "number": 2121,
+        "original_values": {
+          "STT": 2121,
+          "Từ vựng": "시외01",
+          "Nghĩa tiếng Việt": "ngoại ô, ngoại thành",
+          "Cụm từ": "시외로 나가다",
+          "Dịch nghĩa": "ra ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시외로 나가다",
+      "phrase_vi": "ra ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2122",
+      "ko": "시외버스",
+      "ko_original": "시외버스",
+      "vi": "xe buýt ngoại thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1296,
+        "number": 2122,
+        "original_values": {
+          "STT": 2122,
+          "Từ vựng": "시외버스",
+          "Nghĩa tiếng Việt": "xe buýt ngoại thành",
+          "Cụm từ": "시외버스를 타다",
+          "Dịch nghĩa": "đi bằng xe buýt ngoại thành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시외버스를 타다",
+      "phrase_vi": "đi bằng xe buýt ngoại thành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2123",
+      "ko": "시인",
+      "ko_original": "시인10",
+      "vi": "thi nhân, nhà thơ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1297,
+        "number": 2123,
+        "original_values": {
+          "STT": 2123,
+          "Từ vựng": "시인10",
+          "Nghĩa tiếng Việt": "thi nhân, nhà thơ",
+          "Cụm từ": "여류 시인",
+          "Dịch nghĩa": "một nhà thơ đương đại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여류 시인",
+      "phrase_vi": "một nhà thơ đương đại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2124",
+      "ko": "시일",
+      "ko_original": "시일04",
+      "vi": "thời gian, thời hạn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1298,
+        "number": 2124,
+        "original_values": {
+          "STT": 2124,
+          "Từ vựng": "시일04",
+          "Nghĩa tiếng Việt": "thời gian, thời hạn",
+          "Cụm từ": "시일이 걸리다",
+          "Dịch nghĩa": "sẽ mất nhiều thời gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시일이 걸리다",
+      "phrase_vi": "sẽ mất nhiều thời gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2125",
+      "ko": "시장",
+      "ko_original": "시장03",
+      "vi": "thị trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1299,
+        "number": 2125,
+        "original_values": {
+          "STT": 2125,
+          "Từ vựng": "시장03",
+          "Nghĩa tiếng Việt": "thị trưởng",
+          "Cụm từ": "시장을 뽑다",
+          "Dịch nghĩa": "rút khỏi thị trường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시장을 뽑다",
+      "phrase_vi": "rút khỏi thị trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2126",
+      "ko": "시절",
+      "ko_original": "시절01",
+      "vi": "thời thế, thời vận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1300,
+        "number": 2126,
+        "original_values": {
+          "STT": 2126,
+          "Từ vựng": "시절01",
+          "Nghĩa tiếng Việt": "thời thế, thời vận",
+          "Cụm từ": "어린 시절",
+          "Dịch nghĩa": "khi tôi còn nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "어린 시절",
+      "phrase_vi": "khi tôi còn nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2127",
+      "ko": "시점",
+      "ko_original": "시점02",
+      "vi": "thời điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1301,
+        "number": 2127,
+        "original_values": {
+          "STT": 2127,
+          "Từ vựng": "시점02",
+          "Nghĩa tiếng Việt": "thời điểm",
+          "Cụm từ": "시점에 이르다",
+          "Dịch nghĩa": "đã đến lúc rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시점에 이르다",
+      "phrase_vi": "đã đến lúc rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2128",
+      "ko": "시중",
+      "ko_original": "시중03",
+      "vi": "thị trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1302,
+        "number": 2128,
+        "original_values": {
+          "STT": 2128,
+          "Từ vựng": "시중03",
+          "Nghĩa tiếng Việt": "thị trường",
+          "Cụm từ": "시중 가격",
+          "Dịch nghĩa": "giá trung bình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시중 가격",
+      "phrase_vi": "giá trung bình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2129",
+      "ko": "시집",
+      "ko_original": "시집01",
+      "vi": "nhà chồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1303,
+        "number": 2129,
+        "original_values": {
+          "STT": 2129,
+          "Từ vựng": "시집01",
+          "Nghĩa tiếng Việt": "nhà chồng",
+          "Cụm từ": "시집 식구",
+          "Dịch nghĩa": "người nhà chồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시집 식구",
+      "phrase_vi": "người nhà chồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2130",
+      "ko": "시집",
+      "ko_original": "시집03",
+      "vi": "tuyển tập thơ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1304,
+        "number": 2130,
+        "original_values": {
+          "STT": 2130,
+          "Từ vựng": "시집03",
+          "Nghĩa tiếng Việt": "tuyển tập thơ",
+          "Cụm từ": "시집을 읽다",
+          "Dịch nghĩa": "đọc tuyển tập thơ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시집을 읽다",
+      "phrase_vi": "đọc tuyển tập thơ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2131",
+      "ko": "시청",
+      "ko_original": "시청03",
+      "vi": "sự nghe nhìn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1305,
+        "number": 2131,
+        "original_values": {
+          "STT": 2131,
+          "Từ vựng": "시청03",
+          "Nghĩa tiếng Việt": "sự nghe nhìn",
+          "Cụm từ": "텔레비전 시청",
+          "Dịch nghĩa": "xem tivi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "텔레비전 시청",
+      "phrase_vi": "xem tivi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

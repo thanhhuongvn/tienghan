@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-007",
+  "items": [
+    {
+      "id": "topik-basic-587",
+      "ko": "끝",
+      "ko_original": "끝01",
+      "vi": "phần cuối, kết thúc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 158,
+        "number": 587,
+        "original_values": {
+          "STT": 587,
+          "Từ vựng": "끝01",
+          "Nghĩa tiếng Việt": "phần cuối, kết thúc",
+          "Cụm từ": "시작과 끝",
+          "Dịch nghĩa": "khởi đầu và kết thúc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시작과 끝",
+      "phrase_vi": "khởi đầu và kết thúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-588",
+      "ko": "나라",
+      "ko_original": "나라01",
+      "vi": "đất nước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 159,
+        "number": 588,
+        "original_values": {
+          "STT": 588,
+          "Từ vựng": "나라01",
+          "Nghĩa tiếng Việt": "đất nước",
+          "Cụm từ": "우리나라",
+          "Dịch nghĩa": "đất nước chúng ta"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "우리나라",
+      "phrase_vi": "đất nước chúng ta",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-589",
+      "ko": "나머지",
+      "ko_original": "나머지",
+      "vi": "phần còn lại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 160,
+        "number": 589,
+        "original_values": {
+          "STT": 589,
+          "Từ vựng": "나머지",
+          "Nghĩa tiếng Việt": "phần còn lại",
+          "Cụm từ": "나머지 돈",
+          "Dịch nghĩa": "số tiền còn lại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "나머지 돈",
+      "phrase_vi": "số tiền còn lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-590",
+      "ko": "나무",
+      "ko_original": "나무01",
+      "vi": "cây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 161,
+        "number": 590,
+        "original_values": {
+          "STT": 590,
+          "Từ vựng": "나무01",
+          "Nghĩa tiếng Việt": "cây",
+          "Cụm từ": "나무를 심다",
+          "Dịch nghĩa": "trồng cây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "나무를 심다",
+      "phrase_vi": "trồng cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-591",
+      "ko": "나이",
+      "ko_original": "나이01",
+      "vi": "tuổi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 162,
+        "number": 591,
+        "original_values": {
+          "STT": 591,
+          "Từ vựng": "나이01",
+          "Nghĩa tiếng Việt": "tuổi",
+          "Cụm từ": "나이가 많다",
+          "Dịch nghĩa": "nhiều tuổi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "나이가 많다",
+      "phrase_vi": "nhiều tuổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-592",
+      "ko": "나중",
+      "ko_original": "나중01",
+      "vi": "sau này, sau đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 163,
+        "number": 592,
+        "original_values": {
+          "STT": 592,
+          "Từ vựng": "나중01",
+          "Nghĩa tiếng Việt": "sau này, sau đó",
+          "Cụm từ": "나중에 깨닫다",
+          "Dịch nghĩa": "sau này mới nhận ra"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "나중에 깨닫다",
+      "phrase_vi": "sau này mới nhận ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-593",
+      "ko": "나흘",
+      "ko_original": "나흘",
+      "vi": "bốn ngày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 164,
+        "number": 593,
+        "original_values": {
+          "STT": 593,
+          "Từ vựng": "나흘",
+          "Nghĩa tiếng Việt": "bốn ngày",
+          "Cụm từ": "나흘이 걸리다",
+          "Dịch nghĩa": "mất bốn ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "나흘이 걸리다",
+      "phrase_vi": "mất bốn ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-594",
+      "ko": "낚시",
+      "ko_original": "낚시",
+      "vi": "việc câu cá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 165,
+        "number": 594,
+        "original_values": {
+          "STT": 594,
+          "Từ vựng": "낚시",
+          "Nghĩa tiếng Việt": "việc câu cá",
+          "Cụm từ": "낚시를 가다",
+          "Dịch nghĩa": "đi câu cá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "낚시를 가다",
+      "phrase_vi": "đi câu cá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-595",
+      "ko": "날",
+      "ko_original": "날01",
+      "vi": "ngày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 166,
+        "number": 595,
+        "original_values": {
+          "STT": 595,
+          "Từ vựng": "날01",
+          "Nghĩa tiếng Việt": "ngày",
+          "Cụm từ": "마지막 날",
+          "Dịch nghĩa": "ngày cuối cùng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마지막 날",
+      "phrase_vi": "ngày cuối cùng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-596",
+      "ko": "날씨",
+      "ko_original": "날씨01",
+      "vi": "thời tiết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 167,
+        "number": 596,
+        "original_values": {
+          "STT": 596,
+          "Từ vựng": "날씨01",
+          "Nghĩa tiếng Việt": "thời tiết",
+          "Cụm từ": "날씨가 좋다",
+          "Dịch nghĩa": "thời tiết đẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "날씨가 좋다",
+      "phrase_vi": "thời tiết đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-597",
+      "ko": "날짜",
+      "ko_original": "날짜01",
+      "vi": "ngày, ngày tháng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 168,
+        "number": 597,
+        "original_values": {
+          "STT": 597,
+          "Từ vựng": "날짜01",
+          "Nghĩa tiếng Việt": "ngày, ngày tháng",
+          "Cụm từ": "날짜를 정하다",
+          "Dịch nghĩa": "ấn định ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "날짜를 정하다",
+      "phrase_vi": "ấn định ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-598",
+      "ko": "남",
+      "ko_original": "남01",
+      "vi": "người khác",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 169,
+        "number": 598,
+        "original_values": {
+          "STT": 598,
+          "Từ vựng": "남01",
+          "Nghĩa tiếng Việt": "người khác",
+          "Cụm từ": "남을 돕다",
+          "Dịch nghĩa": "giúp người khác"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남을 돕다",
+      "phrase_vi": "giúp người khác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-599",
+      "ko": "남녀",
+      "ko_original": "남녀",
+      "vi": "nam và nữ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 170,
+        "number": 599,
+        "original_values": {
+          "STT": 599,
+          "Từ vựng": "남녀",
+          "Nghĩa tiếng Việt": "nam và nữ",
+          "Cụm từ": "남녀 평등",
+          "Dịch nghĩa": "bình đẳng nam nữ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남녀 평등",
+      "phrase_vi": "bình đẳng nam nữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-600",
+      "ko": "남대문",
+      "ko_original": "남대문",
+      "vi": "Namdaemun (Đại Nam Môn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 171,
+        "number": 600,
+        "original_values": {
+          "STT": 600,
+          "Từ vựng": "남대문",
+          "Nghĩa tiếng Việt": "Namdaemun (Đại Nam Môn)",
+          "Cụm từ": "남대문을 구경하다",
+          "Dịch nghĩa": "tham quan Namdaemun"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남대문을 구경하다",
+      "phrase_vi": "tham quan Namdaemun",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-601",
+      "ko": "남동생",
+      "ko_original": "남동생",
+      "vi": "em trai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 172,
+        "number": 601,
+        "original_values": {
+          "STT": 601,
+          "Từ vựng": "남동생",
+          "Nghĩa tiếng Việt": "em trai",
+          "Cụm từ": "남동생을 돌보다",
+          "Dịch nghĩa": "chăm sóc em trai"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남동생을 돌보다",
+      "phrase_vi": "chăm sóc em trai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-602",
+      "ko": "남산",
+      "ko_original": "남산02",
+      "vi": "núi Namsan",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 173,
+        "number": 602,
+        "original_values": {
+          "STT": 602,
+          "Từ vựng": "남산02",
+          "Nghĩa tiếng Việt": "núi Namsan",
+          "Cụm từ": "남산에 오르다",
+          "Dịch nghĩa": "leo núi Namsan"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남산에 오르다",
+      "phrase_vi": "leo núi Namsan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-603",
+      "ko": "남성",
+      "ko_original": "남성01",
+      "vi": "nam giới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 174,
+        "number": 603,
+        "original_values": {
+          "STT": 603,
+          "Từ vựng": "남성01",
+          "Nghĩa tiếng Việt": "nam giới",
+          "Cụm từ": "남성과 여성",
+          "Dịch nghĩa": "nam giới và nữ giới"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남성과 여성",
+      "phrase_vi": "nam giới và nữ giới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-604",
+      "ko": "남자",
+      "ko_original": "남자02",
+      "vi": "đàn ông, con trai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 175,
+        "number": 604,
+        "original_values": {
+          "STT": 604,
+          "Từ vựng": "남자02",
+          "Nghĩa tiếng Việt": "đàn ông, con trai",
+          "Cụm từ": "남자와 여자",
+          "Dịch nghĩa": "nam và nữ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남자와 여자",
+      "phrase_vi": "nam và nữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-605",
+      "ko": "남쪽",
+      "ko_original": "남쪽",
+      "vi": "phía nam",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 176,
+        "number": 605,
+        "original_values": {
+          "STT": 605,
+          "Từ vựng": "남쪽",
+          "Nghĩa tiếng Việt": "phía nam",
+          "Cụm từ": "남쪽과 북쪽",
+          "Dịch nghĩa": "phía nam và phía bắc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남쪽과 북쪽",
+      "phrase_vi": "phía nam và phía bắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-606",
+      "ko": "남편",
+      "ko_original": "남편01",
+      "vi": "chồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 177,
+        "number": 606,
+        "original_values": {
+          "STT": 606,
+          "Từ vựng": "남편01",
+          "Nghĩa tiếng Việt": "chồng",
+          "Cụm từ": "남편과 아내",
+          "Dịch nghĩa": "vợ và chồng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남편과 아내",
+      "phrase_vi": "vợ và chồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-607",
+      "ko": "남학생",
+      "ko_original": "남학생",
+      "vi": "nam sinh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 178,
+        "number": 607,
+        "original_values": {
+          "STT": 607,
+          "Từ vựng": "남학생",
+          "Nghĩa tiếng Việt": "nam sinh",
+          "Cụm từ": "남학생과 여학생",
+          "Dịch nghĩa": "nam sinh và nữ sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남학생과 여학생",
+      "phrase_vi": "nam sinh và nữ sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-608",
+      "ko": "낮",
+      "ko_original": "낮",
+      "vi": "ban ngày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 179,
+        "number": 608,
+        "original_values": {
+          "STT": 608,
+          "Từ vựng": "낮",
+          "Nghĩa tiếng Việt": "ban ngày",
+          "Cụm từ": "낮과 밤",
+          "Dịch nghĩa": "ngày và đêm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "낮과 밤",
+      "phrase_vi": "ngày và đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-609",
+      "ko": "낮잠",
+      "ko_original": "낮잠",
+      "vi": "giấc ngủ trưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 180,
+        "number": 609,
+        "original_values": {
+          "STT": 609,
+          "Từ vựng": "낮잠",
+          "Nghĩa tiếng Việt": "giấc ngủ trưa",
+          "Cụm từ": "낮잠을 자다",
+          "Dịch nghĩa": "ngủ trưa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "낮잠을 자다",
+      "phrase_vi": "ngủ trưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-610",
+      "ko": "내과",
+      "ko_original": "내과01",
+      "vi": "khoa nội",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 181,
+        "number": 610,
+        "original_values": {
+          "STT": 610,
+          "Từ vựng": "내과01",
+          "Nghĩa tiếng Việt": "khoa nội",
+          "Cụm từ": "내과에서 진료를 받다",
+          "Dịch nghĩa": "khám ở khoa nội"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "내과에서 진료를 받다",
+      "phrase_vi": "khám ở khoa nội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-611",
+      "ko": "내년",
+      "ko_original": "내년",
+      "vi": "năm sau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 182,
+        "number": 611,
+        "original_values": {
+          "STT": 611,
+          "Từ vựng": "내년",
+          "Nghĩa tiếng Việt": "năm sau",
+          "Cụm từ": "내년 여름",
+          "Dịch nghĩa": "mùa hè năm sau"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "내년 여름",
+      "phrase_vi": "mùa hè năm sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

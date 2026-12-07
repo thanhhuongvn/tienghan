@@ -1,5 +1,7 @@
 import '@fontsource-variable/noto-sans-kr'
 import './style.css'
+import './vocabulary-engine/library.css'
+import { mountLibrary } from './vocabulary-engine/library.js'
 import { makeQuiz, normalizeSearch, shuffle, vocabulary } from './vocabulary.js'
 import reading from './data/topik-reading.json'
 import { openLearningRecord } from './learning-record.js'
@@ -112,7 +114,11 @@ function bookTitle(book) {
   return local(book.name_ko || 'TOPIK II 읽기 기출 12회분 어휘', book.name)
 }
 
+const legacyBook = [...collections][0]
+const renderV2 = mountLibrary({root: byId('v2-library-root'), legacy: {path:legacyBook[0],ko:legacyBook[1].name_ko || 'TOPIK II 읽기 기출 12회 어휘',vi:'Từ vựng qua 12 bộ đề Đọc TOPIK II'},language:()=>language})
 function renderCatalog() {
+  const route = location.hash.slice(1)
+  if (route === 'vocabulary' || route.startsWith('vocabulary/new/')) renderV2(route)
   byId('vocab-book-links').replaceChildren(...[...collections].map(([path, book]) => catalogLink(path, bookTitle(book))))
   const path = location.hash.slice(1)
   const book = collections.get(path)
@@ -145,7 +151,7 @@ function selectView(scroll = false) {
   const selection = topicRoutes.get(topicPath) ?? null
   const inTopic = Boolean(selection)
   const modeId = inTopic ? (target.split('/')[3] || 'word-list-view')
-    : target === 'vocabulary' ? 'vocab-library'
+    : (target === 'vocabulary' || target.startsWith('vocabulary/new/')) ? 'vocab-library'
       : collections.has(target) ? 'vocab-topics' : target
   const next = studyModes.has(modeId) ? 'study'
     : aboutSections.has(target) ? 'about'

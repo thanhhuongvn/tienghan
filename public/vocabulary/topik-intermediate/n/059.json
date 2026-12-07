@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-059",
+  "items": [
+    {
+      "id": "topik-intermediate-2282",
+      "ko": "양파",
+      "ko_original": "양파",
+      "vi": "hành Tây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1456,
+        "number": 2282,
+        "original_values": {
+          "STT": 2282,
+          "Từ vựng": "양파",
+          "Nghĩa tiếng Việt": "hành Tây",
+          "Cụm từ": "양파를 볶다",
+          "Dịch nghĩa": "rang hành Tây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양파를 볶다",
+      "phrase_vi": "rang hành Tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2283",
+      "ko": "어둠",
+      "ko_original": "어둠",
+      "vi": "bóng tối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1457,
+        "number": 2283,
+        "original_values": {
+          "STT": 2283,
+          "Từ vựng": "어둠",
+          "Nghĩa tiếng Việt": "bóng tối",
+          "Cụm từ": "어둠이 깔리다",
+          "Dịch nghĩa": "bóng tối bao trùm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "어둠이 깔리다",
+      "phrase_vi": "bóng tối bao trùm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2284",
+      "ko": "어려움",
+      "ko_original": "어려움",
+      "vi": "sự khó khăn, điều khó khăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1458,
+        "number": 2284,
+        "original_values": {
+          "STT": 2284,
+          "Từ vựng": "어려움",
+          "Nghĩa tiếng Việt": "sự khó khăn, điều khó khăn",
+          "Cụm từ": "어려움을 겪다",
+          "Dịch nghĩa": "trải qua khó khăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "어려움을 겪다",
+      "phrase_vi": "trải qua khó khăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2285",
+      "ko": "어르신",
+      "ko_original": "어르신",
+      "vi": "người lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1459,
+        "number": 2285,
+        "original_values": {
+          "STT": 2285,
+          "Từ vựng": "어르신",
+          "Nghĩa tiếng Việt": "người lớn",
+          "Cụm từ": "어르신을 뵙다",
+          "Dịch nghĩa": "gặp Arsin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "어르신을 뵙다",
+      "phrase_vi": "gặp Arsin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2286",
+      "ko": "어린애",
+      "ko_original": "어린애",
+      "vi": "trẻ nhỏ, trẻ con",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1460,
+        "number": 2286,
+        "original_values": {
+          "STT": 2286,
+          "Từ vựng": "어린애",
+          "Nghĩa tiếng Việt": "trẻ nhỏ, trẻ con",
+          "Cụm từ": "어린애를 보살피다",
+          "Dịch nghĩa": "hãy chăm sóc em bé"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "어린애를 보살피다",
+      "phrase_vi": "hãy chăm sóc em bé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2287",
+      "ko": "어휘",
+      "ko_original": "어휘02",
+      "vi": "từ vựng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1461,
+        "number": 2287,
+        "original_values": {
+          "STT": 2287,
+          "Từ vựng": "어휘02",
+          "Nghĩa tiếng Việt": "từ vựng",
+          "Cụm từ": "어휘를 외우다",
+          "Dịch nghĩa": "bỏ lỡ từ vựng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "어휘를 외우다",
+      "phrase_vi": "bỏ lỡ từ vựng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2288",
+      "ko": "억양",
+      "ko_original": "억양",
+      "vi": "ngữ điệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1462,
+        "number": 2288,
+        "original_values": {
+          "STT": 2288,
+          "Từ vựng": "억양",
+          "Nghĩa tiếng Việt": "ngữ điệu",
+          "Cụm từ": "억양을 높이다",
+          "Dịch nghĩa": "lên giọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "억양을 높이다",
+      "phrase_vi": "lên giọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2289",
+      "ko": "언급",
+      "ko_original": "언급",
+      "vi": "việc đề cập, sự nhắc đến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1463,
+        "number": 2289,
+        "original_values": {
+          "STT": 2289,
+          "Từ vựng": "언급",
+          "Nghĩa tiếng Việt": "việc đề cập, sự nhắc đến",
+          "Cụm từ": "언급을 피하다",
+          "Dịch nghĩa": "tránh đề cập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "언급을 피하다",
+      "phrase_vi": "tránh đề cập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2290",
+      "ko": "언덕",
+      "ko_original": "언덕",
+      "vi": "đồi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1464,
+        "number": 2290,
+        "original_values": {
+          "STT": 2290,
+          "Từ vựng": "언덕",
+          "Nghĩa tiếng Việt": "đồi",
+          "Cụm từ": "언덕을 오르다",
+          "Dịch nghĩa": "lên đồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "언덕을 오르다",
+      "phrase_vi": "lên đồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2291",
+      "ko": "언론",
+      "ko_original": "언론",
+      "vi": "ngôn luận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1465,
+        "number": 2291,
+        "original_values": {
+          "STT": 2291,
+          "Từ vựng": "언론",
+          "Nghĩa tiếng Việt": "ngôn luận",
+          "Cụm từ": "언론 매체",
+          "Dịch nghĩa": "truyền thông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "언론 매체",
+      "phrase_vi": "truyền thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2292",
+      "ko": "얼룩",
+      "ko_original": "얼룩",
+      "vi": "vệt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1466,
+        "number": 2292,
+        "original_values": {
+          "STT": 2292,
+          "Từ vựng": "얼룩",
+          "Nghĩa tiếng Việt": "vệt",
+          "Cụm từ": "얼룩을 지우다",
+          "Dịch nghĩa": "làm sạch vết bẩn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "얼룩을 지우다",
+      "phrase_vi": "làm sạch vết bẩn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2293",
+      "ko": "얼마간",
+      "ko_original": "얼마간",
+      "vi": "(không) đáng bao nhiêu, một ít",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1467,
+        "number": 2293,
+        "original_values": {
+          "STT": 2293,
+          "Từ vựng": "얼마간",
+          "Nghĩa tiếng Việt": "(không) đáng bao nhiêu, một ít",
+          "Cụm từ": "얼마간의 돈",
+          "Dịch nghĩa": "một số tiền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "얼마간의 돈",
+      "phrase_vi": "một số tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2294",
+      "ko": "엄격",
+      "ko_original": "엄격02",
+      "vi": "nghiêm khắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1468,
+        "number": 2294,
+        "original_values": {
+          "STT": 2294,
+          "Từ vựng": "엄격02",
+          "Nghĩa tiếng Việt": "nghiêm khắc",
+          "Cụm từ": "엄격 적용",
+          "Dịch nghĩa": "việc áp dụng nghiêm ngặt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "엄격 적용",
+      "phrase_vi": "việc áp dụng nghiêm ngặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2295",
+      "ko": "업계",
+      "ko_original": "업계01",
+      "vi": "ngành, giới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1469,
+        "number": 2295,
+        "original_values": {
+          "STT": 2295,
+          "Từ vựng": "업계01",
+          "Nghĩa tiếng Việt": "ngành, giới",
+          "Cụm từ": "서비스 업계",
+          "Dịch nghĩa": "công nghiệp dịch vụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서비스 업계",
+      "phrase_vi": "công nghiệp dịch vụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2296",
+      "ko": "업무",
+      "ko_original": "업무02",
+      "vi": "công việc, nhiệm vụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1470,
+        "number": 2296,
+        "original_values": {
+          "STT": 2296,
+          "Từ vựng": "업무02",
+          "Nghĩa tiếng Việt": "công việc, nhiệm vụ",
+          "Cụm từ": "업무를 맡기다",
+          "Dịch nghĩa": "giao công việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "업무를 맡기다",
+      "phrase_vi": "giao công việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2297",
+      "ko": "업적",
+      "ko_original": "업적",
+      "vi": "thành tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1471,
+        "number": 2297,
+        "original_values": {
+          "STT": 2297,
+          "Từ vựng": "업적",
+          "Nghĩa tiếng Việt": "thành tích",
+          "Cụm từ": "업적을 남기다",
+          "Dịch nghĩa": "để lại thành tích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "업적을 남기다",
+      "phrase_vi": "để lại thành tích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2298",
+      "ko": "업체",
+      "ko_original": "업체",
+      "vi": "doanh nghiệp, công ty",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1472,
+        "number": 2298,
+        "original_values": {
+          "STT": 2298,
+          "Từ vựng": "업체",
+          "Nghĩa tiếng Việt": "doanh nghiệp, công ty",
+          "Cụm từ": "업체와 거래하다",
+          "Dịch nghĩa": "giao dịch với một công ty"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "업체와 거래하다",
+      "phrase_vi": "giao dịch với một công ty",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2299",
+      "ko": "엉망",
+      "ko_original": "엉망",
+      "vi": "lôi thôi, bừa bãi, lộn xộn, rối ren",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1473,
+        "number": 2299,
+        "original_values": {
+          "STT": 2299,
+          "Từ vựng": "엉망",
+          "Nghĩa tiếng Việt": "lôi thôi, bừa bãi, lộn xộn, rối ren",
+          "Cụm từ": "엉망으로 만들다",
+          "Dịch nghĩa": "làm lôi thôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "엉망으로 만들다",
+      "phrase_vi": "làm lôi thôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2300",
+      "ko": "엉터리",
+      "ko_original": "엉터리",
+      "vi": "sai bét, nhảm nhí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1474,
+        "number": 2300,
+        "original_values": {
+          "STT": 2300,
+          "Từ vựng": "엉터리",
+          "Nghĩa tiếng Việt": "sai bét, nhảm nhí",
+          "Cụm từ": "엉터리로 말하다",
+          "Dịch nghĩa": "nói nhảm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "엉터리로 말하다",
+      "phrase_vi": "nói nhảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2301",
+      "ko": "엊그제",
+      "ko_original": "엊그제",
+      "vi": "mấy hôm trước, vài ngày trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1475,
+        "number": 2301,
+        "original_values": {
+          "STT": 2301,
+          "Từ vựng": "엊그제",
+          "Nghĩa tiếng Việt": "mấy hôm trước, vài ngày trước",
+          "Cụm từ": "엊그제 아침",
+          "Dịch nghĩa": "ngày hôm qua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "엊그제 아침",
+      "phrase_vi": "ngày hôm qua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2302",
+      "ko": "에너지",
+      "ko_original": "에너지",
+      "vi": "năng lượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1476,
+        "number": 2302,
+        "original_values": {
+          "STT": 2302,
+          "Từ vựng": "에너지",
+          "Nghĩa tiếng Việt": "năng lượng",
+          "Cụm từ": "에너지가 넘치다",
+          "Dịch nghĩa": "có rất nhiều năng lượng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "에너지가 넘치다",
+      "phrase_vi": "có rất nhiều năng lượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2304",
+      "ko": "여",
+      "ko_original": "여07",
+      "vi": "nữ, phái nữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1478,
+        "number": 2304,
+        "original_values": {
+          "STT": 2304,
+          "Từ vựng": "여07",
+          "Nghĩa tiếng Việt": "nữ, phái nữ",
+          "Cụm từ": "여자",
+          "Dịch nghĩa": "phụ nữ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여자",
+      "phrase_vi": "phụ nữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2305",
+      "ko": "여가",
+      "ko_original": "여가03",
+      "vi": "lúc nhàn rỗi, thời gian rỗi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1479,
+        "number": 2305,
+        "original_values": {
+          "STT": 2305,
+          "Từ vựng": "여가03",
+          "Nghĩa tiếng Việt": "lúc nhàn rỗi, thời gian rỗi",
+          "Cụm từ": "여가를 즐기다",
+          "Dịch nghĩa": "tận hưởng lúc nhàn rỗi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여가를 즐기다",
+      "phrase_vi": "tận hưởng lúc nhàn rỗi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2306",
+      "ko": "여건",
+      "ko_original": "여건01",
+      "vi": "dữ kiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1480,
+        "number": 2306,
+        "original_values": {
+          "STT": 2306,
+          "Từ vựng": "여건01",
+          "Nghĩa tiếng Việt": "dữ kiện",
+          "Cụm từ": "여건이 좋다",
+          "Dịch nghĩa": "dữ kiện tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여건이 좋다",
+      "phrase_vi": "dữ kiện tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2307",
+      "ko": "여고",
+      "ko_original": "여고01",
+      "vi": "trường trung học phổ thông nữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1481,
+        "number": 2307,
+        "original_values": {
+          "STT": 2307,
+          "Từ vựng": "여고01",
+          "Nghĩa tiếng Việt": "trường trung học phổ thông nữ",
+          "Cụm từ": "여고 시절",
+          "Dịch nghĩa": "thời học trường nữ sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여고 시절",
+      "phrase_vi": "thời học trường nữ sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

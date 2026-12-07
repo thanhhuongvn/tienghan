@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-038",
+  "items": [
+    {
+      "id": "topik-basic-1387",
+      "ko": "체육관",
+      "ko_original": "체육관",
+      "vi": "nhà thi đấu, phòng tập thể thao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 958,
+        "number": 1387,
+        "original_values": {
+          "STT": 1387,
+          "Từ vựng": "체육관",
+          "Nghĩa tiếng Việt": "nhà thi đấu, phòng tập thể thao",
+          "Cụm từ": "실내 체육관",
+          "Dịch nghĩa": "nhà thi đấu trong nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "실내 체육관",
+      "phrase_vi": "nhà thi đấu trong nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1389",
+      "ko": "초대",
+      "ko_original": "초대06",
+      "vi": "lời mời, việc mời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 960,
+        "number": 1389,
+        "original_values": {
+          "STT": 1389,
+          "Từ vựng": "초대06",
+          "Nghĩa tiếng Việt": "lời mời, việc mời",
+          "Cụm từ": "초대를 하다",
+          "Dịch nghĩa": "mời"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "초대를 하다",
+      "phrase_vi": "mời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1390",
+      "ko": "초대장",
+      "ko_original": "초대장",
+      "vi": "thiệp mời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 961,
+        "number": 1390,
+        "original_values": {
+          "STT": 1390,
+          "Từ vựng": "초대장",
+          "Nghĩa tiếng Việt": "thiệp mời",
+          "Cụm từ": "초대장을 보내다",
+          "Dịch nghĩa": "gửi thiệp mời"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "초대장을 보내다",
+      "phrase_vi": "gửi thiệp mời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1393",
+      "ko": "초록색",
+      "ko_original": "초록색",
+      "vi": "màu xanh lá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 964,
+        "number": 1393,
+        "original_values": {
+          "STT": 1393,
+          "Từ vựng": "초록색",
+          "Nghĩa tiếng Việt": "màu xanh lá",
+          "Cụm từ": "초록색 옷",
+          "Dịch nghĩa": "áo màu xanh lá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "초록색 옷",
+      "phrase_vi": "áo màu xanh lá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1394",
+      "ko": "초콜릿",
+      "ko_original": "초콜릿",
+      "vi": "sô cô la",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 965,
+        "number": 1394,
+        "original_values": {
+          "STT": 1394,
+          "Từ vựng": "초콜릿",
+          "Nghĩa tiếng Việt": "sô cô la",
+          "Cụm từ": "초콜릿을 먹다",
+          "Dịch nghĩa": "ăn sô cô la"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "초콜릿을 먹다",
+      "phrase_vi": "ăn sô cô la",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1395",
+      "ko": "최고",
+      "ko_original": "최고02",
+      "vi": "cao nhất, tốt nhất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 966,
+        "number": 1395,
+        "original_values": {
+          "STT": 1395,
+          "Từ vựng": "최고02",
+          "Nghĩa tiếng Việt": "cao nhất, tốt nhất",
+          "Cụm từ": "최고 점수",
+          "Dịch nghĩa": "điểm cao nhất"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "최고 점수",
+      "phrase_vi": "điểm cao nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1396",
+      "ko": "최근",
+      "ko_original": "최근",
+      "vi": "gần đây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 967,
+        "number": 1396,
+        "original_values": {
+          "STT": 1396,
+          "Từ vựng": "최근",
+          "Nghĩa tiếng Việt": "gần đây",
+          "Cụm từ": "최근에 들어",
+          "Dịch nghĩa": "thời gian gần đây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "최근에 들어",
+      "phrase_vi": "thời gian gần đây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1397",
+      "ko": "추석",
+      "ko_original": "추석01",
+      "vi": "Tết Trung thu Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 968,
+        "number": 1397,
+        "original_values": {
+          "STT": 1397,
+          "Từ vựng": "추석01",
+          "Nghĩa tiếng Việt": "Tết Trung thu Hàn Quốc",
+          "Cụm từ": "추석을 맞다",
+          "Dịch nghĩa": "đón Tết Trung thu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "추석을 맞다",
+      "phrase_vi": "đón Tết Trung thu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1398",
+      "ko": "축구",
+      "ko_original": "축구04",
+      "vi": "bóng đá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 969,
+        "number": 1398,
+        "original_values": {
+          "STT": 1398,
+          "Từ vựng": "축구04",
+          "Nghĩa tiếng Việt": "bóng đá",
+          "Cụm từ": "축구를 하다",
+          "Dịch nghĩa": "chơi bóng đá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "축구를 하다",
+      "phrase_vi": "chơi bóng đá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1399",
+      "ko": "축구공",
+      "ko_original": "축구공",
+      "vi": "quả bóng đá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 970,
+        "number": 1399,
+        "original_values": {
+          "STT": 1399,
+          "Từ vựng": "축구공",
+          "Nghĩa tiếng Việt": "quả bóng đá",
+          "Cụm từ": "축구공을 차다",
+          "Dịch nghĩa": "đá bóng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "축구공을 차다",
+      "phrase_vi": "đá bóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1400",
+      "ko": "축하",
+      "ko_original": "축하",
+      "vi": "sự chúc mừng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 971,
+        "number": 1400,
+        "original_values": {
+          "STT": 1400,
+          "Từ vựng": "축하",
+          "Nghĩa tiếng Việt": "sự chúc mừng",
+          "Cụm từ": "축하 파티",
+          "Dịch nghĩa": "tiệc chúc mừng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "축하 파티",
+      "phrase_vi": "tiệc chúc mừng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1401",
+      "ko": "출구",
+      "ko_original": "출구01",
+      "vi": "lối ra",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 972,
+        "number": 1401,
+        "original_values": {
+          "STT": 1401,
+          "Từ vựng": "출구01",
+          "Nghĩa tiếng Việt": "lối ra",
+          "Cụm từ": "출구로 나가다",
+          "Dịch nghĩa": "đi ra bằng lối ra"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출구로 나가다",
+      "phrase_vi": "đi ra bằng lối ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1402",
+      "ko": "출근",
+      "ko_original": "출근",
+      "vi": "việc đi làm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 973,
+        "number": 1402,
+        "original_values": {
+          "STT": 1402,
+          "Từ vựng": "출근",
+          "Nghĩa tiếng Việt": "việc đi làm",
+          "Cụm từ": "출근과 퇴근",
+          "Dịch nghĩa": "đi làm và tan làm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출근과 퇴근",
+      "phrase_vi": "đi làm và tan làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1403",
+      "ko": "출발",
+      "ko_original": "출발",
+      "vi": "sự khởi hành",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 974,
+        "number": 1403,
+        "original_values": {
+          "STT": 1403,
+          "Từ vựng": "출발",
+          "Nghĩa tiếng Việt": "sự khởi hành",
+          "Cụm từ": "출발과 도착",
+          "Dịch nghĩa": "khởi hành và đến nơi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출발과 도착",
+      "phrase_vi": "khởi hành và đến nơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1404",
+      "ko": "출석",
+      "ko_original": "출석",
+      "vi": "sự có mặt, điểm danh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 975,
+        "number": 1404,
+        "original_values": {
+          "STT": 1404,
+          "Từ vựng": "출석",
+          "Nghĩa tiếng Việt": "sự có mặt, điểm danh",
+          "Cụm từ": "출석을 부르다",
+          "Dịch nghĩa": "điểm danh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출석을 부르다",
+      "phrase_vi": "điểm danh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1405",
+      "ko": "출입",
+      "ko_original": "출입",
+      "vi": "việc ra vào",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 976,
+        "number": 1405,
+        "original_values": {
+          "STT": 1405,
+          "Từ vựng": "출입",
+          "Nghĩa tiếng Việt": "việc ra vào",
+          "Cụm từ": "출입을 통제하다",
+          "Dịch nghĩa": "kiểm soát việc ra vào"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출입을 통제하다",
+      "phrase_vi": "kiểm soát việc ra vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1406",
+      "ko": "출입국",
+      "ko_original": "출입국",
+      "vi": "xuất nhập cảnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 977,
+        "number": 1406,
+        "original_values": {
+          "STT": 1406,
+          "Từ vựng": "출입국",
+          "Nghĩa tiếng Việt": "xuất nhập cảnh",
+          "Cụm từ": "출입국 사무소",
+          "Dịch nghĩa": "văn phòng xuất nhập cảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출입국 사무소",
+      "phrase_vi": "văn phòng xuất nhập cảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1407",
+      "ko": "출장",
+      "ko_original": "출장01",
+      "vi": "chuyến công tác",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 978,
+        "number": 1407,
+        "original_values": {
+          "STT": 1407,
+          "Từ vựng": "출장01",
+          "Nghĩa tiếng Việt": "chuyến công tác",
+          "Cụm từ": "출장을 가다",
+          "Dịch nghĩa": "đi công tác"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출장을 가다",
+      "phrase_vi": "đi công tác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1408",
+      "ko": "출퇴근",
+      "ko_original": "출퇴근",
+      "vi": "việc đi làm và tan làm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 979,
+        "number": 1408,
+        "original_values": {
+          "STT": 1408,
+          "Từ vựng": "출퇴근",
+          "Nghĩa tiếng Việt": "việc đi làm và tan làm",
+          "Cụm từ": "출퇴근을 하다",
+          "Dịch nghĩa": "đi làm và tan làm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출퇴근을 하다",
+      "phrase_vi": "đi làm và tan làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1409",
+      "ko": "춤",
+      "ko_original": "춤01",
+      "vi": "điệu múa, điệu nhảy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 980,
+        "number": 1409,
+        "original_values": {
+          "STT": 1409,
+          "Từ vựng": "춤01",
+          "Nghĩa tiếng Việt": "điệu múa, điệu nhảy",
+          "Cụm từ": "춤을 추다",
+          "Dịch nghĩa": "nhảy múa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "춤을 추다",
+      "phrase_vi": "nhảy múa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1410",
+      "ko": "취미",
+      "ko_original": "취미04",
+      "vi": "sở thích",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 981,
+        "number": 1410,
+        "original_values": {
+          "STT": 1410,
+          "Từ vựng": "취미04",
+          "Nghĩa tiếng Việt": "sở thích",
+          "Cụm từ": "취미 생활",
+          "Dịch nghĩa": "các hoạt động theo sở thích"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "취미 생활",
+      "phrase_vi": "các hoạt động theo sở thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1411",
+      "ko": "취소",
+      "ko_original": "취소01",
+      "vi": "việc hủy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 982,
+        "number": 1411,
+        "original_values": {
+          "STT": 1411,
+          "Từ vựng": "취소01",
+          "Nghĩa tiếng Việt": "việc hủy",
+          "Cụm từ": "예약 취소",
+          "Dịch nghĩa": "hủy đặt chỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "예약 취소",
+      "phrase_vi": "hủy đặt chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1412",
+      "ko": "취직",
+      "ko_original": "취직",
+      "vi": "việc xin việc, có việc làm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 983,
+        "number": 1412,
+        "original_values": {
+          "STT": 1412,
+          "Từ vựng": "취직",
+          "Nghĩa tiếng Việt": "việc xin việc, có việc làm",
+          "Cụm từ": "취직이 되다",
+          "Dịch nghĩa": "kiếm được việc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "취직이 되다",
+      "phrase_vi": "kiếm được việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1413",
+      "ko": "층",
+      "ko_original": "층02",
+      "vi": "tầng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 984,
+        "number": 1413,
+        "original_values": {
+          "STT": 1413,
+          "Từ vựng": "층02",
+          "Nghĩa tiếng Việt": "tầng",
+          "Cụm từ": "10층 건물",
+          "Dịch nghĩa": "tòa nhà 10 tầng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "10층 건물",
+      "phrase_vi": "tòa nhà 10 tầng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1414",
+      "ko": "치과",
+      "ko_original": "치과",
+      "vi": "khoa răng, phòng nha",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 985,
+        "number": 1414,
+        "original_values": {
+          "STT": 1414,
+          "Từ vựng": "치과",
+          "Nghĩa tiếng Việt": "khoa răng, phòng nha",
+          "Cụm từ": "치과에 가다",
+          "Dịch nghĩa": "đi khám nha khoa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "치과에 가다",
+      "phrase_vi": "đi khám nha khoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-064",
+  "items": [
+    {
+      "id": "topik-intermediate-2408",
+      "ko": "올여름",
+      "ko_original": "올여름",
+      "vi": "mùa hè này, mùa hè năm nay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1582,
+        "number": 2408,
+        "original_values": {
+          "STT": 2408,
+          "Từ vựng": "올여름",
+          "Nghĩa tiếng Việt": "mùa hè này, mùa hè năm nay",
+          "Cụm từ": "올여름 날씨",
+          "Dịch nghĩa": "thời tiết trong mùa hè"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "올여름 날씨",
+      "phrase_vi": "thời tiết trong mùa hè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2409",
+      "ko": "옷차림",
+      "ko_original": "옷차림",
+      "vi": "cách ăn mặc, trang phục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1583,
+        "number": 2409,
+        "original_values": {
+          "STT": 2409,
+          "Từ vựng": "옷차림",
+          "Nghĩa tiếng Việt": "cách ăn mặc, trang phục",
+          "Cụm từ": "옷차림이 단정하다",
+          "Dịch nghĩa": "ăn mặc chỉnh tề"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "옷차림이 단정하다",
+      "phrase_vi": "ăn mặc chỉnh tề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2410",
+      "ko": "와인",
+      "ko_original": "와인",
+      "vi": "rượu vang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1584,
+        "number": 2410,
+        "original_values": {
+          "STT": 2410,
+          "Từ vựng": "와인",
+          "Nghĩa tiếng Việt": "rượu vang",
+          "Cụm từ": "와인을 마시다",
+          "Dịch nghĩa": "hãy uống rượu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "와인을 마시다",
+      "phrase_vi": "hãy uống rượu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2411",
+      "ko": "완벽",
+      "ko_original": "완벽01",
+      "vi": "sự hoàn thiện, sự hoàn mỹ, sự hoàn hảo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1585,
+        "number": 2411,
+        "original_values": {
+          "STT": 2411,
+          "Từ vựng": "완벽01",
+          "Nghĩa tiếng Việt": "sự hoàn thiện, sự hoàn mỹ, sự hoàn hảo",
+          "Cụm từ": "완벽을 추구하다",
+          "Dịch nghĩa": "theo đuổi hoàn thiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "완벽을 추구하다",
+      "phrase_vi": "theo đuổi hoàn thiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2412",
+      "ko": "완성",
+      "ko_original": "완성01",
+      "vi": "sự hoàn thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1586,
+        "number": 2412,
+        "original_values": {
+          "STT": 2412,
+          "Từ vựng": "완성01",
+          "Nghĩa tiếng Việt": "sự hoàn thành",
+          "Cụm từ": "한 달 완성",
+          "Dịch nghĩa": "một tháng để hoàn thành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한 달 완성",
+      "phrase_vi": "một tháng để hoàn thành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2413",
+      "ko": "완전",
+      "ko_original": "완전01",
+      "vi": "sự hoàn toàn, sự hoàn hảo, sự hoàn thiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1587,
+        "number": 2413,
+        "original_values": {
+          "STT": 2413,
+          "Từ vựng": "완전01",
+          "Nghĩa tiếng Việt": "sự hoàn toàn, sự hoàn hảo, sự hoàn thiện",
+          "Cụm từ": "완전에 가깝다",
+          "Dịch nghĩa": "nó gần như hoàn hảo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "완전에 가깝다",
+      "phrase_vi": "nó gần như hoàn hảo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2414",
+      "ko": "왕복",
+      "ko_original": "왕복",
+      "vi": "khứ hồi, hai chiều",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1588,
+        "number": 2414,
+        "original_values": {
+          "STT": 2414,
+          "Từ vựng": "왕복",
+          "Nghĩa tiếng Việt": "khứ hồi, hai chiều",
+          "Cụm từ": "왕복으로 운행하다",
+          "Dịch nghĩa": "chạy tuyến khứ hồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "왕복으로 운행하다",
+      "phrase_vi": "chạy tuyến khứ hồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2415",
+      "ko": "외",
+      "ko_original": "외04",
+      "vi": "ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1589,
+        "number": 2415,
+        "original_values": {
+          "STT": 2415,
+          "Từ vựng": "외04",
+          "Nghĩa tiếng Việt": "ngoài",
+          "Cụm từ": "그 외",
+          "Dịch nghĩa": "ngoại trừ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "그 외",
+      "phrase_vi": "ngoại trừ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2416",
+      "ko": "외가",
+      "ko_original": "외가",
+      "vi": "nhà bên ngoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1590,
+        "number": 2416,
+        "original_values": {
+          "STT": 2416,
+          "Từ vựng": "외가",
+          "Nghĩa tiếng Việt": "nhà bên ngoại",
+          "Cụm từ": "외가를 방문하다",
+          "Dịch nghĩa": "đến thăm nhà bên ngoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외가를 방문하다",
+      "phrase_vi": "đến thăm nhà bên ngoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2417",
+      "ko": "외갓집",
+      "ko_original": "외갓집",
+      "vi": "nhà ngoại, bên ngoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1591,
+        "number": 2417,
+        "original_values": {
+          "STT": 2417,
+          "Từ vựng": "외갓집",
+          "Nghĩa tiếng Việt": "nhà ngoại, bên ngoại",
+          "Cụm từ": "외갓집에 가다",
+          "Dịch nghĩa": "đi đến nhà ngoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외갓집에 가다",
+      "phrase_vi": "đi đến nhà ngoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2418",
+      "ko": "외과",
+      "ko_original": "외과01",
+      "vi": "khoa ngoại, bệnh viện ngoại khoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1592,
+        "number": 2418,
+        "original_values": {
+          "STT": 2418,
+          "Từ vựng": "외과01",
+          "Nghĩa tiếng Việt": "khoa ngoại, bệnh viện ngoại khoa",
+          "Cụm từ": "외과에서 치료받다",
+          "Dịch nghĩa": "anh ta đang được điều trị trong phẫu thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외과에서 치료받다",
+      "phrase_vi": "anh ta đang được điều trị trong phẫu thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2419",
+      "ko": "외교",
+      "ko_original": "외교01",
+      "vi": "ngoại giao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1593,
+        "number": 2419,
+        "original_values": {
+          "STT": 2419,
+          "Từ vựng": "외교01",
+          "Nghĩa tiếng Việt": "ngoại giao",
+          "Cụm từ": "외교 관계",
+          "Dịch nghĩa": "quan hệ ngoại giao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외교 관계",
+      "phrase_vi": "quan hệ ngoại giao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2420",
+      "ko": "외교관",
+      "ko_original": "외교관",
+      "vi": "nhà ngoại giao, cán bộ ngoại giao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1594,
+        "number": 2420,
+        "original_values": {
+          "STT": 2420,
+          "Từ vựng": "외교관",
+          "Nghĩa tiếng Việt": "nhà ngoại giao, cán bộ ngoại giao",
+          "Cụm từ": "외교관으로 일하다",
+          "Dịch nghĩa": "làm việc bằng nhà ngoại giao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외교관으로 일하다",
+      "phrase_vi": "làm việc bằng nhà ngoại giao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2421",
+      "ko": "외로움",
+      "ko_original": "외로움",
+      "vi": "sự cô đơn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1595,
+        "number": 2421,
+        "original_values": {
+          "STT": 2421,
+          "Từ vựng": "외로움",
+          "Nghĩa tiếng Việt": "sự cô đơn",
+          "Cụm từ": "외로움을 느끼다",
+          "Dịch nghĩa": "cảm thấy cô đơn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외로움을 느끼다",
+      "phrase_vi": "cảm thấy cô đơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2422",
+      "ko": "외면",
+      "ko_original": "외면03",
+      "vi": "ngó lơ, làm ngơ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1596,
+        "number": 2422,
+        "original_values": {
+          "STT": 2422,
+          "Từ vựng": "외면03",
+          "Nghĩa tiếng Việt": "ngó lơ, làm ngơ",
+          "Cụm từ": "외면을 당하다",
+          "Dịch nghĩa": "bị làm ngơ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외면을 당하다",
+      "phrase_vi": "bị làm ngơ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2423",
+      "ko": "외모",
+      "ko_original": "외모02",
+      "vi": "ngoại hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1597,
+        "number": 2423,
+        "original_values": {
+          "STT": 2423,
+          "Từ vựng": "외모02",
+          "Nghĩa tiếng Việt": "ngoại hình",
+          "Cụm từ": "외모를 가꾸다",
+          "Dịch nghĩa": "chăm sóc ngoại hình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외모를 가꾸다",
+      "phrase_vi": "chăm sóc ngoại hình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2424",
+      "ko": "외박",
+      "ko_original": "외박01",
+      "vi": "ngủ qua đêm ở ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1598,
+        "number": 2424,
+        "original_values": {
+          "STT": 2424,
+          "Từ vựng": "외박01",
+          "Nghĩa tiếng Việt": "ngủ qua đêm ở ngoài",
+          "Cụm từ": "외박이 잦다",
+          "Dịch nghĩa": "thường xuyên ngủ qua đêm ở ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외박이 잦다",
+      "phrase_vi": "thường xuyên ngủ qua đêm ở ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2425",
+      "ko": "외부",
+      "ko_original": "외부02",
+      "vi": "ngoài, bên ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1599,
+        "number": 2425,
+        "original_values": {
+          "STT": 2425,
+          "Từ vựng": "외부02",
+          "Nghĩa tiếng Việt": "ngoài, bên ngoài",
+          "Cụm từ": "외부로 나가다",
+          "Dịch nghĩa": "ra ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외부로 나가다",
+      "phrase_vi": "ra ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2426",
+      "ko": "외삼촌",
+      "ko_original": "외삼촌",
+      "vi": "cậu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1600,
+        "number": 2426,
+        "original_values": {
+          "STT": 2426,
+          "Từ vựng": "외삼촌",
+          "Nghĩa tiếng Việt": "cậu",
+          "Cụm từ": "외삼촌을 만나다",
+          "Dịch nghĩa": "gặp cậu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외삼촌을 만나다",
+      "phrase_vi": "gặp cậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2427",
+      "ko": "외숙모",
+      "ko_original": "외숙모",
+      "vi": "mợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1601,
+        "number": 2427,
+        "original_values": {
+          "STT": 2427,
+          "Từ vựng": "외숙모",
+          "Nghĩa tiếng Việt": "mợ",
+          "Cụm từ": "외숙모를 만나다",
+          "Dịch nghĩa": "gặp mợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외숙모를 만나다",
+      "phrase_vi": "gặp mợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2428",
+      "ko": "외식",
+      "ko_original": "외식02",
+      "vi": "ăn ngoài, sự đi ăn nhà hàng, bữa ăn ở nhà hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1602,
+        "number": 2428,
+        "original_values": {
+          "STT": 2428,
+          "Từ vựng": "외식02",
+          "Nghĩa tiếng Việt": "ăn ngoài, sự đi ăn nhà hàng, bữa ăn ở nhà hàng",
+          "Cụm từ": "외식을 나가다",
+          "Dịch nghĩa": "anh ta đã ra khỏi rừng rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외식을 나가다",
+      "phrase_vi": "anh ta đã ra khỏi rừng rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2429",
+      "ko": "외아들",
+      "ko_original": "외아들",
+      "vi": "con trai độc nhất, con trai một",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1603,
+        "number": 2429,
+        "original_values": {
+          "STT": 2429,
+          "Từ vựng": "외아들",
+          "Nghĩa tiếng Việt": "con trai độc nhất, con trai một",
+          "Cụm từ": "외아들로 자라다",
+          "Dịch nghĩa": "trở thành một mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외아들로 자라다",
+      "phrase_vi": "trở thành một mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2430",
+      "ko": "외출복",
+      "ko_original": "외출복",
+      "vi": "quần áo mặc khi ra ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1604,
+        "number": 2430,
+        "original_values": {
+          "STT": 2430,
+          "Từ vựng": "외출복",
+          "Nghĩa tiếng Việt": "quần áo mặc khi ra ngoài",
+          "Cụm từ": "외출복을 벗다",
+          "Dịch nghĩa": "cởi quần áo ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외출복을 벗다",
+      "phrase_vi": "cởi quần áo ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2431",
+      "ko": "외투",
+      "ko_original": "외투01",
+      "vi": "áo khoác ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1605,
+        "number": 2431,
+        "original_values": {
+          "STT": 2431,
+          "Từ vựng": "외투01",
+          "Nghĩa tiếng Việt": "áo khoác ngoài",
+          "Cụm từ": "외투를 입다",
+          "Dịch nghĩa": "mặc áo khoác ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외투를 입다",
+      "phrase_vi": "mặc áo khoác ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2432",
+      "ko": "외할머니",
+      "ko_original": "외할머니",
+      "vi": "bà ngoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1606,
+        "number": 2432,
+        "original_values": {
+          "STT": 2432,
+          "Từ vựng": "외할머니",
+          "Nghĩa tiếng Việt": "bà ngoại",
+          "Cụm từ": "외할머니를 만나다",
+          "Dịch nghĩa": "gặp bà ngoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외할머니를 만나다",
+      "phrase_vi": "gặp bà ngoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

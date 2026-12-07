@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-021",
+  "items": [
+    {
+      "id": "topik-intermediate-1330",
+      "ko": "도구",
+      "ko_original": "도구10",
+      "vi": "đạo cụ, dụng cụ, công cụ, đồ dùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 504,
+        "number": 1330,
+        "original_values": {
+          "STT": 1330,
+          "Từ vựng": "도구10",
+          "Nghĩa tiếng Việt": "đạo cụ, dụng cụ, công cụ, đồ dùng",
+          "Cụm từ": "청소 도구",
+          "Dịch nghĩa": "công cụ làm sạch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "청소 도구",
+      "phrase_vi": "công cụ làm sạch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1331",
+      "ko": "도난",
+      "ko_original": "도난01",
+      "vi": "nạn trộm cắp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 505,
+        "number": 1331,
+        "original_values": {
+          "STT": 1331,
+          "Từ vựng": "도난01",
+          "Nghĩa tiếng Việt": "nạn trộm cắp",
+          "Cụm từ": "도난을 당하다",
+          "Dịch nghĩa": "nó bị đánh cắp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도난을 당하다",
+      "phrase_vi": "nó bị đánh cắp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1332",
+      "ko": "도둑",
+      "ko_original": "도둑01",
+      "vi": "tên trộm, trộm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 506,
+        "number": 1332,
+        "original_values": {
+          "STT": 1332,
+          "Từ vựng": "도둑01",
+          "Nghĩa tiếng Việt": "tên trộm, trộm",
+          "Cụm từ": "도둑을 잡다",
+          "Dịch nghĩa": "bắt kẻ trộm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도둑을 잡다",
+      "phrase_vi": "bắt kẻ trộm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1333",
+      "ko": "도마",
+      "ko_original": "도마01",
+      "vi": "cái thớt, tấm thớt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 507,
+        "number": 1333,
+        "original_values": {
+          "STT": 1333,
+          "Từ vựng": "도마01",
+          "Nghĩa tiếng Việt": "cái thớt, tấm thớt",
+          "Cụm từ": "도마에 놓고 썰다",
+          "Dịch nghĩa": "đặt nó vào mái vòm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도마에 놓고 썰다",
+      "phrase_vi": "đặt nó vào mái vòm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1334",
+      "ko": "도망",
+      "ko_original": "도망02",
+      "vi": "sự trốn tránh, sự trốn chạy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 508,
+        "number": 1334,
+        "original_values": {
+          "STT": 1334,
+          "Từ vựng": "도망02",
+          "Nghĩa tiếng Việt": "sự trốn tránh, sự trốn chạy",
+          "Cụm từ": "도망을 다니다",
+          "Dịch nghĩa": "chạy trốn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도망을 다니다",
+      "phrase_vi": "chạy trốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1335",
+      "ko": "도서",
+      "ko_original": "도서06",
+      "vi": "sách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 509,
+        "number": 1335,
+        "original_values": {
+          "STT": 1335,
+          "Từ vựng": "도서06",
+          "Nghĩa tiếng Việt": "sách",
+          "Cụm từ": "도서 대출",
+          "Dịch nghĩa": "thu vay sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도서 대출",
+      "phrase_vi": "thu vay sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1336",
+      "ko": "도시락",
+      "ko_original": "도시락",
+      "vi": "cơm hộp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 510,
+        "number": 1336,
+        "original_values": {
+          "STT": 1336,
+          "Từ vựng": "도시락",
+          "Nghĩa tiếng Việt": "cơm hộp",
+          "Cụm từ": "도시락을 싸다",
+          "Dịch nghĩa": "chuẩn bị cơm hộp mang theo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도시락을 싸다",
+      "phrase_vi": "chuẩn bị cơm hộp mang theo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1337",
+      "ko": "도심",
+      "ko_original": "도심04",
+      "vi": "trung tâm đô thị, nội thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 511,
+        "number": 1337,
+        "original_values": {
+          "STT": 1337,
+          "Từ vựng": "도심04",
+          "Nghĩa tiếng Việt": "trung tâm đô thị, nội thành",
+          "Cụm từ": "도심에 위치하다",
+          "Dịch nghĩa": "nó ở trung tâm thành phố"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도심에 위치하다",
+      "phrase_vi": "nó ở trung tâm thành phố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1338",
+      "ko": "도입",
+      "ko_original": "도입",
+      "vi": "sự đưa vào, sự du nhập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 512,
+        "number": 1338,
+        "original_values": {
+          "STT": 1338,
+          "Từ vựng": "도입",
+          "Nghĩa tiếng Việt": "sự đưa vào, sự du nhập",
+          "Cụm từ": "기술 도입",
+          "Dịch nghĩa": "việc giới thiệu công nghệ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기술 도입",
+      "phrase_vi": "việc giới thiệu công nghệ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1339",
+      "ko": "도자기",
+      "ko_original": "도자기",
+      "vi": "đồ gốm sứ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 513,
+        "number": 1339,
+        "original_values": {
+          "STT": 1339,
+          "Từ vựng": "도자기",
+          "Nghĩa tiếng Việt": "đồ gốm sứ",
+          "Cụm từ": "도자기를 빚다",
+          "Dịch nghĩa": "nợ anh một bộ phim hoạt hình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도자기를 빚다",
+      "phrase_vi": "nợ anh một bộ phim hoạt hình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1340",
+      "ko": "도장",
+      "ko_original": "도장17",
+      "vi": "con dấu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 514,
+        "number": 1340,
+        "original_values": {
+          "STT": 1340,
+          "Từ vựng": "도장17",
+          "Nghĩa tiếng Việt": "con dấu",
+          "Cụm từ": "도장을 찍다",
+          "Dịch nghĩa": "đóng dấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도장을 찍다",
+      "phrase_vi": "đóng dấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1341",
+      "ko": "도전",
+      "ko_original": "도전04",
+      "vi": "sự đối chiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 515,
+        "number": 1341,
+        "original_values": {
+          "STT": 1341,
+          "Từ vựng": "도전04",
+          "Nghĩa tiếng Việt": "sự đối chiến",
+          "Cụm từ": "도전을 계속하다",
+          "Dịch nghĩa": "hãy tiếp tục thách thức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도전을 계속하다",
+      "phrase_vi": "hãy tiếp tục thách thức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1342",
+      "ko": "도중",
+      "ko_original": "도중04",
+      "vi": "trong khi, trong lúc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 516,
+        "number": 1342,
+        "original_values": {
+          "STT": 1342,
+          "Từ vựng": "도중04",
+          "Nghĩa tiếng Việt": "trong khi, trong lúc",
+          "Cụm từ": "도중에 끼어들다",
+          "Dịch nghĩa": "trên đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도중에 끼어들다",
+      "phrase_vi": "trên đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1343",
+      "ko": "독",
+      "ko_original": "독04",
+      "vi": "chất độc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 517,
+        "number": 1343,
+        "original_values": {
+          "STT": 1343,
+          "Từ vựng": "독04",
+          "Nghĩa tiếng Việt": "chất độc",
+          "Cụm từ": "독이 퍼지다(뱀)",
+          "Dịch nghĩa": "ứng chất độc hại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독이 퍼지다(뱀)",
+      "phrase_vi": "ứng chất độc hại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1344",
+      "ko": "독감",
+      "ko_original": "독감01",
+      "vi": "cảm cúm, cảm độc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 518,
+        "number": 1344,
+        "original_values": {
+          "STT": 1344,
+          "Từ vựng": "독감01",
+          "Nghĩa tiếng Việt": "cảm cúm, cảm độc",
+          "Cụm từ": "독감에 걸리다",
+          "Dịch nghĩa": "anh ta bị cúm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독감에 걸리다",
+      "phrase_vi": "anh ta bị cúm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1345",
+      "ko": "독립",
+      "ko_original": "독립",
+      "vi": "sự độc lập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 519,
+        "number": 1345,
+        "original_values": {
+          "STT": 1345,
+          "Từ vựng": "독립",
+          "Nghĩa tiếng Việt": "sự độc lập",
+          "Cụm từ": "독립 선언",
+          "Dịch nghĩa": "tuyên bố độc lập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독립 선언",
+      "phrase_vi": "tuyên bố độc lập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1346",
+      "ko": "독신자",
+      "ko_original": "독신자01",
+      "vi": "người độc thân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 520,
+        "number": 1346,
+        "original_values": {
+          "STT": 1346,
+          "Từ vựng": "독신자01",
+          "Nghĩa tiếng Việt": "người độc thân",
+          "Cụm từ": "독신자로 살다",
+          "Dịch nghĩa": "anh ta sống một mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독신자로 살다",
+      "phrase_vi": "anh ta sống một mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1347",
+      "ko": "독일어",
+      "ko_original": "독일어",
+      "vi": "tiếng Đức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 521,
+        "number": 1347,
+        "original_values": {
+          "STT": 1347,
+          "Từ vựng": "독일어",
+          "Nghĩa tiếng Việt": "tiếng Đức",
+          "Cụm từ": "독일어를 가르치다",
+          "Dịch nghĩa": "dạy tiếng Đức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독일어를 가르치다",
+      "phrase_vi": "dạy tiếng Đức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1348",
+      "ko": "독자",
+      "ko_original": "독자04",
+      "vi": "độc giả, bạn đọc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 522,
+        "number": 1348,
+        "original_values": {
+          "STT": 1348,
+          "Từ vựng": "독자04",
+          "Nghĩa tiếng Việt": "độc giả, bạn đọc",
+          "Cụm từ": "독자와 작가",
+          "Dịch nghĩa": "độc giả và tác giả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독자와 작가",
+      "phrase_vi": "độc giả và tác giả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1349",
+      "ko": "돌",
+      "ko_original": "돌01",
+      "vi": "thôi nôi, sinh nhật tròn một tuổi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 523,
+        "number": 1349,
+        "original_values": {
+          "STT": 1349,
+          "Từ vựng": "돌01",
+          "Nghĩa tiếng Việt": "thôi nôi, sinh nhật tròn một tuổi",
+          "Cụm từ": "돌을 맞다",
+          "Dịch nghĩa": "đến ngày thôi nôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "돌을 맞다",
+      "phrase_vi": "đến ngày thôi nôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1350",
+      "ko": "돌멩이",
+      "ko_original": "돌멩이",
+      "vi": "viên sỏi, viên đá nhỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 524,
+        "number": 1350,
+        "original_values": {
+          "STT": 1350,
+          "Từ vựng": "돌멩이",
+          "Nghĩa tiếng Việt": "viên sỏi, viên đá nhỏ",
+          "Cụm từ": "돌멩이를 던지다",
+          "Dịch nghĩa": "ném đá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "돌멩이를 던지다",
+      "phrase_vi": "ném đá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1351",
+      "ko": "동",
+      "ko_original": "동10",
+      "vi": "phía Đông, hướng Đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 525,
+        "number": 1351,
+        "original_values": {
+          "STT": 1351,
+          "Từ vựng": "동10",
+          "Nghĩa tiếng Việt": "phía Đông, hướng Đông",
+          "Cụm từ": "동쪽",
+          "Dịch nghĩa": "phía Đông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동쪽",
+      "phrase_vi": "phía Đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1352",
+      "ko": "동",
+      "ko_original": "동12",
+      "vi": "phường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 526,
+        "number": 1352,
+        "original_values": {
+          "STT": 1352,
+          "Từ vựng": "동12",
+          "Nghĩa tiếng Việt": "phường",
+          "Cụm từ": "성수동",
+          "Dịch nghĩa": "phường Seongsu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성수동",
+      "phrase_vi": "phường Seongsu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1353",
+      "ko": "동그라미",
+      "ko_original": "동그라미",
+      "vi": "hình tròn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 527,
+        "number": 1353,
+        "original_values": {
+          "STT": 1353,
+          "Từ vựng": "동그라미",
+          "Nghĩa tiếng Việt": "hình tròn",
+          "Cụm từ": "동그라미를 그리다",
+          "Dịch nghĩa": "vẽ hình tròn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동그라미를 그리다",
+      "phrase_vi": "vẽ hình tròn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1354",
+      "ko": "동기",
+      "ko_original": "동기04",
+      "vi": "người cùng khóa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 528,
+        "number": 1354,
+        "original_values": {
+          "STT": 1354,
+          "Từ vựng": "동기04",
+          "Nghĩa tiếng Việt": "người cùng khóa",
+          "Cụm từ": "대학 동기",
+          "Dịch nghĩa": "đào tạo đại học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대학 동기",
+      "phrase_vi": "đào tạo đại học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

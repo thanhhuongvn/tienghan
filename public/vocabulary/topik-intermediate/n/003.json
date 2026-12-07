@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-003",
+  "items": [
+    {
+      "id": "topik-intermediate-880",
+      "ko": "강제",
+      "ko_original": "강제01",
+      "vi": "cưỡng ép, bằng vũ lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 54,
+        "number": 880,
+        "original_values": {
+          "STT": 880,
+          "Từ vựng": "강제01",
+          "Nghĩa tiếng Việt": "cưỡng ép, bằng vũ lực",
+          "Cụm từ": "강제로 시키다",
+          "Dịch nghĩa": "bắt phải làm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강제로 시키다",
+      "phrase_vi": "bắt phải làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-881",
+      "ko": "강조",
+      "ko_original": "강조02",
+      "vi": "sự khẳng định, sự nhấn mạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 55,
+        "number": 881,
+        "original_values": {
+          "STT": 881,
+          "Từ vựng": "강조02",
+          "Nghĩa tiếng Việt": "sự khẳng định, sự nhấn mạnh",
+          "Cụm từ": "강조 사항",
+          "Dịch nghĩa": "điểm nhấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강조 사항",
+      "phrase_vi": "điểm nhấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-882",
+      "ko": "갖가지",
+      "ko_original": "갖가지",
+      "vi": "đủ loại, đủ thứ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 56,
+        "number": 882,
+        "original_values": {
+          "STT": 882,
+          "Từ vựng": "갖가지",
+          "Nghĩa tiếng Việt": "đủ loại, đủ thứ",
+          "Cụm từ": "갖가지 모양",
+          "Dịch nghĩa": "đủ loại hình dạng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "갖가지 모양",
+      "phrase_vi": "đủ loại hình dạng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-883",
+      "ko": "개구리",
+      "ko_original": "개구리",
+      "vi": "con ếch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 57,
+        "number": 883,
+        "original_values": {
+          "STT": 883,
+          "Từ vựng": "개구리",
+          "Nghĩa tiếng Việt": "con ếch",
+          "Cụm từ": "개구리를 잡다",
+          "Dịch nghĩa": "bắt con ếch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개구리를 잡다",
+      "phrase_vi": "bắt con ếch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-884",
+      "ko": "개나리",
+      "ko_original": "개나리01",
+      "vi": "cây hoa ge-na-ri, cây đầu xuân, hoa ge-na-ri, hoa đầu xuân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 58,
+        "number": 884,
+        "original_values": {
+          "STT": 884,
+          "Từ vựng": "개나리01",
+          "Nghĩa tiếng Việt": "cây hoa ge-na-ri, cây đầu xuân, hoa ge-na-ri, hoa đầu xuân",
+          "Cụm từ": "개나리가 피다",
+          "Dịch nghĩa": "con gà đang chảy máu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개나리가 피다",
+      "phrase_vi": "con gà đang chảy máu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-885",
+      "ko": "개념",
+      "ko_original": "개념",
+      "vi": "khái niệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 59,
+        "number": 885,
+        "original_values": {
+          "STT": 885,
+          "Từ vựng": "개념",
+          "Nghĩa tiếng Việt": "khái niệm",
+          "Cụm từ": "개념을 이해하다",
+          "Dịch nghĩa": "hiểu khái niệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개념을 이해하다",
+      "phrase_vi": "hiểu khái niệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-886",
+      "ko": "개미",
+      "ko_original": "개미03",
+      "vi": "con kiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 60,
+        "number": 886,
+        "original_values": {
+          "STT": 886,
+          "Từ vựng": "개미03",
+          "Nghĩa tiếng Việt": "con kiến",
+          "Cụm từ": "개미 한 마리",
+          "Dịch nghĩa": "một con kiến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개미 한 마리",
+      "phrase_vi": "một con kiến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-887",
+      "ko": "개발",
+      "ko_original": "개발",
+      "vi": "sự mở mang, sự khai phá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 61,
+        "number": 887,
+        "original_values": {
+          "STT": 887,
+          "Từ vựng": "개발",
+          "Nghĩa tiếng Việt": "sự mở mang, sự khai phá",
+          "Cụm từ": "재능 개발",
+          "Dịch nghĩa": "phát triển tài năng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재능 개발",
+      "phrase_vi": "phát triển tài năng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-888",
+      "ko": "개방",
+      "ko_original": "개방04",
+      "vi": "sự mở ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 62,
+        "number": 888,
+        "original_values": {
+          "STT": 888,
+          "Từ vựng": "개방04",
+          "Nghĩa tiếng Việt": "sự mở ra",
+          "Cụm từ": "개방 시간",
+          "Dịch nghĩa": "thời gian mở cửa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개방 시간",
+      "phrase_vi": "thời gian mở cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-889",
+      "ko": "개별",
+      "ko_original": "개별",
+      "vi": "riêng biệt, riêng lẻ, riêng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 63,
+        "number": 889,
+        "original_values": {
+          "STT": 889,
+          "Từ vựng": "개별",
+          "Nghĩa tiếng Việt": "riêng biệt, riêng lẻ, riêng",
+          "Cụm từ": "개별 행동",
+          "Dịch nghĩa": "hành động cá nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개별 행동",
+      "phrase_vi": "hành động cá nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-890",
+      "ko": "개선",
+      "ko_original": "개선01",
+      "vi": "sự cải tiến, sự cải thiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 64,
+        "number": 890,
+        "original_values": {
+          "STT": 890,
+          "Từ vựng": "개선01",
+          "Nghĩa tiếng Việt": "sự cải tiến, sự cải thiện",
+          "Cụm từ": "제도 개선",
+          "Dịch nghĩa": "cải thiện hệ thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제도 개선",
+      "phrase_vi": "cải thiện hệ thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-891",
+      "ko": "개성",
+      "ko_original": "개성03",
+      "vi": "cá tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 65,
+        "number": 891,
+        "original_values": {
+          "STT": 891,
+          "Từ vựng": "개성03",
+          "Nghĩa tiếng Việt": "cá tính",
+          "Cụm từ": "개성이 강하다",
+          "Dịch nghĩa": "cá tính mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개성이 강하다",
+      "phrase_vi": "cá tính mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-892",
+      "ko": "개인",
+      "ko_original": "개인02",
+      "vi": "cá nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 66,
+        "number": 892,
+        "original_values": {
+          "STT": 892,
+          "Từ vựng": "개인02",
+          "Nghĩa tiếng Việt": "cá nhân",
+          "Cụm từ": "개인의 자유",
+          "Dịch nghĩa": "tự do cá nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "개인의 자유",
+      "phrase_vi": "tự do cá nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-893",
+      "ko": "개최",
+      "ko_original": "개최",
+      "vi": "việc tổ chức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 67,
+        "number": 893,
+        "original_values": {
+          "STT": 893,
+          "Từ vựng": "개최",
+          "Nghĩa tiếng Việt": "việc tổ chức",
+          "Cụm từ": "공동 개최",
+          "Dịch nghĩa": "tổ chức chung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공동 개최",
+      "phrase_vi": "tổ chức chung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-894",
+      "ko": "개혁",
+      "ko_original": "개혁",
+      "vi": "cải cách, đổi mới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 68,
+        "number": 894,
+        "original_values": {
+          "STT": 894,
+          "Từ vựng": "개혁",
+          "Nghĩa tiếng Việt": "cải cách, đổi mới",
+          "Cụm từ": "경제 개혁",
+          "Dịch nghĩa": "cải cách kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경제 개혁",
+      "phrase_vi": "cải cách kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-895",
+      "ko": "거대",
+      "ko_original": "거대",
+      "vi": "sự to lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 69,
+        "number": 895,
+        "original_values": {
+          "STT": 895,
+          "Từ vựng": "거대",
+          "Nghĩa tiếng Việt": "sự to lớn",
+          "Cụm từ": "거대 규모",
+          "Dịch nghĩa": "một quy mô lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거대 규모",
+      "phrase_vi": "một quy mô lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-896",
+      "ko": "거래",
+      "ko_original": "거래02",
+      "vi": "sự giao dịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 70,
+        "number": 896,
+        "original_values": {
+          "STT": 896,
+          "Từ vựng": "거래02",
+          "Nghĩa tiếng Việt": "sự giao dịch",
+          "Cụm từ": "거래가 이루어지다",
+          "Dịch nghĩa": "thỏa thuận được thực hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거래가 이루어지다",
+      "phrase_vi": "thỏa thuận được thực hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-897",
+      "ko": "거래처",
+      "ko_original": "거래처",
+      "vi": "khách hàng, người giao dịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 71,
+        "number": 897,
+        "original_values": {
+          "STT": 897,
+          "Từ vựng": "거래처",
+          "Nghĩa tiếng Việt": "khách hàng, người giao dịch",
+          "Cụm từ": "거래처 직원",
+          "Dịch nghĩa": "nhân viên giao dịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거래처 직원",
+      "phrase_vi": "nhân viên giao dịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-898",
+      "ko": "거미",
+      "ko_original": "거미02",
+      "vi": "con nhện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 72,
+        "number": 898,
+        "original_values": {
+          "STT": 898,
+          "Từ vựng": "거미02",
+          "Nghĩa tiếng Việt": "con nhện",
+          "Cụm từ": "거미 한 마리",
+          "Dịch nghĩa": "một con nhện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거미 한 마리",
+      "phrase_vi": "một con nhện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-899",
+      "ko": "거북이",
+      "ko_original": "거북이",
+      "vi": "con rùa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 73,
+        "number": 899,
+        "original_values": {
+          "STT": 899,
+          "Từ vựng": "거북이",
+          "Nghĩa tiếng Việt": "con rùa",
+          "Cụm từ": "거북이 한 마리",
+          "Dịch nghĩa": "một con rùa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거북이 한 마리",
+      "phrase_vi": "một con rùa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-900",
+      "ko": "거스름돈",
+      "ko_original": "거스름돈",
+      "vi": "tiền thối lại, tiền trả lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 74,
+        "number": 900,
+        "original_values": {
+          "STT": 900,
+          "Từ vựng": "거스름돈",
+          "Nghĩa tiếng Việt": "tiền thối lại, tiền trả lại",
+          "Cụm từ": "거스름돈을 받다",
+          "Dịch nghĩa": "nhận tiền thối lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거스름돈을 받다",
+      "phrase_vi": "nhận tiền thối lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-901",
+      "ko": "거지",
+      "ko_original": "거지01",
+      "vi": "người ăn xin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 75,
+        "number": 901,
+        "original_values": {
+          "STT": 901,
+          "Từ vựng": "거지01",
+          "Nghĩa tiếng Việt": "người ăn xin",
+          "Cụm từ": "거지가 되다",
+          "Dịch nghĩa": "trở thành người ăn xin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거지가 되다",
+      "phrase_vi": "trở thành người ăn xin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-902",
+      "ko": "거짓",
+      "ko_original": "거짓",
+      "vi": "sự dối trá, sự giả dối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 76,
+        "number": 902,
+        "original_values": {
+          "STT": 902,
+          "Từ vựng": "거짓",
+          "Nghĩa tiếng Việt": "sự dối trá, sự giả dối",
+          "Cụm từ": "거짓으로 꾸미다",
+          "Dịch nghĩa": "đó là dối trá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거짓으로 꾸미다",
+      "phrase_vi": "đó là dối trá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-903",
+      "ko": "거품",
+      "ko_original": "거품",
+      "vi": "bọt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 77,
+        "number": 903,
+        "original_values": {
+          "STT": 903,
+          "Từ vựng": "거품",
+          "Nghĩa tiếng Việt": "bọt",
+          "Cụm từ": "거품이 나다",
+          "Dịch nghĩa": "các bong bóng vẫn ổn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "거품이 나다",
+      "phrase_vi": "các bong bóng vẫn ổn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-904",
+      "ko": "건너",
+      "ko_original": "건너01",
+      "vi": "phía đối diện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 78,
+        "number": 904,
+        "original_values": {
+          "STT": 904,
+          "Từ vựng": "건너01",
+          "Nghĩa tiếng Việt": "phía đối diện",
+          "Cụm từ": "길 건너",
+          "Dịch nghĩa": "đằng kia"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "길 건너",
+      "phrase_vi": "đằng kia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

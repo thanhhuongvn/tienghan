@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-013",
+  "items": [
+    {
+      "id": "topik-basic-738",
+      "ko": "메모",
+      "ko_original": "메모",
+      "vi": "ghi chú",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 309,
+        "number": 738,
+        "original_values": {
+          "STT": 738,
+          "Từ vựng": "메모",
+          "Nghĩa tiếng Việt": "ghi chú",
+          "Cụm từ": "메모를 하다",
+          "Dịch nghĩa": "ghi chú"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "메모를 하다",
+      "phrase_vi": "ghi chú",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-739",
+      "ko": "메시지",
+      "ko_original": "메시지",
+      "vi": "tin nhắn, lời nhắn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 310,
+        "number": 739,
+        "original_values": {
+          "STT": 739,
+          "Từ vựng": "메시지",
+          "Nghĩa tiếng Việt": "tin nhắn, lời nhắn",
+          "Cụm từ": "메시지를 남기다",
+          "Dịch nghĩa": "để lại lời nhắn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "메시지를 남기다",
+      "phrase_vi": "để lại lời nhắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-740",
+      "ko": "메일",
+      "ko_original": "메일",
+      "vi": "thư điện tử",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 311,
+        "number": 740,
+        "original_values": {
+          "STT": 740,
+          "Từ vựng": "메일",
+          "Nghĩa tiếng Việt": "thư điện tử",
+          "Cụm từ": "메일을 쓰다",
+          "Dịch nghĩa": "viết email"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "메일을 쓰다",
+      "phrase_vi": "viết email",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-741",
+      "ko": "며칠",
+      "ko_original": "며칠",
+      "vi": "mấy ngày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 312,
+        "number": 741,
+        "original_values": {
+          "STT": 741,
+          "Từ vựng": "며칠",
+          "Nghĩa tiếng Việt": "mấy ngày",
+          "Cụm từ": "며칠이 걸리다",
+          "Dịch nghĩa": "mất mấy ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "며칠이 걸리다",
+      "phrase_vi": "mất mấy ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-742",
+      "ko": "명절",
+      "ko_original": "명절01",
+      "vi": "lễ tết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 313,
+        "number": 742,
+        "original_values": {
+          "STT": 742,
+          "Từ vựng": "명절01",
+          "Nghĩa tiếng Việt": "lễ tết",
+          "Cụm từ": "명절을 맞다",
+          "Dịch nghĩa": "đón dịp lễ tết"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "명절을 맞다",
+      "phrase_vi": "đón dịp lễ tết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-743",
+      "ko": "모기",
+      "ko_original": "모기01",
+      "vi": "muỗi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 314,
+        "number": 743,
+        "original_values": {
+          "STT": 743,
+          "Từ vựng": "모기01",
+          "Nghĩa tiếng Việt": "muỗi",
+          "Cụm từ": "모기에 물리다",
+          "Dịch nghĩa": "bị muỗi đốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "모기에 물리다",
+      "phrase_vi": "bị muỗi đốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-744",
+      "ko": "모두",
+      "ko_original": "모두01",
+      "vi": "mọi người, tất cả",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 315,
+        "number": 744,
+        "original_values": {
+          "STT": 744,
+          "Từ vựng": "모두01",
+          "Nghĩa tiếng Việt": "mọi người, tất cả",
+          "Cụm từ": "모두 함께",
+          "Dịch nghĩa": "tất cả cùng nhau"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "모두 함께",
+      "phrase_vi": "tất cả cùng nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-745",
+      "ko": "모레",
+      "ko_original": "모레",
+      "vi": "ngày kia",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 316,
+        "number": 745,
+        "original_values": {
+          "STT": 745,
+          "Từ vựng": "모레",
+          "Nghĩa tiếng Việt": "ngày kia",
+          "Cụm từ": "모레 만나다",
+          "Dịch nghĩa": "gặp vào ngày kia"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "모레 만나다",
+      "phrase_vi": "gặp vào ngày kia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-746",
+      "ko": "모습",
+      "ko_original": "모습01",
+      "vi": "hình dáng, dáng vẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 317,
+        "number": 746,
+        "original_values": {
+          "STT": 746,
+          "Từ vựng": "모습01",
+          "Nghĩa tiếng Việt": "hình dáng, dáng vẻ",
+          "Cụm từ": "모습을 보이다",
+          "Dịch nghĩa": "xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "모습을 보이다",
+      "phrase_vi": "xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-747",
+      "ko": "모양",
+      "ko_original": "모양02",
+      "vi": "hình dạng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 318,
+        "number": 747,
+        "original_values": {
+          "STT": 747,
+          "Từ vựng": "모양02",
+          "Nghĩa tiếng Việt": "hình dạng",
+          "Cụm từ": "별 모양",
+          "Dịch nghĩa": "hình ngôi sao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "별 모양",
+      "phrase_vi": "hình ngôi sao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-748",
+      "ko": "모임",
+      "ko_original": "모임01",
+      "vi": "buổi gặp mặt, nhóm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 319,
+        "number": 748,
+        "original_values": {
+          "STT": 748,
+          "Từ vựng": "모임01",
+          "Nghĩa tiếng Việt": "buổi gặp mặt, nhóm",
+          "Cụm từ": "모임에 나가다",
+          "Dịch nghĩa": "đi dự buổi gặp mặt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "모임에 나가다",
+      "phrase_vi": "đi dự buổi gặp mặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-749",
+      "ko": "모자",
+      "ko_original": "모자08",
+      "vi": "mũ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 320,
+        "number": 749,
+        "original_values": {
+          "STT": 749,
+          "Từ vựng": "모자08",
+          "Nghĩa tiếng Việt": "mũ",
+          "Cụm từ": "모자를 쓰다",
+          "Dịch nghĩa": "đội mũ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "모자를 쓰다",
+      "phrase_vi": "đội mũ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-750",
+      "ko": "목",
+      "ko_original": "목01",
+      "vi": "cổ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 321,
+        "number": 750,
+        "original_values": {
+          "STT": 750,
+          "Từ vựng": "목01",
+          "Nghĩa tiếng Việt": "cổ",
+          "Cụm từ": "목이 길다",
+          "Dịch nghĩa": "cổ dài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목이 길다",
+      "phrase_vi": "cổ dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-751",
+      "ko": "목걸이",
+      "ko_original": "목걸이01",
+      "vi": "dây chuyền",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 322,
+        "number": 751,
+        "original_values": {
+          "STT": 751,
+          "Từ vựng": "목걸이01",
+          "Nghĩa tiếng Việt": "dây chuyền",
+          "Cụm từ": "목걸이를 하다",
+          "Dịch nghĩa": "đeo dây chuyền"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목걸이를 하다",
+      "phrase_vi": "đeo dây chuyền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-752",
+      "ko": "목도리",
+      "ko_original": "목도리",
+      "vi": "khăn quàng cổ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 323,
+        "number": 752,
+        "original_values": {
+          "STT": 752,
+          "Từ vựng": "목도리",
+          "Nghĩa tiếng Việt": "khăn quàng cổ",
+          "Cụm từ": "목도리를 하다",
+          "Dịch nghĩa": "quàng khăn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목도리를 하다",
+      "phrase_vi": "quàng khăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-753",
+      "ko": "목소리",
+      "ko_original": "목소리",
+      "vi": "giọng nói",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 324,
+        "number": 753,
+        "original_values": {
+          "STT": 753,
+          "Từ vựng": "목소리",
+          "Nghĩa tiếng Việt": "giọng nói",
+          "Cụm từ": "목소리가 크다",
+          "Dịch nghĩa": "giọng nói to"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목소리가 크다",
+      "phrase_vi": "giọng nói to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-754",
+      "ko": "목요일",
+      "ko_original": "목요일",
+      "vi": "thứ Năm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 325,
+        "number": 754,
+        "original_values": {
+          "STT": 754,
+          "Từ vựng": "목요일",
+          "Nghĩa tiếng Việt": "thứ Năm",
+          "Cụm từ": "목요일에 만나다",
+          "Dịch nghĩa": "gặp vào thứ Năm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목요일에 만나다",
+      "phrase_vi": "gặp vào thứ Năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-755",
+      "ko": "목욕",
+      "ko_original": "목욕",
+      "vi": "việc tắm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 326,
+        "number": 755,
+        "original_values": {
+          "STT": 755,
+          "Từ vựng": "목욕",
+          "Nghĩa tiếng Việt": "việc tắm",
+          "Cụm từ": "목욕을 하다",
+          "Dịch nghĩa": "tắm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목욕을 하다",
+      "phrase_vi": "tắm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-756",
+      "ko": "목욕탕",
+      "ko_original": "목욕탕",
+      "vi": "nhà tắm công cộng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 327,
+        "number": 756,
+        "original_values": {
+          "STT": 756,
+          "Từ vựng": "목욕탕",
+          "Nghĩa tiếng Việt": "nhà tắm công cộng",
+          "Cụm từ": "목욕탕에서 씻다",
+          "Dịch nghĩa": "tắm ở nhà tắm công cộng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목욕탕에서 씻다",
+      "phrase_vi": "tắm ở nhà tắm công cộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-757",
+      "ko": "목적",
+      "ko_original": "목적03",
+      "vi": "mục đích",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 328,
+        "number": 757,
+        "original_values": {
+          "STT": 757,
+          "Từ vựng": "목적03",
+          "Nghĩa tiếng Việt": "mục đích",
+          "Cụm từ": "목적을 이루다",
+          "Dịch nghĩa": "đạt mục đích"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "목적을 이루다",
+      "phrase_vi": "đạt mục đích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-758",
+      "ko": "몸",
+      "ko_original": "몸01",
+      "vi": "cơ thể",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 329,
+        "number": 758,
+        "original_values": {
+          "STT": 758,
+          "Từ vựng": "몸01",
+          "Nghĩa tiếng Việt": "cơ thể",
+          "Cụm từ": "몸이 건강하다",
+          "Dịch nghĩa": "cơ thể khỏe mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "몸이 건강하다",
+      "phrase_vi": "cơ thể khỏe mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-759",
+      "ko": "몽골",
+      "ko_original": "몽골",
+      "vi": "Mông Cổ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 330,
+        "number": 759,
+        "original_values": {
+          "STT": 759,
+          "Từ vựng": "몽골",
+          "Nghĩa tiếng Việt": "Mông Cổ",
+          "Cụm từ": "몽골에 가다",
+          "Dịch nghĩa": "đi Mông Cổ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "몽골에 가다",
+      "phrase_vi": "đi Mông Cổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-760",
+      "ko": "무",
+      "ko_original": "무02",
+      "vi": "củ cải",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 331,
+        "number": 760,
+        "original_values": {
+          "STT": 760,
+          "Từ vựng": "무02",
+          "Nghĩa tiếng Việt": "củ cải",
+          "Cụm từ": "무를 심다",
+          "Dịch nghĩa": "trồng củ cải"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "무를 심다",
+      "phrase_vi": "trồng củ cải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-761",
+      "ko": "무게",
+      "ko_original": "무게",
+      "vi": "trọng lượng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 332,
+        "number": 761,
+        "original_values": {
+          "STT": 761,
+          "Từ vựng": "무게",
+          "Nghĩa tiếng Việt": "trọng lượng",
+          "Cụm từ": "무게가 나가다",
+          "Dịch nghĩa": "có trọng lượng đáng kể"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "무게가 나가다",
+      "phrase_vi": "có trọng lượng đáng kể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-762",
+      "ko": "무궁화",
+      "ko_original": "무궁화",
+      "vi": "hoa mugunghwa, hoa dâm bụt Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 333,
+        "number": 762,
+        "original_values": {
+          "STT": 762,
+          "Từ vựng": "무궁화",
+          "Nghĩa tiếng Việt": "hoa mugunghwa, hoa dâm bụt Hàn Quốc",
+          "Cụm từ": "무궁화가 피다",
+          "Dịch nghĩa": "hoa mugunghwa nở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "무궁화가 피다",
+      "phrase_vi": "hoa mugunghwa nở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-056",
+  "items": [
+    {
+      "id": "topik-intermediate-2207",
+      "ko": "씨름",
+      "ko_original": "씨름",
+      "vi": "môn đấu vật, sự đấu vật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1381,
+        "number": 2207,
+        "original_values": {
+          "STT": 2207,
+          "Từ vựng": "씨름",
+          "Nghĩa tiếng Việt": "môn đấu vật, sự đấu vật",
+          "Cụm từ": "씨름 경기",
+          "Dịch nghĩa": "một trận đấu đấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "씨름 경기",
+      "phrase_vi": "một trận đấu đấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2208",
+      "ko": "씨앗",
+      "ko_original": "씨앗",
+      "vi": "hạt, hột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1382,
+        "number": 2208,
+        "original_values": {
+          "STT": 2208,
+          "Từ vựng": "씨앗",
+          "Nghĩa tiếng Việt": "hạt, hột",
+          "Cụm từ": "씨앗을 뿌리다",
+          "Dịch nghĩa": "gieo hạt giống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "씨앗을 뿌리다",
+      "phrase_vi": "gieo hạt giống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2209",
+      "ko": "아가",
+      "ko_original": "아가01",
+      "vi": "em bé",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1383,
+        "number": 2209,
+        "original_values": {
+          "STT": 2209,
+          "Từ vựng": "아가01",
+          "Nghĩa tiếng Việt": "em bé",
+          "Cụm từ": "아가가 울다",
+          "Dịch nghĩa": "cô ấy đang khóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아가가 울다",
+      "phrase_vi": "cô ấy đang khóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2210",
+      "ko": "아동",
+      "ko_original": "아동02",
+      "vi": "nhi đồng, trẻ em",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1384,
+        "number": 2210,
+        "original_values": {
+          "STT": 2210,
+          "Từ vựng": "아동02",
+          "Nghĩa tiếng Việt": "nhi đồng, trẻ em",
+          "Cụm từ": "아동의 성장",
+          "Dịch nghĩa": "sự phát triển của trẻ em"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아동의 성장",
+      "phrase_vi": "sự phát triển của trẻ em",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2211",
+      "ko": "아드님",
+      "ko_original": "아드님",
+      "vi": "cậu nhà, công tử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1385,
+        "number": 2211,
+        "original_values": {
+          "STT": 2211,
+          "Từ vựng": "아드님",
+          "Nghĩa tiếng Việt": "cậu nhà, công tử",
+          "Cụm từ": "첫째 아드님",
+          "Dịch nghĩa": "con trai đầu tiên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "첫째 아드님",
+      "phrase_vi": "con trai đầu tiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2212",
+      "ko": "아래층",
+      "ko_original": "아래층",
+      "vi": "tầng dưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1386,
+        "number": 2212,
+        "original_values": {
+          "STT": 2212,
+          "Từ vựng": "아래층",
+          "Nghĩa tiếng Việt": "tầng dưới",
+          "Cụm từ": "아래층으로 내려가다",
+          "Dịch nghĩa": "đi xuống tầng dưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아래층으로 내려가다",
+      "phrase_vi": "đi xuống tầng dưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2213",
+      "ko": "아랫사람",
+      "ko_original": "아랫사람",
+      "vi": "người dưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1387,
+        "number": 2213,
+        "original_values": {
+          "STT": 2213,
+          "Từ vựng": "아랫사람",
+          "Nghĩa tiếng Việt": "người dưới",
+          "Cụm từ": "아랫사람의 도리",
+          "Dịch nghĩa": "đồ của người dưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아랫사람의 도리",
+      "phrase_vi": "đồ của người dưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2214",
+      "ko": "아랫집",
+      "ko_original": "아랫집",
+      "vi": "nhà dưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1388,
+        "number": 2214,
+        "original_values": {
+          "STT": 2214,
+          "Từ vựng": "아랫집",
+          "Nghĩa tiếng Việt": "nhà dưới",
+          "Cụm từ": "아랫집에 내려가다",
+          "Dịch nghĩa": "đi xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아랫집에 내려가다",
+      "phrase_vi": "đi xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2215",
+      "ko": "아쉬움",
+      "ko_original": "아쉬움",
+      "vi": "sự tiếc nuối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1389,
+        "number": 2215,
+        "original_values": {
+          "STT": 2215,
+          "Từ vựng": "아쉬움",
+          "Nghĩa tiếng Việt": "sự tiếc nuối",
+          "Cụm từ": "아쉬움이 남다",
+          "Dịch nghĩa": "vẫn còn tiếc nuối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아쉬움이 남다",
+      "phrase_vi": "vẫn còn tiếc nuối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2216",
+      "ko": "아시아",
+      "ko_original": "아시아",
+      "vi": "châu Á",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1390,
+        "number": 2216,
+        "original_values": {
+          "STT": 2216,
+          "Từ vựng": "아시아",
+          "Nghĩa tiếng Việt": "châu Á",
+          "Cụm từ": "아시아 대륙",
+          "Dịch nghĩa": "Châu Á"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아시아 대륙",
+      "phrase_vi": "Châu Á",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2217",
+      "ko": "아이디어",
+      "ko_original": "아이디어",
+      "vi": "ý tưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1391,
+        "number": 2217,
+        "original_values": {
+          "STT": 2217,
+          "Từ vựng": "아이디어",
+          "Nghĩa tiếng Việt": "ý tưởng",
+          "Cụm từ": "아이디어를 내다",
+          "Dịch nghĩa": "đưa ra ý tưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아이디어를 내다",
+      "phrase_vi": "đưa ra ý tưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2218",
+      "ko": "아침밥",
+      "ko_original": "아침밥",
+      "vi": "cơm sáng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1392,
+        "number": 2218,
+        "original_values": {
+          "STT": 2218,
+          "Từ vựng": "아침밥",
+          "Nghĩa tiếng Việt": "cơm sáng",
+          "Cụm từ": "아침밥을 먹다",
+          "Dịch nghĩa": "ăn cơm sáng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아침밥을 먹다",
+      "phrase_vi": "ăn cơm sáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2219",
+      "ko": "아침저녁",
+      "ko_original": "아침저녁",
+      "vi": "sớm tối, từ sáng sớm đến tối, cả ngày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1393,
+        "number": 2219,
+        "original_values": {
+          "STT": 2219,
+          "Từ vựng": "아침저녁",
+          "Nghĩa tiếng Việt": "sớm tối, từ sáng sớm đến tối, cả ngày",
+          "Cụm từ": "아침저녁으로 만나다",
+          "Dịch nghĩa": "gặp sớm tối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아침저녁으로 만나다",
+      "phrase_vi": "gặp sớm tối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2220",
+      "ko": "아프리카",
+      "ko_original": "아프리카",
+      "vi": "châu Phi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1394,
+        "number": 2220,
+        "original_values": {
+          "STT": 2220,
+          "Từ vựng": "아프리카",
+          "Nghĩa tiếng Việt": "châu Phi",
+          "Cụm từ": "아프리카 대륙",
+          "Dịch nghĩa": "lục địa châu Phi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아프리카 대륙",
+      "phrase_vi": "lục địa châu Phi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2221",
+      "ko": "아픔",
+      "ko_original": "아픔",
+      "vi": "sự đau đớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1395,
+        "number": 2221,
+        "original_values": {
+          "STT": 2221,
+          "Từ vựng": "아픔",
+          "Nghĩa tiếng Việt": "sự đau đớn",
+          "Cụm từ": "육신의 아픔",
+          "Dịch nghĩa": "đau vật lý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "육신의 아픔",
+      "phrase_vi": "đau vật lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2222",
+      "ko": "악몽",
+      "ko_original": "악몽",
+      "vi": "ác mộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1396,
+        "number": 2222,
+        "original_values": {
+          "STT": 2222,
+          "Từ vựng": "악몽",
+          "Nghĩa tiếng Việt": "ác mộng",
+          "Cụm từ": "악몽을 꾸다",
+          "Dịch nghĩa": "mơ ác mộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "악몽을 꾸다",
+      "phrase_vi": "mơ ác mộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2223",
+      "ko": "악수",
+      "ko_original": "악수06",
+      "vi": "sự bắt tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1397,
+        "number": 2223,
+        "original_values": {
+          "STT": 2223,
+          "Từ vựng": "악수06",
+          "Nghĩa tiếng Việt": "sự bắt tay",
+          "Cụm từ": "악수를 하다",
+          "Dịch nghĩa": "làm thế nào để vỗ tay?"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "악수를 하다",
+      "phrase_vi": "làm thế nào để vỗ tay?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2224",
+      "ko": "악취",
+      "ko_original": "악취01",
+      "vi": "mùi hôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1398,
+        "number": 2224,
+        "original_values": {
+          "STT": 2224,
+          "Từ vựng": "악취01",
+          "Nghĩa tiếng Việt": "mùi hôi",
+          "Cụm từ": "악취가 나다",
+          "Dịch nghĩa": "thấy có mùi hôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "악취가 나다",
+      "phrase_vi": "thấy có mùi hôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2225",
+      "ko": "악화",
+      "ko_original": "악화01",
+      "vi": "sự xấu đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1399,
+        "number": 2225,
+        "original_values": {
+          "STT": 2225,
+          "Từ vựng": "악화01",
+          "Nghĩa tiếng Việt": "sự xấu đi",
+          "Cụm từ": "갈등 악화",
+          "Dịch nghĩa": "sự xung đột ngày càng gia tăng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "갈등 악화",
+      "phrase_vi": "sự xung đột ngày càng gia tăng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2226",
+      "ko": "안과",
+      "ko_original": "안과02",
+      "vi": "nhãn khoa, bệnh viện mắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1400,
+        "number": 2226,
+        "original_values": {
+          "STT": 2226,
+          "Từ vựng": "안과02",
+          "Nghĩa tiếng Việt": "nhãn khoa, bệnh viện mắt",
+          "Cụm từ": "안과에서 치료를 받다",
+          "Dịch nghĩa": "anh ta đang được điều trị trong phẫu thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안과에서 치료를 받다",
+      "phrase_vi": "anh ta đang được điều trị trong phẫu thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2227",
+      "ko": "안내서",
+      "ko_original": "안내서",
+      "vi": "sách hướng dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1401,
+        "number": 2227,
+        "original_values": {
+          "STT": 2227,
+          "Từ vựng": "안내서",
+          "Nghĩa tiếng Việt": "sách hướng dẫn",
+          "Cụm từ": "안내서를 읽다",
+          "Dịch nghĩa": "đọc sách hướng dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안내서를 읽다",
+      "phrase_vi": "đọc sách hướng dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2228",
+      "ko": "안내소",
+      "ko_original": "안내소",
+      "vi": "quầy thông tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1402,
+        "number": 2228,
+        "original_values": {
+          "STT": 2228,
+          "Từ vựng": "안내소",
+          "Nghĩa tiếng Việt": "quầy thông tin",
+          "Cụm từ": "안내소에 들르다",
+          "Dịch nghĩa": "ghé quầy thông tin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안내소에 들르다",
+      "phrase_vi": "ghé quầy thông tin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2229",
+      "ko": "안내원",
+      "ko_original": "안내원",
+      "vi": "nhân viên hướng dẫn, hướng dẫn viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1403,
+        "number": 2229,
+        "original_values": {
+          "STT": 2229,
+          "Từ vựng": "안내원",
+          "Nghĩa tiếng Việt": "nhân viên hướng dẫn, hướng dẫn viên",
+          "Cụm từ": "안내원을 따라가다",
+          "Dịch nghĩa": "đi theo hướng dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안내원을 따라가다",
+      "phrase_vi": "đi theo hướng dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2230",
+      "ko": "안내판",
+      "ko_original": "안내판",
+      "vi": "bảng hướng dẫn, biển hướng dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1404,
+        "number": 2230,
+        "original_values": {
+          "STT": 2230,
+          "Từ vựng": "안내판",
+          "Nghĩa tiếng Việt": "bảng hướng dẫn, biển hướng dẫn",
+          "Cụm từ": "안내판을 세우다",
+          "Dịch nghĩa": "đặt một bảng hướng dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안내판을 세우다",
+      "phrase_vi": "đặt một bảng hướng dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2231",
+      "ko": "안방",
+      "ko_original": "안방02",
+      "vi": "phòng chính, phòng trong",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1405,
+        "number": 2231,
+        "original_values": {
+          "STT": 2231,
+          "Từ vựng": "안방02",
+          "Nghĩa tiếng Việt": "phòng chính, phòng trong",
+          "Cụm từ": "안방에서 자다",
+          "Dịch nghĩa": "ngủ ở phòng trong"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안방에서 자다",
+      "phrase_vi": "ngủ ở phòng trong",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

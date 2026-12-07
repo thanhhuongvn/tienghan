@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-013",
+  "items": [
+    {
+      "id": "topik-intermediate-1130",
+      "ko": "기구",
+      "ko_original": "기구14",
+      "vi": "thiết bị, dụng cụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 304,
+        "number": 1130,
+        "original_values": {
+          "STT": 1130,
+          "Từ vựng": "기구14",
+          "Nghĩa tiếng Việt": "thiết bị, dụng cụ",
+          "Cụm từ": "운동 기구",
+          "Dịch nghĩa": "dụng cụ tập thể dục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "운동 기구",
+      "phrase_vi": "dụng cụ tập thể dục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1131",
+      "ko": "기념",
+      "ko_original": "기념02",
+      "vi": "kỷ niệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 305,
+        "number": 1131,
+        "original_values": {
+          "STT": 1131,
+          "Từ vựng": "기념02",
+          "Nghĩa tiếng Việt": "kỷ niệm",
+          "Cụm từ": "결혼 기념",
+          "Dịch nghĩa": "kỷ niệm ngày cưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "결혼 기념",
+      "phrase_vi": "kỷ niệm ngày cưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1132",
+      "ko": "기념일",
+      "ko_original": "기념일",
+      "vi": "ngày kỷ niệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 306,
+        "number": 1132,
+        "original_values": {
+          "STT": 1132,
+          "Từ vựng": "기념일",
+          "Nghĩa tiếng Việt": "ngày kỷ niệm",
+          "Cụm từ": "기념일을 축하하다",
+          "Dịch nghĩa": "chúc mừng sinh nhật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기념일을 축하하다",
+      "phrase_vi": "chúc mừng sinh nhật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1133",
+      "ko": "기념품",
+      "ko_original": "기념품",
+      "vi": "đồ lưu niệm, hàng lưu niệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 307,
+        "number": 1133,
+        "original_values": {
+          "STT": 1133,
+          "Từ vựng": "기념품",
+          "Nghĩa tiếng Việt": "đồ lưu niệm, hàng lưu niệm",
+          "Cụm từ": "기념품을 받다",
+          "Dịch nghĩa": "nhận đồ lưu niệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기념품을 받다",
+      "phrase_vi": "nhận đồ lưu niệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1134",
+      "ko": "기능",
+      "ko_original": "기능03",
+      "vi": "tính năng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 308,
+        "number": 1134,
+        "original_values": {
+          "STT": 1134,
+          "Từ vựng": "기능03",
+          "Nghĩa tiếng Việt": "tính năng",
+          "Cụm từ": "기능이 다양하다",
+          "Dịch nghĩa": "các chức năng khác nhau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기능이 다양하다",
+      "phrase_vi": "các chức năng khác nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1135",
+      "ko": "기대",
+      "ko_original": "기대03",
+      "vi": "sự mong đợi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 309,
+        "number": 1135,
+        "original_values": {
+          "STT": 1135,
+          "Từ vựng": "기대03",
+          "Nghĩa tiếng Việt": "sự mong đợi",
+          "Cụm từ": "기대를 저버리지 않다",
+          "Dịch nghĩa": "không bao giờ từ bỏ hy vọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기대를 저버리지 않다",
+      "phrase_vi": "không bao giờ từ bỏ hy vọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1136",
+      "ko": "기도",
+      "ko_original": "기도03",
+      "vi": "sự cầu nguyện, sự cầu xin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 310,
+        "number": 1136,
+        "original_values": {
+          "STT": 1136,
+          "Từ vựng": "기도03",
+          "Nghĩa tiếng Việt": "sự cầu nguyện, sự cầu xin",
+          "Cụm từ": "기도를 올리다",
+          "Dịch nghĩa": "hãy cầu nguyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기도를 올리다",
+      "phrase_vi": "hãy cầu nguyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1137",
+      "ko": "기독교",
+      "ko_original": "기독교",
+      "vi": "Kitô giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 311,
+        "number": 1137,
+        "original_values": {
+          "STT": 1137,
+          "Từ vựng": "기독교",
+          "Nghĩa tiếng Việt": "Kitô giáo",
+          "Cụm từ": "기독교 신자",
+          "Dịch nghĩa": "tín đồ Kitô giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기독교 신자",
+      "phrase_vi": "tín đồ Kitô giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1138",
+      "ko": "기둥",
+      "ko_original": "기둥01",
+      "vi": "cột, trụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 312,
+        "number": 1138,
+        "original_values": {
+          "STT": 1138,
+          "Từ vựng": "기둥01",
+          "Nghĩa tiếng Việt": "cột, trụ",
+          "Cụm từ": "기둥을 세우다",
+          "Dịch nghĩa": "xây dựng một cột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기둥을 세우다",
+      "phrase_vi": "xây dựng một cột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1139",
+      "ko": "기록",
+      "ko_original": "기록02",
+      "vi": "sự ghi chép, sự ghi hình, bản ghi chép, tài liệu lưu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 313,
+        "number": 1139,
+        "original_values": {
+          "STT": 1139,
+          "Từ vựng": "기록02",
+          "Nghĩa tiếng Việt": "sự ghi chép, sự ghi hình, bản ghi chép, tài liệu lưu",
+          "Cụm từ": "기록을 남기다",
+          "Dịch nghĩa": "để lại ghi chép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기록을 남기다",
+      "phrase_vi": "để lại ghi chép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1140",
+      "ko": "기반",
+      "ko_original": "기반01",
+      "vi": "điều cơ bản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 314,
+        "number": 1140,
+        "original_values": {
+          "STT": 1140,
+          "Từ vựng": "기반01",
+          "Nghĩa tiếng Việt": "điều cơ bản",
+          "Cụm từ": "기반을 다지다",
+          "Dịch nghĩa": "xây dựng căn cứ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기반을 다지다",
+      "phrase_vi": "xây dựng căn cứ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1141",
+      "ko": "기본",
+      "ko_original": "기본",
+      "vi": "cái gốc, cái cơ bản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 315,
+        "number": 1141,
+        "original_values": {
+          "STT": 1141,
+          "Từ vựng": "기본",
+          "Nghĩa tiếng Việt": "cái gốc, cái cơ bản",
+          "Cụm từ": "기본을 익히다",
+          "Dịch nghĩa": "học những điều cơ bản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기본을 익히다",
+      "phrase_vi": "học những điều cơ bản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1142",
+      "ko": "기부",
+      "ko_original": "기부08",
+      "vi": "sự cho tặng, sự hiến tặng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 316,
+        "number": 1142,
+        "original_values": {
+          "STT": 1142,
+          "Từ vựng": "기부08",
+          "Nghĩa tiếng Việt": "sự cho tặng, sự hiến tặng",
+          "Cụm từ": "장학금 기부",
+          "Dịch nghĩa": "hỗ trợ học bổng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장학금 기부",
+      "phrase_vi": "hỗ trợ học bổng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1143",
+      "ko": "기사",
+      "ko_original": "기사02",
+      "vi": "người lái xe, người lái máy, người điều khiển máy chuyên nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 317,
+        "number": 1143,
+        "original_values": {
+          "STT": 1143,
+          "Từ vựng": "기사02",
+          "Nghĩa tiếng Việt": "người lái xe, người lái máy, người điều khiển máy chuyên nghiệp",
+          "Cụm từ": "버스 기사",
+          "Dịch nghĩa": "người lái xe buýt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "버스 기사",
+      "phrase_vi": "người lái xe buýt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1144",
+      "ko": "기사",
+      "ko_original": "기사10",
+      "vi": "mẩu tin, bài báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 318,
+        "number": 1144,
+        "original_values": {
+          "STT": 1144,
+          "Từ vựng": "기사10",
+          "Nghĩa tiếng Việt": "mẩu tin, bài báo",
+          "Cụm từ": "신문 기사",
+          "Dịch nghĩa": "các bài báo báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신문 기사",
+      "phrase_vi": "các bài báo báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1145",
+      "ko": "기술",
+      "ko_original": "기술01",
+      "vi": "kỹ thuật, kỹ năng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 319,
+        "number": 1145,
+        "original_values": {
+          "STT": 1145,
+          "Từ vựng": "기술01",
+          "Nghĩa tiếng Việt": "kỹ thuật, kỹ năng",
+          "Cụm từ": "기술을 배우다",
+          "Dịch nghĩa": "học kỹ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기술을 배우다",
+      "phrase_vi": "học kỹ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1146",
+      "ko": "기술자",
+      "ko_original": "기술자",
+      "vi": "kỹ sư, kỹ thuật viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 320,
+        "number": 1146,
+        "original_values": {
+          "STT": 1146,
+          "Từ vựng": "기술자",
+          "Nghĩa tiếng Việt": "kỹ sư, kỹ thuật viên",
+          "Cụm từ": "기술자를 양성하다",
+          "Dịch nghĩa": "đào tạo kỹ thuật viên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기술자를 양성하다",
+      "phrase_vi": "đào tạo kỹ thuật viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1147",
+      "ko": "기억력",
+      "ko_original": "기억력",
+      "vi": "khả năng ghi nhớ, trí nhớ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 321,
+        "number": 1147,
+        "original_values": {
+          "STT": 1147,
+          "Từ vựng": "기억력",
+          "Nghĩa tiếng Việt": "khả năng ghi nhớ, trí nhớ",
+          "Cụm từ": "기억력이 좋다",
+          "Dịch nghĩa": "khả năng ghi nhớ tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기억력이 좋다",
+      "phrase_vi": "khả năng ghi nhớ tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1148",
+      "ko": "기업",
+      "ko_original": "기업01",
+      "vi": "doanh nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 322,
+        "number": 1148,
+        "original_values": {
+          "STT": 1148,
+          "Từ vựng": "기업01",
+          "Nghĩa tiếng Việt": "doanh nghiệp",
+          "Cụm từ": "기업을 운영하다",
+          "Dịch nghĩa": "điều hành một doanh nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기업을 운영하다",
+      "phrase_vi": "điều hành một doanh nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1149",
+      "ko": "기업가",
+      "ko_original": "기업가01",
+      "vi": "nhà doanh nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 323,
+        "number": 1149,
+        "original_values": {
+          "STT": 1149,
+          "Từ vựng": "기업가01",
+          "Nghĩa tiếng Việt": "nhà doanh nghiệp",
+          "Cụm từ": "기업가가 되다",
+          "Dịch nghĩa": "hãy trở thành một doanh nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기업가가 되다",
+      "phrase_vi": "hãy trở thành một doanh nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1150",
+      "ko": "기여",
+      "ko_original": "기여04",
+      "vi": "sự đóng góp, sự góp phần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 324,
+        "number": 1150,
+        "original_values": {
+          "STT": 1150,
+          "Từ vựng": "기여04",
+          "Nghĩa tiếng Việt": "sự đóng góp, sự góp phần",
+          "Cụm từ": "기여를 하다",
+          "Dịch nghĩa": "đóng góp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기여를 하다",
+      "phrase_vi": "đóng góp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1151",
+      "ko": "기운",
+      "ko_original": "기운01",
+      "vi": "khí lực, khí thế, sức lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 325,
+        "number": 1151,
+        "original_values": {
+          "STT": 1151,
+          "Từ vựng": "기운01",
+          "Nghĩa tiếng Việt": "khí lực, khí thế, sức lực",
+          "Cụm từ": "기운이 없다",
+          "Dịch nghĩa": "không có khí lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기운이 없다",
+      "phrase_vi": "không có khí lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1152",
+      "ko": "기원",
+      "ko_original": "기원05",
+      "vi": "sự khởi đầu, sự bắt nguồn, cội nguồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 326,
+        "number": 1152,
+        "original_values": {
+          "STT": 1152,
+          "Từ vựng": "기원05",
+          "Nghĩa tiếng Việt": "sự khởi đầu, sự bắt nguồn, cội nguồn",
+          "Cụm từ": "인류의 기원",
+          "Dịch nghĩa": "sự khởi đầu của loài người"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인류의 기원",
+      "phrase_vi": "sự khởi đầu của loài người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1153",
+      "ko": "기적",
+      "ko_original": "기적03",
+      "vi": "kỳ tích, phép màu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 327,
+        "number": 1153,
+        "original_values": {
+          "STT": 1153,
+          "Từ vựng": "기적03",
+          "Nghĩa tiếng Việt": "kỳ tích, phép màu",
+          "Cụm từ": "기적이 일어나다",
+          "Dịch nghĩa": "một phép lạ xảy ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기적이 일어나다",
+      "phrase_vi": "một phép lạ xảy ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1154",
+      "ko": "기존",
+      "ko_original": "기존",
+      "vi": "vốn có, sẵn có",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 328,
+        "number": 1154,
+        "original_values": {
+          "STT": 1154,
+          "Từ vựng": "기존",
+          "Nghĩa tiếng Việt": "vốn có, sẵn có",
+          "Cụm từ": "기존 시설",
+          "Dịch nghĩa": "các cơ sở hiện có"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기존 시설",
+      "phrase_vi": "các cơ sở hiện có",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

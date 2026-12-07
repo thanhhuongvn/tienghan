@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-adv-lesson-002",
+  "items": [
+    {
+      "id": "topik-intermediate-3434",
+      "ko": "그러게",
+      "ko_original": "그러게",
+      "vi": "đúng vậy, đúng thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 27,
+        "number": 3434,
+        "original_values": {
+          "STT": 3434,
+          "Từ vựng": "그러게",
+          "Nghĩa tiếng Việt": "đúng vậy, đúng thế",
+          "Cụm từ": "그러게요",
+          "Dịch nghĩa": "Đúng vậy ạ."
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그러게요",
+      "phrase_vi": "Đúng vậy ạ.",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3435",
+      "ko": "그럭저럭",
+      "ko_original": "그럭저럭",
+      "vi": "đều đều",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 28,
+        "number": 3435,
+        "original_values": {
+          "STT": 3435,
+          "Từ vựng": "그럭저럭",
+          "Nghĩa tiếng Việt": "đều đều",
+          "Cụm từ": "그럭저럭 견디다",
+          "Dịch nghĩa": "chắc chắn là anh ta chịu đựng được"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그럭저럭 견디다",
+      "phrase_vi": "chắc chắn là anh ta chịu đựng được",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3436",
+      "ko": "그런대로",
+      "ko_original": "그런대로",
+      "vi": "dù sao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 29,
+        "number": 3436,
+        "original_values": {
+          "STT": 3436,
+          "Từ vựng": "그런대로",
+          "Nghĩa tiếng Việt": "dù sao",
+          "Cụm từ": "그런대로 괜찮다",
+          "Dịch nghĩa": "không sao đâu"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그런대로 괜찮다",
+      "phrase_vi": "không sao đâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3437",
+      "ko": "그리",
+      "ko_original": "그리01",
+      "vi": "chỗ đó, hướng đó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 30,
+        "number": 3437,
+        "original_values": {
+          "STT": 3437,
+          "Từ vựng": "그리01",
+          "Nghĩa tiếng Việt": "chỗ đó, hướng đó",
+          "Cụm từ": "그리 보내다",
+          "Dịch nghĩa": "gửi nó cho anh"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그리 보내다",
+      "phrase_vi": "gửi nó cho anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3438",
+      "ko": "그만큼",
+      "ko_original": "그만큼",
+      "vi": "chừng đó, mức đó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 31,
+        "number": 3438,
+        "original_values": {
+          "STT": 3438,
+          "Từ vựng": "그만큼",
+          "Nghĩa tiếng Việt": "chừng đó, mức đó",
+          "Cụm từ": "그만큼 남다",
+          "Dịch nghĩa": "đó là tất cả những gì còn lại"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그만큼 남다",
+      "phrase_vi": "đó là tất cả những gì còn lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3439",
+      "ko": "그야말로",
+      "ko_original": "그야말로",
+      "vi": "quả thực, đúng là",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 32,
+        "number": 3439,
+        "original_values": {
+          "STT": 3439,
+          "Từ vựng": "그야말로",
+          "Nghĩa tiếng Việt": "quả thực, đúng là",
+          "Cụm từ": "그야말로 최고다",
+          "Dịch nghĩa": "quả thực là tốt nhất"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그야말로 최고다",
+      "phrase_vi": "quả thực là tốt nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3440",
+      "ko": "그저",
+      "ko_original": "그저",
+      "vi": "chỉ có, chỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 33,
+        "number": 3440,
+        "original_values": {
+          "STT": 3440,
+          "Từ vựng": "그저",
+          "Nghĩa tiếng Việt": "chỉ có, chỉ",
+          "Cụm từ": "그저 웃기만 하다",
+          "Dịch nghĩa": "chỉ cười thôi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그저 웃기만 하다",
+      "phrase_vi": "chỉ cười thôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3441",
+      "ko": "그제야",
+      "ko_original": "그제야",
+      "vi": "phải đến khi ấy, phải đến lúc ấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 34,
+        "number": 3441,
+        "original_values": {
+          "STT": 3441,
+          "Từ vựng": "그제야",
+          "Nghĩa tiếng Việt": "phải đến khi ấy, phải đến lúc ấy",
+          "Cụm từ": "그제야 끝나다",
+          "Dịch nghĩa": "đó là khi nó kết thúc"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그제야 끝나다",
+      "phrase_vi": "đó là khi nó kết thúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3442",
+      "ko": "그토록",
+      "ko_original": "그토록",
+      "vi": "đến đó, đến thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 35,
+        "number": 3442,
+        "original_values": {
+          "STT": 3442,
+          "Từ vựng": "그토록",
+          "Nghĩa tiếng Việt": "đến đó, đến thế",
+          "Cụm từ": "그토록 아름답다",
+          "Dịch nghĩa": "nó thật đẹp"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "그토록 아름답다",
+      "phrase_vi": "nó thật đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3443",
+      "ko": "극히",
+      "ko_original": "극히",
+      "vi": "cực kì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 36,
+        "number": 3443,
+        "original_values": {
+          "STT": 3443,
+          "Từ vựng": "극히",
+          "Nghĩa tiếng Việt": "cực kì",
+          "Cụm từ": "극히 드물다",
+          "Dịch nghĩa": "rất hiếm"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "극히 드물다",
+      "phrase_vi": "rất hiếm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3444",
+      "ko": "근데",
+      "ko_original": "근데01",
+      "vi": "nhưng mà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 37,
+        "number": 3444,
+        "original_values": {
+          "STT": 3444,
+          "Từ vựng": "근데01",
+          "Nghĩa tiếng Việt": "nhưng mà",
+          "Cụm từ": "근데 너무 어렵다",
+          "Dịch nghĩa": "nhưng mà khó quá"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "근데 너무 어렵다",
+      "phrase_vi": "nhưng mà khó quá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3445",
+      "ko": "급격히",
+      "ko_original": "급격히",
+      "vi": "một cách đột ngột, một cách chóng vánh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 38,
+        "number": 3445,
+        "original_values": {
+          "STT": 3445,
+          "Từ vựng": "급격히",
+          "Nghĩa tiếng Việt": "một cách đột ngột, một cách chóng vánh",
+          "Cụm từ": "급격히 감소하다",
+          "Dịch nghĩa": "giảm đáng kể"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "급격히 감소하다",
+      "phrase_vi": "giảm đáng kể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3446",
+      "ko": "급속히",
+      "ko_original": "급속히",
+      "vi": "một cách cấp tốc, một cách gấp gáp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 39,
+        "number": 3446,
+        "original_values": {
+          "STT": 3446,
+          "Từ vựng": "급속히",
+          "Nghĩa tiếng Việt": "một cách cấp tốc, một cách gấp gáp",
+          "Cụm từ": "급속히 진행되다",
+          "Dịch nghĩa": "di chuyển nhanh"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "급속히 진행되다",
+      "phrase_vi": "di chuyển nhanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3447",
+      "ko": "급히",
+      "ko_original": "급히",
+      "vi": "một cách gấp gáp, một cách vội vã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 40,
+        "number": 3447,
+        "original_values": {
+          "STT": 3447,
+          "Từ vựng": "급히",
+          "Nghĩa tiếng Việt": "một cách gấp gáp, một cách vội vã",
+          "Cụm từ": "급히 먹다",
+          "Dịch nghĩa": "ăn nhanh"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "급히 먹다",
+      "phrase_vi": "ăn nhanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3448",
+      "ko": "깜빡",
+      "ko_original": "깜빡",
+      "vi": "chớp, lóe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 41,
+        "number": 3448,
+        "original_values": {
+          "STT": 3448,
+          "Từ vựng": "깜빡",
+          "Nghĩa tiếng Việt": "chớp, lóe",
+          "Cụm từ": "깜빡 켜지다",
+          "Dịch nghĩa": "quên bật nó"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "깜빡 켜지다",
+      "phrase_vi": "quên bật nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3449",
+      "ko": "꼭",
+      "ko_original": "꼭02",
+      "vi": "thật mạnh, thật chặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 42,
+        "number": 3449,
+        "original_values": {
+          "STT": 3449,
+          "Từ vựng": "꼭02",
+          "Nghĩa tiếng Việt": "thật mạnh, thật chặt",
+          "Cụm từ": "꼭 누르다",
+          "Dịch nghĩa": "ấn thật mạnh"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "꼭 누르다",
+      "phrase_vi": "ấn thật mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3450",
+      "ko": "꼼꼼히",
+      "ko_original": "꼼꼼히",
+      "vi": "cẩn thận, tỉ mỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 43,
+        "number": 3450,
+        "original_values": {
+          "STT": 3450,
+          "Từ vựng": "꼼꼼히",
+          "Nghĩa tiếng Việt": "cẩn thận, tỉ mỉ",
+          "Cụm từ": "꼼꼼히 살피다",
+          "Dịch nghĩa": "xem xét kỹ lưỡng"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "꼼꼼히 살피다",
+      "phrase_vi": "xem xét kỹ lưỡng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3451",
+      "ko": "꼼짝",
+      "ko_original": "꼼짝",
+      "vi": "nhúc nhích, động đậy, lề mề",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 44,
+        "number": 3451,
+        "original_values": {
+          "STT": 3451,
+          "Từ vựng": "꼼짝",
+          "Nghĩa tiếng Việt": "nhúc nhích, động đậy, lề mề",
+          "Cụm từ": "꼼짝 못 하다",
+          "Dịch nghĩa": "không thể di chuyển được"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "꼼짝 못 하다",
+      "phrase_vi": "không thể di chuyển được",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3452",
+      "ko": "꽉",
+      "ko_original": "꽉",
+      "vi": "mạnh, cứng, chặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 45,
+        "number": 3452,
+        "original_values": {
+          "STT": 3452,
+          "Từ vựng": "꽉",
+          "Nghĩa tiếng Việt": "mạnh, cứng, chặt",
+          "Cụm từ": "꽉 누르다",
+          "Dịch nghĩa": "đẩy chặt đi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "꽉 누르다",
+      "phrase_vi": "đẩy chặt đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3453",
+      "ko": "꽤",
+      "ko_original": "꽤01",
+      "vi": "khá, tương đối, đáng kể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 46,
+        "number": 3453,
+        "original_values": {
+          "STT": 3453,
+          "Từ vựng": "꽤01",
+          "Nghĩa tiếng Việt": "khá, tương đối, đáng kể",
+          "Cụm từ": "꽤 멀다",
+          "Dịch nghĩa": "nó khá xa"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "꽤 멀다",
+      "phrase_vi": "nó khá xa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3454",
+      "ko": "꾸준히",
+      "ko_original": "꾸준히",
+      "vi": "đều đặn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 47,
+        "number": 3454,
+        "original_values": {
+          "STT": 3454,
+          "Từ vựng": "꾸준히",
+          "Nghĩa tiếng Việt": "đều đặn",
+          "Cụm từ": "꾸준히 노력하다",
+          "Dịch nghĩa": "cố gắng hết sức"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "꾸준히 노력하다",
+      "phrase_vi": "cố gắng hết sức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3455",
+      "ko": "끊임없이",
+      "ko_original": "끊임없이",
+      "vi": "một cách không ngừng, không ngớt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 48,
+        "number": 3455,
+        "original_values": {
+          "STT": 3455,
+          "Từ vựng": "끊임없이",
+          "Nghĩa tiếng Việt": "một cách không ngừng, không ngớt",
+          "Cụm từ": "끊임없이 이어지다",
+          "Dịch nghĩa": "nó tiếp tục và tiếp tục"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "끊임없이 이어지다",
+      "phrase_vi": "nó tiếp tục và tiếp tục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3456",
+      "ko": "끝내",
+      "ko_original": "끝내",
+      "vi": "nhất định, kết cục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 49,
+        "number": 3456,
+        "original_values": {
+          "STT": 3456,
+          "Từ vựng": "끝내",
+          "Nghĩa tiếng Việt": "nhất định, kết cục",
+          "Cụm từ": "끝내 모르다",
+          "Dịch nghĩa": "anh không biết"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "끝내 모르다",
+      "phrase_vi": "anh không biết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3457",
+      "ko": "끝없이",
+      "ko_original": "끝없이",
+      "vi": "liên tục, không có điểm dừng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 50,
+        "number": 3457,
+        "original_values": {
+          "STT": 3457,
+          "Từ vựng": "끝없이",
+          "Nghĩa tiếng Việt": "liên tục, không có điểm dừng",
+          "Cụm từ": "끝없이 이어지다",
+          "Dịch nghĩa": "nó tiếp tục và tiếp tục"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "끝없이 이어지다",
+      "phrase_vi": "nó tiếp tục và tiếp tục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3458",
+      "ko": "나란히",
+      "ko_original": "나란히",
+      "vi": "song song, cạnh nhau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 51,
+        "number": 3458,
+        "original_values": {
+          "STT": 3458,
+          "Từ vựng": "나란히",
+          "Nghĩa tiếng Việt": "song song, cạnh nhau",
+          "Cụm từ": "나란히 걷다",
+          "Dịch nghĩa": "đi cạnh nhau"
+        }
+      },
+      "pos": "ADV",
+      "level": "Trung cấp",
+      "phrase_ko": "나란히 걷다",
+      "phrase_vi": "đi cạnh nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

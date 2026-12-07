@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-080",
+  "items": [
+    {
+      "id": "topik-intermediate-2809",
+      "ko": "정수기",
+      "ko_original": "정수기",
+      "vi": "bình lọc nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1983,
+        "number": 2809,
+        "original_values": {
+          "STT": 2809,
+          "Từ vựng": "정수기",
+          "Nghĩa tiếng Việt": "bình lọc nước",
+          "Cụm từ": "정수기를 설치하다",
+          "Dịch nghĩa": "lắp đặt bình lọc nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정수기를 설치하다",
+      "phrase_vi": "lắp đặt bình lọc nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2810",
+      "ko": "정식",
+      "ko_original": "정식01",
+      "vi": "chính thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1984,
+        "number": 2810,
+        "original_values": {
+          "STT": 2810,
+          "Từ vựng": "정식01",
+          "Nghĩa tiếng Việt": "chính thức",
+          "Cụm từ": "정식 회원",
+          "Dịch nghĩa": "thành viên đầy đủ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정식 회원",
+      "phrase_vi": "thành viên đầy đủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2811",
+      "ko": "정신",
+      "ko_original": "정신12",
+      "vi": "tinh thần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1985,
+        "number": 2811,
+        "original_values": {
+          "STT": 2811,
+          "Từ vựng": "정신12",
+          "Nghĩa tiếng Việt": "tinh thần",
+          "Cụm từ": "절약 정신",
+          "Dịch nghĩa": "một tinh thần cứu độ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "절약 정신",
+      "phrase_vi": "một tinh thần cứu độ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2812",
+      "ko": "정오",
+      "ko_original": "정오01",
+      "vi": "giữa trưa, chính ngọ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1986,
+        "number": 2812,
+        "original_values": {
+          "STT": 2812,
+          "Từ vựng": "정오01",
+          "Nghĩa tiếng Việt": "giữa trưa, chính ngọ",
+          "Cụm từ": "정오 뉴스",
+          "Dịch nghĩa": "bản tin giữa trưa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정오 뉴스",
+      "phrase_vi": "bản tin giữa trưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2813",
+      "ko": "정원",
+      "ko_original": "정원03",
+      "vi": "số lượng người quy định, chỉ tiêu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1987,
+        "number": 2813,
+        "original_values": {
+          "STT": 2813,
+          "Từ vựng": "정원03",
+          "Nghĩa tiếng Việt": "số lượng người quy định, chỉ tiêu",
+          "Cụm từ": "정원 미달",
+          "Dịch nghĩa": "thiếu chỉ tiêu tuyển sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정원 미달",
+      "phrase_vi": "thiếu chỉ tiêu tuyển sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2814",
+      "ko": "정육점",
+      "ko_original": "정육점",
+      "vi": "tiệm thịt, hàng thịt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1988,
+        "number": 2814,
+        "original_values": {
+          "STT": 2814,
+          "Từ vựng": "정육점",
+          "Nghĩa tiếng Việt": "tiệm thịt, hàng thịt",
+          "Cụm từ": "정육점에서 고기를 사다",
+          "Dịch nghĩa": "mua thịt ở nhà trẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정육점에서 고기를 사다",
+      "phrase_vi": "mua thịt ở nhà trẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2815",
+      "ko": "정의",
+      "ko_original": "정의05",
+      "vi": "sự định nghĩa, định nghĩa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1989,
+        "number": 2815,
+        "original_values": {
+          "STT": 2815,
+          "Từ vựng": "정의05",
+          "Nghĩa tiếng Việt": "sự định nghĩa, định nghĩa",
+          "Cụm từ": "정의를 내리다",
+          "Dịch nghĩa": "định nghĩa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정의를 내리다",
+      "phrase_vi": "định nghĩa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2816",
+      "ko": "정작",
+      "ko_original": "정작01",
+      "vi": "thực ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1990,
+        "number": 2816,
+        "original_values": {
+          "STT": 2816,
+          "Từ vựng": "정작01",
+          "Nghĩa tiếng Việt": "thực ra",
+          "Cụm từ": "정작 할 말은 못하다",
+          "Dịch nghĩa": "không thể nói chính xác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정작 할 말은 못하다",
+      "phrase_vi": "không thể nói chính xác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2817",
+      "ko": "정장",
+      "ko_original": "정장04",
+      "vi": "trang phục trang trọng, bộ vét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1991,
+        "number": 2817,
+        "original_values": {
+          "STT": 2817,
+          "Từ vựng": "정장04",
+          "Nghĩa tiếng Việt": "trang phục trang trọng, bộ vét",
+          "Cụm từ": "정장을 입다",
+          "Dịch nghĩa": "mặc bộ vét"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정장을 입다",
+      "phrase_vi": "mặc bộ vét",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2818",
+      "ko": "정지",
+      "ko_original": "정지06",
+      "vi": "sự dừng, sự ngừng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1992,
+        "number": 2818,
+        "original_values": {
+          "STT": 2818,
+          "Từ vựng": "정지06",
+          "Nghĩa tiếng Việt": "sự dừng, sự ngừng",
+          "Cụm từ": "운행 정지",
+          "Dịch nghĩa": "ngừng chuyến bay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "운행 정지",
+      "phrase_vi": "ngừng chuyến bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2819",
+      "ko": "정직",
+      "ko_original": "정직01",
+      "vi": "chính trực, ngay thẳng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1993,
+        "number": 2819,
+        "original_values": {
+          "STT": 2819,
+          "Từ vựng": "정직01",
+          "Nghĩa tiếng Việt": "chính trực, ngay thẳng",
+          "Cụm từ": "정직을 추구하다",
+          "Dịch nghĩa": "theo đuổi sự chính trực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정직을 추구하다",
+      "phrase_vi": "theo đuổi sự chính trực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2820",
+      "ko": "정착",
+      "ko_original": "정착",
+      "vi": "sự định cư",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1994,
+        "number": 2820,
+        "original_values": {
+          "STT": 2820,
+          "Từ vựng": "정착",
+          "Nghĩa tiếng Việt": "sự định cư",
+          "Cụm từ": "정착 생활",
+          "Dịch nghĩa": "cuộc sống định cư"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정착 생활",
+      "phrase_vi": "cuộc sống định cư",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2821",
+      "ko": "정책",
+      "ko_original": "정책02",
+      "vi": "chính sách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1995,
+        "number": 2821,
+        "original_values": {
+          "STT": 2821,
+          "Từ vựng": "정책02",
+          "Nghĩa tiếng Việt": "chính sách",
+          "Cụm từ": "정책 수립",
+          "Dịch nghĩa": "tạo chính sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정책 수립",
+      "phrase_vi": "tạo chính sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2822",
+      "ko": "정치",
+      "ko_original": "정치03",
+      "vi": "chính trị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1996,
+        "number": 2822,
+        "original_values": {
+          "STT": 2822,
+          "Từ vựng": "정치03",
+          "Nghĩa tiếng Việt": "chính trị",
+          "Cụm từ": "정치 활동",
+          "Dịch nghĩa": "hoạt động chính trị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정치 활동",
+      "phrase_vi": "hoạt động chính trị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2823",
+      "ko": "정치인",
+      "ko_original": "정치인",
+      "vi": "chính trị gia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1997,
+        "number": 2823,
+        "original_values": {
+          "STT": 2823,
+          "Từ vựng": "정치인",
+          "Nghĩa tiếng Việt": "chính trị gia",
+          "Cụm từ": "정치인이 되다",
+          "Dịch nghĩa": "trở thành một chính trị gia"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정치인이 되다",
+      "phrase_vi": "trở thành một chính trị gia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2824",
+      "ko": "젖",
+      "ko_original": "젖",
+      "vi": "sữa mẹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1998,
+        "number": 2824,
+        "original_values": {
+          "STT": 2824,
+          "Từ vựng": "젖",
+          "Nghĩa tiếng Việt": "sữa mẹ",
+          "Cụm từ": "젖을 먹이다",
+          "Dịch nghĩa": "cho bú"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "젖을 먹이다",
+      "phrase_vi": "cho bú",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2825",
+      "ko": "제거",
+      "ko_original": "제거03",
+      "vi": "sự khử, sự trừ khử, sự thủ tiêu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1999,
+        "number": 2825,
+        "original_values": {
+          "STT": 2825,
+          "Từ vựng": "제거03",
+          "Nghĩa tiếng Việt": "sự khử, sự trừ khử, sự thủ tiêu",
+          "Cụm từ": "냄새 제거",
+          "Dịch nghĩa": "giữ mùi đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "냄새 제거",
+      "phrase_vi": "giữ mùi đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2826",
+      "ko": "제공",
+      "ko_original": "제공04",
+      "vi": "sự cấp, sự cung cấp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2000,
+        "number": 2826,
+        "original_values": {
+          "STT": 2826,
+          "Từ vựng": "제공04",
+          "Nghĩa tiếng Việt": "sự cấp, sự cung cấp",
+          "Cụm từ": "자료 제공",
+          "Dịch nghĩa": "cung cấp dữ liệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자료 제공",
+      "phrase_vi": "cung cấp dữ liệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2827",
+      "ko": "제과점",
+      "ko_original": "제과점",
+      "vi": "cửa hàng bánh kẹo, tiệm bánh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2001,
+        "number": 2827,
+        "original_values": {
+          "STT": 2827,
+          "Từ vựng": "제과점",
+          "Nghĩa tiếng Việt": "cửa hàng bánh kẹo, tiệm bánh",
+          "Cụm từ": "제과점에서 빵을 사다",
+          "Dịch nghĩa": "mua bánh mì tại hiệu thuốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제과점에서 빵을 사다",
+      "phrase_vi": "mua bánh mì tại hiệu thuốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2828",
+      "ko": "제도",
+      "ko_original": "제도01",
+      "vi": "chế độ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2002,
+        "number": 2828,
+        "original_values": {
+          "STT": 2828,
+          "Từ vựng": "제도01",
+          "Nghĩa tiếng Việt": "chế độ",
+          "Cụm từ": "결혼 제도",
+          "Dịch nghĩa": "hệ thống hôn nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "결혼 제도",
+      "phrase_vi": "hệ thống hôn nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2829",
+      "ko": "제때",
+      "ko_original": "제때",
+      "vi": "sự đúng hẹn, sự đúng lúc (quy định)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2003,
+        "number": 2829,
+        "original_values": {
+          "STT": 2829,
+          "Từ vựng": "제때",
+          "Nghĩa tiếng Việt": "sự đúng hẹn, sự đúng lúc (quy định)",
+          "Cụm từ": "제때를 놓치다",
+          "Dịch nghĩa": "nhớ thời gian của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제때를 놓치다",
+      "phrase_vi": "nhớ thời gian của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2830",
+      "ko": "제사",
+      "ko_original": "제사07",
+      "vi": "cúng giỗ, lễ cúng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2004,
+        "number": 2830,
+        "original_values": {
+          "STT": 2830,
+          "Từ vựng": "제사07",
+          "Nghĩa tiếng Việt": "cúng giỗ, lễ cúng",
+          "Cụm từ": "제사를 지내다",
+          "Dịch nghĩa": "tổ chức lễ cúng giỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제사를 지내다",
+      "phrase_vi": "tổ chức lễ cúng giỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2831",
+      "ko": "제시",
+      "ko_original": "제시02",
+      "vi": "đưa ra, trình bày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2005,
+        "number": 2831,
+        "original_values": {
+          "STT": 2831,
+          "Từ vựng": "제시02",
+          "Nghĩa tiếng Việt": "đưa ra, trình bày",
+          "Cụm từ": "의견 제시",
+          "Dịch nghĩa": "đưa ra ý kiến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "의견 제시",
+      "phrase_vi": "đưa ra ý kiến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2832",
+      "ko": "제시간",
+      "ko_original": "제시간",
+      "vi": "đúng thời gian",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2006,
+        "number": 2832,
+        "original_values": {
+          "STT": 2832,
+          "Từ vựng": "제시간",
+          "Nghĩa tiếng Việt": "đúng thời gian",
+          "Cụm từ": "제시간에 맞추다",
+          "Dịch nghĩa": "đúng thời gian của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제시간에 맞추다",
+      "phrase_vi": "đúng thời gian của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2833",
+      "ko": "제안",
+      "ko_original": "제안02",
+      "vi": "sự đề nghị, sự kiến nghị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2007,
+        "number": 2833,
+        "original_values": {
+          "STT": 2833,
+          "Từ vựng": "제안02",
+          "Nghĩa tiếng Việt": "sự đề nghị, sự kiến nghị",
+          "Cụm từ": "제안을 받다",
+          "Dịch nghĩa": "nhận được lời đề nghị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제안을 받다",
+      "phrase_vi": "nhận được lời đề nghị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

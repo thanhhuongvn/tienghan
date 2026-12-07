@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-026",
+  "items": [
+    {
+      "id": "topik-basic-1071",
+      "ko": "야채",
+      "ko_original": "야채",
+      "vi": "rau củ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 642,
+        "number": 1071,
+        "original_values": {
+          "STT": 1071,
+          "Từ vựng": "야채",
+          "Nghĩa tiếng Việt": "rau củ",
+          "Cụm từ": "야채를 먹다",
+          "Dịch nghĩa": "ăn rau củ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "야채를 먹다",
+      "phrase_vi": "ăn rau củ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1072",
+      "ko": "약",
+      "ko_original": "약07",
+      "vi": "thuốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 643,
+        "number": 1072,
+        "original_values": {
+          "STT": 1072,
+          "Từ vựng": "약07",
+          "Nghĩa tiếng Việt": "thuốc",
+          "Cụm từ": "약을 먹다",
+          "Dịch nghĩa": "uống thuốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "약을 먹다",
+      "phrase_vi": "uống thuốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1073",
+      "ko": "약국",
+      "ko_original": "약국02",
+      "vi": "nhà thuốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 644,
+        "number": 1073,
+        "original_values": {
+          "STT": 1073,
+          "Từ vựng": "약국02",
+          "Nghĩa tiếng Việt": "nhà thuốc",
+          "Cụm từ": "약국에 가다",
+          "Dịch nghĩa": "đi nhà thuốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "약국에 가다",
+      "phrase_vi": "đi nhà thuốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1074",
+      "ko": "약사",
+      "ko_original": "약사04",
+      "vi": "dược sĩ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 645,
+        "number": 1074,
+        "original_values": {
+          "STT": 1074,
+          "Từ vựng": "약사04",
+          "Nghĩa tiếng Việt": "dược sĩ",
+          "Cụm từ": "약사가 되다",
+          "Dịch nghĩa": "trở thành dược sĩ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "약사가 되다",
+      "phrase_vi": "trở thành dược sĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1075",
+      "ko": "약속",
+      "ko_original": "약속",
+      "vi": "lời hứa, cuộc hẹn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 646,
+        "number": 1075,
+        "original_values": {
+          "STT": 1075,
+          "Từ vựng": "약속",
+          "Nghĩa tiếng Việt": "lời hứa, cuộc hẹn",
+          "Cụm từ": "약속을 지키다",
+          "Dịch nghĩa": "giữ lời hứa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "약속을 지키다",
+      "phrase_vi": "giữ lời hứa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1076",
+      "ko": "양말",
+      "ko_original": "양말01",
+      "vi": "tất, vớ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 647,
+        "number": 1076,
+        "original_values": {
+          "STT": 1076,
+          "Từ vựng": "양말01",
+          "Nghĩa tiếng Việt": "tất, vớ",
+          "Cụm từ": "양말을 신다",
+          "Dịch nghĩa": "đi tất"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "양말을 신다",
+      "phrase_vi": "đi tất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1077",
+      "ko": "양복",
+      "ko_original": "양복01",
+      "vi": "âu phục, bộ vest",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 648,
+        "number": 1077,
+        "original_values": {
+          "STT": 1077,
+          "Từ vựng": "양복01",
+          "Nghĩa tiếng Việt": "âu phục, bộ vest",
+          "Cụm từ": "양복을 입다",
+          "Dịch nghĩa": "mặc bộ vest"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "양복을 입다",
+      "phrase_vi": "mặc bộ vest",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1078",
+      "ko": "양식",
+      "ko_original": "양식03",
+      "vi": "món Âu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 649,
+        "number": 1078,
+        "original_values": {
+          "STT": 1078,
+          "Từ vựng": "양식03",
+          "Nghĩa tiếng Việt": "món Âu",
+          "Cụm từ": "양식과 한식",
+          "Dịch nghĩa": "món Âu và món Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "양식과 한식",
+      "phrase_vi": "món Âu và món Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1079",
+      "ko": "양식집",
+      "ko_original": "양식집",
+      "vi": "nhà hàng món Âu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 650,
+        "number": 1079,
+        "original_values": {
+          "STT": 1079,
+          "Từ vựng": "양식집",
+          "Nghĩa tiếng Việt": "nhà hàng món Âu",
+          "Cụm từ": "양식집에 가다",
+          "Dịch nghĩa": "đi nhà hàng món Âu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "양식집에 가다",
+      "phrase_vi": "đi nhà hàng món Âu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1080",
+      "ko": "양치질",
+      "ko_original": "양치질",
+      "vi": "việc đánh răng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 651,
+        "number": 1080,
+        "original_values": {
+          "STT": 1080,
+          "Từ vựng": "양치질",
+          "Nghĩa tiếng Việt": "việc đánh răng",
+          "Cụm từ": "양치질을 하다",
+          "Dịch nghĩa": "đánh răng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "양치질을 하다",
+      "phrase_vi": "đánh răng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1081",
+      "ko": "얘기",
+      "ko_original": "얘기",
+      "vi": "chuyện (khẩu ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 652,
+        "number": 1081,
+        "original_values": {
+          "STT": 1081,
+          "Từ vựng": "얘기",
+          "Nghĩa tiếng Việt": "chuyện (khẩu ngữ)",
+          "Cụm từ": "얘기를 들려주다",
+          "Dịch nghĩa": "kể chuyện cho nghe"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "얘기를 들려주다",
+      "phrase_vi": "kể chuyện cho nghe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1082",
+      "ko": "어깨",
+      "ko_original": "어깨01",
+      "vi": "vai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 653,
+        "number": 1082,
+        "original_values": {
+          "STT": 1082,
+          "Từ vựng": "어깨01",
+          "Nghĩa tiếng Việt": "vai",
+          "Cụm từ": "어깨가 아프다",
+          "Dịch nghĩa": "đau vai"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어깨가 아프다",
+      "phrase_vi": "đau vai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1083",
+      "ko": "어른",
+      "ko_original": "어른01",
+      "vi": "người lớn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 654,
+        "number": 1083,
+        "original_values": {
+          "STT": 1083,
+          "Từ vựng": "어른01",
+          "Nghĩa tiếng Việt": "người lớn",
+          "Cụm từ": "어른이 되다",
+          "Dịch nghĩa": "trở thành người lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어른이 되다",
+      "phrase_vi": "trở thành người lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1085",
+      "ko": "어린이",
+      "ko_original": "어린이01",
+      "vi": "trẻ em",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 656,
+        "number": 1085,
+        "original_values": {
+          "STT": 1085,
+          "Từ vựng": "어린이01",
+          "Nghĩa tiếng Việt": "trẻ em",
+          "Cụm từ": "어린이 책",
+          "Dịch nghĩa": "sách thiếu nhi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어린이 책",
+      "phrase_vi": "sách thiếu nhi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1086",
+      "ko": "어머니",
+      "ko_original": "어머니01",
+      "vi": "mẹ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 657,
+        "number": 1086,
+        "original_values": {
+          "STT": 1086,
+          "Từ vựng": "어머니01",
+          "Nghĩa tiếng Việt": "mẹ",
+          "Cụm từ": "어머니와 살다",
+          "Dịch nghĩa": "sống cùng mẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어머니와 살다",
+      "phrase_vi": "sống cùng mẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1087",
+      "ko": "어머님",
+      "ko_original": "어머님",
+      "vi": "mẹ (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 658,
+        "number": 1087,
+        "original_values": {
+          "STT": 1087,
+          "Từ vựng": "어머님",
+          "Nghĩa tiếng Việt": "mẹ (kính ngữ)",
+          "Cụm từ": "어머님께 안부를 묻다",
+          "Dịch nghĩa": "hỏi thăm mẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어머님께 안부를 묻다",
+      "phrase_vi": "hỏi thăm mẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1088",
+      "ko": "어젯밤",
+      "ko_original": "어젯밤",
+      "vi": "tối qua, đêm qua",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 659,
+        "number": 1088,
+        "original_values": {
+          "STT": 1088,
+          "Từ vựng": "어젯밤",
+          "Nghĩa tiếng Việt": "tối qua, đêm qua",
+          "Cụm từ": "어젯밤에 만나다",
+          "Dịch nghĩa": "gặp nhau tối qua"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어젯밤에 만나다",
+      "phrase_vi": "gặp nhau tối qua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1089",
+      "ko": "언니",
+      "ko_original": "언니",
+      "vi": "chị (nữ gọi)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 660,
+        "number": 1089,
+        "original_values": {
+          "STT": 1089,
+          "Từ vựng": "언니",
+          "Nghĩa tiếng Việt": "chị (nữ gọi)",
+          "Cụm từ": "친언니",
+          "Dịch nghĩa": "chị ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "친언니",
+      "phrase_vi": "chị ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1090",
+      "ko": "언어",
+      "ko_original": "언어01",
+      "vi": "ngôn ngữ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 661,
+        "number": 1090,
+        "original_values": {
+          "STT": 1090,
+          "Từ vựng": "언어01",
+          "Nghĩa tiếng Việt": "ngôn ngữ",
+          "Cụm từ": "언어로 표현하다",
+          "Dịch nghĩa": "diễn đạt bằng ngôn ngữ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "언어로 표현하다",
+      "phrase_vi": "diễn đạt bằng ngôn ngữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1091",
+      "ko": "얼굴",
+      "ko_original": "얼굴01",
+      "vi": "mặt, khuôn mặt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 662,
+        "number": 1091,
+        "original_values": {
+          "STT": 1091,
+          "Từ vựng": "얼굴01",
+          "Nghĩa tiếng Việt": "mặt, khuôn mặt",
+          "Cụm từ": "얼굴을 씻다",
+          "Dịch nghĩa": "rửa mặt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "얼굴을 씻다",
+      "phrase_vi": "rửa mặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1092",
+      "ko": "얼마",
+      "ko_original": "얼마",
+      "vi": "bao nhiêu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 663,
+        "number": 1092,
+        "original_values": {
+          "STT": 1092,
+          "Từ vựng": "얼마",
+          "Nghĩa tiếng Việt": "bao nhiêu",
+          "Cụm từ": "얼마예요?",
+          "Dịch nghĩa": "Bao nhiêu tiền?"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "얼마예요?",
+      "phrase_vi": "Bao nhiêu tiền?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1093",
+      "ko": "얼음",
+      "ko_original": "얼음01",
+      "vi": "băng, đá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 664,
+        "number": 1093,
+        "original_values": {
+          "STT": 1093,
+          "Từ vựng": "얼음01",
+          "Nghĩa tiếng Việt": "băng, đá",
+          "Cụm từ": "얼음이 녹다",
+          "Dịch nghĩa": "đá tan"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "얼음이 녹다",
+      "phrase_vi": "đá tan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1094",
+      "ko": "엄마",
+      "ko_original": "엄마",
+      "vi": "mẹ (thân mật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 665,
+        "number": 1094,
+        "original_values": {
+          "STT": 1094,
+          "Từ vựng": "엄마",
+          "Nghĩa tiếng Việt": "mẹ (thân mật)",
+          "Cụm từ": "엄마를 부르다",
+          "Dịch nghĩa": "gọi mẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "엄마를 부르다",
+      "phrase_vi": "gọi mẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1095",
+      "ko": "엉덩이",
+      "ko_original": "엉덩이",
+      "vi": "mông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 666,
+        "number": 1095,
+        "original_values": {
+          "STT": 1095,
+          "Từ vựng": "엉덩이",
+          "Nghĩa tiếng Việt": "mông",
+          "Cụm từ": "엉덩이가 아프다",
+          "Dịch nghĩa": "đau mông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "엉덩이가 아프다",
+      "phrase_vi": "đau mông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1096",
+      "ko": "에어컨",
+      "ko_original": "에어컨",
+      "vi": "điều hòa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 667,
+        "number": 1096,
+        "original_values": {
+          "STT": 1096,
+          "Từ vựng": "에어컨",
+          "Nghĩa tiếng Việt": "điều hòa",
+          "Cụm từ": "에어컨을 켜다",
+          "Dịch nghĩa": "bật điều hòa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "에어컨을 켜다",
+      "phrase_vi": "bật điều hòa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

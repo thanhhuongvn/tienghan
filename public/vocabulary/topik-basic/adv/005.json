@@ -1,0 +1,649 @@
+{
+  "id": "topik-basic-adv-lesson-005",
+  "items": [
+    {
+      "id": "topik-basic-1662",
+      "ko": "제일",
+      "ko_original": "제일04",
+      "vi": "nhất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 97,
+        "number": 1662,
+        "original_values": {
+          "STT": 1662,
+          "Từ vựng": "제일04",
+          "Nghĩa tiếng Việt": "nhất",
+          "Cụm từ": "제일 좋아하다",
+          "Dịch nghĩa": "thích nhất"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "제일 좋아하다",
+      "phrase_vi": "thích nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1663",
+      "ko": "조금",
+      "ko_original": "조금01",
+      "vi": "một ít, một chút",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 98,
+        "number": 1663,
+        "original_values": {
+          "STT": 1663,
+          "Từ vựng": "조금01",
+          "Nghĩa tiếng Việt": "một ít, một chút",
+          "Cụm từ": "조금 먹다",
+          "Dịch nghĩa": "ăn một chút"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "조금 먹다",
+      "phrase_vi": "ăn một chút",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1664",
+      "ko": "조금씩",
+      "ko_original": "조금씩",
+      "vi": "từng chút một",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 99,
+        "number": 1664,
+        "original_values": {
+          "STT": 1664,
+          "Từ vựng": "조금씩",
+          "Nghĩa tiếng Việt": "từng chút một",
+          "Cụm từ": "조금씩 가다",
+          "Dịch nghĩa": "đi từng chút một"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "조금씩 가다",
+      "phrase_vi": "đi từng chút một",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1665",
+      "ko": "조용히",
+      "ko_original": "조용히",
+      "vi": "nhẹ nhàng, yên lặng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 100,
+        "number": 1665,
+        "original_values": {
+          "STT": 1665,
+          "Từ vựng": "조용히",
+          "Nghĩa tiếng Việt": "nhẹ nhàng, yên lặng",
+          "Cụm từ": "조용히 말하다",
+          "Dịch nghĩa": "nói khẽ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "조용히 말하다",
+      "phrase_vi": "nói khẽ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1666",
+      "ko": "좀",
+      "ko_original": "좀02",
+      "vi": "hơi, một chút",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 101,
+        "number": 1666,
+        "original_values": {
+          "STT": 1666,
+          "Từ vựng": "좀02",
+          "Nghĩa tiếng Việt": "hơi, một chút",
+          "Cụm từ": "좀 비싸다",
+          "Dịch nghĩa": "hơi đắt"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "좀 비싸다",
+      "phrase_vi": "hơi đắt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1667",
+      "ko": "주로",
+      "ko_original": "주로01",
+      "vi": "chủ yếu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 102,
+        "number": 1667,
+        "original_values": {
+          "STT": 1667,
+          "Từ vựng": "주로01",
+          "Nghĩa tiếng Việt": "chủ yếu",
+          "Cụm từ": "주로 말하다",
+          "Dịch nghĩa": "chủ yếu nói"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "주로 말하다",
+      "phrase_vi": "chủ yếu nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1668",
+      "ko": "직접",
+      "ko_original": "직접",
+      "vi": "trực tiếp, đích thân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 103,
+        "number": 1668,
+        "original_values": {
+          "STT": 1668,
+          "Từ vựng": "직접",
+          "Nghĩa tiếng Việt": "trực tiếp, đích thân",
+          "Cụm từ": "직접 만나다",
+          "Dịch nghĩa": "gặp trực tiếp"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "직접 만나다",
+      "phrase_vi": "gặp trực tiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1669",
+      "ko": "진짜",
+      "ko_original": "진짜",
+      "vi": "thật, thực sự",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 104,
+        "number": 1669,
+        "original_values": {
+          "STT": 1669,
+          "Từ vựng": "진짜",
+          "Nghĩa tiếng Việt": "thật, thực sự",
+          "Cụm từ": "진짜 괜찮다",
+          "Dịch nghĩa": "thực sự ổn"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "진짜 괜찮다",
+      "phrase_vi": "thực sự ổn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1670",
+      "ko": "참",
+      "ko_original": "참01",
+      "vi": "thật, rất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 105,
+        "number": 1670,
+        "original_values": {
+          "STT": 1670,
+          "Từ vựng": "참01",
+          "Nghĩa tiếng Việt": "thật, rất",
+          "Cụm từ": "참 좋다",
+          "Dịch nghĩa": "thật tốt"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "참 좋다",
+      "phrase_vi": "thật tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1671",
+      "ko": "천천히",
+      "ko_original": "천천히",
+      "vi": "chậm rãi, từ từ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 106,
+        "number": 1671,
+        "original_values": {
+          "STT": 1671,
+          "Từ vựng": "천천히",
+          "Nghĩa tiếng Việt": "chậm rãi, từ từ",
+          "Cụm từ": "천천히 가다",
+          "Dịch nghĩa": "đi từ từ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "천천히 가다",
+      "phrase_vi": "đi từ từ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1672",
+      "ko": "특별히",
+      "ko_original": "특별히",
+      "vi": "đặc biệt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 107,
+        "number": 1672,
+        "original_values": {
+          "STT": 1672,
+          "Từ vựng": "특별히",
+          "Nghĩa tiếng Việt": "đặc biệt",
+          "Cụm từ": "특별히 좋아하다",
+          "Dịch nghĩa": "đặc biệt yêu thích"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "특별히 좋아하다",
+      "phrase_vi": "đặc biệt yêu thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1673",
+      "ko": "특히",
+      "ko_original": "특히",
+      "vi": "đặc biệt là",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 108,
+        "number": 1673,
+        "original_values": {
+          "STT": 1673,
+          "Từ vựng": "특히",
+          "Nghĩa tiếng Việt": "đặc biệt là",
+          "Cụm từ": "특히 좋아하다",
+          "Dịch nghĩa": "đặc biệt yêu thích"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "특히 좋아하다",
+      "phrase_vi": "đặc biệt yêu thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1674",
+      "ko": "푹",
+      "ko_original": "푹01",
+      "vi": "sâu, ngon (ngủ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 109,
+        "number": 1674,
+        "original_values": {
+          "STT": 1674,
+          "Từ vựng": "푹01",
+          "Nghĩa tiếng Việt": "sâu, ngon (ngủ)",
+          "Cụm từ": "푹 자다",
+          "Dịch nghĩa": "ngủ một giấc ngon"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "푹 자다",
+      "phrase_vi": "ngủ một giấc ngon",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1675",
+      "ko": "하지만",
+      "ko_original": "하지만",
+      "vi": "nhưng, tuy nhiên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 110,
+        "number": 1675,
+        "original_values": {
+          "STT": 1675,
+          "Từ vựng": "하지만",
+          "Nghĩa tiếng Việt": "nhưng, tuy nhiên",
+          "Cụm từ": "하지만 저는 바빠요",
+          "Dịch nghĩa": "nhưng tôi bận"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "하지만 저는 바빠요",
+      "phrase_vi": "nhưng tôi bận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1676",
+      "ko": "한번",
+      "ko_original": "한번",
+      "vi": "thử một lần, thử xem",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 111,
+        "number": 1676,
+        "original_values": {
+          "STT": 1676,
+          "Từ vựng": "한번",
+          "Nghĩa tiếng Việt": "thử một lần, thử xem",
+          "Cụm từ": "한번 해 보다",
+          "Dịch nghĩa": "làm thử xem"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "한번 해 보다",
+      "phrase_vi": "làm thử xem",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1677",
+      "ko": "함께",
+      "ko_original": "함께",
+      "vi": "cùng nhau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 112,
+        "number": 1677,
+        "original_values": {
+          "STT": 1677,
+          "Từ vựng": "함께",
+          "Nghĩa tiếng Việt": "cùng nhau",
+          "Cụm từ": "함께 놀다",
+          "Dịch nghĩa": "chơi cùng nhau"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "함께 놀다",
+      "phrase_vi": "chơi cùng nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1678",
+      "ko": "항상",
+      "ko_original": "항상",
+      "vi": "luôn luôn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 113,
+        "number": 1678,
+        "original_values": {
+          "STT": 1678,
+          "Từ vựng": "항상",
+          "Nghĩa tiếng Việt": "luôn luôn",
+          "Cụm từ": "항상 같다",
+          "Dịch nghĩa": "lúc nào cũng giống nhau"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "항상 같다",
+      "phrase_vi": "lúc nào cũng giống nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1679",
+      "ko": "해마다",
+      "ko_original": "해마다",
+      "vi": "mỗi năm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 114,
+        "number": 1679,
+        "original_values": {
+          "STT": 1679,
+          "Từ vựng": "해마다",
+          "Nghĩa tiếng Việt": "mỗi năm",
+          "Cụm từ": "해마다 만나다",
+          "Dịch nghĩa": "gặp nhau mỗi năm"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "해마다 만나다",
+      "phrase_vi": "gặp nhau mỗi năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1680",
+      "ko": "현재",
+      "ko_original": "현재02",
+      "vi": "hiện tại, hiện nay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 115,
+        "number": 1680,
+        "original_values": {
+          "STT": 1680,
+          "Từ vựng": "현재02",
+          "Nghĩa tiếng Việt": "hiện tại, hiện nay",
+          "Cụm từ": "현재 하는 일",
+          "Dịch nghĩa": "công việc đang làm hiện nay"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "현재 하는 일",
+      "phrase_vi": "công việc đang làm hiện nay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1681",
+      "ko": "혹시",
+      "ko_original": "혹시01",
+      "vi": "liệu, có lẽ, lỡ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 116,
+        "number": 1681,
+        "original_values": {
+          "STT": 1681,
+          "Từ vựng": "혹시01",
+          "Nghĩa tiếng Việt": "liệu, có lẽ, lỡ",
+          "Cụm từ": "혹시 시간이 있으세요?",
+          "Dịch nghĩa": "Bạn có thời gian không ạ?"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "혹시 시간이 있으세요?",
+      "phrase_vi": "Bạn có thời gian không ạ?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1682",
+      "ko": "혼자",
+      "ko_original": "혼자01",
+      "vi": "một mình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 117,
+        "number": 1682,
+        "original_values": {
+          "STT": 1682,
+          "Từ vựng": "혼자01",
+          "Nghĩa tiếng Việt": "một mình",
+          "Cụm từ": "혼자 살다",
+          "Dịch nghĩa": "sống một mình"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "혼자 살다",
+      "phrase_vi": "sống một mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1683",
+      "ko": "활발히",
+      "ko_original": "활발히",
+      "vi": "sôi nổi, tích cực",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 118,
+        "number": 1683,
+        "original_values": {
+          "STT": 1683,
+          "Từ vựng": "활발히",
+          "Nghĩa tiếng Việt": "sôi nổi, tích cực",
+          "Cụm từ": "활발히 활동하다",
+          "Dịch nghĩa": "hoạt động tích cực"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "활발히 활동하다",
+      "phrase_vi": "hoạt động tích cực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1684",
+      "ko": "훨씬",
+      "ko_original": "훨씬",
+      "vi": "hơn hẳn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 119,
+        "number": 1684,
+        "original_values": {
+          "STT": 1684,
+          "Từ vựng": "훨씬",
+          "Nghĩa tiếng Việt": "hơn hẳn",
+          "Cụm từ": "훨씬 많다",
+          "Dịch nghĩa": "nhiều hơn hẳn"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "훨씬 많다",
+      "phrase_vi": "nhiều hơn hẳn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

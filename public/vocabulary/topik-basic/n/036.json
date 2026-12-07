@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-036",
+  "items": [
+    {
+      "id": "topik-basic-1336",
+      "ko": "줄",
+      "ko_original": "줄01",
+      "vi": "dây, sợi dây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 907,
+        "number": 1336,
+        "original_values": {
+          "STT": 1336,
+          "Từ vựng": "줄01",
+          "Nghĩa tiếng Việt": "dây, sợi dây",
+          "Cụm từ": "줄을 감다",
+          "Dịch nghĩa": "cuộn dây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "줄을 감다",
+      "phrase_vi": "cuộn dây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1337",
+      "ko": "중간",
+      "ko_original": "중간01",
+      "vi": "khoảng giữa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 908,
+        "number": 1337,
+        "original_values": {
+          "STT": 1337,
+          "Từ vựng": "중간01",
+          "Nghĩa tiếng Việt": "khoảng giữa",
+          "Cụm từ": "집과 학교의 중간",
+          "Dịch nghĩa": "ở giữa nhà và trường"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "집과 학교의 중간",
+      "phrase_vi": "ở giữa nhà và trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1338",
+      "ko": "중국",
+      "ko_original": "중국01",
+      "vi": "Trung Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 909,
+        "number": 1338,
+        "original_values": {
+          "STT": 1338,
+          "Từ vựng": "중국01",
+          "Nghĩa tiếng Việt": "Trung Quốc",
+          "Cụm từ": "중국에 가다",
+          "Dịch nghĩa": "đi Trung Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "중국에 가다",
+      "phrase_vi": "đi Trung Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1339",
+      "ko": "중국집",
+      "ko_original": "중국집",
+      "vi": "quán món Hoa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 910,
+        "number": 1339,
+        "original_values": {
+          "STT": 1339,
+          "Từ vựng": "중국집",
+          "Nghĩa tiếng Việt": "quán món Hoa",
+          "Cụm từ": "중국집에 주문하다",
+          "Dịch nghĩa": "đặt đồ ăn ở quán món Hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "중국집에 주문하다",
+      "phrase_vi": "đặt đồ ăn ở quán món Hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1340",
+      "ko": "중심",
+      "ko_original": "중심01",
+      "vi": "trung tâm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 911,
+        "number": 1340,
+        "original_values": {
+          "STT": 1340,
+          "Từ vựng": "중심01",
+          "Nghĩa tiếng Việt": "trung tâm",
+          "Cụm từ": "서울의 중심",
+          "Dịch nghĩa": "trung tâm Seoul"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서울의 중심",
+      "phrase_vi": "trung tâm Seoul",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1341",
+      "ko": "중앙",
+      "ko_original": "중앙01",
+      "vi": "chính giữa, trung tâm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 912,
+        "number": 1341,
+        "original_values": {
+          "STT": 1341,
+          "Từ vựng": "중앙01",
+          "Nghĩa tiếng Việt": "chính giữa, trung tâm",
+          "Cụm từ": "무대 중앙",
+          "Dịch nghĩa": "giữa sân khấu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "무대 중앙",
+      "phrase_vi": "giữa sân khấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1342",
+      "ko": "중요",
+      "ko_original": "중요02",
+      "vi": "sự quan trọng, quan trọng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 913,
+        "number": 1342,
+        "original_values": {
+          "STT": 1342,
+          "Từ vựng": "중요02",
+          "Nghĩa tiếng Việt": "sự quan trọng, quan trọng",
+          "Cụm từ": "중요 자료",
+          "Dịch nghĩa": "tài liệu quan trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "중요 자료",
+      "phrase_vi": "tài liệu quan trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1343",
+      "ko": "중학교",
+      "ko_original": "중학교",
+      "vi": "trường trung học cơ sở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 914,
+        "number": 1343,
+        "original_values": {
+          "STT": 1343,
+          "Từ vựng": "중학교",
+          "Nghĩa tiếng Việt": "trường trung học cơ sở",
+          "Cụm từ": "중학교에 입학하다",
+          "Dịch nghĩa": "vào trung học cơ sở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "중학교에 입학하다",
+      "phrase_vi": "vào trung học cơ sở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1344",
+      "ko": "중학생",
+      "ko_original": "중학생",
+      "vi": "học sinh trung học cơ sở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 915,
+        "number": 1344,
+        "original_values": {
+          "STT": 1344,
+          "Từ vựng": "중학생",
+          "Nghĩa tiếng Việt": "học sinh trung học cơ sở",
+          "Cụm từ": "중학생이 되다",
+          "Dịch nghĩa": "trở thành học sinh trung học cơ sở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "중학생이 되다",
+      "phrase_vi": "trở thành học sinh trung học cơ sở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1345",
+      "ko": "지각",
+      "ko_original": "지각05",
+      "vi": "việc đi muộn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 916,
+        "number": 1345,
+        "original_values": {
+          "STT": 1345,
+          "Từ vựng": "지각05",
+          "Nghĩa tiếng Việt": "việc đi muộn",
+          "Cụm từ": "지각을 하다",
+          "Dịch nghĩa": "đi muộn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지각을 하다",
+      "phrase_vi": "đi muộn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1346",
+      "ko": "지갑",
+      "ko_original": "지갑03",
+      "vi": "ví",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 917,
+        "number": 1346,
+        "original_values": {
+          "STT": 1346,
+          "Từ vựng": "지갑03",
+          "Nghĩa tiếng Việt": "ví",
+          "Cụm từ": "지갑에 넣다",
+          "Dịch nghĩa": "cho vào ví"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지갑에 넣다",
+      "phrase_vi": "cho vào ví",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1347",
+      "ko": "지금",
+      "ko_original": "지금03",
+      "vi": "bây giờ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 918,
+        "number": 1347,
+        "original_values": {
+          "STT": 1347,
+          "Từ vựng": "지금03",
+          "Nghĩa tiếng Việt": "bây giờ",
+          "Cụm từ": "지금부터",
+          "Dịch nghĩa": "từ bây giờ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지금부터",
+      "phrase_vi": "từ bây giờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1348",
+      "ko": "지난달",
+      "ko_original": "지난달",
+      "vi": "tháng trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 919,
+        "number": 1348,
+        "original_values": {
+          "STT": 1348,
+          "Từ vựng": "지난달",
+          "Nghĩa tiếng Việt": "tháng trước",
+          "Cụm từ": "지난달에 만나다",
+          "Dịch nghĩa": "gặp vào tháng trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지난달에 만나다",
+      "phrase_vi": "gặp vào tháng trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1349",
+      "ko": "지난번",
+      "ko_original": "지난번",
+      "vi": "lần trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 920,
+        "number": 1349,
+        "original_values": {
+          "STT": 1349,
+          "Từ vựng": "지난번",
+          "Nghĩa tiếng Việt": "lần trước",
+          "Cụm từ": "지난번에 만나다",
+          "Dịch nghĩa": "gặp lần trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지난번에 만나다",
+      "phrase_vi": "gặp lần trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1350",
+      "ko": "지난주",
+      "ko_original": "지난주",
+      "vi": "tuần trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 921,
+        "number": 1350,
+        "original_values": {
+          "STT": 1350,
+          "Từ vựng": "지난주",
+          "Nghĩa tiếng Việt": "tuần trước",
+          "Cụm từ": "지난주에 만나다",
+          "Dịch nghĩa": "gặp vào tuần trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지난주에 만나다",
+      "phrase_vi": "gặp vào tuần trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1351",
+      "ko": "지난해",
+      "ko_original": "지난해",
+      "vi": "năm ngoái",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 922,
+        "number": 1351,
+        "original_values": {
+          "STT": 1351,
+          "Từ vựng": "지난해",
+          "Nghĩa tiếng Việt": "năm ngoái",
+          "Cụm từ": "지난해에 졸업하다",
+          "Dịch nghĩa": "tốt nghiệp năm ngoái"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지난해에 졸업하다",
+      "phrase_vi": "tốt nghiệp năm ngoái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1352",
+      "ko": "지도",
+      "ko_original": "지도03",
+      "vi": "bản đồ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 923,
+        "number": 1352,
+        "original_values": {
+          "STT": 1352,
+          "Từ vựng": "지도03",
+          "Nghĩa tiếng Việt": "bản đồ",
+          "Cụm từ": "지도를 보다",
+          "Dịch nghĩa": "xem bản đồ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지도를 보다",
+      "phrase_vi": "xem bản đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1353",
+      "ko": "지방",
+      "ko_original": "지방05",
+      "vi": "vùng, địa phương",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 924,
+        "number": 1353,
+        "original_values": {
+          "STT": 1353,
+          "Từ vựng": "지방05",
+          "Nghĩa tiếng Việt": "vùng, địa phương",
+          "Cụm từ": "남쪽 지방",
+          "Dịch nghĩa": "vùng phía nam"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "남쪽 지방",
+      "phrase_vi": "vùng phía nam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1354",
+      "ko": "지우개",
+      "ko_original": "지우개",
+      "vi": "cục tẩy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 925,
+        "number": 1354,
+        "original_values": {
+          "STT": 1354,
+          "Từ vựng": "지우개",
+          "Nghĩa tiếng Việt": "cục tẩy",
+          "Cụm từ": "지우개로 지우다",
+          "Dịch nghĩa": "tẩy bằng cục tẩy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지우개로 지우다",
+      "phrase_vi": "tẩy bằng cục tẩy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1355",
+      "ko": "지하",
+      "ko_original": "지하",
+      "vi": "tầng ngầm, dưới đất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 926,
+        "number": 1355,
+        "original_values": {
+          "STT": 1355,
+          "Từ vựng": "지하",
+          "Nghĩa tiếng Việt": "tầng ngầm, dưới đất",
+          "Cụm từ": "지하로 내려가다",
+          "Dịch nghĩa": "đi xuống tầng ngầm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지하로 내려가다",
+      "phrase_vi": "đi xuống tầng ngầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1356",
+      "ko": "지하도",
+      "ko_original": "지하도",
+      "vi": "đường hầm dành cho người đi bộ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 927,
+        "number": 1356,
+        "original_values": {
+          "STT": 1356,
+          "Từ vựng": "지하도",
+          "Nghĩa tiếng Việt": "đường hầm dành cho người đi bộ",
+          "Cụm từ": "지하도를 건너가다",
+          "Dịch nghĩa": "đi qua đường hầm dành cho người đi bộ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지하도를 건너가다",
+      "phrase_vi": "đi qua đường hầm dành cho người đi bộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1357",
+      "ko": "지하철",
+      "ko_original": "지하철",
+      "vi": "tàu điện ngầm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 928,
+        "number": 1357,
+        "original_values": {
+          "STT": 1357,
+          "Từ vựng": "지하철",
+          "Nghĩa tiếng Việt": "tàu điện ngầm",
+          "Cụm từ": "지하철을 타다",
+          "Dịch nghĩa": "đi tàu điện ngầm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "지하철을 타다",
+      "phrase_vi": "đi tàu điện ngầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1359",
+      "ko": "직업",
+      "ko_original": "직업",
+      "vi": "nghề, việc làm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 930,
+        "number": 1359,
+        "original_values": {
+          "STT": 1359,
+          "Từ vựng": "직업",
+          "Nghĩa tiếng Việt": "nghề, việc làm",
+          "Cụm từ": "직업을 구하다",
+          "Dịch nghĩa": "tìm việc làm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "직업을 구하다",
+      "phrase_vi": "tìm việc làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1360",
+      "ko": "직원",
+      "ko_original": "직원03",
+      "vi": "nhân viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 931,
+        "number": 1360,
+        "original_values": {
+          "STT": 1360,
+          "Từ vựng": "직원03",
+          "Nghĩa tiếng Việt": "nhân viên",
+          "Cụm từ": "직원을 모집하다",
+          "Dịch nghĩa": "tuyển nhân viên"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "직원을 모집하다",
+      "phrase_vi": "tuyển nhân viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1361",
+      "ko": "직장",
+      "ko_original": "직장05",
+      "vi": "nơi làm việc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 932,
+        "number": 1361,
+        "original_values": {
+          "STT": 1361,
+          "Từ vựng": "직장05",
+          "Nghĩa tiếng Việt": "nơi làm việc",
+          "Cụm từ": "직장에 다니다",
+          "Dịch nghĩa": "đi làm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "직장에 다니다",
+      "phrase_vi": "đi làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

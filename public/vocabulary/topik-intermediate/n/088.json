@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-088",
+  "items": [
+    {
+      "id": "topik-intermediate-3009",
+      "ko": "창작",
+      "ko_original": "창작",
+      "vi": "sự sáng tạo, tác phẩm sáng tạo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2183,
+        "number": 3009,
+        "original_values": {
+          "STT": 3009,
+          "Từ vựng": "창작",
+          "Nghĩa tiếng Việt": "sự sáng tạo, tác phẩm sáng tạo",
+          "Cụm từ": "창작과 모방",
+          "Dịch nghĩa": "tạo và bắt chước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "창작과 모방",
+      "phrase_vi": "tạo và bắt chước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3010",
+      "ko": "창조",
+      "ko_original": "창조03",
+      "vi": "sáng tạo, tạo ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2184,
+        "number": 3010,
+        "original_values": {
+          "STT": 3010,
+          "Từ vựng": "창조03",
+          "Nghĩa tiếng Việt": "sáng tạo, tạo ra",
+          "Cụm từ": "한글 창조",
+          "Dịch nghĩa": "sáng tạo ra chữ Hangeul"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한글 창조",
+      "phrase_vi": "sáng tạo ra chữ Hangeul",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3011",
+      "ko": "창피",
+      "ko_original": "창피",
+      "vi": "sự xấu hổ, sự ngượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2185,
+        "number": 3011,
+        "original_values": {
+          "STT": 3011,
+          "Từ vựng": "창피",
+          "Nghĩa tiếng Việt": "sự xấu hổ, sự ngượng",
+          "Cụm từ": "창피를 당하다",
+          "Dịch nghĩa": "bị hổ thẹn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "창피를 당하다",
+      "phrase_vi": "bị hổ thẹn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3012",
+      "ko": "채널",
+      "ko_original": "채널",
+      "vi": "kênh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2186,
+        "number": 3012,
+        "original_values": {
+          "STT": 3012,
+          "Từ vựng": "채널",
+          "Nghĩa tiếng Việt": "kênh",
+          "Cụm từ": "채널을 돌리다",
+          "Dịch nghĩa": "chuyển kênh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "채널을 돌리다",
+      "phrase_vi": "chuyển kênh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3013",
+      "ko": "채택",
+      "ko_original": "채택",
+      "vi": "sự lựa chọn, sự tuyển chọn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2187,
+        "number": 3013,
+        "original_values": {
+          "STT": 3013,
+          "Từ vựng": "채택",
+          "Nghĩa tiếng Việt": "sự lựa chọn, sự tuyển chọn",
+          "Cụm từ": "답변 채택",
+          "Dịch nghĩa": "chấp nhận câu trả lời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "답변 채택",
+      "phrase_vi": "chấp nhận câu trả lời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3014",
+      "ko": "책가방",
+      "ko_original": "책가방",
+      "vi": "cặp sách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2188,
+        "number": 3014,
+        "original_values": {
+          "STT": 3014,
+          "Từ vựng": "책가방",
+          "Nghĩa tiếng Việt": "cặp sách",
+          "Cụm từ": "책가방을 메다",
+          "Dịch nghĩa": "đeo cặp sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "책가방을 메다",
+      "phrase_vi": "đeo cặp sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3015",
+      "ko": "책임",
+      "ko_original": "책임",
+      "vi": "trách nhiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2189,
+        "number": 3015,
+        "original_values": {
+          "STT": 3015,
+          "Từ vựng": "책임",
+          "Nghĩa tiếng Việt": "trách nhiệm",
+          "Cụm từ": "책임을 지다",
+          "Dịch nghĩa": "chịu trách nhiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "책임을 지다",
+      "phrase_vi": "chịu trách nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3016",
+      "ko": "책임감",
+      "ko_original": "책임감",
+      "vi": "tinh thần trách nhiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2190,
+        "number": 3016,
+        "original_values": {
+          "STT": 3016,
+          "Từ vựng": "책임감",
+          "Nghĩa tiếng Việt": "tinh thần trách nhiệm",
+          "Cụm từ": "책임감이 강하다",
+          "Dịch nghĩa": "tinh thần trách nhiệm mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "책임감이 강하다",
+      "phrase_vi": "tinh thần trách nhiệm mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3017",
+      "ko": "책임자",
+      "ko_original": "책임자",
+      "vi": "người phụ trách, người đảm nhiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2191,
+        "number": 3017,
+        "original_values": {
+          "STT": 3017,
+          "Từ vựng": "책임자",
+          "Nghĩa tiếng Việt": "người phụ trách, người đảm nhiệm",
+          "Cụm từ": "책임자를 처벌하다",
+          "Dịch nghĩa": "hình phạt những người chịu trách nhiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "책임자를 처벌하다",
+      "phrase_vi": "hình phạt những người chịu trách nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3018",
+      "ko": "챔피언",
+      "ko_original": "챔피언",
+      "vi": "nhà vô địch, nhà quán quân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2192,
+        "number": 3018,
+        "original_values": {
+          "STT": 3018,
+          "Từ vựng": "챔피언",
+          "Nghĩa tiếng Việt": "nhà vô địch, nhà quán quân",
+          "Cụm từ": "챔피언을 차지하다",
+          "Dịch nghĩa": "anh ấy là nhà vô địch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "챔피언을 차지하다",
+      "phrase_vi": "anh ấy là nhà vô địch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3019",
+      "ko": "처녀",
+      "ko_original": "처녀",
+      "vi": "con gái chưa chồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2193,
+        "number": 3019,
+        "original_values": {
+          "STT": 3019,
+          "Từ vựng": "처녀",
+          "Nghĩa tiếng Việt": "con gái chưa chồng",
+          "Cụm từ": "처녀 시절",
+          "Dịch nghĩa": "khi tôi còn trinh nữ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "처녀 시절",
+      "phrase_vi": "khi tôi còn trinh nữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3020",
+      "ko": "처리",
+      "ko_original": "처리02",
+      "vi": "sự xử lí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2194,
+        "number": 3020,
+        "original_values": {
+          "STT": 3020,
+          "Từ vựng": "처리02",
+          "Nghĩa tiếng Việt": "sự xử lí",
+          "Cụm từ": "사고 처리",
+          "Dịch nghĩa": "chuẩn bị tai nạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사고 처리",
+      "phrase_vi": "chuẩn bị tai nạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3021",
+      "ko": "처방",
+      "ko_original": "처방",
+      "vi": "kê đơn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2195,
+        "number": 3021,
+        "original_values": {
+          "STT": 3021,
+          "Từ vựng": "처방",
+          "Nghĩa tiếng Việt": "kê đơn",
+          "Cụm từ": "처방을 내리다",
+          "Dịch nghĩa": "kê đơn thuốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "처방을 내리다",
+      "phrase_vi": "kê đơn thuốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3022",
+      "ko": "처방전",
+      "ko_original": "처방전",
+      "vi": "đơn thuốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2196,
+        "number": 3022,
+        "original_values": {
+          "STT": 3022,
+          "Từ vựng": "처방전",
+          "Nghĩa tiếng Việt": "đơn thuốc",
+          "Cụm từ": "처방전을 떼다",
+          "Dịch nghĩa": "tháo thuốc đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "처방전을 떼다",
+      "phrase_vi": "tháo thuốc đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3023",
+      "ko": "처벌",
+      "ko_original": "처벌",
+      "vi": "hình phạt, sự xử phạt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2197,
+        "number": 3023,
+        "original_values": {
+          "STT": 3023,
+          "Từ vựng": "처벌",
+          "Nghĩa tiếng Việt": "hình phạt, sự xử phạt",
+          "Cụm từ": "처벌을 받다",
+          "Dịch nghĩa": "bị xử phạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "처벌을 받다",
+      "phrase_vi": "bị xử phạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3024",
+      "ko": "천국",
+      "ko_original": "천국01",
+      "vi": "thiên đàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2198,
+        "number": 3024,
+        "original_values": {
+          "STT": 3024,
+          "Từ vựng": "천국01",
+          "Nghĩa tiếng Việt": "thiên đàng",
+          "Cụm từ": "천국과 지옥",
+          "Dịch nghĩa": "thiên đàng và địa ngục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "천국과 지옥",
+      "phrase_vi": "thiên đàng và địa ngục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3025",
+      "ko": "천둥",
+      "ko_original": "천둥",
+      "vi": "sấm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2199,
+        "number": 3025,
+        "original_values": {
+          "STT": 3025,
+          "Từ vựng": "천둥",
+          "Nghĩa tiếng Việt": "sấm",
+          "Cụm từ": "천둥이 치다",
+          "Dịch nghĩa": "có một cơn bão"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "천둥이 치다",
+      "phrase_vi": "có một cơn bão",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3026",
+      "ko": "천사",
+      "ko_original": "천사05",
+      "vi": "tiên, thánh, thiên thần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2200,
+        "number": 3026,
+        "original_values": {
+          "STT": 3026,
+          "Từ vựng": "천사05",
+          "Nghĩa tiếng Việt": "tiên, thánh, thiên thần",
+          "Cụm từ": "천사의 날개",
+          "Dịch nghĩa": "những cánh của một thiên thần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "천사의 날개",
+      "phrase_vi": "những cánh của một thiên thần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3027",
+      "ko": "천장",
+      "ko_original": "천장02",
+      "vi": "trần nhà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2201,
+        "number": 3027,
+        "original_values": {
+          "STT": 3027,
+          "Từ vựng": "천장02",
+          "Nghĩa tiếng Việt": "trần nhà",
+          "Cụm từ": "천장이 높다",
+          "Dịch nghĩa": "trần nhà cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "천장이 높다",
+      "phrase_vi": "trần nhà cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3028",
+      "ko": "천재",
+      "ko_original": "천재03",
+      "vi": "thiên tài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2202,
+        "number": 3028,
+        "original_values": {
+          "STT": 3028,
+          "Từ vựng": "천재03",
+          "Nghĩa tiếng Việt": "thiên tài",
+          "Cụm từ": "천재 시인",
+          "Dịch nghĩa": "một nhà thơ thiên tài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "천재 시인",
+      "phrase_vi": "một nhà thơ thiên tài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3029",
+      "ko": "천주교",
+      "ko_original": "천주교",
+      "vi": "Thiên Chúa giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2203,
+        "number": 3029,
+        "original_values": {
+          "STT": 3029,
+          "Từ vựng": "천주교",
+          "Nghĩa tiếng Việt": "Thiên Chúa giáo",
+          "Cụm từ": "천주교를 믿다",
+          "Dịch nghĩa": "tin vào Thiên Chúa giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "천주교를 믿다",
+      "phrase_vi": "tin vào Thiên Chúa giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3030",
+      "ko": "철",
+      "ko_original": "철01",
+      "vi": "mùa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2204,
+        "number": 3030,
+        "original_values": {
+          "STT": 3030,
+          "Từ vựng": "철01",
+          "Nghĩa tiếng Việt": "mùa",
+          "Cụm từ": "철이 바뀌다",
+          "Dịch nghĩa": "sắt đang thay đổi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "철이 바뀌다",
+      "phrase_vi": "sắt đang thay đổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3031",
+      "ko": "철",
+      "ko_original": "철02",
+      "vi": "sự trưởng thành, sự hiểu chuyện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2205,
+        "number": 3031,
+        "original_values": {
+          "STT": 3031,
+          "Từ vựng": "철02",
+          "Nghĩa tiếng Việt": "sự trưởng thành, sự hiểu chuyện",
+          "Cụm từ": "철이 들다",
+          "Dịch nghĩa": "bắt đầu hiểu chuyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "철이 들다",
+      "phrase_vi": "bắt đầu hiểu chuyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3032",
+      "ko": "철도",
+      "ko_original": "철도",
+      "vi": "đường ray, đường sắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2206,
+        "number": 3032,
+        "original_values": {
+          "STT": 3032,
+          "Từ vựng": "철도",
+          "Nghĩa tiếng Việt": "đường ray, đường sắt",
+          "Cụm từ": "도시 철도",
+          "Dịch nghĩa": "đường sắt thành phố"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도시 철도",
+      "phrase_vi": "đường sắt thành phố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3033",
+      "ko": "첨부",
+      "ko_original": "첨부01",
+      "vi": "sự đính kèm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2207,
+        "number": 3033,
+        "original_values": {
+          "STT": 3033,
+          "Từ vựng": "첨부01",
+          "Nghĩa tiếng Việt": "sự đính kèm",
+          "Cụm từ": "첨부 서류",
+          "Dịch nghĩa": "các tài liệu đính kèm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "첨부 서류",
+      "phrase_vi": "các tài liệu đính kèm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

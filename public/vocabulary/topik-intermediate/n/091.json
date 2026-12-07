@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-091",
+  "items": [
+    {
+      "id": "topik-intermediate-3084",
+      "ko": "축구장",
+      "ko_original": "축구장",
+      "vi": "sân bóng đá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2258,
+        "number": 3084,
+        "original_values": {
+          "STT": 3084,
+          "Từ vựng": "축구장",
+          "Nghĩa tiếng Việt": "sân bóng đá",
+          "Cụm từ": "축구장에서 축구를 하다",
+          "Dịch nghĩa": "chơi bóng trên sân bóng đá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "축구장에서 축구를 하다",
+      "phrase_vi": "chơi bóng trên sân bóng đá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3085",
+      "ko": "축소",
+      "ko_original": "축소02",
+      "vi": "sự giảm thiểu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2259,
+        "number": 3085,
+        "original_values": {
+          "STT": 3085,
+          "Từ vựng": "축소02",
+          "Nghĩa tiếng Việt": "sự giảm thiểu",
+          "Cụm từ": "예산 축소",
+          "Dịch nghĩa": "giảm ngân sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예산 축소",
+      "phrase_vi": "giảm ngân sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3086",
+      "ko": "축제",
+      "ko_original": "축제01",
+      "vi": "lễ hội",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2260,
+        "number": 3086,
+        "original_values": {
+          "STT": 3086,
+          "Từ vựng": "축제01",
+          "Nghĩa tiếng Việt": "lễ hội",
+          "Cụm từ": "축제를 즐기다",
+          "Dịch nghĩa": "hãy tận hưởng lễ hội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "축제를 즐기다",
+      "phrase_vi": "hãy tận hưởng lễ hội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3087",
+      "ko": "출국",
+      "ko_original": "출국",
+      "vi": "xuất cảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2261,
+        "number": 3087,
+        "original_values": {
+          "STT": 3087,
+          "Từ vựng": "출국",
+          "Nghĩa tiếng Việt": "xuất cảnh",
+          "Cụm từ": "출국 수속",
+          "Dịch nghĩa": "thủ tục xuất cảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "출국 수속",
+      "phrase_vi": "thủ tục xuất cảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3088",
+      "ko": "출근길",
+      "ko_original": "출근길",
+      "vi": "đường đi làm, trên đường đi làm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2262,
+        "number": 3088,
+        "original_values": {
+          "STT": 3088,
+          "Từ vựng": "출근길",
+          "Nghĩa tiếng Việt": "đường đi làm, trên đường đi làm",
+          "Cụm từ": "출근길을 나서다",
+          "Dịch nghĩa": "đi làm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "출근길을 나서다",
+      "phrase_vi": "đi làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3089",
+      "ko": "출산",
+      "ko_original": "출산02",
+      "vi": "sự sinh con",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2263,
+        "number": 3089,
+        "original_values": {
+          "STT": 3089,
+          "Từ vựng": "출산02",
+          "Nghĩa tiếng Việt": "sự sinh con",
+          "Cụm từ": "출산 예정일",
+          "Dịch nghĩa": "sinh con"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "출산 예정일",
+      "phrase_vi": "sinh con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3090",
+      "ko": "출신",
+      "ko_original": "출신",
+      "vi": "sự xuất thân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2264,
+        "number": 3090,
+        "original_values": {
+          "STT": 3090,
+          "Từ vựng": "출신",
+          "Nghĩa tiếng Việt": "sự xuất thân",
+          "Cụm từ": "서울 출신",
+          "Dịch nghĩa": "đến từ Seoul"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서울 출신",
+      "phrase_vi": "đến từ Seoul",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3091",
+      "ko": "출연",
+      "ko_original": "출연02",
+      "vi": "trình diễn, biểu diễn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2265,
+        "number": 3091,
+        "original_values": {
+          "STT": 3091,
+          "Từ vựng": "출연02",
+          "Nghĩa tiếng Việt": "trình diễn, biểu diễn",
+          "Cụm từ": "드라마 출연",
+          "Dịch nghĩa": "chơi trong vở kịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "드라마 출연",
+      "phrase_vi": "chơi trong vở kịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3092",
+      "ko": "출판",
+      "ko_original": "출판02",
+      "vi": "sự xuất bản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2266,
+        "number": 3092,
+        "original_values": {
+          "STT": 3092,
+          "Từ vựng": "출판02",
+          "Nghĩa tiếng Việt": "sự xuất bản",
+          "Cụm từ": "도서 출판",
+          "Dịch nghĩa": "xuất bản sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도서 출판",
+      "phrase_vi": "xuất bản sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3093",
+      "ko": "출현",
+      "ko_original": "출현",
+      "vi": "sự xuất hiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2267,
+        "number": 3093,
+        "original_values": {
+          "STT": 3093,
+          "Từ vựng": "출현",
+          "Nghĩa tiếng Việt": "sự xuất hiện",
+          "Cụm từ": "출현 시기",
+          "Dịch nghĩa": "thời gian xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "출현 시기",
+      "phrase_vi": "thời gian xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3094",
+      "ko": "충격",
+      "ko_original": "충격02",
+      "vi": "sự xung kích, cú va đập, sự tác động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2268,
+        "number": 3094,
+        "original_values": {
+          "STT": 3094,
+          "Từ vựng": "충격02",
+          "Nghĩa tiếng Việt": "sự xung kích, cú va đập, sự tác động",
+          "Cụm từ": "충격을 받다",
+          "Dịch nghĩa": "nhận xung kích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "충격을 받다",
+      "phrase_vi": "nhận xung kích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3095",
+      "ko": "충고",
+      "ko_original": "충고",
+      "vi": "sự khuyên bảo, lời khuyên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2269,
+        "number": 3095,
+        "original_values": {
+          "STT": 3095,
+          "Từ vựng": "충고",
+          "Nghĩa tiếng Việt": "sự khuyên bảo, lời khuyên",
+          "Cụm từ": "충고를 듣다",
+          "Dịch nghĩa": "nghe lời khuyên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "충고를 듣다",
+      "phrase_vi": "nghe lời khuyên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3096",
+      "ko": "충돌",
+      "ko_original": "충돌",
+      "vi": "sự xung đột, sự bất đồng, sự va chạm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2270,
+        "number": 3096,
+        "original_values": {
+          "STT": 3096,
+          "Từ vựng": "충돌",
+          "Nghĩa tiếng Việt": "sự xung đột, sự bất đồng, sự va chạm",
+          "Cụm từ": "자동차 충돌",
+          "Dịch nghĩa": "một tai nạn xe hơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자동차 충돌",
+      "phrase_vi": "một tai nạn xe hơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3097",
+      "ko": "취업",
+      "ko_original": "취업",
+      "vi": "tìm việc, có việc làm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2271,
+        "number": 3097,
+        "original_values": {
+          "STT": 3097,
+          "Từ vựng": "취업",
+          "Nghĩa tiếng Việt": "tìm việc, có việc làm",
+          "Cụm từ": "취업을 알선하다",
+          "Dịch nghĩa": "giới thiệu việc làm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "취업을 알선하다",
+      "phrase_vi": "giới thiệu việc làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3098",
+      "ko": "취업난",
+      "ko_original": "취업난",
+      "vi": "tình trạng khó tìm việc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2272,
+        "number": 3098,
+        "original_values": {
+          "STT": 3098,
+          "Từ vựng": "취업난",
+          "Nghĩa tiếng Việt": "tình trạng khó tìm việc",
+          "Cụm từ": "취업난에 시달리다",
+          "Dịch nghĩa": "chật vật vì khó tìm việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "취업난에 시달리다",
+      "phrase_vi": "chật vật vì khó tìm việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3099",
+      "ko": "취재",
+      "ko_original": "취재02",
+      "vi": "sự lấy tin, sự lấy thông tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2273,
+        "number": 3099,
+        "original_values": {
+          "STT": 3099,
+          "Từ vựng": "취재02",
+          "Nghĩa tiếng Việt": "sự lấy tin, sự lấy thông tin",
+          "Cụm từ": "취재 기자",
+          "Dịch nghĩa": "nhà báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "취재 기자",
+      "phrase_vi": "nhà báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3100",
+      "ko": "취향",
+      "ko_original": "취향01",
+      "vi": "khuynh hướng, sở thích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2274,
+        "number": 3100,
+        "original_values": {
+          "STT": 3100,
+          "Từ vựng": "취향01",
+          "Nghĩa tiếng Việt": "khuynh hướng, sở thích",
+          "Cụm từ": "취향이 독특하다",
+          "Dịch nghĩa": "mà hương vị của nó rất độc đáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "취향이 독특하다",
+      "phrase_vi": "mà hương vị của nó rất độc đáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3101",
+      "ko": "측면",
+      "ko_original": "측면",
+      "vi": "mặt bên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2275,
+        "number": 3101,
+        "original_values": {
+          "STT": 3101,
+          "Từ vựng": "측면",
+          "Nghĩa tiếng Việt": "mặt bên",
+          "Cụm từ": "오른쪽 측면",
+          "Dịch nghĩa": "bên phải"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오른쪽 측면",
+      "phrase_vi": "bên phải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3102",
+      "ko": "치료법",
+      "ko_original": "치료법",
+      "vi": "phương pháp trị liệu, phương pháp chữa trị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2276,
+        "number": 3102,
+        "original_values": {
+          "STT": 3102,
+          "Từ vựng": "치료법",
+          "Nghĩa tiếng Việt": "phương pháp trị liệu, phương pháp chữa trị",
+          "Cụm từ": "치료법을 개발하다",
+          "Dịch nghĩa": "phát triển phương pháp trị liệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "치료법을 개발하다",
+      "phrase_vi": "phát triển phương pháp trị liệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3103",
+      "ko": "치료제",
+      "ko_original": "치료제02",
+      "vi": "thuốc chữa bệnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2277,
+        "number": 3103,
+        "original_values": {
+          "STT": 3103,
+          "Từ vựng": "치료제02",
+          "Nghĩa tiếng Việt": "thuốc chữa bệnh",
+          "Cụm từ": "혈압 치료제",
+          "Dịch nghĩa": "điều trị huyết áp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "혈압 치료제",
+      "phrase_vi": "điều trị huyết áp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3104",
+      "ko": "치수",
+      "ko_original": "치수01",
+      "vi": "số đo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2278,
+        "number": 3104,
+        "original_values": {
+          "STT": 3104,
+          "Từ vựng": "치수01",
+          "Nghĩa tiếng Việt": "số đo",
+          "Cụm từ": "치수를 재다",
+          "Dịch nghĩa": "đo số đo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "치수를 재다",
+      "phrase_vi": "đo số đo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3105",
+      "ko": "치즈",
+      "ko_original": "치즈",
+      "vi": "phô mai, phó mát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2279,
+        "number": 3105,
+        "original_values": {
+          "STT": 3105,
+          "Từ vựng": "치즈",
+          "Nghĩa tiếng Việt": "phô mai, phó mát",
+          "Cụm từ": "치즈를 먹다",
+          "Dịch nghĩa": "ăn pho mát"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "치즈를 먹다",
+      "phrase_vi": "ăn pho mát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3106",
+      "ko": "친딸",
+      "ko_original": "친딸",
+      "vi": "con gái ruột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2280,
+        "number": 3106,
+        "original_values": {
+          "STT": 3106,
+          "Từ vựng": "친딸",
+          "Nghĩa tiếng Việt": "con gái ruột",
+          "Cụm từ": "친딸처럼 대하다",
+          "Dịch nghĩa": "hãy đối xử với tôi như một con dâu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친딸처럼 대하다",
+      "phrase_vi": "hãy đối xử với tôi như một con dâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3107",
+      "ko": "친아들",
+      "ko_original": "친아들",
+      "vi": "con trai ruột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2281,
+        "number": 3107,
+        "original_values": {
+          "STT": 3107,
+          "Từ vựng": "친아들",
+          "Nghĩa tiếng Việt": "con trai ruột",
+          "Cụm từ": "친아들처럼 대하다",
+          "Dịch nghĩa": "hãy đối xử với tôi như một người bạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친아들처럼 대하다",
+      "phrase_vi": "hãy đối xử với tôi như một người bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3108",
+      "ko": "친아버지",
+      "ko_original": "친아버지",
+      "vi": "cha ruột, cha đẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2282,
+        "number": 3108,
+        "original_values": {
+          "STT": 3108,
+          "Từ vựng": "친아버지",
+          "Nghĩa tiếng Việt": "cha ruột, cha đẻ",
+          "Cụm từ": "친아버지처럼 대하다",
+          "Dịch nghĩa": "hãy đối xử với tôi như cha tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친아버지처럼 대하다",
+      "phrase_vi": "hãy đối xử với tôi như cha tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

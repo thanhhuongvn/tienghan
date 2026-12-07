@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-028",
+  "items": [
+    {
+      "id": "topik-intermediate-1506",
+      "ko": "몸무게",
+      "ko_original": "몸무게",
+      "vi": "cân nặng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 680,
+        "number": 1506,
+        "original_values": {
+          "STT": 1506,
+          "Từ vựng": "몸무게",
+          "Nghĩa tiếng Việt": "cân nặng",
+          "Cụm từ": "몸무게를 재다",
+          "Dịch nghĩa": "đo cân nặng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몸무게를 재다",
+      "phrase_vi": "đo cân nặng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1507",
+      "ko": "몸살",
+      "ko_original": "몸살01",
+      "vi": "chứng mệt mỏi, đau nhức toàn thân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 681,
+        "number": 1507,
+        "original_values": {
+          "STT": 1507,
+          "Từ vựng": "몸살01",
+          "Nghĩa tiếng Việt": "chứng mệt mỏi, đau nhức toàn thân",
+          "Cụm từ": "몸살이 나다",
+          "Dịch nghĩa": "đau nhức toàn thân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몸살이 나다",
+      "phrase_vi": "đau nhức toàn thân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1508",
+      "ko": "몸속",
+      "ko_original": "몸속",
+      "vi": "trong thân mình, trong cơ thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 682,
+        "number": 1508,
+        "original_values": {
+          "STT": 1508,
+          "Từ vựng": "몸속",
+          "Nghĩa tiếng Việt": "trong thân mình, trong cơ thể",
+          "Cụm từ": "몸속의 피",
+          "Dịch nghĩa": "máu trong cơ thể"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몸속의 피",
+      "phrase_vi": "máu trong cơ thể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1509",
+      "ko": "몸짓",
+      "ko_original": "몸짓",
+      "vi": "cử chỉ, điệu bộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 683,
+        "number": 1509,
+        "original_values": {
+          "STT": 1509,
+          "Từ vựng": "몸짓",
+          "Nghĩa tiếng Việt": "cử chỉ, điệu bộ",
+          "Cụm từ": "몸짓을 따라 하다",
+          "Dịch nghĩa": "làm theo cử chỉ của họ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몸짓을 따라 하다",
+      "phrase_vi": "làm theo cử chỉ của họ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1510",
+      "ko": "몸통",
+      "ko_original": "몸통",
+      "vi": "phần thân, phần mình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 684,
+        "number": 1510,
+        "original_values": {
+          "STT": 1510,
+          "Từ vựng": "몸통",
+          "Nghĩa tiếng Việt": "phần thân, phần mình",
+          "Cụm từ": "몸통이 크다",
+          "Dịch nghĩa": "phần thân lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몸통이 크다",
+      "phrase_vi": "phần thân lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1511",
+      "ko": "못",
+      "ko_original": "못01",
+      "vi": "đinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 685,
+        "number": 1511,
+        "original_values": {
+          "STT": 1511,
+          "Từ vựng": "못01",
+          "Nghĩa tiếng Việt": "đinh",
+          "Cụm từ": "못을 박다",
+          "Dịch nghĩa": "đóng đinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "못을 박다",
+      "phrase_vi": "đóng đinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1512",
+      "ko": "묘사",
+      "ko_original": "묘사02",
+      "vi": "sự mô tả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 686,
+        "number": 1512,
+        "original_values": {
+          "STT": 1512,
+          "Từ vựng": "묘사02",
+          "Nghĩa tiếng Việt": "sự mô tả",
+          "Cụm từ": "상황 묘사",
+          "Dịch nghĩa": "mô tả tình huống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상황 묘사",
+      "phrase_vi": "mô tả tình huống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1513",
+      "ko": "무관심",
+      "ko_original": "무관심",
+      "vi": "sự không quan tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 687,
+        "number": 1513,
+        "original_values": {
+          "STT": 1513,
+          "Từ vựng": "무관심",
+          "Nghĩa tiếng Việt": "sự không quan tâm",
+          "Cụm từ": "무관심이 지나치다",
+          "Dịch nghĩa": "không quan tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무관심이 지나치다",
+      "phrase_vi": "không quan tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1514",
+      "ko": "무기",
+      "ko_original": "무기05",
+      "vi": "vũ khí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 688,
+        "number": 1514,
+        "original_values": {
+          "STT": 1514,
+          "Từ vựng": "무기05",
+          "Nghĩa tiếng Việt": "vũ khí",
+          "Cụm từ": "무기를 소지하다",
+          "Dịch nghĩa": "mang vũ khí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무기를 소지하다",
+      "phrase_vi": "mang vũ khí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1515",
+      "ko": "무늬",
+      "ko_original": "무늬",
+      "vi": "hoa văn, họa tiết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 689,
+        "number": 1515,
+        "original_values": {
+          "STT": 1515,
+          "Từ vựng": "무늬",
+          "Nghĩa tiếng Việt": "hoa văn, họa tiết",
+          "Cụm từ": "무늬를 이루다",
+          "Dịch nghĩa": "tạo thành hoa văn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무늬를 이루다",
+      "phrase_vi": "tạo thành hoa văn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1516",
+      "ko": "무대",
+      "ko_original": "무대06",
+      "vi": "sân khấu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 690,
+        "number": 1516,
+        "original_values": {
+          "STT": 1516,
+          "Từ vựng": "무대06",
+          "Nghĩa tiếng Việt": "sân khấu",
+          "Cụm từ": "무대로 나가다",
+          "Dịch nghĩa": "lên sân khấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무대로 나가다",
+      "phrase_vi": "lên sân khấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1517",
+      "ko": "무더위",
+      "ko_original": "무더위",
+      "vi": "cái nóng oi bức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 691,
+        "number": 1517,
+        "original_values": {
+          "STT": 1517,
+          "Từ vựng": "무더위",
+          "Nghĩa tiếng Việt": "cái nóng oi bức",
+          "Cụm từ": "무더위가 꺾이다",
+          "Dịch nghĩa": "cái nóng oi bức dịu đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무더위가 꺾이다",
+      "phrase_vi": "cái nóng oi bức dịu đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1518",
+      "ko": "무덤",
+      "ko_original": "무덤",
+      "vi": "mộ, ngôi mộ, nấm mồ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 692,
+        "number": 1518,
+        "original_values": {
+          "STT": 1518,
+          "Từ vựng": "무덤",
+          "Nghĩa tiếng Việt": "mộ, ngôi mộ, nấm mồ",
+          "Cụm từ": "무덤을 파다",
+          "Dịch nghĩa": "đào mộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무덤을 파다",
+      "phrase_vi": "đào mộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1519",
+      "ko": "무리",
+      "ko_original": "무리08",
+      "vi": "sự quá sức, việc quá sức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 693,
+        "number": 1519,
+        "original_values": {
+          "STT": 1519,
+          "Từ vựng": "무리08",
+          "Nghĩa tiếng Việt": "sự quá sức, việc quá sức",
+          "Cụm từ": "무리가 되다",
+          "Dịch nghĩa": "trở thành việc quá sức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무리가 되다",
+      "phrase_vi": "trở thành việc quá sức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1520",
+      "ko": "무시",
+      "ko_original": "무시04",
+      "vi": "sự coi thường, sự xem thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 694,
+        "number": 1520,
+        "original_values": {
+          "STT": 1520,
+          "Từ vựng": "무시04",
+          "Nghĩa tiếng Việt": "sự coi thường, sự xem thường",
+          "Cụm từ": "무시를 당하다",
+          "Dịch nghĩa": "anh ta đang bị phớt lờ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무시를 당하다",
+      "phrase_vi": "anh ta đang bị phớt lờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1521",
+      "ko": "무역",
+      "ko_original": "무역02",
+      "vi": "thương mại, mậu dịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 695,
+        "number": 1521,
+        "original_values": {
+          "STT": 1521,
+          "Từ vựng": "무역02",
+          "Nghĩa tiếng Việt": "thương mại, mậu dịch",
+          "Cụm từ": "무역 회사",
+          "Dịch nghĩa": "công ty thương mại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무역 회사",
+      "phrase_vi": "công ty thương mại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1522",
+      "ko": "무용",
+      "ko_original": "무용03",
+      "vi": "múa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 696,
+        "number": 1522,
+        "original_values": {
+          "STT": 1522,
+          "Từ vựng": "무용03",
+          "Nghĩa tiếng Việt": "múa",
+          "Cụm từ": "무용을 배우다",
+          "Dịch nghĩa": "học múa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무용을 배우다",
+      "phrase_vi": "học múa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1523",
+      "ko": "무의미",
+      "ko_original": "무의미",
+      "vi": "vô nghĩa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 697,
+        "number": 1523,
+        "original_values": {
+          "STT": 1523,
+          "Từ vựng": "무의미",
+          "Nghĩa tiếng Việt": "vô nghĩa",
+          "Cụm từ": "무의미와 유의미",
+          "Dịch nghĩa": "không có ý nghĩa và vô nghĩa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무의미와 유의미",
+      "phrase_vi": "không có ý nghĩa và vô nghĩa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1524",
+      "ko": "무조건",
+      "ko_original": "무조건",
+      "vi": "vô điều kiện, bất kể thế nào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 698,
+        "number": 1524,
+        "original_values": {
+          "STT": 1524,
+          "Từ vựng": "무조건",
+          "Nghĩa tiếng Việt": "vô điều kiện, bất kể thế nào",
+          "Cụm từ": "무조건 화를 내다",
+          "Dịch nghĩa": "cứ nổi giận bất kể lý do"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무조건 화를 내다",
+      "phrase_vi": "cứ nổi giận bất kể lý do",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1525",
+      "ko": "무지개",
+      "ko_original": "무지개",
+      "vi": "cầu vồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 699,
+        "number": 1525,
+        "original_values": {
+          "STT": 1525,
+          "Từ vựng": "무지개",
+          "Nghĩa tiếng Việt": "cầu vồng",
+          "Cụm từ": "무지개가 뜨다",
+          "Dịch nghĩa": "có một cơn bão"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무지개가 뜨다",
+      "phrase_vi": "có một cơn bão",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1526",
+      "ko": "무책임",
+      "ko_original": "무책임",
+      "vi": "vô trách nhiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 700,
+        "number": 1526,
+        "original_values": {
+          "STT": 1526,
+          "Từ vựng": "무책임",
+          "Nghĩa tiếng Việt": "vô trách nhiệm",
+          "Cụm từ": "무책임을 비난하다",
+          "Dịch nghĩa": "chị cáo buộc anh ta vô trách nhiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무책임을 비난하다",
+      "phrase_vi": "chị cáo buộc anh ta vô trách nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1527",
+      "ko": "문구점",
+      "ko_original": "문구점",
+      "vi": "cửa hàng văn phòng phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 701,
+        "number": 1527,
+        "original_values": {
+          "STT": 1527,
+          "Từ vựng": "문구점",
+          "Nghĩa tiếng Việt": "cửa hàng văn phòng phẩm",
+          "Cụm từ": "문구점에 가다",
+          "Dịch nghĩa": "đi đến cửa hàng văn phòng phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문구점에 가다",
+      "phrase_vi": "đi đến cửa hàng văn phòng phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1528",
+      "ko": "문명",
+      "ko_original": "문명03",
+      "vi": "văn minh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 702,
+        "number": 1528,
+        "original_values": {
+          "STT": 1528,
+          "Từ vựng": "문명03",
+          "Nghĩa tiếng Việt": "văn minh",
+          "Cụm từ": "고대 문명",
+          "Dịch nghĩa": "văn minh cổ đại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고대 문명",
+      "phrase_vi": "văn minh cổ đại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1529",
+      "ko": "문방구",
+      "ko_original": "문방구",
+      "vi": "cửa hàng văn phòng phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 703,
+        "number": 1529,
+        "original_values": {
+          "STT": 1529,
+          "Từ vựng": "문방구",
+          "Nghĩa tiếng Việt": "cửa hàng văn phòng phẩm",
+          "Cụm từ": "문방구에 가다",
+          "Dịch nghĩa": "đi đến cửa hàng văn phòng phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문방구에 가다",
+      "phrase_vi": "đi đến cửa hàng văn phòng phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1530",
+      "ko": "문법",
+      "ko_original": "문법01",
+      "vi": "văn phạm, ngữ pháp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 704,
+        "number": 1530,
+        "original_values": {
+          "STT": 1530,
+          "Từ vựng": "문법01",
+          "Nghĩa tiếng Việt": "văn phạm, ngữ pháp",
+          "Cụm từ": "문법을 배우다",
+          "Dịch nghĩa": "học ngữ pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문법을 배우다",
+      "phrase_vi": "học ngữ pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

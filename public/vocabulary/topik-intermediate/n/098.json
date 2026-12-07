@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-098",
+  "items": [
+    {
+      "id": "topik-intermediate-3259",
+      "ko": "학자",
+      "ko_original": "학자01",
+      "vi": "học giả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2433,
+        "number": 3259,
+        "original_values": {
+          "STT": 3259,
+          "Từ vựng": "학자01",
+          "Nghĩa tiếng Việt": "học giả",
+          "Cụm từ": "학자를 초청하다",
+          "Dịch nghĩa": "mời học giả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "학자를 초청하다",
+      "phrase_vi": "mời học giả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3260",
+      "ko": "한",
+      "ko_original": "한05",
+      "vi": "nỗi uất hận, nỗi oán hận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2434,
+        "number": 3260,
+        "original_values": {
+          "STT": 3260,
+          "Từ vựng": "한05",
+          "Nghĩa tiếng Việt": "nỗi uất hận, nỗi oán hận",
+          "Cụm từ": "한을 품다",
+          "Dịch nghĩa": "mang nỗi uất hận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한을 품다",
+      "phrase_vi": "mang nỗi uất hận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3261",
+      "ko": "한",
+      "ko_original": "한06",
+      "vi": "giới hạn, mức tận cùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2435,
+        "number": 3261,
+        "original_values": {
+          "STT": 3261,
+          "Từ vựng": "한06",
+          "Nghĩa tiếng Việt": "giới hạn, mức tận cùng",
+          "Cụm từ": "욕심에는 한이 없다",
+          "Dịch nghĩa": "lòng tham không có giới hạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "욕심에는 한이 없다",
+      "phrase_vi": "lòng tham không có giới hạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3262",
+      "ko": "한가운데",
+      "ko_original": "한가운데",
+      "vi": "chính giữa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2436,
+        "number": 3262,
+        "original_values": {
+          "STT": 3262,
+          "Từ vựng": "한가운데",
+          "Nghĩa tiếng Việt": "chính giữa",
+          "Cụm từ": "한가운데에 놓다",
+          "Dịch nghĩa": "đặt chính giữa xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한가운데에 놓다",
+      "phrase_vi": "đặt chính giữa xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3263",
+      "ko": "한겨울",
+      "ko_original": "한겨울",
+      "vi": "giữa mùa đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2437,
+        "number": 3263,
+        "original_values": {
+          "STT": 3263,
+          "Từ vựng": "한겨울",
+          "Nghĩa tiếng Việt": "giữa mùa đông",
+          "Cụm từ": "한겨울이 지나가다",
+          "Dịch nghĩa": "mùa đông đã qua rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한겨울이 지나가다",
+      "phrase_vi": "mùa đông đã qua rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3264",
+      "ko": "한계",
+      "ko_original": "한계",
+      "vi": "sự giới hạn, hạn mức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2438,
+        "number": 3264,
+        "original_values": {
+          "STT": 3264,
+          "Từ vựng": "한계",
+          "Nghĩa tiếng Việt": "sự giới hạn, hạn mức",
+          "Cụm từ": "한계를 넘다",
+          "Dịch nghĩa": "vượt quá giới hạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한계를 넘다",
+      "phrase_vi": "vượt quá giới hạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3265",
+      "ko": "한국말",
+      "ko_original": "한국말",
+      "vi": "tiếng Hàn Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2439,
+        "number": 3265,
+        "original_values": {
+          "STT": 3265,
+          "Từ vựng": "한국말",
+          "Nghĩa tiếng Việt": "tiếng Hàn Quốc",
+          "Cụm từ": "한국말로 말하다",
+          "Dịch nghĩa": "anh nói tiếng Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한국말로 말하다",
+      "phrase_vi": "anh nói tiếng Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3266",
+      "ko": "한국어",
+      "ko_original": "한국어",
+      "vi": "Hàn ngữ, tiếng Hàn Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2440,
+        "number": 3266,
+        "original_values": {
+          "STT": 3266,
+          "Từ vựng": "한국어",
+          "Nghĩa tiếng Việt": "Hàn ngữ, tiếng Hàn Quốc",
+          "Cụm từ": "한국어를 말하다",
+          "Dịch nghĩa": "anh ta nói tiếng Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한국어를 말하다",
+      "phrase_vi": "anh ta nói tiếng Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3267",
+      "ko": "한국인",
+      "ko_original": "한국인",
+      "vi": "người Hàn Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2441,
+        "number": 3267,
+        "original_values": {
+          "STT": 3267,
+          "Từ vựng": "한국인",
+          "Nghĩa tiếng Việt": "người Hàn Quốc",
+          "Cụm từ": "한국인으로 태어나다",
+          "Dịch nghĩa": "sinh ra là người Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한국인으로 태어나다",
+      "phrase_vi": "sinh ra là người Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3268",
+      "ko": "한낮",
+      "ko_original": "한낮",
+      "vi": "giữa ngày, giữa trưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2442,
+        "number": 3268,
+        "original_values": {
+          "STT": 3268,
+          "Từ vựng": "한낮",
+          "Nghĩa tiếng Việt": "giữa ngày, giữa trưa",
+          "Cụm từ": "한낮이 되다",
+          "Dịch nghĩa": "đêm rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한낮이 되다",
+      "phrase_vi": "đêm rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3269",
+      "ko": "한눈",
+      "ko_original": "한눈01",
+      "vi": "trong một thoáng, nhìn qua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2443,
+        "number": 3269,
+        "original_values": {
+          "STT": 3269,
+          "Từ vựng": "한눈01",
+          "Nghĩa tiếng Việt": "trong một thoáng, nhìn qua",
+          "Cụm từ": "한눈에 알아보다",
+          "Dịch nghĩa": "nhìn thoáng qua là nhận ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한눈에 알아보다",
+      "phrase_vi": "nhìn thoáng qua là nhận ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3270",
+      "ko": "한동안",
+      "ko_original": "한동안",
+      "vi": "một lúc lâu, một thời gian lâu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2444,
+        "number": 3270,
+        "original_values": {
+          "STT": 3270,
+          "Từ vựng": "한동안",
+          "Nghĩa tiếng Việt": "một lúc lâu, một thời gian lâu",
+          "Cụm từ": "한동안 계속되다",
+          "Dịch nghĩa": "nó đã xảy ra trong một thời gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한동안 계속되다",
+      "phrase_vi": "nó đã xảy ra trong một thời gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3271",
+      "ko": "한때",
+      "ko_original": "한때",
+      "vi": "một thời, một lúc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2445,
+        "number": 3271,
+        "original_values": {
+          "STT": 3271,
+          "Từ vựng": "한때",
+          "Nghĩa tiếng Việt": "một thời, một lúc",
+          "Cụm từ": "한때를 보내다",
+          "Dịch nghĩa": "gửi một thời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한때를 보내다",
+      "phrase_vi": "gửi một thời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3272",
+      "ko": "한마디",
+      "ko_original": "한마디",
+      "vi": "một lời, lời tóm gọn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2446,
+        "number": 3272,
+        "original_values": {
+          "STT": 3272,
+          "Từ vựng": "한마디",
+          "Nghĩa tiếng Việt": "một lời, lời tóm gọn",
+          "Cụm từ": "한마디를 남기다",
+          "Dịch nghĩa": "để lại một lời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한마디를 남기다",
+      "phrase_vi": "để lại một lời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3273",
+      "ko": "한문",
+      "ko_original": "한문03",
+      "vi": "Hán văn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2447,
+        "number": 3273,
+        "original_values": {
+          "STT": 3273,
+          "Từ vựng": "한문03",
+          "Nghĩa tiếng Việt": "Hán văn",
+          "Cụm từ": "한문을 읽다",
+          "Dịch nghĩa": "đọc Hán văn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한문을 읽다",
+      "phrase_vi": "đọc Hán văn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3274",
+      "ko": "한밤중",
+      "ko_original": "한밤중",
+      "vi": "giữa đêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2448,
+        "number": 3274,
+        "original_values": {
+          "STT": 3274,
+          "Từ vựng": "한밤중",
+          "Nghĩa tiếng Việt": "giữa đêm",
+          "Cụm từ": "한밤중이 지나다",
+          "Dịch nghĩa": "đi qua giữa đêm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한밤중이 지나다",
+      "phrase_vi": "đi qua giữa đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3275",
+      "ko": "한순간",
+      "ko_original": "한순간",
+      "vi": "một khoảnh khắc, phút chốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2449,
+        "number": 3275,
+        "original_values": {
+          "STT": 3275,
+          "Từ vựng": "한순간",
+          "Nghĩa tiếng Việt": "một khoảnh khắc, phút chốc",
+          "Cụm từ": "한순간에 사라지다",
+          "Dịch nghĩa": "biến mất trong một phút"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한순간에 사라지다",
+      "phrase_vi": "biến mất trong một phút",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3276",
+      "ko": "한숨",
+      "ko_original": "한숨02",
+      "vi": "thở dài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2450,
+        "number": 3276,
+        "original_values": {
+          "STT": 3276,
+          "Từ vựng": "한숨02",
+          "Nghĩa tiếng Việt": "thở dài",
+          "Cụm từ": "한숨을 쉬다",
+          "Dịch nghĩa": "thở dài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한숨을 쉬다",
+      "phrase_vi": "thở dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3277",
+      "ko": "한여름",
+      "ko_original": "한여름",
+      "vi": "giữa mùa hè",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2451,
+        "number": 3277,
+        "original_values": {
+          "STT": 3277,
+          "Từ vựng": "한여름",
+          "Nghĩa tiếng Việt": "giữa mùa hè",
+          "Cụm từ": "한여름을 지내다",
+          "Dịch nghĩa": "ở đây một tháng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한여름을 지내다",
+      "phrase_vi": "ở đây một tháng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3278",
+      "ko": "한자",
+      "ko_original": "한자02",
+      "vi": "Hán tự, chữ Hán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2452,
+        "number": 3278,
+        "original_values": {
+          "STT": 3278,
+          "Từ vựng": "한자02",
+          "Nghĩa tiếng Việt": "Hán tự, chữ Hán",
+          "Cụm từ": "한자로 쓰다",
+          "Dịch nghĩa": "nó được viết bằng bút chì"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한자로 쓰다",
+      "phrase_vi": "nó được viết bằng bút chì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3279",
+      "ko": "한쪽",
+      "ko_original": "한쪽",
+      "vi": "một phía",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2453,
+        "number": 3279,
+        "original_values": {
+          "STT": 3279,
+          "Từ vựng": "한쪽",
+          "Nghĩa tiếng Việt": "một phía",
+          "Cụm từ": "한쪽으로 기울어지다",
+          "Dịch nghĩa": "nó nghiêng theo một hướng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한쪽으로 기울어지다",
+      "phrase_vi": "nó nghiêng theo một hướng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3280",
+      "ko": "한참",
+      "ko_original": "한참",
+      "vi": "một lúc lâu, một thời gian lâu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2454,
+        "number": 3280,
+        "original_values": {
+          "STT": 3280,
+          "Từ vựng": "한참",
+          "Nghĩa tiếng Việt": "một lúc lâu, một thời gian lâu",
+          "Cụm từ": "한참을 기다리다",
+          "Dịch nghĩa": "đợi lâu rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한참을 기다리다",
+      "phrase_vi": "đợi lâu rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3281",
+      "ko": "한창",
+      "ko_original": "한창01",
+      "vi": "đang độ, đúng lúc cao điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2455,
+        "number": 3281,
+        "original_values": {
+          "STT": 3281,
+          "Từ vựng": "한창01",
+          "Nghĩa tiếng Việt": "đang độ, đúng lúc cao điểm",
+          "Cụm từ": "한창 붐비다",
+          "Dịch nghĩa": "đang lúc đông đúc nhất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한창 붐비다",
+      "phrase_vi": "đang lúc đông đúc nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3282",
+      "ko": "한편",
+      "ko_original": "한편",
+      "vi": "một phe, cùng phe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2456,
+        "number": 3282,
+        "original_values": {
+          "STT": 3282,
+          "Từ vựng": "한편",
+          "Nghĩa tiếng Việt": "một phe, cùng phe",
+          "Cụm từ": "한편을 이루다",
+          "Dịch nghĩa": "hợp thành một phe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한편을 이루다",
+      "phrase_vi": "hợp thành một phe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3283",
+      "ko": "할부",
+      "ko_original": "할부",
+      "vi": "sự trả góp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2457,
+        "number": 3283,
+        "original_values": {
+          "STT": 3283,
+          "Từ vựng": "할부",
+          "Nghĩa tiếng Việt": "sự trả góp",
+          "Cụm từ": "할부 기간",
+          "Dịch nghĩa": "thời gian phân bổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "할부 기간",
+      "phrase_vi": "thời gian phân bổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

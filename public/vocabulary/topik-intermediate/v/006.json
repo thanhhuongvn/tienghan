@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-006",
+  "items": [
+    {
+      "id": "topik-intermediate-130",
+      "ko": "놀리다",
+      "ko_original": "놀리다01",
+      "vi": "trêu chọc, giễu cợt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 131,
+        "number": 130,
+        "original_values": {
+          "STT": 130,
+          "Từ vựng": "놀리다01",
+          "Nghĩa tiếng Việt": "trêu chọc, giễu cợt",
+          "Cụm từ": "친구를 놀리다",
+          "Dịch nghĩa": "chơi với bạn bè"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "친구를 놀리다",
+      "phrase_vi": "chơi với bạn bè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-131",
+      "ko": "놀리다",
+      "ko_original": "놀리다03",
+      "vi": "cho chơi, để chơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 132,
+        "number": 131,
+        "original_values": {
+          "STT": 131,
+          "Từ vựng": "놀리다03",
+          "Nghĩa tiếng Việt": "cho chơi, để chơi",
+          "Cụm từ": "신나게 놀리다",
+          "Dịch nghĩa": "để cho chơi vui vẻ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "신나게 놀리다",
+      "phrase_vi": "để cho chơi vui vẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-132",
+      "ko": "높아지다",
+      "ko_original": "높아지다",
+      "vi": "trở nên cao, cao lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 133,
+        "number": 132,
+        "original_values": {
+          "STT": 132,
+          "Từ vựng": "높아지다",
+          "Nghĩa tiếng Việt": "trở nên cao, cao lên",
+          "Cụm từ": "파도가 높아지다",
+          "Dịch nghĩa": "những con sóng đang tăng lên"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "파도가 높아지다",
+      "phrase_vi": "những con sóng đang tăng lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-133",
+      "ko": "높이다",
+      "ko_original": "높이다",
+      "vi": "nâng cao, nâng lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 134,
+        "number": 133,
+        "original_values": {
+          "STT": 133,
+          "Từ vựng": "높이다",
+          "Nghĩa tiếng Việt": "nâng cao, nâng lên",
+          "Cụm từ": "건물을 높이다",
+          "Dịch nghĩa": "đó là một tòa nhà cao"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "건물을 높이다",
+      "phrase_vi": "đó là một tòa nhà cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-134",
+      "ko": "놓아두다",
+      "ko_original": "놓아두다",
+      "vi": "đặt xuống, để xuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 135,
+        "number": 134,
+        "original_values": {
+          "STT": 134,
+          "Từ vựng": "놓아두다",
+          "Nghĩa tiếng Việt": "đặt xuống, để xuống",
+          "Cụm từ": "책상 위에 놓아두다",
+          "Dịch nghĩa": "đặt nó trên bàn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "책상 위에 놓아두다",
+      "phrase_vi": "đặt nó trên bàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-135",
+      "ko": "놓이다",
+      "ko_original": "놓이다",
+      "vi": "yên lòng, hết lo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 136,
+        "number": 135,
+        "original_values": {
+          "STT": 135,
+          "Từ vựng": "놓이다",
+          "Nghĩa tiếng Việt": "yên lòng, hết lo",
+          "Cụm từ": "마음이 놓이다",
+          "Dịch nghĩa": "cảm thấy yên lòng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "마음이 놓이다",
+      "phrase_vi": "cảm thấy yên lòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-136",
+      "ko": "놓치다",
+      "ko_original": "놓치다",
+      "vi": "vuột, tuột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 137,
+        "number": 136,
+        "original_values": {
+          "STT": 136,
+          "Từ vựng": "놓치다",
+          "Nghĩa tiếng Việt": "vuột, tuột",
+          "Cụm từ": "손을 놓치다",
+          "Dịch nghĩa": "vuột tay"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "손을 놓치다",
+      "phrase_vi": "vuột tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-137",
+      "ko": "놔두다",
+      "ko_original": "놔두다",
+      "vi": "đặt xuống, để xuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 138,
+        "number": 137,
+        "original_values": {
+          "STT": 137,
+          "Từ vựng": "놔두다",
+          "Nghĩa tiếng Việt": "đặt xuống, để xuống",
+          "Cụm từ": "탁자 위에 놔두다",
+          "Dịch nghĩa": "đặt nó trên bàn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "탁자 위에 놔두다",
+      "phrase_vi": "đặt nó trên bàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-138",
+      "ko": "눈감다",
+      "ko_original": "눈감다",
+      "vi": "nhắm mắt qua đời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 139,
+        "number": 138,
+        "original_values": {
+          "STT": 138,
+          "Từ vựng": "눈감다",
+          "Nghĩa tiếng Việt": "nhắm mắt qua đời",
+          "Cụm từ": "할아버지께서 눈감으시다",
+          "Dịch nghĩa": "ông qua đời"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "할아버지께서 눈감으시다",
+      "phrase_vi": "ông qua đời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-139",
+      "ko": "눈뜨다",
+      "ko_original": "눈뜨다",
+      "vi": "mở mắt, tỉnh giấc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 140,
+        "number": 139,
+        "original_values": {
+          "STT": 139,
+          "Từ vựng": "눈뜨다",
+          "Nghĩa tiếng Việt": "mở mắt, tỉnh giấc",
+          "Cụm từ": "아침에 눈뜨다",
+          "Dịch nghĩa": "dậy vào sáng mai"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아침에 눈뜨다",
+      "phrase_vi": "dậy vào sáng mai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-140",
+      "ko": "눕히다",
+      "ko_original": "눕히다",
+      "vi": "đặt nằm ngửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 141,
+        "number": 140,
+        "original_values": {
+          "STT": 140,
+          "Từ vựng": "눕히다",
+          "Nghĩa tiếng Việt": "đặt nằm ngửa",
+          "Cụm từ": "침대에 눕히다",
+          "Dịch nghĩa": "đưa anh vào giường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "침대에 눕히다",
+      "phrase_vi": "đưa anh vào giường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-141",
+      "ko": "늘리다",
+      "ko_original": "늘리다",
+      "vi": "tăng, làm tăng, làm gia tăng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 142,
+        "number": 141,
+        "original_values": {
+          "STT": 141,
+          "Từ vựng": "늘리다",
+          "Nghĩa tiếng Việt": "tăng, làm tăng, làm gia tăng",
+          "Cụm từ": "규모를 늘리다",
+          "Dịch nghĩa": "tăng quy mô"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "규모를 늘리다",
+      "phrase_vi": "tăng quy mô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-142",
+      "ko": "늘어나다",
+      "ko_original": "늘어나다",
+      "vi": "khá lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 143,
+        "number": 142,
+        "original_values": {
+          "STT": 142,
+          "Từ vựng": "늘어나다",
+          "Nghĩa tiếng Việt": "khá lên",
+          "Cụm từ": "사람이 늘어나다",
+          "Dịch nghĩa": "người dân đang gia tăng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "사람이 늘어나다",
+      "phrase_vi": "người dân đang gia tăng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-143",
+      "ko": "늘어놓다",
+      "ko_original": "늘어놓다",
+      "vi": "kể lể, nói dài dòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 144,
+        "number": 143,
+        "original_values": {
+          "STT": 143,
+          "Từ vựng": "늘어놓다",
+          "Nghĩa tiếng Việt": "kể lể, nói dài dòng",
+          "Cụm từ": "변명을 늘어놓다",
+          "Dịch nghĩa": "đưa ra một loạt lời biện hộ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "변명을 늘어놓다",
+      "phrase_vi": "đưa ra một loạt lời biện hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-144",
+      "ko": "늘어서다",
+      "ko_original": "늘어서다",
+      "vi": "xếp hàng dài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 145,
+        "number": 144,
+        "original_values": {
+          "STT": 144,
+          "Từ vựng": "늘어서다",
+          "Nghĩa tiếng Việt": "xếp hàng dài",
+          "Cụm từ": "차가 늘어서다",
+          "Dịch nghĩa": "chiếc xe ngày càng lớn hơn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "차가 늘어서다",
+      "phrase_vi": "chiếc xe ngày càng lớn hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-145",
+      "ko": "늘이다",
+      "ko_original": "늘이다01",
+      "vi": "kéo dài, kéo căng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 146,
+        "number": 145,
+        "original_values": {
+          "STT": 145,
+          "Từ vựng": "늘이다01",
+          "Nghĩa tiếng Việt": "kéo dài, kéo căng",
+          "Cụm từ": "고무줄을 늘이다",
+          "Dịch nghĩa": "nó luôn là một băng cao su"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "고무줄을 늘이다",
+      "phrase_vi": "nó luôn là một băng cao su",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-146",
+      "ko": "늦어지다",
+      "ko_original": "늦어지다",
+      "vi": "trễ đi, muộn đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 147,
+        "number": 146,
+        "original_values": {
+          "STT": 146,
+          "Từ vựng": "늦어지다",
+          "Nghĩa tiếng Việt": "trễ đi, muộn đi",
+          "Cụm từ": "일이 늦어지다",
+          "Dịch nghĩa": "đã muộn rồi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "일이 늦어지다",
+      "phrase_vi": "đã muộn rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-147",
+      "ko": "늦추다",
+      "ko_original": "늦추다",
+      "vi": "hoãn, lùi lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 148,
+        "number": 147,
+        "original_values": {
+          "STT": 147,
+          "Từ vựng": "늦추다",
+          "Nghĩa tiếng Việt": "hoãn, lùi lại",
+          "Cụm từ": "시기를 늦추다",
+          "Dịch nghĩa": "lùi thời điểm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "시기를 늦추다",
+      "phrase_vi": "lùi thời điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-148",
+      "ko": "다가가다",
+      "ko_original": "다가가다",
+      "vi": "lại gần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 149,
+        "number": 148,
+        "original_values": {
+          "STT": 148,
+          "Từ vựng": "다가가다",
+          "Nghĩa tiếng Việt": "lại gần",
+          "Cụm từ": "문 쪽으로 다가가다",
+          "Dịch nghĩa": "đến cửa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "문 쪽으로 다가가다",
+      "phrase_vi": "đến cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-149",
+      "ko": "다가서다",
+      "ko_original": "다가서다",
+      "vi": "đến đứng gần, đến gần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 150,
+        "number": 149,
+        "original_values": {
+          "STT": 149,
+          "Từ vựng": "다가서다",
+          "Nghĩa tiếng Việt": "đến đứng gần, đến gần",
+          "Cụm từ": "옆으로 바짝 다가서다",
+          "Dịch nghĩa": "đến gần hơn và gần hơn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "옆으로 바짝 다가서다",
+      "phrase_vi": "đến gần hơn và gần hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-150",
+      "ko": "다가오다",
+      "ko_original": "다가오다",
+      "vi": "tiến đến gần, tiến lại gần, xích lại gần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 151,
+        "number": 150,
+        "original_values": {
+          "STT": 150,
+          "Từ vựng": "다가오다",
+          "Nghĩa tiếng Việt": "tiến đến gần, tiến lại gần, xích lại gần",
+          "Cụm từ": "우리 쪽으로 다가오다",
+          "Dịch nghĩa": "tiến về phía chúng ta"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "우리 쪽으로 다가오다",
+      "phrase_vi": "tiến về phía chúng ta",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-151",
+      "ko": "다녀가다",
+      "ko_original": "다녀가다",
+      "vi": "đi đến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 152,
+        "number": 151,
+        "original_values": {
+          "STT": 151,
+          "Từ vựng": "다녀가다",
+          "Nghĩa tiếng Việt": "đi đến",
+          "Cụm từ": "집에 다녀가다",
+          "Dịch nghĩa": "về nhà"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "집에 다녀가다",
+      "phrase_vi": "về nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-152",
+      "ko": "다듬다",
+      "ko_original": "다듬다",
+      "vi": "tỉa, sửa soạn, sơ chế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 153,
+        "number": 152,
+        "original_values": {
+          "STT": 152,
+          "Từ vựng": "다듬다",
+          "Nghĩa tiếng Việt": "tỉa, sửa soạn, sơ chế",
+          "Cụm từ": "배추를 다듬다",
+          "Dịch nghĩa": "sơ chế cải thảo"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "배추를 다듬다",
+      "phrase_vi": "sơ chế cải thảo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-153",
+      "ko": "다루다",
+      "ko_original": "다루다01",
+      "vi": "làm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 154,
+        "number": 153,
+        "original_values": {
+          "STT": 153,
+          "Từ vựng": "다루다01",
+          "Nghĩa tiếng Việt": "làm",
+          "Cụm từ": "업무를 다루다",
+          "Dịch nghĩa": "làm công việc của mình"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "업무를 다루다",
+      "phrase_vi": "làm công việc của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-154",
+      "ko": "다리다",
+      "ko_original": "다리다01",
+      "vi": "là, ủi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 155,
+        "number": 154,
+        "original_values": {
+          "STT": 154,
+          "Từ vựng": "다리다01",
+          "Nghĩa tiếng Việt": "là, ủi",
+          "Cụm từ": "옷을 다리다",
+          "Dịch nghĩa": "cởi quần áo ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "옷을 다리다",
+      "phrase_vi": "cởi quần áo ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

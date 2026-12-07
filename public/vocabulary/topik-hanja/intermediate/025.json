@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-025",
+  "items": [
+    {
+      "id": "topik-hanja-818",
+      "ko": "소화",
+      "ko_original": "소화06",
+      "vi": "tiêu hóa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 819,
+        "number": 818,
+        "original_values": {
+          "STT": 818,
+          "Từ vựng": "소화06",
+          "Chữ Hán": "消化",
+          "Âm Hán–Việt": "tiêu hóa",
+          "Nghĩa tiếng Việt": "tiêu hóa",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2010
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "消化",
+      "han_viet": "tiêu hóa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-819",
+      "ko": "속담",
+      "ko_original": "속담",
+      "vi": "tục ngữ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 820,
+        "number": 819,
+        "original_values": {
+          "STT": 819,
+          "Từ vựng": "속담",
+          "Chữ Hán": "俗談",
+          "Âm Hán–Việt": "tục đàm",
+          "Nghĩa tiếng Việt": "tục ngữ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2012
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "俗談",
+      "han_viet": "tục đàm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-822",
+      "ko": "손자",
+      "ko_original": "손자01",
+      "vi": "cháu (nội, ngoại) trai",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 823,
+        "number": 822,
+        "original_values": {
+          "STT": 822,
+          "Từ vựng": "손자01",
+          "Chữ Hán": "孫子",
+          "Âm Hán–Việt": "tôn tử",
+          "Nghĩa tiếng Việt": "cháu (nội, ngoại) trai",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2022
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "孫子",
+      "han_viet": "tôn tử",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-823",
+      "ko": "손해",
+      "ko_original": "손해",
+      "vi": "tổn thất, thiệt hại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 824,
+        "number": 823,
+        "original_values": {
+          "STT": 823,
+          "Từ vựng": "손해",
+          "Chữ Hán": "損害",
+          "Âm Hán–Việt": "tổn hại",
+          "Nghĩa tiếng Việt": "tổn thất, thiệt hại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2026
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "損害",
+      "han_viet": "tổn hại",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-825",
+      "ko": "수년",
+      "ko_original": "수년02",
+      "vi": "vài năm, mấy năm, nhiều năm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 826,
+        "number": 825,
+        "original_values": {
+          "STT": 825,
+          "Từ vựng": "수년02",
+          "Chữ Hán": "數年",
+          "Âm Hán–Việt": "sổ niên",
+          "Nghĩa tiếng Việt": "vài năm, mấy năm, nhiều năm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2037
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "數年",
+      "han_viet": "sổ niên",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-826",
+      "ko": "수단",
+      "ko_original": "수단01",
+      "vi": "chiêu bài, phương thức",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 827,
+        "number": 826,
+        "original_values": {
+          "STT": 826,
+          "Từ vựng": "수단01",
+          "Chữ Hán": "手段",
+          "Âm Hán–Việt": "thủ đoạn",
+          "Nghĩa tiếng Việt": "chiêu bài, phương thức",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2039
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "手段",
+      "han_viet": "thủ đoạn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-827",
+      "ko": "수도",
+      "ko_original": "수도05",
+      "vi": "đường ống nước, ống dẫn nước",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 828,
+        "number": 827,
+        "original_values": {
+          "STT": 827,
+          "Từ vựng": "수도05",
+          "Chữ Hán": "水道",
+          "Âm Hán–Việt": "thủy đạo",
+          "Nghĩa tiếng Việt": "đường ống nước, ống dẫn nước",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2040
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "水道",
+      "han_viet": "thủy đạo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-828",
+      "ko": "수도",
+      "ko_original": "수도09",
+      "vi": "thủ đô",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 829,
+        "number": 828,
+        "original_values": {
+          "STT": 828,
+          "Từ vựng": "수도09",
+          "Chữ Hán": "首都",
+          "Âm Hán–Việt": "thủ đô",
+          "Nghĩa tiếng Việt": "thủ đô",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2041
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "首都",
+      "han_viet": "thủ đô",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-829",
+      "ko": "수량",
+      "ko_original": "수량05",
+      "vi": "số lượng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 830,
+        "number": 829,
+        "original_values": {
+          "STT": 829,
+          "Từ vựng": "수량05",
+          "Chữ Hán": "數量",
+          "Âm Hán–Việt": "số lượng",
+          "Nghĩa tiếng Việt": "số lượng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2045
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "數量",
+      "han_viet": "số lượng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-830",
+      "ko": "수리",
+      "ko_original": "수리14",
+      "vi": "sự sửa chữa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 831,
+        "number": 830,
+        "original_values": {
+          "STT": 830,
+          "Từ vựng": "수리14",
+          "Chữ Hán": "修理",
+          "Âm Hán–Việt": "tu lý",
+          "Nghĩa tiếng Việt": "sự sửa chữa",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2046
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "修理",
+      "han_viet": "tu lý",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-831",
+      "ko": "수만",
+      "ko_original": "수만",
+      "vi": "hàng chục nghìn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 832,
+        "number": 831,
+        "original_values": {
+          "STT": 831,
+          "Từ vựng": "수만",
+          "Chữ Hán": "數萬",
+          "Âm Hán–Việt": "sổ vạn",
+          "Nghĩa tiếng Việt": "hàng chục nghìn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 3756
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "數萬",
+      "han_viet": "sổ vạn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-832",
+      "ko": "수면",
+      "ko_original": "수면07",
+      "vi": "sự ngủ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 833,
+        "number": 832,
+        "original_values": {
+          "STT": 832,
+          "Từ vựng": "수면07",
+          "Chữ Hán": "睡眠",
+          "Âm Hán–Việt": "thụy miên",
+          "Nghĩa tiếng Việt": "sự ngủ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2048
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "睡眠",
+      "han_viet": "thụy miên",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-833",
+      "ko": "수명",
+      "ko_original": "수명05",
+      "vi": "tuổi thọ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 834,
+        "number": 833,
+        "original_values": {
+          "STT": 833,
+          "Từ vựng": "수명05",
+          "Chữ Hán": "壽命",
+          "Âm Hán–Việt": "thọ mệnh",
+          "Nghĩa tiếng Việt": "tuổi thọ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2050
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "壽命",
+      "han_viet": "thọ mệnh",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-834",
+      "ko": "수백",
+      "ko_original": "수백04",
+      "vi": "hàng trăm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 835,
+        "number": 834,
+        "original_values": {
+          "STT": 834,
+          "Từ vựng": "수백04",
+          "Chữ Hán": "數百",
+          "Âm Hán–Việt": "sổ bách",
+          "Nghĩa tiếng Việt": "hàng trăm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 3757
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "數百",
+      "han_viet": "sổ bách",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-835",
+      "ko": "수사",
+      "ko_original": "수사18",
+      "vi": "điều tra",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 836,
+        "number": 835,
+        "original_values": {
+          "STT": 835,
+          "Từ vựng": "수사18",
+          "Chữ Hán": "搜査",
+          "Âm Hán–Việt": "sưu tra",
+          "Nghĩa tiếng Việt": "điều tra",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2051
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "搜査",
+      "han_viet": "sưu tra",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-836",
+      "ko": "수상",
+      "ko_original": "수상09",
+      "vi": "thủ tướng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 837,
+        "number": 836,
+        "original_values": {
+          "STT": 836,
+          "Từ vựng": "수상09",
+          "Chữ Hán": "首相",
+          "Âm Hán–Việt": "thủ tướng",
+          "Nghĩa tiếng Việt": "thủ tướng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2052
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "首相",
+      "han_viet": "thủ tướng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-837",
+      "ko": "수선",
+      "ko_original": "수선13",
+      "vi": "sửa chữa, sửa lại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 838,
+        "number": 837,
+        "original_values": {
+          "STT": 837,
+          "Từ vựng": "수선13",
+          "Chữ Hán": "修繕",
+          "Âm Hán–Việt": "tu thiện",
+          "Nghĩa tiếng Việt": "sửa chữa, sửa lại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2053
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "修繕",
+      "han_viet": "tu thiện",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-838",
+      "ko": "수속",
+      "ko_original": "수속01",
+      "vi": "thủ tục",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 839,
+        "number": 838,
+        "original_values": {
+          "STT": 838,
+          "Từ vựng": "수속01",
+          "Chữ Hán": "手續",
+          "Âm Hán–Việt": "thủ tục",
+          "Nghĩa tiếng Việt": "thủ tục",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2054
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "手續",
+      "han_viet": "thủ tục",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-840",
+      "ko": "수십",
+      "ko_original": "수십",
+      "vi": "hàng chục",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 841,
+        "number": 840,
+        "original_values": {
+          "STT": 840,
+          "Từ vựng": "수십",
+          "Chữ Hán": "數十",
+          "Âm Hán–Việt": "sổ thập",
+          "Nghĩa tiếng Việt": "hàng chục",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 3758
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "數十",
+      "han_viet": "sổ thập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-843",
+      "ko": "수요",
+      "ko_original": "수요06",
+      "vi": "nhu cầu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 844,
+        "number": 843,
+        "original_values": {
+          "STT": 843,
+          "Từ vựng": "수요06",
+          "Chữ Hán": "需要",
+          "Âm Hán–Việt": "nhu yếu",
+          "Nghĩa tiếng Việt": "nhu cầu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2057
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "需要",
+      "han_viet": "nhu yếu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-844",
+      "ko": "수용",
+      "ko_original": "수용06",
+      "vi": "sự tiếp nhận, sự tiếp thu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 845,
+        "number": 844,
+        "original_values": {
+          "STT": 844,
+          "Từ vựng": "수용06",
+          "Chữ Hán": "受容",
+          "Âm Hán–Việt": "thụ dung",
+          "Nghĩa tiếng Việt": "sự tiếp nhận, sự tiếp thu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2058
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "受容",
+      "han_viet": "thụ dung",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-845",
+      "ko": "수입",
+      "ko_original": "수입01",
+      "vi": "thu nhập",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 846,
+        "number": 845,
+        "original_values": {
+          "STT": 845,
+          "Từ vựng": "수입01",
+          "Chữ Hán": "收入",
+          "Âm Hán–Việt": "thu nhập",
+          "Nghĩa tiếng Việt": "thu nhập",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2059
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "收入",
+      "han_viet": "thu nhập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-846",
+      "ko": "수입",
+      "ko_original": "수입02",
+      "vi": "nhập khẩu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 847,
+        "number": 846,
+        "original_values": {
+          "STT": 846,
+          "Từ vựng": "수입02",
+          "Chữ Hán": "輸入",
+          "Âm Hán–Việt": "thâu nhập",
+          "Nghĩa tiếng Việt": "nhập khẩu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2060
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "輸入",
+      "han_viet": "thâu nhập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-847",
+      "ko": "수정",
+      "ko_original": "수정09",
+      "vi": "chỉnh sửa, điều chỉnh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 848,
+        "number": 847,
+        "original_values": {
+          "STT": 847,
+          "Từ vựng": "수정09",
+          "Chữ Hán": "修正",
+          "Âm Hán–Việt": "tu chính",
+          "Nghĩa tiếng Việt": "chỉnh sửa, điều chỉnh",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2062
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "修正",
+      "han_viet": "tu chính",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-848",
+      "ko": "수준",
+      "ko_original": "수준",
+      "vi": "trình độ, tiêu chuẩn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 849,
+        "number": 848,
+        "original_values": {
+          "STT": 848,
+          "Từ vựng": "수준",
+          "Chữ Hán": "水準",
+          "Âm Hán–Việt": "thủy chuẩn",
+          "Nghĩa tiếng Việt": "trình độ, tiêu chuẩn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2063
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "水準",
+      "han_viet": "thủy chuẩn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

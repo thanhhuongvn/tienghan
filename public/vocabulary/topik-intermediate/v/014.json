@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-014",
+  "items": [
+    {
+      "id": "topik-intermediate-332",
+      "ko": "밤새다",
+      "ko_original": "밤새다",
+      "vi": "trắng đêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 333,
+        "number": 332,
+        "original_values": {
+          "STT": 332,
+          "Từ vựng": "밤새다",
+          "Nghĩa tiếng Việt": "trắng đêm",
+          "Cụm từ": "밤새도록 일하다",
+          "Dịch nghĩa": "làm việc cả đêm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밤새도록 일하다",
+      "phrase_vi": "làm việc cả đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-333",
+      "ko": "밤새우다",
+      "ko_original": "밤새우다",
+      "vi": "thức trắng đêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 334,
+        "number": 333,
+        "original_values": {
+          "STT": 333,
+          "Từ vựng": "밤새우다",
+          "Nghĩa tiếng Việt": "thức trắng đêm",
+          "Cụm từ": "밤새워 일하다",
+          "Dịch nghĩa": "làm việc cả đêm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밤새워 일하다",
+      "phrase_vi": "làm việc cả đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-334",
+      "ko": "배다",
+      "ko_original": "배다01",
+      "vi": "thấm, đẫm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 335,
+        "number": 334,
+        "original_values": {
+          "STT": 334,
+          "Từ vựng": "배다01",
+          "Nghĩa tiếng Việt": "thấm, đẫm",
+          "Cụm từ": "냄새가 배다",
+          "Dịch nghĩa": "nó ngửi thấy mùi xấu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "냄새가 배다",
+      "phrase_vi": "nó ngửi thấy mùi xấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-335",
+      "ko": "뱉다",
+      "ko_original": "뱉다",
+      "vi": "nhổ ra, khạc ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 336,
+        "number": 335,
+        "original_values": {
+          "STT": 335,
+          "Từ vựng": "뱉다",
+          "Nghĩa tiếng Việt": "nhổ ra, khạc ra",
+          "Cụm từ": "침을 뱉다",
+          "Dịch nghĩa": "thổi nước bọt"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "침을 뱉다",
+      "phrase_vi": "thổi nước bọt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-336",
+      "ko": "버티다",
+      "ko_original": "버티다",
+      "vi": "chịu đựng, trụ vững",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 337,
+        "number": 336,
+        "original_values": {
+          "STT": 336,
+          "Từ vựng": "버티다",
+          "Nghĩa tiếng Việt": "chịu đựng, trụ vững",
+          "Cụm từ": "오기로 버티다",
+          "Dịch nghĩa": "cố trụ vì không chịu thua"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "오기로 버티다",
+      "phrase_vi": "cố trụ vì không chịu thua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-337",
+      "ko": "번갈다",
+      "ko_original": "번갈다",
+      "vi": "luân phiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 338,
+        "number": 337,
+        "original_values": {
+          "STT": 337,
+          "Từ vựng": "번갈다",
+          "Nghĩa tiếng Việt": "luân phiên",
+          "Cụm từ": "번갈아 입다",
+          "Dịch nghĩa": "mặc nó"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "번갈아 입다",
+      "phrase_vi": "mặc nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-338",
+      "ko": "벌리다",
+      "ko_original": "벌리다01",
+      "vi": "mở rộng, nới ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 339,
+        "number": 338,
+        "original_values": {
+          "STT": 338,
+          "Từ vựng": "벌리다01",
+          "Nghĩa tiếng Việt": "mở rộng, nới ra",
+          "Cụm từ": "간격을 벌리다",
+          "Dịch nghĩa": "nới rộng khoảng cách"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "간격을 벌리다",
+      "phrase_vi": "nới rộng khoảng cách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-339",
+      "ko": "벌어지다",
+      "ko_original": "벌어지다01",
+      "vi": "tách, rời ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 340,
+        "number": 339,
+        "original_values": {
+          "STT": 339,
+          "Từ vựng": "벌어지다01",
+          "Nghĩa tiếng Việt": "tách, rời ra",
+          "Cụm từ": "틈이 벌어지다",
+          "Dịch nghĩa": "có một khoảng cách"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "틈이 벌어지다",
+      "phrase_vi": "có một khoảng cách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-340",
+      "ko": "벌어지다",
+      "ko_original": "벌어지다02",
+      "vi": "xảy ra, diễn ra, nổ ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 341,
+        "number": 340,
+        "original_values": {
+          "STT": 340,
+          "Từ vựng": "벌어지다02",
+          "Nghĩa tiếng Việt": "xảy ra, diễn ra, nổ ra",
+          "Cụm từ": "소동이 벌어지다",
+          "Dịch nghĩa": "có một cuộc bạo loạn đang diễn ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "소동이 벌어지다",
+      "phrase_vi": "có một cuộc bạo loạn đang diễn ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-341",
+      "ko": "벌이다",
+      "ko_original": "벌이다",
+      "vi": "khởi sự, mở ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 342,
+        "number": 341,
+        "original_values": {
+          "STT": 341,
+          "Từ vựng": "벌이다",
+          "Nghĩa tiếng Việt": "khởi sự, mở ra",
+          "Cụm từ": "사업을 벌이다",
+          "Dịch nghĩa": "bắt đầu kinh doanh"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "사업을 벌이다",
+      "phrase_vi": "bắt đầu kinh doanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-342",
+      "ko": "벗기다",
+      "ko_original": "벗기다02",
+      "vi": "cho cởi, bắt cởi, cởi ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 343,
+        "number": 342,
+        "original_values": {
+          "STT": 342,
+          "Từ vựng": "벗기다02",
+          "Nghĩa tiếng Việt": "cho cởi, bắt cởi, cởi ra",
+          "Cụm từ": "옷을 벗기다",
+          "Dịch nghĩa": "tháo quần áo ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "옷을 벗기다",
+      "phrase_vi": "tháo quần áo ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-343",
+      "ko": "벗어나다",
+      "ko_original": "벗어나다",
+      "vi": "ra khỏi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 344,
+        "number": 343,
+        "original_values": {
+          "STT": 343,
+          "Từ vựng": "벗어나다",
+          "Nghĩa tiếng Việt": "ra khỏi",
+          "Cụm từ": "시내를 벗어나다",
+          "Dịch nghĩa": "ra khỏi thị trấn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "시내를 벗어나다",
+      "phrase_vi": "ra khỏi thị trấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-344",
+      "ko": "베풀다",
+      "ko_original": "베풀다",
+      "vi": "mở tiệc, tổ chức, thết đãi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 345,
+        "number": 344,
+        "original_values": {
+          "STT": 344,
+          "Từ vựng": "베풀다",
+          "Nghĩa tiếng Việt": "mở tiệc, tổ chức, thết đãi",
+          "Cụm từ": "연회를 베풀다",
+          "Dịch nghĩa": "tổ chức yến tiệc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "연회를 베풀다",
+      "phrase_vi": "tổ chức yến tiệc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-345",
+      "ko": "병들다",
+      "ko_original": "병들다",
+      "vi": "mắc bệnh, có bệnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 346,
+        "number": 345,
+        "original_values": {
+          "STT": 345,
+          "Từ vựng": "병들다",
+          "Nghĩa tiếng Việt": "mắc bệnh, có bệnh",
+          "Cụm từ": "늙고 병들다",
+          "Dịch nghĩa": "anh ta già và bị bệnh"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "늙고 병들다",
+      "phrase_vi": "anh ta già và bị bệnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-346",
+      "ko": "보살피다",
+      "ko_original": "보살피다",
+      "vi": "chăm lo, chăm sóc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 347,
+        "number": 346,
+        "original_values": {
+          "STT": 346,
+          "Từ vựng": "보살피다",
+          "Nghĩa tiếng Việt": "chăm lo, chăm sóc",
+          "Cụm từ": "아이들을 보살피다",
+          "Dịch nghĩa": "hãy chăm sóc bọn trẻ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아이들을 보살피다",
+      "phrase_vi": "hãy chăm sóc bọn trẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-347",
+      "ko": "뵈다",
+      "ko_original": "뵈다02",
+      "vi": "gặp, thăm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 348,
+        "number": 347,
+        "original_values": {
+          "STT": 347,
+          "Từ vựng": "뵈다02",
+          "Nghĩa tiếng Việt": "gặp, thăm",
+          "Cụm từ": "어른을 뵈다",
+          "Dịch nghĩa": "gặp một người lớn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "어른을 뵈다",
+      "phrase_vi": "gặp một người lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-349",
+      "ko": "부딪치다",
+      "ko_original": "부딪치다",
+      "vi": "chạm, đập vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 350,
+        "number": 349,
+        "original_values": {
+          "STT": 349,
+          "Từ vựng": "부딪치다",
+          "Nghĩa tiếng Việt": "chạm, đập vào",
+          "Cụm từ": "손바닥을 부딪치다",
+          "Dịch nghĩa": "đập lòng bàn tay vào nhau"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "손바닥을 부딪치다",
+      "phrase_vi": "đập lòng bàn tay vào nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-350",
+      "ko": "부딪히다",
+      "ko_original": "부딪히다",
+      "vi": "bị va đập, bị đâm sầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 351,
+        "number": 350,
+        "original_values": {
+          "STT": 350,
+          "Từ vựng": "부딪히다",
+          "Nghĩa tiếng Việt": "bị va đập, bị đâm sầm",
+          "Cụm từ": "차에 부딪히다",
+          "Dịch nghĩa": "anh ta bị một chiếc xe đâm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "차에 부딪히다",
+      "phrase_vi": "anh ta bị một chiếc xe đâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-351",
+      "ko": "부러워하다",
+      "ko_original": "부러워하다",
+      "vi": "ghen tị, thèm muốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 352,
+        "number": 351,
+        "original_values": {
+          "STT": 351,
+          "Từ vựng": "부러워하다",
+          "Nghĩa tiếng Việt": "ghen tị, thèm muốn",
+          "Cụm từ": "성공을 부러워하다",
+          "Dịch nghĩa": "ghen tị với thành công"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "성공을 부러워하다",
+      "phrase_vi": "ghen tị với thành công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-352",
+      "ko": "부러지다",
+      "ko_original": "부러지다",
+      "vi": "bị gãy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 353,
+        "number": 352,
+        "original_values": {
+          "STT": 352,
+          "Từ vựng": "부러지다",
+          "Nghĩa tiếng Việt": "bị gãy",
+          "Cụm từ": "뼈가 부러지다",
+          "Dịch nghĩa": "chết xương bị gãy"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "뼈가 부러지다",
+      "phrase_vi": "chết xương bị gãy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-353",
+      "ko": "부리다",
+      "ko_original": "부리다02",
+      "vi": "bày, làm điệu, làm dáng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 354,
+        "number": 353,
+        "original_values": {
+          "STT": 353,
+          "Từ vựng": "부리다02",
+          "Nghĩa tiếng Việt": "bày, làm điệu, làm dáng",
+          "Cụm từ": "멋을 부리다",
+          "Dịch nghĩa": "ăn diện, làm đẹp"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "멋을 부리다",
+      "phrase_vi": "ăn diện, làm đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-354",
+      "ko": "부서지다",
+      "ko_original": "부서지다",
+      "vi": "tan tành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 355,
+        "number": 354,
+        "original_values": {
+          "STT": 354,
+          "Từ vựng": "부서지다",
+          "Nghĩa tiếng Việt": "tan tành",
+          "Cụm từ": "문이 부서지다",
+          "Dịch nghĩa": "cửa bị vỡ rồi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "문이 부서지다",
+      "phrase_vi": "cửa bị vỡ rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-355",
+      "ko": "부수다",
+      "ko_original": "부수다",
+      "vi": "đập, phá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 356,
+        "number": 355,
+        "original_values": {
+          "STT": 355,
+          "Từ vựng": "부수다",
+          "Nghĩa tiếng Việt": "đập, phá",
+          "Cụm từ": "유리창을 부수다",
+          "Dịch nghĩa": "phá vỡ kính"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "유리창을 부수다",
+      "phrase_vi": "phá vỡ kính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-356",
+      "ko": "불구하다",
+      "ko_original": "불구하다02",
+      "vi": "bất chấp, mặc dù",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 357,
+        "number": 356,
+        "original_values": {
+          "STT": 356,
+          "Từ vựng": "불구하다02",
+          "Nghĩa tiếng Việt": "bất chấp, mặc dù",
+          "Cụm từ": "그럼에도 불구하고 계속하다",
+          "Dịch nghĩa": "dù vậy, vẫn tiếp tục"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "그럼에도 불구하고 계속하다",
+      "phrase_vi": "dù vậy, vẫn tiếp tục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-358",
+      "ko": "불리다",
+      "ko_original": "불리다07",
+      "vi": "ngâm nở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 359,
+        "number": 358,
+        "original_values": {
+          "STT": 358,
+          "Từ vựng": "불리다07",
+          "Nghĩa tiếng Việt": "ngâm nở",
+          "Cụm từ": "물에 불리다",
+          "Dịch nghĩa": "sôi trong nước"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "물에 불리다",
+      "phrase_vi": "sôi trong nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

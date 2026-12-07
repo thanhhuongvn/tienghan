@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-038",
+  "items": [
+    {
+      "id": "topik-intermediate-1756",
+      "ko": "북",
+      "ko_original": "북06",
+      "vi": "Bắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 930,
+        "number": 1756,
+        "original_values": {
+          "STT": 1756,
+          "Từ vựng": "북06",
+          "Nghĩa tiếng Việt": "Bắc",
+          "Cụm từ": "북으로 향하다",
+          "Dịch nghĩa": "hướng về phía bắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "북으로 향하다",
+      "phrase_vi": "hướng về phía bắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1757",
+      "ko": "북미",
+      "ko_original": "북미",
+      "vi": "Bắc Mỹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 931,
+        "number": 1757,
+        "original_values": {
+          "STT": 1757,
+          "Từ vựng": "북미",
+          "Nghĩa tiếng Việt": "Bắc Mỹ",
+          "Cụm từ": "북미 지역",
+          "Dịch nghĩa": "khu vực Bắc Mỹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "북미 지역",
+      "phrase_vi": "khu vực Bắc Mỹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1758",
+      "ko": "북부",
+      "ko_original": "북부01",
+      "vi": "Bắc bộ, miền Bắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 932,
+        "number": 1758,
+        "original_values": {
+          "STT": 1758,
+          "Từ vựng": "북부01",
+          "Nghĩa tiếng Việt": "Bắc bộ, miền Bắc",
+          "Cụm từ": "북부 지방",
+          "Dịch nghĩa": "quận Bắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "북부 지방",
+      "phrase_vi": "quận Bắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1759",
+      "ko": "분노",
+      "ko_original": "분노",
+      "vi": "sự phẫn nộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 933,
+        "number": 1759,
+        "original_values": {
+          "STT": 1759,
+          "Từ vựng": "분노",
+          "Nghĩa tiếng Việt": "sự phẫn nộ",
+          "Cụm từ": "분노가 폭발하다",
+          "Dịch nghĩa": "sự tức giận đã nổ ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분노가 폭발하다",
+      "phrase_vi": "sự tức giận đã nổ ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1760",
+      "ko": "분단",
+      "ko_original": "분단03",
+      "vi": "chia cắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 934,
+        "number": 1760,
+        "original_values": {
+          "STT": 1760,
+          "Từ vựng": "분단03",
+          "Nghĩa tiếng Việt": "chia cắt",
+          "Cụm từ": "국토 분단",
+          "Dịch nghĩa": "chia cắt đất nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "국토 분단",
+      "phrase_vi": "chia cắt đất nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1761",
+      "ko": "분량",
+      "ko_original": "분량",
+      "vi": "phân lượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 935,
+        "number": 1761,
+        "original_values": {
+          "STT": 1761,
+          "Từ vựng": "분량",
+          "Nghĩa tiếng Việt": "phân lượng",
+          "Cụm từ": "분량을 조절하다",
+          "Dịch nghĩa": "điều chỉnh phân lượng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분량을 조절하다",
+      "phrase_vi": "điều chỉnh phân lượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1762",
+      "ko": "분류",
+      "ko_original": "분류03",
+      "vi": "sự phân loại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 936,
+        "number": 1762,
+        "original_values": {
+          "STT": 1762,
+          "Từ vựng": "분류03",
+          "Nghĩa tiếng Việt": "sự phân loại",
+          "Cụm từ": "분류 기준",
+          "Dịch nghĩa": "các tiêu chuẩn phân loại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분류 기준",
+      "phrase_vi": "các tiêu chuẩn phân loại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1763",
+      "ko": "분리",
+      "ko_original": "분리04",
+      "vi": "phân loại, tách riêng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 937,
+        "number": 1763,
+        "original_values": {
+          "STT": 1763,
+          "Từ vựng": "분리04",
+          "Nghĩa tiếng Việt": "phân loại, tách riêng",
+          "Cụm từ": "쓰레기 분리 수거",
+          "Dịch nghĩa": "phân loại và thu gom rác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "쓰레기 분리 수거",
+      "phrase_vi": "phân loại và thu gom rác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1764",
+      "ko": "분석",
+      "ko_original": "분석02",
+      "vi": "sự phân tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 938,
+        "number": 1764,
+        "original_values": {
+          "STT": 1764,
+          "Từ vựng": "분석02",
+          "Nghĩa tiếng Việt": "sự phân tích",
+          "Cụm từ": "원인 분석",
+          "Dịch nghĩa": "phân tích nguyên nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원인 분석",
+      "phrase_vi": "phân tích nguyên nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1765",
+      "ko": "분수",
+      "ko_original": "분수05",
+      "vi": "sự nhận thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 939,
+        "number": 1765,
+        "original_values": {
+          "STT": 1765,
+          "Từ vựng": "분수05",
+          "Nghĩa tiếng Việt": "sự nhận thức",
+          "Cụm từ": "분수를 모르다",
+          "Dịch nghĩa": "không biết tên gọi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분수를 모르다",
+      "phrase_vi": "không biết tên gọi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1766",
+      "ko": "분수",
+      "ko_original": "분수11",
+      "vi": "tia nước phun",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 940,
+        "number": 1766,
+        "original_values": {
+          "STT": 1766,
+          "Từ vựng": "분수11",
+          "Nghĩa tiếng Việt": "tia nước phun",
+          "Cụm từ": "분수를 내뿜다",
+          "Dịch nghĩa": "phun tia nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분수를 내뿜다",
+      "phrase_vi": "phun tia nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1767",
+      "ko": "분실",
+      "ko_original": "분실02",
+      "vi": "sự thất lạc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 941,
+        "number": 1767,
+        "original_values": {
+          "STT": 1767,
+          "Từ vựng": "분실02",
+          "Nghĩa tiếng Việt": "sự thất lạc",
+          "Cụm từ": "분실 사고",
+          "Dịch nghĩa": "vụ tai nạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분실 사고",
+      "phrase_vi": "vụ tai nạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1768",
+      "ko": "분실물",
+      "ko_original": "분실물",
+      "vi": "đồ thất lạc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 942,
+        "number": 1768,
+        "original_values": {
+          "STT": 1768,
+          "Từ vựng": "분실물",
+          "Nghĩa tiếng Việt": "đồ thất lạc",
+          "Cụm từ": "분실물을 찾다",
+          "Dịch nghĩa": "tìm kiếm các vật phẩm mất tích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분실물을 찾다",
+      "phrase_vi": "tìm kiếm các vật phẩm mất tích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1769",
+      "ko": "분야",
+      "ko_original": "분야",
+      "vi": "lĩnh vực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 943,
+        "number": 1769,
+        "original_values": {
+          "STT": 1769,
+          "Từ vựng": "분야",
+          "Nghĩa tiếng Việt": "lĩnh vực",
+          "Cụm từ": "경제 분야",
+          "Dịch nghĩa": "kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경제 분야",
+      "phrase_vi": "kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1770",
+      "ko": "분포",
+      "ko_original": "분포02",
+      "vi": "sự phân bố, sự phân bổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 944,
+        "number": 1770,
+        "original_values": {
+          "STT": 1770,
+          "Từ vựng": "분포02",
+          "Nghĩa tiếng Việt": "sự phân bố, sự phân bổ",
+          "Cụm từ": "인구의 분포",
+          "Dịch nghĩa": "phân bố dân số"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인구의 분포",
+      "phrase_vi": "phân bố dân số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1771",
+      "ko": "분필",
+      "ko_original": "분필03",
+      "vi": "phấn viết, viên phấn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 945,
+        "number": 1771,
+        "original_values": {
+          "STT": 1771,
+          "Từ vựng": "분필03",
+          "Nghĩa tiếng Việt": "phấn viết, viên phấn",
+          "Cụm từ": "분필로 쓰다",
+          "Dịch nghĩa": "dùng bút chì"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분필로 쓰다",
+      "phrase_vi": "dùng bút chì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1772",
+      "ko": "불가",
+      "ko_original": "불가01",
+      "vi": "sự không thể, sự không khả năng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 946,
+        "number": 1772,
+        "original_values": {
+          "STT": 1772,
+          "Từ vựng": "불가01",
+          "Nghĩa tiếng Việt": "sự không thể, sự không khả năng",
+          "Cụm từ": "청소년 입장 불가",
+          "Dịch nghĩa": "người trẻ không thể vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "청소년 입장 불가",
+      "phrase_vi": "người trẻ không thể vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1773",
+      "ko": "불가능",
+      "ko_original": "불가능",
+      "vi": "sự không thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 947,
+        "number": 1773,
+        "original_values": {
+          "STT": 1773,
+          "Từ vựng": "불가능",
+          "Nghĩa tiếng Việt": "sự không thể",
+          "Cụm từ": "불가능이 없다",
+          "Dịch nghĩa": "không thể"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불가능이 없다",
+      "phrase_vi": "không thể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1774",
+      "ko": "불교",
+      "ko_original": "불교",
+      "vi": "Phật giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 948,
+        "number": 1774,
+        "original_values": {
+          "STT": 1774,
+          "Từ vựng": "불교",
+          "Nghĩa tiếng Việt": "Phật giáo",
+          "Cụm từ": "불교 신자",
+          "Dịch nghĩa": "phật giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불교 신자",
+      "phrase_vi": "phật giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1775",
+      "ko": "불규칙",
+      "ko_original": "불규칙",
+      "vi": "sự bất quy tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 949,
+        "number": 1775,
+        "original_values": {
+          "STT": 1775,
+          "Từ vựng": "불규칙",
+          "Nghĩa tiếng Việt": "sự bất quy tắc",
+          "Cụm từ": "불규칙 현상",
+          "Dịch nghĩa": "hiện tượng bất thường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불규칙 현상",
+      "phrase_vi": "hiện tượng bất thường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1776",
+      "ko": "불균형",
+      "ko_original": "불균형",
+      "vi": "sự mất cân bằng, sự không cân đối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 950,
+        "number": 1776,
+        "original_values": {
+          "STT": 1776,
+          "Từ vựng": "불균형",
+          "Nghĩa tiếng Việt": "sự mất cân bằng, sự không cân đối",
+          "Cụm từ": "불균형이 심해지다",
+          "Dịch nghĩa": "sự mất cân bằng đang trở nên tồi tệ hơn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불균형이 심해지다",
+      "phrase_vi": "sự mất cân bằng đang trở nên tồi tệ hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1777",
+      "ko": "불꽃",
+      "ko_original": "불꽃01",
+      "vi": "tia lửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 951,
+        "number": 1777,
+        "original_values": {
+          "STT": 1777,
+          "Từ vựng": "불꽃01",
+          "Nghĩa tiếng Việt": "tia lửa",
+          "Cụm từ": "불꽃이 일어나다",
+          "Dịch nghĩa": "có một ngọn lửa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불꽃이 일어나다",
+      "phrase_vi": "có một ngọn lửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1778",
+      "ko": "불리",
+      "ko_original": "불리01",
+      "vi": "bất lợi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 952,
+        "number": 1778,
+        "original_values": {
+          "STT": 1778,
+          "Từ vựng": "불리01",
+          "Nghĩa tiếng Việt": "bất lợi",
+          "Cụm từ": "유리와 불리",
+          "Dịch nghĩa": "có lợi và bất lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유리와 불리",
+      "phrase_vi": "có lợi và bất lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1779",
+      "ko": "불만",
+      "ko_original": "불만",
+      "vi": "sự bất mãn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 953,
+        "number": 1779,
+        "original_values": {
+          "STT": 1779,
+          "Từ vựng": "불만",
+          "Nghĩa tiếng Việt": "sự bất mãn",
+          "Cụm từ": "불만을 품다",
+          "Dịch nghĩa": "không phàn nàn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불만을 품다",
+      "phrase_vi": "không phàn nàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1780",
+      "ko": "불만족",
+      "ko_original": "불만족",
+      "vi": "sự không thỏa mãn, sự bất mãn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 954,
+        "number": 1780,
+        "original_values": {
+          "STT": 1780,
+          "Từ vựng": "불만족",
+          "Nghĩa tiếng Việt": "sự không thỏa mãn, sự bất mãn",
+          "Cụm từ": "불만족을 나타내다",
+          "Dịch nghĩa": "sự bất mãn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불만족을 나타내다",
+      "phrase_vi": "sự bất mãn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

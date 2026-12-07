@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-042",
+  "items": [
+    {
+      "id": "topik-basic-1492",
+      "ko": "피",
+      "ko_original": "피02",
+      "vi": "máu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1063,
+        "number": 1492,
+        "original_values": {
+          "STT": 1492,
+          "Từ vựng": "피02",
+          "Nghĩa tiếng Việt": "máu",
+          "Cụm từ": "피를 흘리다",
+          "Dịch nghĩa": "chảy máu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "피를 흘리다",
+      "phrase_vi": "chảy máu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1493",
+      "ko": "피곤",
+      "ko_original": "피곤",
+      "vi": "sự mệt mỏi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1064,
+        "number": 1493,
+        "original_values": {
+          "STT": 1493,
+          "Từ vựng": "피곤",
+          "Nghĩa tiếng Việt": "sự mệt mỏi",
+          "Cụm từ": "피곤이 쌓이다",
+          "Dịch nghĩa": "mệt mỏi tích tụ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "피곤이 쌓이다",
+      "phrase_vi": "mệt mỏi tích tụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1494",
+      "ko": "피아노",
+      "ko_original": "피아노01",
+      "vi": "đàn piano",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1065,
+        "number": 1494,
+        "original_values": {
+          "STT": 1494,
+          "Từ vựng": "피아노01",
+          "Nghĩa tiếng Việt": "đàn piano",
+          "Cụm từ": "피아노를 치다",
+          "Dịch nghĩa": "chơi đàn piano"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "피아노를 치다",
+      "phrase_vi": "chơi đàn piano",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1495",
+      "ko": "피자",
+      "ko_original": "피자",
+      "vi": "pizza",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1066,
+        "number": 1495,
+        "original_values": {
+          "STT": 1495,
+          "Từ vựng": "피자",
+          "Nghĩa tiếng Việt": "pizza",
+          "Cụm từ": "피자를 주문하다",
+          "Dịch nghĩa": "đặt pizza"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "피자를 주문하다",
+      "phrase_vi": "đặt pizza",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1496",
+      "ko": "필요",
+      "ko_original": "필요",
+      "vi": "nhu cầu, sự cần thiết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1067,
+        "number": 1496,
+        "original_values": {
+          "STT": 1496,
+          "Từ vựng": "필요",
+          "Nghĩa tiếng Việt": "nhu cầu, sự cần thiết",
+          "Cụm từ": "필요를 충족하다",
+          "Dịch nghĩa": "đáp ứng nhu cầu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "필요를 충족하다",
+      "phrase_vi": "đáp ứng nhu cầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1497",
+      "ko": "필통",
+      "ko_original": "필통",
+      "vi": "hộp bút",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1068,
+        "number": 1497,
+        "original_values": {
+          "STT": 1497,
+          "Từ vựng": "필통",
+          "Nghĩa tiếng Việt": "hộp bút",
+          "Cụm từ": "필통에 넣다",
+          "Dịch nghĩa": "cho vào hộp bút"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "필통에 넣다",
+      "phrase_vi": "cho vào hộp bút",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1498",
+      "ko": "하늘",
+      "ko_original": "하늘01",
+      "vi": "bầu trời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1069,
+        "number": 1498,
+        "original_values": {
+          "STT": 1498,
+          "Từ vựng": "하늘01",
+          "Nghĩa tiếng Việt": "bầu trời",
+          "Cụm từ": "하늘이 높다",
+          "Dịch nghĩa": "bầu trời cao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "하늘이 높다",
+      "phrase_vi": "bầu trời cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1499",
+      "ko": "하늘색",
+      "ko_original": "하늘색",
+      "vi": "màu xanh da trời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1070,
+        "number": 1499,
+        "original_values": {
+          "STT": 1499,
+          "Từ vựng": "하늘색",
+          "Nghĩa tiếng Việt": "màu xanh da trời",
+          "Cụm từ": "하늘색 옷",
+          "Dịch nghĩa": "áo màu xanh da trời"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "하늘색 옷",
+      "phrase_vi": "áo màu xanh da trời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1500",
+      "ko": "하루",
+      "ko_original": "하루01",
+      "vi": "một ngày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1071,
+        "number": 1500,
+        "original_values": {
+          "STT": 1500,
+          "Từ vựng": "하루01",
+          "Nghĩa tiếng Việt": "một ngày",
+          "Cụm từ": "하루를 보내다",
+          "Dịch nghĩa": "trải qua một ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "하루를 보내다",
+      "phrase_vi": "trải qua một ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1501",
+      "ko": "하숙비",
+      "ko_original": "하숙비",
+      "vi": "tiền trọ (thường gồm ăn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1072,
+        "number": 1501,
+        "original_values": {
+          "STT": 1501,
+          "Từ vựng": "하숙비",
+          "Nghĩa tiếng Việt": "tiền trọ (thường gồm ăn)",
+          "Cụm từ": "하숙비를 내다",
+          "Dịch nghĩa": "trả tiền trọ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "하숙비를 내다",
+      "phrase_vi": "trả tiền trọ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1502",
+      "ko": "하숙집",
+      "ko_original": "하숙집",
+      "vi": "nhà trọ có phục vụ bữa ăn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1073,
+        "number": 1502,
+        "original_values": {
+          "STT": 1502,
+          "Từ vựng": "하숙집",
+          "Nghĩa tiếng Việt": "nhà trọ có phục vụ bữa ăn",
+          "Cụm từ": "하숙집에 묵다",
+          "Dịch nghĩa": "ở nhà trọ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "하숙집에 묵다",
+      "phrase_vi": "ở nhà trọ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1503",
+      "ko": "하얀색",
+      "ko_original": "하얀색",
+      "vi": "màu trắng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1074,
+        "number": 1503,
+        "original_values": {
+          "STT": 1503,
+          "Từ vựng": "하얀색",
+          "Nghĩa tiếng Việt": "màu trắng",
+          "Cụm từ": "하얀색 옷",
+          "Dịch nghĩa": "áo màu trắng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "하얀색 옷",
+      "phrase_vi": "áo màu trắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1504",
+      "ko": "학교",
+      "ko_original": "학교",
+      "vi": "trường học",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1075,
+        "number": 1504,
+        "original_values": {
+          "STT": 1504,
+          "Từ vựng": "학교",
+          "Nghĩa tiếng Việt": "trường học",
+          "Cụm từ": "학교에 다니다",
+          "Dịch nghĩa": "đi học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "학교에 다니다",
+      "phrase_vi": "đi học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1505",
+      "ko": "학기",
+      "ko_original": "학기02",
+      "vi": "học kỳ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1076,
+        "number": 1505,
+        "original_values": {
+          "STT": 1505,
+          "Từ vựng": "학기02",
+          "Nghĩa tiếng Việt": "học kỳ",
+          "Cụm từ": "학기가 시작되다",
+          "Dịch nghĩa": "học kỳ bắt đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "학기가 시작되다",
+      "phrase_vi": "học kỳ bắt đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1506",
+      "ko": "학년",
+      "ko_original": "학년",
+      "vi": "năm học, khối lớp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1077,
+        "number": 1506,
+        "original_values": {
+          "STT": 1506,
+          "Từ vựng": "학년",
+          "Nghĩa tiếng Việt": "năm học, khối lớp",
+          "Cụm từ": "새 학년",
+          "Dịch nghĩa": "năm học mới"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "새 학년",
+      "phrase_vi": "năm học mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1507",
+      "ko": "학생",
+      "ko_original": "학생",
+      "vi": "học sinh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1078,
+        "number": 1507,
+        "original_values": {
+          "STT": 1507,
+          "Từ vựng": "학생",
+          "Nghĩa tiếng Việt": "học sinh",
+          "Cụm từ": "학생을 가르치다",
+          "Dịch nghĩa": "dạy học sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "학생을 가르치다",
+      "phrase_vi": "dạy học sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1508",
+      "ko": "학생증",
+      "ko_original": "학생증",
+      "vi": "thẻ học sinh, sinh viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1079,
+        "number": 1508,
+        "original_values": {
+          "STT": 1508,
+          "Từ vựng": "학생증",
+          "Nghĩa tiếng Việt": "thẻ học sinh, sinh viên",
+          "Cụm từ": "학생증을 제시하다",
+          "Dịch nghĩa": "xuất trình thẻ học sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "학생증을 제시하다",
+      "phrase_vi": "xuất trình thẻ học sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1509",
+      "ko": "학원",
+      "ko_original": "학원02",
+      "vi": "trung tâm dạy học tư nhân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1080,
+        "number": 1509,
+        "original_values": {
+          "STT": 1509,
+          "Từ vựng": "학원02",
+          "Nghĩa tiếng Việt": "trung tâm dạy học tư nhân",
+          "Cụm từ": "영어 학원",
+          "Dịch nghĩa": "trung tâm tiếng Anh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영어 학원",
+      "phrase_vi": "trung tâm tiếng Anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1510",
+      "ko": "한강",
+      "ko_original": "한강01",
+      "vi": "sông Hàn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1081,
+        "number": 1510,
+        "original_values": {
+          "STT": 1510,
+          "Từ vựng": "한강01",
+          "Nghĩa tiếng Việt": "sông Hàn",
+          "Cụm từ": "한강에서 산책하다",
+          "Dịch nghĩa": "đi dạo bên sông Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한강에서 산책하다",
+      "phrase_vi": "đi dạo bên sông Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1511",
+      "ko": "한국",
+      "ko_original": "한국05",
+      "vi": "Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1082,
+        "number": 1511,
+        "original_values": {
+          "STT": 1511,
+          "Từ vựng": "한국05",
+          "Nghĩa tiếng Việt": "Hàn Quốc",
+          "Cụm từ": "한국에 가다",
+          "Dịch nghĩa": "đi Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한국에 가다",
+      "phrase_vi": "đi Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1512",
+      "ko": "한글",
+      "ko_original": "한글01",
+      "vi": "chữ Hàn, Hangul",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1083,
+        "number": 1512,
+        "original_values": {
+          "STT": 1512,
+          "Từ vựng": "한글01",
+          "Nghĩa tiếng Việt": "chữ Hàn, Hangul",
+          "Cụm từ": "한글을 쓰다",
+          "Dịch nghĩa": "viết chữ Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한글을 쓰다",
+      "phrase_vi": "viết chữ Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1513",
+      "ko": "한복",
+      "ko_original": "한복",
+      "vi": "hanbok, trang phục truyền thống Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1084,
+        "number": 1513,
+        "original_values": {
+          "STT": 1513,
+          "Từ vựng": "한복",
+          "Nghĩa tiếng Việt": "hanbok, trang phục truyền thống Hàn Quốc",
+          "Cụm từ": "한복을 입다",
+          "Dịch nghĩa": "mặc hanbok"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한복을 입다",
+      "phrase_vi": "mặc hanbok",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1514",
+      "ko": "한식",
+      "ko_original": "한식04",
+      "vi": "món Hàn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1085,
+        "number": 1514,
+        "original_values": {
+          "STT": 1514,
+          "Từ vựng": "한식04",
+          "Nghĩa tiếng Việt": "món Hàn",
+          "Cụm từ": "한식을 먹다",
+          "Dịch nghĩa": "ăn món Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한식을 먹다",
+      "phrase_vi": "ăn món Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1515",
+      "ko": "한식집",
+      "ko_original": "한식집02",
+      "vi": "nhà hàng món Hàn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1086,
+        "number": 1515,
+        "original_values": {
+          "STT": 1515,
+          "Từ vựng": "한식집02",
+          "Nghĩa tiếng Việt": "nhà hàng món Hàn",
+          "Cụm từ": "한식집에 가다",
+          "Dịch nghĩa": "đi nhà hàng món Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한식집에 가다",
+      "phrase_vi": "đi nhà hàng món Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1516",
+      "ko": "한옥",
+      "ko_original": "한옥",
+      "vi": "nhà truyền thống Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1087,
+        "number": 1516,
+        "original_values": {
+          "STT": 1516,
+          "Từ vựng": "한옥",
+          "Nghĩa tiếng Việt": "nhà truyền thống Hàn Quốc",
+          "Cụm từ": "한옥에 살다",
+          "Dịch nghĩa": "sống trong nhà hanok"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한옥에 살다",
+      "phrase_vi": "sống trong nhà hanok",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-101",
+  "items": [
+    {
+      "id": "topik-intermediate-3334",
+      "ko": "형식",
+      "ko_original": "형식01",
+      "vi": "hình thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2508,
+        "number": 3334,
+        "original_values": {
+          "STT": 3334,
+          "Từ vựng": "형식01",
+          "Nghĩa tiếng Việt": "hình thức",
+          "Cụm từ": "형식을 갖추다",
+          "Dịch nghĩa": "nó có hình thức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "형식을 갖추다",
+      "phrase_vi": "nó có hình thức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3335",
+      "ko": "형태",
+      "ko_original": "형태",
+      "vi": "hình thức, hình dáng, kiểu dáng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2509,
+        "number": 3335,
+        "original_values": {
+          "STT": 3335,
+          "Từ vựng": "형태",
+          "Nghĩa tiếng Việt": "hình thức, hình dáng, kiểu dáng",
+          "Cụm từ": "형태를 그리다",
+          "Dịch nghĩa": "vẽ hình dạng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "형태를 그리다",
+      "phrase_vi": "vẽ hình dạng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3336",
+      "ko": "형편",
+      "ko_original": "형편01",
+      "vi": "tình hình, hoàn cảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2510,
+        "number": 3336,
+        "original_values": {
+          "STT": 3336,
+          "Từ vựng": "형편01",
+          "Nghĩa tiếng Việt": "tình hình, hoàn cảnh",
+          "Cụm từ": "형편을 보다",
+          "Dịch nghĩa": "xem xét hoàn cảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "형편을 보다",
+      "phrase_vi": "xem xét hoàn cảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3337",
+      "ko": "혜택",
+      "ko_original": "혜택",
+      "vi": "sự ưu đãi, sự ưu tiên, sự đãi ngộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2511,
+        "number": 3337,
+        "original_values": {
+          "STT": 3337,
+          "Từ vựng": "혜택",
+          "Nghĩa tiếng Việt": "sự ưu đãi, sự ưu tiên, sự đãi ngộ",
+          "Cụm từ": "혜택을 누리다",
+          "Dịch nghĩa": "hưởng ưu đãi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "혜택을 누리다",
+      "phrase_vi": "hưởng ưu đãi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3338",
+      "ko": "호감",
+      "ko_original": "호감",
+      "vi": "cảm tình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2512,
+        "number": 3338,
+        "original_values": {
+          "STT": 3338,
+          "Từ vựng": "호감",
+          "Nghĩa tiếng Việt": "cảm tình",
+          "Cụm từ": "호감을 느끼다",
+          "Dịch nghĩa": "cảm thấy cảm tình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호감을 느끼다",
+      "phrase_vi": "cảm thấy cảm tình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3339",
+      "ko": "호기심",
+      "ko_original": "호기심",
+      "vi": "tính tò mò, tính hiếu kỳ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2513,
+        "number": 3339,
+        "original_values": {
+          "STT": 3339,
+          "Từ vựng": "호기심",
+          "Nghĩa tiếng Việt": "tính tò mò, tính hiếu kỳ",
+          "Cụm từ": "호기심이 강하다",
+          "Dịch nghĩa": "tính tò mò mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호기심이 강하다",
+      "phrase_vi": "tính tò mò mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3340",
+      "ko": "호두",
+      "ko_original": "호두01",
+      "vi": "quả óc chó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2514,
+        "number": 3340,
+        "original_values": {
+          "STT": 3340,
+          "Từ vựng": "호두01",
+          "Nghĩa tiếng Việt": "quả óc chó",
+          "Cụm từ": "호두 열매",
+          "Dịch nghĩa": "quả óc chó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호두 열매",
+      "phrase_vi": "quả óc chó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3341",
+      "ko": "호르몬",
+      "ko_original": "호르몬",
+      "vi": "hoóc môn, nội tiết tố",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2515,
+        "number": 3341,
+        "original_values": {
+          "STT": 3341,
+          "Từ vựng": "호르몬",
+          "Nghĩa tiếng Việt": "hoóc môn, nội tiết tố",
+          "Cụm từ": "호르몬이 분비되다",
+          "Dịch nghĩa": "hoóc môn được tiết ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호르몬이 분비되다",
+      "phrase_vi": "hoóc môn được tiết ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3342",
+      "ko": "호박",
+      "ko_original": "호박01",
+      "vi": "cây bí ngô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2516,
+        "number": 3342,
+        "original_values": {
+          "STT": 3342,
+          "Từ vựng": "호박01",
+          "Nghĩa tiếng Việt": "cây bí ngô",
+          "Cụm từ": "호박을 기르다",
+          "Dịch nghĩa": "nuôi cây bí ngô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호박을 기르다",
+      "phrase_vi": "nuôi cây bí ngô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3343",
+      "ko": "호실",
+      "ko_original": "호실01",
+      "vi": "phòng số..., số phòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2517,
+        "number": 3343,
+        "original_values": {
+          "STT": 3343,
+          "Từ vựng": "호실01",
+          "Nghĩa tiếng Việt": "phòng số..., số phòng",
+          "Cụm từ": "2호실",
+          "Dịch nghĩa": "phòng hai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "2호실",
+      "phrase_vi": "phòng hai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3344",
+      "ko": "호주머니",
+      "ko_original": "호주머니",
+      "vi": "túi áo, túi quần, túi quần áo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2518,
+        "number": 3344,
+        "original_values": {
+          "STT": 3344,
+          "Từ vựng": "호주머니",
+          "Nghĩa tiếng Việt": "túi áo, túi quần, túi quần áo",
+          "Cụm từ": "호주머니를 노리다",
+          "Dịch nghĩa": "tìm cái túi của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호주머니를 노리다",
+      "phrase_vi": "tìm cái túi của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3345",
+      "ko": "호흡",
+      "ko_original": "호흡",
+      "vi": "hô hấp, hơi thở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2519,
+        "number": 3345,
+        "original_values": {
+          "STT": 3345,
+          "Từ vựng": "호흡",
+          "Nghĩa tiếng Việt": "hô hấp, hơi thở",
+          "Cụm từ": "호흡이 멎다",
+          "Dịch nghĩa": "ngừng thở"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "호흡이 멎다",
+      "phrase_vi": "ngừng thở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3346",
+      "ko": "홀수",
+      "ko_original": "홀수",
+      "vi": "số lẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2520,
+        "number": 3346,
+        "original_values": {
+          "STT": 3346,
+          "Từ vựng": "홀수",
+          "Nghĩa tiếng Việt": "số lẻ",
+          "Cụm từ": "짝수와 홀수",
+          "Dịch nghĩa": "số chẵn và số lẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "짝수와 홀수",
+      "phrase_vi": "số chẵn và số lẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3347",
+      "ko": "홈페이지",
+      "ko_original": "홈페이지",
+      "vi": "trang web, trang chủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2521,
+        "number": 3347,
+        "original_values": {
+          "STT": 3347,
+          "Từ vựng": "홈페이지",
+          "Nghĩa tiếng Việt": "trang web, trang chủ",
+          "Cụm từ": "홈페이지에 접속하다",
+          "Dịch nghĩa": "truy cập trang web"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "홈페이지에 접속하다",
+      "phrase_vi": "truy cập trang web",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3348",
+      "ko": "홍보",
+      "ko_original": "홍보01",
+      "vi": "sự quảng bá, thông tin quảng bá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2522,
+        "number": 3348,
+        "original_values": {
+          "STT": 3348,
+          "Từ vựng": "홍보01",
+          "Nghĩa tiếng Việt": "sự quảng bá, thông tin quảng bá",
+          "Cụm từ": "신제품 홍보",
+          "Dịch nghĩa": "phúc đẩy các sản phẩm mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신제품 홍보",
+      "phrase_vi": "phúc đẩy các sản phẩm mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3349",
+      "ko": "홍수",
+      "ko_original": "홍수02",
+      "vi": "lũ lụt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2523,
+        "number": 3349,
+        "original_values": {
+          "STT": 3349,
+          "Từ vựng": "홍수02",
+          "Nghĩa tiếng Việt": "lũ lụt",
+          "Cụm từ": "홍수가 나다",
+          "Dịch nghĩa": "tràn ngập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "홍수가 나다",
+      "phrase_vi": "tràn ngập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3350",
+      "ko": "화",
+      "ko_original": "화07",
+      "vi": "thứ Ba (dạng viết tắt)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2524,
+        "number": 3350,
+        "original_values": {
+          "STT": 3350,
+          "Từ vựng": "화07",
+          "Nghĩa tiếng Việt": "thứ Ba (dạng viết tắt)",
+          "Cụm từ": "화요일",
+          "Dịch nghĩa": "thứ Ba"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화요일",
+      "phrase_vi": "thứ Ba",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3351",
+      "ko": "화면",
+      "ko_original": "화면05",
+      "vi": "màn hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2525,
+        "number": 3351,
+        "original_values": {
+          "STT": 3351,
+          "Từ vựng": "화면05",
+          "Nghĩa tiếng Việt": "màn hình",
+          "Cụm từ": "작품의 화면",
+          "Dịch nghĩa": "hình ảnh màn hình của tác phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작품의 화면",
+      "phrase_vi": "hình ảnh màn hình của tác phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3352",
+      "ko": "화분",
+      "ko_original": "화분01",
+      "vi": "chậu cây, chậu hoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2526,
+        "number": 3352,
+        "original_values": {
+          "STT": 3352,
+          "Từ vựng": "화분01",
+          "Nghĩa tiếng Việt": "chậu cây, chậu hoa",
+          "Cụm từ": "화분에 심다",
+          "Dịch nghĩa": "trồng trong chậu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화분에 심다",
+      "phrase_vi": "trồng trong chậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3353",
+      "ko": "화장",
+      "ko_original": "화장02",
+      "vi": "trang điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2527,
+        "number": 3353,
+        "original_values": {
+          "STT": 3353,
+          "Từ vựng": "화장02",
+          "Nghĩa tiếng Việt": "trang điểm",
+          "Cụm từ": "화장이 진하다",
+          "Dịch nghĩa": "trang điểm đậm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화장이 진하다",
+      "phrase_vi": "trang điểm đậm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3354",
+      "ko": "화장대",
+      "ko_original": "화장대",
+      "vi": "bàn trang điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2528,
+        "number": 3354,
+        "original_values": {
+          "STT": 3354,
+          "Từ vựng": "화장대",
+          "Nghĩa tiếng Việt": "bàn trang điểm",
+          "Cụm từ": "화장대에 앉다",
+          "Dịch nghĩa": "ngồi ở bàn trang điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화장대에 앉다",
+      "phrase_vi": "ngồi ở bàn trang điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3355",
+      "ko": "화장지",
+      "ko_original": "화장지01",
+      "vi": "giấy trang điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2529,
+        "number": 3355,
+        "original_values": {
+          "STT": 3355,
+          "Từ vựng": "화장지01",
+          "Nghĩa tiếng Việt": "giấy trang điểm",
+          "Cụm từ": "화장지로 닦다",
+          "Dịch nghĩa": "lau giấy trang điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화장지로 닦다",
+      "phrase_vi": "lau giấy trang điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3356",
+      "ko": "화재",
+      "ko_original": "화재01",
+      "vi": "hoả hoạn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2530,
+        "number": 3356,
+        "original_values": {
+          "STT": 3356,
+          "Từ vựng": "화재01",
+          "Nghĩa tiếng Việt": "hoả hoạn",
+          "Cụm từ": "화재가 발생하다",
+          "Dịch nghĩa": "xảy ra hoả hoạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화재가 발생하다",
+      "phrase_vi": "xảy ra hoả hoạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3357",
+      "ko": "화제",
+      "ko_original": "화제07",
+      "vi": "chủ đề, chủ điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2531,
+        "number": 3357,
+        "original_values": {
+          "STT": 3357,
+          "Từ vựng": "화제07",
+          "Nghĩa tiếng Việt": "chủ đề, chủ điểm",
+          "Cụm từ": "화제를 바꾸다",
+          "Dịch nghĩa": "thay đổi chủ đề"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "화제를 바꾸다",
+      "phrase_vi": "thay đổi chủ đề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3358",
+      "ko": "화폐",
+      "ko_original": "화폐",
+      "vi": "tiền tệ, đồng tiền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2532,
+        "number": 3358,
+        "original_values": {
+          "STT": 3358,
+          "Từ vựng": "화폐",
+          "Nghĩa tiếng Việt": "tiền tệ, đồng tiền",
+          "Cụm từ": "전자 화폐",
+          "Dịch nghĩa": "tiền điện tử"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "전자 화폐",
+      "phrase_vi": "tiền điện tử",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

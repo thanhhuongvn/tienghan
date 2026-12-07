@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-065",
+  "items": [
+    {
+      "id": "topik-intermediate-2433",
+      "ko": "외할아버지",
+      "ko_original": "외할아버지",
+      "vi": "ông ngoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1607,
+        "number": 2433,
+        "original_values": {
+          "STT": 2433,
+          "Từ vựng": "외할아버지",
+          "Nghĩa tiếng Việt": "ông ngoại",
+          "Cụm từ": "외할아버지를 만나다",
+          "Dịch nghĩa": "gặp ông ngoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "외할아버지를 만나다",
+      "phrase_vi": "gặp ông ngoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2434",
+      "ko": "왼발",
+      "ko_original": "왼발",
+      "vi": "bàn chân trái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1608,
+        "number": 2434,
+        "original_values": {
+          "STT": 2434,
+          "Từ vựng": "왼발",
+          "Nghĩa tiếng Việt": "bàn chân trái",
+          "Cụm từ": "왼발을 쓰다",
+          "Dịch nghĩa": "sử dụng chân trái của bạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "왼발을 쓰다",
+      "phrase_vi": "sử dụng chân trái của bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2435",
+      "ko": "왼편",
+      "ko_original": "왼편",
+      "vi": "phía bên trái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1609,
+        "number": 2435,
+        "original_values": {
+          "STT": 2435,
+          "Từ vựng": "왼편",
+          "Nghĩa tiếng Việt": "phía bên trái",
+          "Cụm từ": "왼편에 앉다",
+          "Dịch nghĩa": "ngồi ở phía bên trái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "왼편에 앉다",
+      "phrase_vi": "ngồi ở phía bên trái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2436",
+      "ko": "요",
+      "ko_original": "요01",
+      "vi": "tấm đệm, nệm nằm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1610,
+        "number": 2436,
+        "original_values": {
+          "STT": 2436,
+          "Từ vựng": "요01",
+          "Nghĩa tiếng Việt": "tấm đệm, nệm nằm",
+          "Cụm từ": "요를 깔다",
+          "Dịch nghĩa": "trải đệm nằm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요를 깔다",
+      "phrase_vi": "trải đệm nằm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2437",
+      "ko": "요가",
+      "ko_original": "요가02",
+      "vi": "yoga",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1611,
+        "number": 2437,
+        "original_values": {
+          "STT": 2437,
+          "Từ vựng": "요가02",
+          "Nghĩa tiếng Việt": "yoga",
+          "Cụm từ": "요가를 배우다",
+          "Dịch nghĩa": "cô ấy đang học yoga"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요가를 배우다",
+      "phrase_vi": "cô ấy đang học yoga",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2438",
+      "ko": "요구",
+      "ko_original": "요구03",
+      "vi": "sự yêu cầu, sự đòi hỏi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1612,
+        "number": 2438,
+        "original_values": {
+          "STT": 2438,
+          "Từ vựng": "요구03",
+          "Nghĩa tiếng Việt": "sự yêu cầu, sự đòi hỏi",
+          "Cụm từ": "요구를 들어주다",
+          "Dịch nghĩa": "hãy lắng nghe yêu cầu của anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요구를 들어주다",
+      "phrase_vi": "hãy lắng nghe yêu cầu của anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2439",
+      "ko": "요구르트",
+      "ko_original": "요구르트",
+      "vi": "sữa chua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1613,
+        "number": 2439,
+        "original_values": {
+          "STT": 2439,
+          "Từ vựng": "요구르트",
+          "Nghĩa tiếng Việt": "sữa chua",
+          "Cụm từ": "요구르트를 마시다",
+          "Dịch nghĩa": "hãy uống sữa chua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요구르트를 마시다",
+      "phrase_vi": "hãy uống sữa chua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2440",
+      "ko": "요리법",
+      "ko_original": "요리법",
+      "vi": "cách chế biến món ăn, cách nấu món ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1614,
+        "number": 2440,
+        "original_values": {
+          "STT": 2440,
+          "Từ vựng": "요리법",
+          "Nghĩa tiếng Việt": "cách chế biến món ăn, cách nấu món ăn",
+          "Cụm từ": "요리법을 개발하다",
+          "Dịch nghĩa": "phát triển cách chế biến món ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요리법을 개발하다",
+      "phrase_vi": "phát triển cách chế biến món ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2441",
+      "ko": "요새",
+      "ko_original": "요새01",
+      "vi": "dạo này, gần đây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1615,
+        "number": 2441,
+        "original_values": {
+          "STT": 2441,
+          "Từ vựng": "요새01",
+          "Nghĩa tiếng Việt": "dạo này, gần đây",
+          "Cụm từ": "요새 바쁘다",
+          "Dịch nghĩa": "dạo này bận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요새 바쁘다",
+      "phrase_vi": "dạo này bận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2442",
+      "ko": "요소",
+      "ko_original": "요소04",
+      "vi": "yếu tố",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1616,
+        "number": 2442,
+        "original_values": {
+          "STT": 2442,
+          "Từ vựng": "요소04",
+          "Nghĩa tiếng Việt": "yếu tố",
+          "Cụm từ": "구성 요소",
+          "Dịch nghĩa": "các thành phần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "구성 요소",
+      "phrase_vi": "các thành phần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2443",
+      "ko": "요약",
+      "ko_original": "요약02",
+      "vi": "sự tóm tắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1617,
+        "number": 2443,
+        "original_values": {
+          "STT": 2443,
+          "Từ vựng": "요약02",
+          "Nghĩa tiếng Việt": "sự tóm tắt",
+          "Cụm từ": "내용 요약",
+          "Dịch nghĩa": "tóm lại nội dung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "내용 요약",
+      "phrase_vi": "tóm lại nội dung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2444",
+      "ko": "요인",
+      "ko_original": "요인03",
+      "vi": "nguyên nhân cơ bản, lý do chủ yếu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1618,
+        "number": 2444,
+        "original_values": {
+          "STT": 2444,
+          "Từ vựng": "요인03",
+          "Nghĩa tiếng Việt": "nguyên nhân cơ bản, lý do chủ yếu",
+          "Cụm từ": "성공 요인",
+          "Dịch nghĩa": "các yếu tố thành công"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성공 요인",
+      "phrase_vi": "các yếu tố thành công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2445",
+      "ko": "요즈음",
+      "ko_original": "요즈음",
+      "vi": "dạo này, gần đây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1619,
+        "number": 2445,
+        "original_values": {
+          "STT": 2445,
+          "Từ vựng": "요즈음",
+          "Nghĩa tiếng Việt": "dạo này, gần đây",
+          "Cụm từ": "요즈음 유행이다",
+          "Dịch nghĩa": "dạo này đang thịnh hành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요즈음 유행이다",
+      "phrase_vi": "dạo này đang thịnh hành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2446",
+      "ko": "요청",
+      "ko_original": "요청",
+      "vi": "sự đề nghị, sự yêu cầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1620,
+        "number": 2446,
+        "original_values": {
+          "STT": 2446,
+          "Từ vựng": "요청",
+          "Nghĩa tiếng Việt": "sự đề nghị, sự yêu cầu",
+          "Cụm từ": "요청을 받다",
+          "Dịch nghĩa": "nhận được yêu cầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "요청을 받다",
+      "phrase_vi": "nhận được yêu cầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2447",
+      "ko": "욕",
+      "ko_original": "욕02",
+      "vi": "lời chửi mắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1621,
+        "number": 2447,
+        "original_values": {
+          "STT": 2447,
+          "Từ vựng": "욕02",
+          "Nghĩa tiếng Việt": "lời chửi mắng",
+          "Cụm từ": "욕을 퍼붓다",
+          "Dịch nghĩa": "chửi xối xả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "욕을 퍼붓다",
+      "phrase_vi": "chửi xối xả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2448",
+      "ko": "욕망",
+      "ko_original": "욕망",
+      "vi": "mong muốn, thèm khát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1622,
+        "number": 2448,
+        "original_values": {
+          "STT": 2448,
+          "Từ vựng": "욕망",
+          "Nghĩa tiếng Việt": "mong muốn, thèm khát",
+          "Cụm từ": "욕망이 크다",
+          "Dịch nghĩa": "mong muốn lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "욕망이 크다",
+      "phrase_vi": "mong muốn lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2449",
+      "ko": "욕실",
+      "ko_original": "욕실",
+      "vi": "phòng tắm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1623,
+        "number": 2449,
+        "original_values": {
+          "STT": 2449,
+          "Từ vựng": "욕실",
+          "Nghĩa tiếng Việt": "phòng tắm",
+          "Cụm từ": "욕실에서 씻다",
+          "Dịch nghĩa": "rửa trong phòng tắm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "욕실에서 씻다",
+      "phrase_vi": "rửa trong phòng tắm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2450",
+      "ko": "욕심",
+      "ko_original": "욕심",
+      "vi": "lòng tham, ham muốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1624,
+        "number": 2450,
+        "original_values": {
+          "STT": 2450,
+          "Từ vựng": "욕심",
+          "Nghĩa tiếng Việt": "lòng tham, ham muốn",
+          "Cụm từ": "욕심을 내다",
+          "Dịch nghĩa": "tỏ ra tham lam"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "욕심을 내다",
+      "phrase_vi": "tỏ ra tham lam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2451",
+      "ko": "용",
+      "ko_original": "용09",
+      "vi": "rồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1625,
+        "number": 2451,
+        "original_values": {
+          "STT": 2451,
+          "Từ vựng": "용09",
+          "Nghĩa tiếng Việt": "rồng",
+          "Cụm từ": "용 한 마리",
+          "Dịch nghĩa": "một con rồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "용 한 마리",
+      "phrase_vi": "một con rồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2452",
+      "ko": "용건",
+      "ko_original": "용건01",
+      "vi": "việc cần nói, việc cần làm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1626,
+        "number": 2452,
+        "original_values": {
+          "STT": 2452,
+          "Từ vựng": "용건01",
+          "Nghĩa tiếng Việt": "việc cần nói, việc cần làm",
+          "Cụm từ": "용건만 말하다",
+          "Dịch nghĩa": "chỉ nói việc chính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "용건만 말하다",
+      "phrase_vi": "chỉ nói việc chính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2453",
+      "ko": "용기",
+      "ko_original": "용기02",
+      "vi": "dũng khí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1627,
+        "number": 2453,
+        "original_values": {
+          "STT": 2453,
+          "Từ vựng": "용기02",
+          "Nghĩa tiếng Việt": "dũng khí",
+          "Cụm từ": "용기를 내다",
+          "Dịch nghĩa": "hãy dũng cảm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "용기를 내다",
+      "phrase_vi": "hãy dũng cảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2454",
+      "ko": "용도",
+      "ko_original": "용도02",
+      "vi": "công dụng, mục đích sử dụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1628,
+        "number": 2454,
+        "original_values": {
+          "STT": 2454,
+          "Từ vựng": "용도02",
+          "Nghĩa tiếng Việt": "công dụng, mục đích sử dụng",
+          "Cụm từ": "용도에 맞다",
+          "Dịch nghĩa": "phù hợp với mục đích sử dụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "용도에 맞다",
+      "phrase_vi": "phù hợp với mục đích sử dụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2455",
+      "ko": "용돈",
+      "ko_original": "용돈",
+      "vi": "tiền tiêu vặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1629,
+        "number": 2455,
+        "original_values": {
+          "STT": 2455,
+          "Từ vựng": "용돈",
+          "Nghĩa tiếng Việt": "tiền tiêu vặt",
+          "Cụm từ": "용돈을 쓰다",
+          "Dịch nghĩa": "chi tiêu tiền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "용돈을 쓰다",
+      "phrase_vi": "chi tiêu tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2456",
+      "ko": "용서",
+      "ko_original": "용서01",
+      "vi": "sự tha thứ, sự thứ lỗi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1630,
+        "number": 2456,
+        "original_values": {
+          "STT": 2456,
+          "Từ vựng": "용서01",
+          "Nghĩa tiếng Việt": "sự tha thứ, sự thứ lỗi",
+          "Cụm từ": "용서를 구하다",
+          "Dịch nghĩa": "xin ông tha thứ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "용서를 구하다",
+      "phrase_vi": "xin ông tha thứ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2457",
+      "ko": "용어",
+      "ko_original": "용어02",
+      "vi": "từ chuyên ngành, thuật ngữ chuyên môn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1631,
+        "number": 2457,
+        "original_values": {
+          "STT": 2457,
+          "Từ vựng": "용어02",
+          "Nghĩa tiếng Việt": "từ chuyên ngành, thuật ngữ chuyên môn",
+          "Cụm từ": "법률 용어",
+          "Dịch nghĩa": "thuật ngữ pháp lý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "법률 용어",
+      "phrase_vi": "thuật ngữ pháp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

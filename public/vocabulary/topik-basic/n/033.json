@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-033",
+  "items": [
+    {
+      "id": "topik-basic-1255",
+      "ko": "입원",
+      "ko_original": "입원01",
+      "vi": "việc nhập viện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 826,
+        "number": 1255,
+        "original_values": {
+          "STT": 1255,
+          "Từ vựng": "입원01",
+          "Nghĩa tiếng Việt": "việc nhập viện",
+          "Cụm từ": "입원 환자",
+          "Dịch nghĩa": "bệnh nhân nhập viện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "입원 환자",
+      "phrase_vi": "bệnh nhân nhập viện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1256",
+      "ko": "입장권",
+      "ko_original": "입장권",
+      "vi": "vé vào cửa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 827,
+        "number": 1256,
+        "original_values": {
+          "STT": 1256,
+          "Từ vựng": "입장권",
+          "Nghĩa tiếng Việt": "vé vào cửa",
+          "Cụm từ": "입장권을 사다",
+          "Dịch nghĩa": "mua vé vào cửa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "입장권을 사다",
+      "phrase_vi": "mua vé vào cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1257",
+      "ko": "입학",
+      "ko_original": "입학",
+      "vi": "việc nhập học",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 828,
+        "number": 1257,
+        "original_values": {
+          "STT": 1257,
+          "Từ vựng": "입학",
+          "Nghĩa tiếng Việt": "việc nhập học",
+          "Cụm từ": "대학 입학",
+          "Dịch nghĩa": "nhập học đại học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "대학 입학",
+      "phrase_vi": "nhập học đại học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1259",
+      "ko": "잎",
+      "ko_original": "잎01",
+      "vi": "lá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 830,
+        "number": 1259,
+        "original_values": {
+          "STT": 1259,
+          "Từ vựng": "잎01",
+          "Nghĩa tiếng Việt": "lá",
+          "Cụm từ": "잎이 떨어지다",
+          "Dịch nghĩa": "lá rụng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "잎이 떨어지다",
+      "phrase_vi": "lá rụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1261",
+      "ko": "자동차",
+      "ko_original": "자동차",
+      "vi": "ô tô",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 832,
+        "number": 1261,
+        "original_values": {
+          "STT": 1261,
+          "Từ vựng": "자동차",
+          "Nghĩa tiếng Việt": "ô tô",
+          "Cụm từ": "자동차를 운전하다",
+          "Dịch nghĩa": "lái ô tô"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자동차를 운전하다",
+      "phrase_vi": "lái ô tô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1263",
+      "ko": "자랑",
+      "ko_original": "자랑01",
+      "vi": "sự khoe khoang",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 834,
+        "number": 1263,
+        "original_values": {
+          "STT": 1263,
+          "Từ vựng": "자랑01",
+          "Nghĩa tiếng Việt": "sự khoe khoang",
+          "Cụm từ": "자랑을 하다",
+          "Dịch nghĩa": "khoe"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자랑을 하다",
+      "phrase_vi": "khoe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1264",
+      "ko": "자리",
+      "ko_original": "자리01",
+      "vi": "chỗ, chỗ ngồi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 835,
+        "number": 1264,
+        "original_values": {
+          "STT": 1264,
+          "Từ vựng": "자리01",
+          "Nghĩa tiếng Việt": "chỗ, chỗ ngồi",
+          "Cụm từ": "자리에 앉다",
+          "Dịch nghĩa": "ngồi vào chỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자리에 앉다",
+      "phrase_vi": "ngồi vào chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1265",
+      "ko": "자식",
+      "ko_original": "자식01",
+      "vi": "con cái",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 836,
+        "number": 1265,
+        "original_values": {
+          "STT": 1265,
+          "Từ vựng": "자식01",
+          "Nghĩa tiếng Việt": "con cái",
+          "Cụm từ": "자식을 기르다",
+          "Dịch nghĩa": "nuôi con"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자식을 기르다",
+      "phrase_vi": "nuôi con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1266",
+      "ko": "자신",
+      "ko_original": "자신01",
+      "vi": "bản thân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 837,
+        "number": 1266,
+        "original_values": {
+          "STT": 1266,
+          "Từ vựng": "자신01",
+          "Nghĩa tiếng Việt": "bản thân",
+          "Cụm từ": "나 자신",
+          "Dịch nghĩa": "chính bản thân tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "나 자신",
+      "phrase_vi": "chính bản thân tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1267",
+      "ko": "자연",
+      "ko_original": "자연01",
+      "vi": "thiên nhiên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 838,
+        "number": 1267,
+        "original_values": {
+          "STT": 1267,
+          "Từ vựng": "자연01",
+          "Nghĩa tiếng Việt": "thiên nhiên",
+          "Cụm từ": "자연으로 돌아가다",
+          "Dịch nghĩa": "trở về với thiên nhiên"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자연으로 돌아가다",
+      "phrase_vi": "trở về với thiên nhiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1268",
+      "ko": "자유",
+      "ko_original": "자유03",
+      "vi": "tự do",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 839,
+        "number": 1268,
+        "original_values": {
+          "STT": 1268,
+          "Từ vựng": "자유03",
+          "Nghĩa tiếng Việt": "tự do",
+          "Cụm từ": "자유를 누리다",
+          "Dịch nghĩa": "tận hưởng tự do"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자유를 누리다",
+      "phrase_vi": "tận hưởng tự do",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1269",
+      "ko": "자장면",
+      "ko_original": "자장면",
+      "vi": "mì tương đen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 840,
+        "number": 1269,
+        "original_values": {
+          "STT": 1269,
+          "Từ vựng": "자장면",
+          "Nghĩa tiếng Việt": "mì tương đen",
+          "Cụm từ": "자장면을 먹다",
+          "Dịch nghĩa": "ăn mì tương đen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자장면을 먹다",
+      "phrase_vi": "ăn mì tương đen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1270",
+      "ko": "자전거",
+      "ko_original": "자전거",
+      "vi": "xe đạp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 841,
+        "number": 1270,
+        "original_values": {
+          "STT": 1270,
+          "Từ vựng": "자전거",
+          "Nghĩa tiếng Việt": "xe đạp",
+          "Cụm từ": "자전거를 타다",
+          "Dịch nghĩa": "đi xe đạp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "자전거를 타다",
+      "phrase_vi": "đi xe đạp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1271",
+      "ko": "자판기",
+      "ko_original": "자판기",
+      "vi": "máy bán hàng tự động",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 842,
+        "number": 1271,
+        "original_values": {
+          "STT": 1271,
+          "Từ vựng": "자판기",
+          "Nghĩa tiếng Việt": "máy bán hàng tự động",
+          "Cụm từ": "커피 자판기",
+          "Dịch nghĩa": "máy bán cà phê tự động"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "커피 자판기",
+      "phrase_vi": "máy bán cà phê tự động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1272",
+      "ko": "작년",
+      "ko_original": "작년",
+      "vi": "năm ngoái",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 843,
+        "number": 1272,
+        "original_values": {
+          "STT": 1272,
+          "Từ vựng": "작년",
+          "Nghĩa tiếng Việt": "năm ngoái",
+          "Cụm từ": "작년에 졸업하다",
+          "Dịch nghĩa": "tốt nghiệp năm ngoái"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "작년에 졸업하다",
+      "phrase_vi": "tốt nghiệp năm ngoái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1273",
+      "ko": "잔",
+      "ko_original": "잔03",
+      "vi": "cốc, chén",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 844,
+        "number": 1273,
+        "original_values": {
+          "STT": 1273,
+          "Từ vựng": "잔03",
+          "Nghĩa tiếng Việt": "cốc, chén",
+          "Cụm từ": "커피 잔",
+          "Dịch nghĩa": "cốc cà phê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "커피 잔",
+      "phrase_vi": "cốc cà phê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1274",
+      "ko": "잔치",
+      "ko_original": "잔치01",
+      "vi": "tiệc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 845,
+        "number": 1274,
+        "original_values": {
+          "STT": 1274,
+          "Từ vựng": "잔치01",
+          "Nghĩa tiếng Việt": "tiệc",
+          "Cụm từ": "생일 잔치",
+          "Dịch nghĩa": "tiệc sinh nhật"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "생일 잔치",
+      "phrase_vi": "tiệc sinh nhật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1275",
+      "ko": "잘못",
+      "ko_original": "잘못",
+      "vi": "lỗi, sai sót",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 846,
+        "number": 1275,
+        "original_values": {
+          "STT": 1275,
+          "Từ vựng": "잘못",
+          "Nghĩa tiếng Việt": "lỗi, sai sót",
+          "Cụm từ": "잘못이 많다",
+          "Dịch nghĩa": "có nhiều sai sót"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "잘못이 많다",
+      "phrase_vi": "có nhiều sai sót",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1276",
+      "ko": "잠",
+      "ko_original": "잠01",
+      "vi": "giấc ngủ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 847,
+        "number": 1276,
+        "original_values": {
+          "STT": 1276,
+          "Từ vựng": "잠01",
+          "Nghĩa tiếng Việt": "giấc ngủ",
+          "Cụm từ": "잠을 자다",
+          "Dịch nghĩa": "ngủ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "잠을 자다",
+      "phrase_vi": "ngủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1277",
+      "ko": "잡지",
+      "ko_original": "잡지",
+      "vi": "tạp chí",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 848,
+        "number": 1277,
+        "original_values": {
+          "STT": 1277,
+          "Từ vựng": "잡지",
+          "Nghĩa tiếng Việt": "tạp chí",
+          "Cụm từ": "잡지를 보다",
+          "Dịch nghĩa": "xem tạp chí"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "잡지를 보다",
+      "phrase_vi": "xem tạp chí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1278",
+      "ko": "잡채",
+      "ko_original": "잡채",
+      "vi": "miến trộn Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 849,
+        "number": 1278,
+        "original_values": {
+          "STT": 1278,
+          "Từ vựng": "잡채",
+          "Nghĩa tiếng Việt": "miến trộn Hàn Quốc",
+          "Cụm từ": "잡채를 먹다",
+          "Dịch nghĩa": "ăn miến trộn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "잡채를 먹다",
+      "phrase_vi": "ăn miến trộn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1279",
+      "ko": "장갑",
+      "ko_original": "장갑01",
+      "vi": "găng tay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 850,
+        "number": 1279,
+        "original_values": {
+          "STT": 1279,
+          "Từ vựng": "장갑01",
+          "Nghĩa tiếng Việt": "găng tay",
+          "Cụm từ": "장갑을 끼다",
+          "Dịch nghĩa": "đeo găng tay"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "장갑을 끼다",
+      "phrase_vi": "đeo găng tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1280",
+      "ko": "장난감",
+      "ko_original": "장난감",
+      "vi": "đồ chơi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 851,
+        "number": 1280,
+        "original_values": {
+          "STT": 1280,
+          "Từ vựng": "장난감",
+          "Nghĩa tiếng Việt": "đồ chơi",
+          "Cụm từ": "장난감을 가지고 놀다",
+          "Dịch nghĩa": "chơi đồ chơi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "장난감을 가지고 놀다",
+      "phrase_vi": "chơi đồ chơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1281",
+      "ko": "장마",
+      "ko_original": "장마01",
+      "vi": "mùa mưa, đợt mưa kéo dài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 852,
+        "number": 1281,
+        "original_values": {
+          "STT": 1281,
+          "Từ vựng": "장마01",
+          "Nghĩa tiếng Việt": "mùa mưa, đợt mưa kéo dài",
+          "Cụm từ": "장마가 오다",
+          "Dịch nghĩa": "bắt đầu đợt mưa kéo dài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "장마가 오다",
+      "phrase_vi": "bắt đầu đợt mưa kéo dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1282",
+      "ko": "장미",
+      "ko_original": "장미05",
+      "vi": "hoa hồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 853,
+        "number": 1282,
+        "original_values": {
+          "STT": 1282,
+          "Từ vựng": "장미05",
+          "Nghĩa tiếng Việt": "hoa hồng",
+          "Cụm từ": "장미가 피다",
+          "Dịch nghĩa": "hoa hồng nở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "장미가 피다",
+      "phrase_vi": "hoa hồng nở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

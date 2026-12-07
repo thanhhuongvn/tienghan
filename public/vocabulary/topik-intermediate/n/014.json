@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-014",
+  "items": [
+    {
+      "id": "topik-intermediate-1155",
+      "ko": "기준",
+      "ko_original": "기준03",
+      "vi": "tiêu chuẩn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 329,
+        "number": 1155,
+        "original_values": {
+          "STT": 1155,
+          "Từ vựng": "기준03",
+          "Nghĩa tiếng Việt": "tiêu chuẩn",
+          "Cụm từ": "기준을 세우다",
+          "Dịch nghĩa": "đặt tiêu chuẩn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기준을 세우다",
+      "phrase_vi": "đặt tiêu chuẩn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1156",
+      "ko": "기지개",
+      "ko_original": "기지개",
+      "vi": "sự vươn vai đứng thẳng dậy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 330,
+        "number": 1156,
+        "original_values": {
+          "STT": 1156,
+          "Từ vựng": "기지개",
+          "Nghĩa tiếng Việt": "sự vươn vai đứng thẳng dậy",
+          "Cụm từ": "기지개를 켜다",
+          "Dịch nghĩa": "bật vươn vai đứng thẳng dậy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기지개를 켜다",
+      "phrase_vi": "bật vươn vai đứng thẳng dậy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1157",
+      "ko": "기초",
+      "ko_original": "기초06",
+      "vi": "cơ sở, nền tảng ban đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 331,
+        "number": 1157,
+        "original_values": {
+          "STT": 1157,
+          "Từ vựng": "기초06",
+          "Nghĩa tiếng Việt": "cơ sở, nền tảng ban đầu",
+          "Cụm từ": "기초를 다지다",
+          "Dịch nghĩa": "đặt nền tảng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기초를 다지다",
+      "phrase_vi": "đặt nền tảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1158",
+      "ko": "기타",
+      "ko_original": "기타01",
+      "vi": "khác, vân vân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 332,
+        "number": 1158,
+        "original_values": {
+          "STT": 1158,
+          "Từ vựng": "기타01",
+          "Nghĩa tiếng Việt": "khác, vân vân",
+          "Cụm từ": "기타 등등",
+          "Dịch nghĩa": "guitar và những thứ khác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기타 등등",
+      "phrase_vi": "guitar và những thứ khác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1159",
+      "ko": "기혼",
+      "ko_original": "기혼02",
+      "vi": "sự có gia đình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 333,
+        "number": 1159,
+        "original_values": {
+          "STT": 1159,
+          "Từ vựng": "기혼02",
+          "Nghĩa tiếng Việt": "sự có gia đình",
+          "Cụm từ": "기혼 여성",
+          "Dịch nghĩa": "người phụ nữ đã kết hôn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기혼 여성",
+      "phrase_vi": "người phụ nữ đã kết hôn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1160",
+      "ko": "기획",
+      "ko_original": "기획01",
+      "vi": "lên kế hoạch, thiết kế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 334,
+        "number": 1160,
+        "original_values": {
+          "STT": 1160,
+          "Từ vựng": "기획01",
+          "Nghĩa tiếng Việt": "lên kế hoạch, thiết kế",
+          "Cụm từ": "기획 상품",
+          "Dịch nghĩa": "sản phẩm được lên kế hoạch riêng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기획 상품",
+      "phrase_vi": "sản phẩm được lên kế hoạch riêng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1161",
+      "ko": "기후",
+      "ko_original": "기후05",
+      "vi": "thời tiết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 335,
+        "number": 1161,
+        "original_values": {
+          "STT": 1161,
+          "Từ vựng": "기후05",
+          "Nghĩa tiếng Việt": "thời tiết",
+          "Cụm từ": "기후가 좋다",
+          "Dịch nghĩa": "thời tiết tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기후가 좋다",
+      "phrase_vi": "thời tiết tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1162",
+      "ko": "긴급",
+      "ko_original": "긴급",
+      "vi": "sự khẩn cấp, sự cần kíp, sự cấp bách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 336,
+        "number": 1162,
+        "original_values": {
+          "STT": 1162,
+          "Từ vựng": "긴급",
+          "Nghĩa tiếng Việt": "sự khẩn cấp, sự cần kíp, sự cấp bách",
+          "Cụm từ": "긴급 구조",
+          "Dịch nghĩa": "cứu hộ khẩn cấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "긴급 구조",
+      "phrase_vi": "cứu hộ khẩn cấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1163",
+      "ko": "긴팔",
+      "ko_original": "긴팔",
+      "vi": "tai dài, áo tay dài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 337,
+        "number": 1163,
+        "original_values": {
+          "STT": 1163,
+          "Từ vựng": "긴팔",
+          "Nghĩa tiếng Việt": "tai dài, áo tay dài",
+          "Cụm từ": "긴팔을 입다",
+          "Dịch nghĩa": "anh ta đeo cánh tay dài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "긴팔을 입다",
+      "phrase_vi": "anh ta đeo cánh tay dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1164",
+      "ko": "길가",
+      "ko_original": "길가",
+      "vi": "lề đường, vệ đường, bên đường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 338,
+        "number": 1164,
+        "original_values": {
+          "STT": 1164,
+          "Từ vựng": "길가",
+          "Nghĩa tiếng Việt": "lề đường, vệ đường, bên đường",
+          "Cụm từ": "길가에 서다",
+          "Dịch nghĩa": "đứng bên đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "길가에 서다",
+      "phrase_vi": "đứng bên đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1165",
+      "ko": "길거리",
+      "ko_original": "길거리",
+      "vi": "đường, đường phố",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 339,
+        "number": 1165,
+        "original_values": {
+          "STT": 1165,
+          "Từ vựng": "길거리",
+          "Nghĩa tiếng Việt": "đường, đường phố",
+          "Cụm từ": "길거리를 걷다",
+          "Dịch nghĩa": "đi xuống đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "길거리를 걷다",
+      "phrase_vi": "đi xuống đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1166",
+      "ko": "김",
+      "ko_original": "김01",
+      "vi": "hơi, hơi nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 340,
+        "number": 1166,
+        "original_values": {
+          "STT": 1166,
+          "Từ vựng": "김01",
+          "Nghĩa tiếng Việt": "hơi, hơi nước",
+          "Cụm từ": "김이 나다",
+          "Dịch nghĩa": "kim ổn thôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "김이 나다",
+      "phrase_vi": "kim ổn thôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1167",
+      "ko": "깊이",
+      "ko_original": "깊이01",
+      "vi": "độ sâu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 341,
+        "number": 1167,
+        "original_values": {
+          "STT": 1167,
+          "Từ vựng": "깊이01",
+          "Nghĩa tiếng Việt": "độ sâu",
+          "Cụm từ": "깊이가 깊다",
+          "Dịch nghĩa": "nó sâu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "깊이가 깊다",
+      "phrase_vi": "nó sâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1168",
+      "ko": "까닭",
+      "ko_original": "까닭",
+      "vi": "lý do, nguyên nhân, căn nguyên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 342,
+        "number": 1168,
+        "original_values": {
+          "STT": 1168,
+          "Từ vựng": "까닭",
+          "Nghĩa tiếng Việt": "lý do, nguyên nhân, căn nguyên",
+          "Cụm từ": "까닭을 묻다",
+          "Dịch nghĩa": "hỏi lý do"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "까닭을 묻다",
+      "phrase_vi": "hỏi lý do",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1169",
+      "ko": "깨",
+      "ko_original": "깨01",
+      "vi": "vừng, mè",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 343,
+        "number": 1169,
+        "original_values": {
+          "STT": 1169,
+          "Từ vựng": "깨01",
+          "Nghĩa tiếng Việt": "vừng, mè",
+          "Cụm từ": "깨를 볶다",
+          "Dịch nghĩa": "rang vừng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "깨를 볶다",
+      "phrase_vi": "rang vừng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1170",
+      "ko": "껍질",
+      "ko_original": "껍질",
+      "vi": "vỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 344,
+        "number": 1170,
+        "original_values": {
+          "STT": 1170,
+          "Từ vựng": "껍질",
+          "Nghĩa tiếng Việt": "vỏ",
+          "Cụm từ": "과일 껍질",
+          "Dịch nghĩa": "vỏ trái cây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과일 껍질",
+      "phrase_vi": "vỏ trái cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1171",
+      "ko": "꼬리",
+      "ko_original": "꼬리01",
+      "vi": "đuôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 345,
+        "number": 1171,
+        "original_values": {
+          "STT": 1171,
+          "Từ vựng": "꼬리01",
+          "Nghĩa tiếng Việt": "đuôi",
+          "Cụm từ": "꼬리를 흔들다",
+          "Dịch nghĩa": "cô ấy đang vẫy đuôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꼬리를 흔들다",
+      "phrase_vi": "cô ấy đang vẫy đuôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1172",
+      "ko": "꼭대기",
+      "ko_original": "꼭대기",
+      "vi": "đỉnh, chóp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 346,
+        "number": 1172,
+        "original_values": {
+          "STT": 1172,
+          "Từ vựng": "꼭대기",
+          "Nghĩa tiếng Việt": "đỉnh, chóp",
+          "Cụm từ": "꼭대기에 오르다",
+          "Dịch nghĩa": "lên đỉnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꼭대기에 오르다",
+      "phrase_vi": "lên đỉnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1173",
+      "ko": "꽃꽂이",
+      "ko_original": "꽃꽂이",
+      "vi": "việc cắm hoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 347,
+        "number": 1173,
+        "original_values": {
+          "STT": 1173,
+          "Từ vựng": "꽃꽂이",
+          "Nghĩa tiếng Việt": "việc cắm hoa",
+          "Cụm từ": "꽃꽂이를 배우다",
+          "Dịch nghĩa": "học cách cắm hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꽃꽂이를 배우다",
+      "phrase_vi": "học cách cắm hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1174",
+      "ko": "꽃무늬",
+      "ko_original": "꽃무늬",
+      "vi": "họa tiết hoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 348,
+        "number": 1174,
+        "original_values": {
+          "STT": 1174,
+          "Từ vựng": "꽃무늬",
+          "Nghĩa tiếng Việt": "họa tiết hoa",
+          "Cụm từ": "꽃무늬 커튼",
+          "Dịch nghĩa": "rèm họa tiết hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꽃무늬 커튼",
+      "phrase_vi": "rèm họa tiết hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1175",
+      "ko": "꽃잎",
+      "ko_original": "꽃잎",
+      "vi": "cánh hoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 349,
+        "number": 1175,
+        "original_values": {
+          "STT": 1175,
+          "Từ vựng": "꽃잎",
+          "Nghĩa tiếng Việt": "cánh hoa",
+          "Cụm từ": "꽃잎이 지다",
+          "Dịch nghĩa": "cánh hoa rụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꽃잎이 지다",
+      "phrase_vi": "cánh hoa rụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1176",
+      "ko": "꾸중",
+      "ko_original": "꾸중",
+      "vi": "sự rầy la, quở mắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 350,
+        "number": 1176,
+        "original_values": {
+          "STT": 1176,
+          "Từ vựng": "꾸중",
+          "Nghĩa tiếng Việt": "sự rầy la, quở mắng",
+          "Cụm từ": "꾸중을 듣다",
+          "Dịch nghĩa": "nghe rầy la"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꾸중을 듣다",
+      "phrase_vi": "nghe rầy la",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1177",
+      "ko": "꿀",
+      "ko_original": "꿀",
+      "vi": "mật ong",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 351,
+        "number": 1177,
+        "original_values": {
+          "STT": 1177,
+          "Từ vựng": "꿀",
+          "Nghĩa tiếng Việt": "mật ong",
+          "Cụm từ": "꿀을 찍어 먹다",
+          "Dịch nghĩa": "lấy mật ong"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꿀을 찍어 먹다",
+      "phrase_vi": "lấy mật ong",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1178",
+      "ko": "꿈속",
+      "ko_original": "꿈속",
+      "vi": "trong mơ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 352,
+        "number": 1178,
+        "original_values": {
+          "STT": 1178,
+          "Từ vựng": "꿈속",
+          "Nghĩa tiếng Việt": "trong mơ",
+          "Cụm từ": "꿈속에서 만나다",
+          "Dịch nghĩa": "gặp trong mơ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "꿈속에서 만나다",
+      "phrase_vi": "gặp trong mơ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1179",
+      "ko": "끈",
+      "ko_original": "끈01",
+      "vi": "dây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 353,
+        "number": 1179,
+        "original_values": {
+          "STT": 1179,
+          "Từ vựng": "끈01",
+          "Nghĩa tiếng Việt": "dây",
+          "Cụm từ": "끈을 묶다",
+          "Dịch nghĩa": "buộc dây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "끈을 묶다",
+      "phrase_vi": "buộc dây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

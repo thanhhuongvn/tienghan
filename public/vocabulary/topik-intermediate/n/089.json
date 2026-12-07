@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-089",
+  "items": [
+    {
+      "id": "topik-intermediate-3034",
+      "ko": "첫눈",
+      "ko_original": "첫눈01",
+      "vi": "cái nhìn đầu tiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2208,
+        "number": 3034,
+        "original_values": {
+          "STT": 3034,
+          "Từ vựng": "첫눈01",
+          "Nghĩa tiếng Việt": "cái nhìn đầu tiên",
+          "Cụm từ": "첫눈에 반하다",
+          "Dịch nghĩa": "yêu ngay từ cái nhìn đầu tiên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "첫눈에 반하다",
+      "phrase_vi": "yêu ngay từ cái nhìn đầu tiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3035",
+      "ko": "첫눈",
+      "ko_original": "첫눈02",
+      "vi": "tuyết đầu mùa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2209,
+        "number": 3035,
+        "original_values": {
+          "STT": 3035,
+          "Từ vựng": "첫눈02",
+          "Nghĩa tiếng Việt": "tuyết đầu mùa",
+          "Cụm từ": "첫눈이 내리다",
+          "Dịch nghĩa": "tuyết đầu mùa rơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "첫눈이 내리다",
+      "phrase_vi": "tuyết đầu mùa rơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3036",
+      "ko": "첫사랑",
+      "ko_original": "첫사랑",
+      "vi": "tình đầu, mối tình đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2210,
+        "number": 3036,
+        "original_values": {
+          "STT": 3036,
+          "Từ vựng": "첫사랑",
+          "Nghĩa tiếng Việt": "tình đầu, mối tình đầu",
+          "Cụm từ": "첫사랑과 재회하다",
+          "Dịch nghĩa": "trở lại với tình yêu đầu tiên của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "첫사랑과 재회하다",
+      "phrase_vi": "trở lại với tình yêu đầu tiên của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3037",
+      "ko": "첫인상",
+      "ko_original": "첫인상",
+      "vi": "ấn tượng ban đầu, ấn tượng đầu tiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2211,
+        "number": 3037,
+        "original_values": {
+          "STT": 3037,
+          "Từ vựng": "첫인상",
+          "Nghĩa tiếng Việt": "ấn tượng ban đầu, ấn tượng đầu tiên",
+          "Cụm từ": "첫인상이 좋다",
+          "Dịch nghĩa": "đó là ấn tượng đầu tiên tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "첫인상이 좋다",
+      "phrase_vi": "đó là ấn tượng đầu tiên tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3038",
+      "ko": "청구서",
+      "ko_original": "청구서",
+      "vi": "giấy thỉnh cầu, giấy yêu cầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2212,
+        "number": 3038,
+        "original_values": {
+          "STT": 3038,
+          "Từ vựng": "청구서",
+          "Nghĩa tiếng Việt": "giấy thỉnh cầu, giấy yêu cầu",
+          "Cụm từ": "청구서가 오다",
+          "Dịch nghĩa": "tài khoản sẽ đến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "청구서가 오다",
+      "phrase_vi": "tài khoản sẽ đến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3039",
+      "ko": "청소기",
+      "ko_original": "청소기02",
+      "vi": "máy hút bụi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2213,
+        "number": 3039,
+        "original_values": {
+          "STT": 3039,
+          "Từ vựng": "청소기02",
+          "Nghĩa tiếng Việt": "máy hút bụi",
+          "Cụm từ": "청소기를 사다",
+          "Dịch nghĩa": "mua máy hút bụi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "청소기를 사다",
+      "phrase_vi": "mua máy hút bụi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3040",
+      "ko": "청혼",
+      "ko_original": "청혼02",
+      "vi": "sự cầu hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2214,
+        "number": 3040,
+        "original_values": {
+          "STT": 3040,
+          "Từ vựng": "청혼02",
+          "Nghĩa tiếng Việt": "sự cầu hôn",
+          "Cụm từ": "청혼을 거절하다",
+          "Dịch nghĩa": "cô ấy từ chối kết hôn với tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "청혼을 거절하다",
+      "phrase_vi": "cô ấy từ chối kết hôn với tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3041",
+      "ko": "체계",
+      "ko_original": "체계03",
+      "vi": "hệ thống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2215,
+        "number": 3041,
+        "original_values": {
+          "STT": 3041,
+          "Từ vựng": "체계03",
+          "Nghĩa tiếng Việt": "hệ thống",
+          "Cụm từ": "체계가 잡히다",
+          "Dịch nghĩa": "hệ thống hoạt động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "체계가 잡히다",
+      "phrase_vi": "hệ thống hoạt động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3042",
+      "ko": "체력",
+      "ko_original": "체력",
+      "vi": "thể lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2216,
+        "number": 3042,
+        "original_values": {
+          "STT": 3042,
+          "Từ vựng": "체력",
+          "Nghĩa tiếng Việt": "thể lực",
+          "Cụm từ": "체력을 단련하다",
+          "Dịch nghĩa": "rèn luyện thể lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "체력을 단련하다",
+      "phrase_vi": "rèn luyện thể lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3043",
+      "ko": "체면",
+      "ko_original": "체면02",
+      "vi": "thể diện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2217,
+        "number": 3043,
+        "original_values": {
+          "STT": 3043,
+          "Từ vựng": "체면02",
+          "Nghĩa tiếng Việt": "thể diện",
+          "Cụm từ": "체면이 깎이다",
+          "Dịch nghĩa": "mất thể diện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "체면이 깎이다",
+      "phrase_vi": "mất thể diện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3044",
+      "ko": "체온",
+      "ko_original": "체온",
+      "vi": "nhiệt độ cơ thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2218,
+        "number": 3044,
+        "original_values": {
+          "STT": 3044,
+          "Từ vựng": "체온",
+          "Nghĩa tiếng Việt": "nhiệt độ cơ thể",
+          "Cụm từ": "체온이 떨어지다",
+          "Dịch nghĩa": "nhiệt độ cơ thể rơi xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "체온이 떨어지다",
+      "phrase_vi": "nhiệt độ cơ thể rơi xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3045",
+      "ko": "체조",
+      "ko_original": "체조02",
+      "vi": "thể dục dụng cụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2219,
+        "number": 3045,
+        "original_values": {
+          "STT": 3045,
+          "Từ vựng": "체조02",
+          "Nghĩa tiếng Việt": "thể dục dụng cụ",
+          "Cụm từ": "체조 경기",
+          "Dịch nghĩa": "cuộc thi thể dục dụng cụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "체조 경기",
+      "phrase_vi": "cuộc thi thể dục dụng cụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3046",
+      "ko": "체중",
+      "ko_original": "체중01",
+      "vi": "thể trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2220,
+        "number": 3046,
+        "original_values": {
+          "STT": 3046,
+          "Từ vựng": "체중01",
+          "Nghĩa tiếng Việt": "thể trọng",
+          "Cụm từ": "체중을 조절하다",
+          "Dịch nghĩa": "điều chỉnh thể trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "체중을 조절하다",
+      "phrase_vi": "điều chỉnh thể trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3047",
+      "ko": "체험",
+      "ko_original": "체험",
+      "vi": "sự trải nghiệm, điều trải nghiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2221,
+        "number": 3047,
+        "original_values": {
+          "STT": 3047,
+          "Từ vựng": "체험",
+          "Nghĩa tiếng Việt": "sự trải nghiệm, điều trải nghiệm",
+          "Cụm từ": "간접 체험",
+          "Dịch nghĩa": "kinh nghiệm gián tiếp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간접 체험",
+      "phrase_vi": "kinh nghiệm gián tiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3048",
+      "ko": "초가을",
+      "ko_original": "초가을",
+      "vi": "đầu thu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2222,
+        "number": 3048,
+        "original_values": {
+          "STT": 3048,
+          "Từ vựng": "초가을",
+          "Nghĩa tiếng Việt": "đầu thu",
+          "Cụm từ": "초가을 바람",
+          "Dịch nghĩa": "gió đầu thu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초가을 바람",
+      "phrase_vi": "gió đầu thu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3049",
+      "ko": "초겨울",
+      "ko_original": "초겨울",
+      "vi": "đầu đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2223,
+        "number": 3049,
+        "original_values": {
+          "STT": 3049,
+          "Từ vựng": "초겨울",
+          "Nghĩa tiếng Việt": "đầu đông",
+          "Cụm từ": "초겨울 추위",
+          "Dịch nghĩa": "mùa đông quá lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초겨울 추위",
+      "phrase_vi": "mùa đông quá lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3050",
+      "ko": "초급",
+      "ko_original": "초급01",
+      "vi": "sơ cấp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2224,
+        "number": 3050,
+        "original_values": {
+          "STT": 3050,
+          "Từ vựng": "초급01",
+          "Nghĩa tiếng Việt": "sơ cấp",
+          "Cụm từ": "초급 단계",
+          "Dịch nghĩa": "giai đoạn đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초급 단계",
+      "phrase_vi": "giai đoạn đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3051",
+      "ko": "초기",
+      "ko_original": "초기04",
+      "vi": "sơ kì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2225,
+        "number": 3051,
+        "original_values": {
+          "STT": 3051,
+          "Từ vựng": "초기04",
+          "Nghĩa tiếng Việt": "sơ kì",
+          "Cụm từ": "초기 단계",
+          "Dịch nghĩa": "giai đoạn đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초기 단계",
+      "phrase_vi": "giai đoạn đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3052",
+      "ko": "초록",
+      "ko_original": "초록02",
+      "vi": "xanh lục, xanh lá cây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2226,
+        "number": 3052,
+        "original_values": {
+          "STT": 3052,
+          "Từ vựng": "초록02",
+          "Nghĩa tiếng Việt": "xanh lục, xanh lá cây",
+          "Cụm từ": "초록으로 칠하다",
+          "Dịch nghĩa": "màu xanh lá cây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초록으로 칠하다",
+      "phrase_vi": "màu xanh lá cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3053",
+      "ko": "초반",
+      "ko_original": "초반01",
+      "vi": "giai đoạn đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2227,
+        "number": 3053,
+        "original_values": {
+          "STT": 3053,
+          "Từ vựng": "초반01",
+          "Nghĩa tiếng Việt": "giai đoạn đầu",
+          "Cụm từ": "경기 초반",
+          "Dịch nghĩa": "phần đầu trận đấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경기 초반",
+      "phrase_vi": "phần đầu trận đấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3054",
+      "ko": "초보",
+      "ko_original": "초보01",
+      "vi": "sơ bộ, bước đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2228,
+        "number": 3054,
+        "original_values": {
+          "STT": 3054,
+          "Từ vựng": "초보01",
+          "Nghĩa tiếng Việt": "sơ bộ, bước đầu",
+          "Cụm từ": "초보 운전",
+          "Dịch nghĩa": "bắt đầu lái xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초보 운전",
+      "phrase_vi": "bắt đầu lái xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3055",
+      "ko": "초보자",
+      "ko_original": "초보자",
+      "vi": "người mới bắt đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2229,
+        "number": 3055,
+        "original_values": {
+          "STT": 3055,
+          "Từ vựng": "초보자",
+          "Nghĩa tiếng Việt": "người mới bắt đầu",
+          "Cụm từ": "수영 초보자",
+          "Dịch nghĩa": "người mới học bơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "수영 초보자",
+      "phrase_vi": "người mới học bơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3056",
+      "ko": "초봄",
+      "ko_original": "초봄",
+      "vi": "đầu xuân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2230,
+        "number": 3056,
+        "original_values": {
+          "STT": 3056,
+          "Từ vựng": "초봄",
+          "Nghĩa tiếng Việt": "đầu xuân",
+          "Cụm từ": "초봄의 바람",
+          "Dịch nghĩa": "gió mùa xuân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초봄의 바람",
+      "phrase_vi": "gió mùa xuân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3057",
+      "ko": "초승달",
+      "ko_original": "초승달",
+      "vi": "trăng non, trăng lưỡi liềm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2231,
+        "number": 3057,
+        "original_values": {
+          "STT": 3057,
+          "Từ vựng": "초승달",
+          "Nghĩa tiếng Việt": "trăng non, trăng lưỡi liềm",
+          "Cụm từ": "초승달이 뜨다",
+          "Dịch nghĩa": "mặt trăng tròn đang mọc lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초승달이 뜨다",
+      "phrase_vi": "mặt trăng tròn đang mọc lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3058",
+      "ko": "초여름",
+      "ko_original": "초여름",
+      "vi": "đầu hè",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2232,
+        "number": 3058,
+        "original_values": {
+          "STT": 3058,
+          "Từ vựng": "초여름",
+          "Nghĩa tiếng Việt": "đầu hè",
+          "Cụm từ": "초여름 더위",
+          "Dịch nghĩa": "cái nóng đầu hè"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초여름 더위",
+      "phrase_vi": "cái nóng đầu hè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

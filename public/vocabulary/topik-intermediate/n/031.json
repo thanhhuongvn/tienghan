@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-031",
+  "items": [
+    {
+      "id": "topik-intermediate-1581",
+      "ko": "박스",
+      "ko_original": "박스",
+      "vi": "thùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 755,
+        "number": 1581,
+        "original_values": {
+          "STT": 1581,
+          "Từ vựng": "박스",
+          "Nghĩa tiếng Việt": "thùng",
+          "Cụm từ": "박스를 열다",
+          "Dịch nghĩa": "mở thùng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "박스를 열다",
+      "phrase_vi": "mở thùng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1582",
+      "ko": "반값",
+      "ko_original": "반값",
+      "vi": "nửa giá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 756,
+        "number": 1582,
+        "original_values": {
+          "STT": 1582,
+          "Từ vựng": "반값",
+          "Nghĩa tiếng Việt": "nửa giá",
+          "Cụm từ": "반값에 팔다",
+          "Dịch nghĩa": "bán nửa giá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반값에 팔다",
+      "phrase_vi": "bán nửa giá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1583",
+      "ko": "반납",
+      "ko_original": "반납02",
+      "vi": "trả lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 757,
+        "number": 1583,
+        "original_values": {
+          "STT": 1583,
+          "Từ vựng": "반납02",
+          "Nghĩa tiếng Việt": "trả lại",
+          "Cụm từ": "반납 날짜",
+          "Dịch nghĩa": "ngày trả lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반납 날짜",
+      "phrase_vi": "ngày trả lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1584",
+      "ko": "반달",
+      "ko_original": "반달01",
+      "vi": "bán nguyệt, nửa vầng trăng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 758,
+        "number": 1584,
+        "original_values": {
+          "STT": 1584,
+          "Từ vựng": "반달01",
+          "Nghĩa tiếng Việt": "bán nguyệt, nửa vầng trăng",
+          "Cụm từ": "반달이 뜨다",
+          "Dịch nghĩa": "trăng trăng đang mọc lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반달이 뜨다",
+      "phrase_vi": "trăng trăng đang mọc lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1585",
+      "ko": "반대말",
+      "ko_original": "반대말",
+      "vi": "từ trái nghĩa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 759,
+        "number": 1585,
+        "original_values": {
+          "STT": 1585,
+          "Từ vựng": "반대말",
+          "Nghĩa tiếng Việt": "từ trái nghĩa",
+          "Cụm từ": "반대말을 공부하다",
+          "Dịch nghĩa": "học ngược lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반대말을 공부하다",
+      "phrase_vi": "học ngược lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1586",
+      "ko": "반대쪽",
+      "ko_original": "반대쪽",
+      "vi": "phía đối diện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 760,
+        "number": 1586,
+        "original_values": {
+          "STT": 1586,
+          "Từ vựng": "반대쪽",
+          "Nghĩa tiếng Việt": "phía đối diện",
+          "Cụm từ": "반대쪽으로 향하다",
+          "Dịch nghĩa": "hướng về phía đối diện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반대쪽으로 향하다",
+      "phrase_vi": "hướng về phía đối diện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1587",
+      "ko": "반말",
+      "ko_original": "반말",
+      "vi": "lối nói thân mật, lối nói không kính ngữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 761,
+        "number": 1587,
+        "original_values": {
+          "STT": 1587,
+          "Từ vựng": "반말",
+          "Nghĩa tiếng Việt": "lối nói thân mật, lối nói không kính ngữ",
+          "Cụm từ": "반말을 하다",
+          "Dịch nghĩa": "nói bằng lối thân mật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반말을 하다",
+      "phrase_vi": "nói bằng lối thân mật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1588",
+      "ko": "반면",
+      "ko_original": "반면02",
+      "vi": "mặt khác, trái lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 762,
+        "number": 1588,
+        "original_values": {
+          "STT": 1588,
+          "Từ vựng": "반면02",
+          "Nghĩa tiếng Việt": "mặt khác, trái lại",
+          "Cụm từ": "반면에",
+          "Dịch nghĩa": "trái lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반면에",
+      "phrase_vi": "trái lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1589",
+      "ko": "반발",
+      "ko_original": "반발01",
+      "vi": "sự phản bác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 763,
+        "number": 1589,
+        "original_values": {
+          "STT": 1589,
+          "Từ vựng": "반발01",
+          "Nghĩa tiếng Việt": "sự phản bác",
+          "Cụm từ": "반발을 사다",
+          "Dịch nghĩa": "mua phản bác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반발을 사다",
+      "phrase_vi": "mua phản bác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1590",
+      "ko": "반복",
+      "ko_original": "반복01",
+      "vi": "sự lặp lại, sự trùng lặp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 764,
+        "number": 1590,
+        "original_values": {
+          "STT": 1590,
+          "Từ vựng": "반복01",
+          "Nghĩa tiếng Việt": "sự lặp lại, sự trùng lặp",
+          "Cụm từ": "반복 연습",
+          "Dịch nghĩa": "thực hành lặp lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반복 연습",
+      "phrase_vi": "thực hành lặp lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1591",
+      "ko": "반성",
+      "ko_original": "반성01",
+      "vi": "sự thức tỉnh, sự tự kiểm điểm, sự nhìn lại, việc tự suy xét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 765,
+        "number": 1591,
+        "original_values": {
+          "STT": 1591,
+          "Từ vựng": "반성01",
+          "Nghĩa tiếng Việt": "sự thức tỉnh, sự tự kiểm điểm, sự nhìn lại, việc tự suy xét",
+          "Cụm từ": "자기 반성",
+          "Dịch nghĩa": "tự phản xạ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자기 반성",
+      "phrase_vi": "tự phản xạ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1592",
+      "ko": "반영",
+      "ko_original": "반영01",
+      "vi": "sự phản ánh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 766,
+        "number": 1592,
+        "original_values": {
+          "STT": 1592,
+          "Từ vựng": "반영01",
+          "Nghĩa tiếng Việt": "sự phản ánh",
+          "Cụm từ": "반영이 되다",
+          "Dịch nghĩa": "đó là sự phản ánh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반영이 되다",
+      "phrase_vi": "đó là sự phản ánh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1593",
+      "ko": "반응",
+      "ko_original": "반응",
+      "vi": "sự phản ứng, phản ứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 767,
+        "number": 1593,
+        "original_values": {
+          "STT": 1593,
+          "Từ vựng": "반응",
+          "Nghĩa tiếng Việt": "sự phản ứng, phản ứng",
+          "Cụm từ": "반응을 보이다",
+          "Dịch nghĩa": "nhìn lại phản ứng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반응을 보이다",
+      "phrase_vi": "nhìn lại phản ứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1594",
+      "ko": "반장",
+      "ko_original": "반장08",
+      "vi": "lớp trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 768,
+        "number": 1594,
+        "original_values": {
+          "STT": 1594,
+          "Từ vựng": "반장08",
+          "Nghĩa tiếng Việt": "lớp trưởng",
+          "Cụm từ": "반장을 뽑다",
+          "Dịch nghĩa": "bầu lớp trưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반장을 뽑다",
+      "phrase_vi": "bầu lớp trưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1595",
+      "ko": "반죽",
+      "ko_original": "반죽",
+      "vi": "việc nhào bột, bột nhào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 769,
+        "number": 1595,
+        "original_values": {
+          "STT": 1595,
+          "Từ vựng": "반죽",
+          "Nghĩa tiếng Việt": "việc nhào bột, bột nhào",
+          "Cụm từ": "반죽을 만들다",
+          "Dịch nghĩa": "làm nhào bột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반죽을 만들다",
+      "phrase_vi": "làm nhào bột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1596",
+      "ko": "반창고",
+      "ko_original": "반창고",
+      "vi": "băng dính y tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 770,
+        "number": 1596,
+        "original_values": {
+          "STT": 1596,
+          "Từ vựng": "반창고",
+          "Nghĩa tiếng Việt": "băng dính y tế",
+          "Cụm từ": "반창고가 떨어지다",
+          "Dịch nghĩa": "băng dính y tế rơi xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반창고가 떨어지다",
+      "phrase_vi": "băng dính y tế rơi xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1597",
+      "ko": "반팔",
+      "ko_original": "반팔",
+      "vi": "tay ngắn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 771,
+        "number": 1597,
+        "original_values": {
+          "STT": 1597,
+          "Từ vựng": "반팔",
+          "Nghĩa tiếng Việt": "tay ngắn",
+          "Cụm từ": "반팔을 입다",
+          "Dịch nghĩa": "mặc áo ngắn tay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반팔을 입다",
+      "phrase_vi": "mặc áo ngắn tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1598",
+      "ko": "반품",
+      "ko_original": "반품02",
+      "vi": "trả hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 772,
+        "number": 1598,
+        "original_values": {
+          "STT": 1598,
+          "Từ vựng": "반품02",
+          "Nghĩa tiếng Việt": "trả hàng",
+          "Cụm từ": "반품을 요구하다",
+          "Dịch nghĩa": "yêu cầu trả lại hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "반품을 요구하다",
+      "phrase_vi": "yêu cầu trả lại hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1599",
+      "ko": "받침",
+      "ko_original": "받침",
+      "vi": "miếng lót, giá đỡ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 773,
+        "number": 1599,
+        "original_values": {
+          "STT": 1599,
+          "Từ vựng": "받침",
+          "Nghĩa tiếng Việt": "miếng lót, giá đỡ",
+          "Cụm từ": "냄비 받침",
+          "Dịch nghĩa": "miếng lót nồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "냄비 받침",
+      "phrase_vi": "miếng lót nồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1600",
+      "ko": "발걸음",
+      "ko_original": "발걸음",
+      "vi": "bước chân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 774,
+        "number": 1600,
+        "original_values": {
+          "STT": 1600,
+          "Từ vựng": "발걸음",
+          "Nghĩa tiếng Việt": "bước chân",
+          "Cụm từ": "발걸음이 느리다",
+          "Dịch nghĩa": "bước đi chậm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "발걸음이 느리다",
+      "phrase_vi": "bước đi chậm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1601",
+      "ko": "발견",
+      "ko_original": "발견01",
+      "vi": "sự phát kiến. sự khám phá ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 775,
+        "number": 1601,
+        "original_values": {
+          "STT": 1601,
+          "Từ vựng": "발견01",
+          "Nghĩa tiếng Việt": "sự phát kiến. sự khám phá ra",
+          "Cụm từ": "새로운 발견",
+          "Dịch nghĩa": "một phát hiện mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "새로운 발견",
+      "phrase_vi": "một phát hiện mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1602",
+      "ko": "발급",
+      "ko_original": "발급",
+      "vi": "sự cấp phát, sự cấp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 776,
+        "number": 1602,
+        "original_values": {
+          "STT": 1602,
+          "Từ vựng": "발급",
+          "Nghĩa tiếng Việt": "sự cấp phát, sự cấp",
+          "Cụm từ": "카드 발급",
+          "Dịch nghĩa": "việc phát hành thẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "카드 발급",
+      "phrase_vi": "việc phát hành thẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1603",
+      "ko": "발길",
+      "ko_original": "발길",
+      "vi": "bước chân, bước đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 777,
+        "number": 1603,
+        "original_values": {
+          "STT": 1603,
+          "Từ vựng": "발길",
+          "Nghĩa tiếng Việt": "bước chân, bước đi",
+          "Cụm từ": "발길을 돌리다",
+          "Dịch nghĩa": "quay gót"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "발길을 돌리다",
+      "phrase_vi": "quay gót",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1604",
+      "ko": "발꿈치",
+      "ko_original": "발꿈치",
+      "vi": "gót chân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 778,
+        "number": 1604,
+        "original_values": {
+          "STT": 1604,
+          "Từ vựng": "발꿈치",
+          "Nghĩa tiếng Việt": "gót chân",
+          "Cụm từ": "발꿈치를 들다",
+          "Dịch nghĩa": "nhấc gót chân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "발꿈치를 들다",
+      "phrase_vi": "nhấc gót chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1605",
+      "ko": "발끝",
+      "ko_original": "발끝",
+      "vi": "mũi bàn chân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 779,
+        "number": 1605,
+        "original_values": {
+          "STT": 1605,
+          "Từ vựng": "발끝",
+          "Nghĩa tiếng Việt": "mũi bàn chân",
+          "Cụm từ": "발끝으로 서다",
+          "Dịch nghĩa": "đứng trên ngón chân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "발끝으로 서다",
+      "phrase_vi": "đứng trên ngón chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

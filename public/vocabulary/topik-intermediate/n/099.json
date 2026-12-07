@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-099",
+  "items": [
+    {
+      "id": "topik-intermediate-3284",
+      "ko": "할인점",
+      "ko_original": "할인점",
+      "vi": "điểm bán giám giá, cửa hàng bán giảm giá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2458,
+        "number": 3284,
+        "original_values": {
+          "STT": 3284,
+          "Từ vựng": "할인점",
+          "Nghĩa tiếng Việt": "điểm bán giám giá, cửa hàng bán giảm giá",
+          "Cụm từ": "할인점을 이용하다",
+          "Dịch nghĩa": "sử dụng điểm bán giám giá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "할인점을 이용하다",
+      "phrase_vi": "sử dụng điểm bán giám giá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3285",
+      "ko": "합격",
+      "ko_original": "합격",
+      "vi": "sự đỗ, sự đạt (tiêu chuẩn, qui định)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2459,
+        "number": 3285,
+        "original_values": {
+          "STT": 3285,
+          "Từ vựng": "합격",
+          "Nghĩa tiếng Việt": "sự đỗ, sự đạt (tiêu chuẩn, qui định)",
+          "Cụm từ": "면접 합격",
+          "Dịch nghĩa": "đăng ký phỏng vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면접 합격",
+      "phrase_vi": "đăng ký phỏng vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3286",
+      "ko": "합격자",
+      "ko_original": "합격자",
+      "vi": "người đỗ, người đạt (tiêu chuẩn, qui định)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2460,
+        "number": 3286,
+        "original_values": {
+          "STT": 3286,
+          "Từ vựng": "합격자",
+          "Nghĩa tiếng Việt": "người đỗ, người đạt (tiêu chuẩn, qui định)",
+          "Cụm từ": "합격자를 발표하다",
+          "Dịch nghĩa": "công bố những người cuối cùng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "합격자를 발표하다",
+      "phrase_vi": "công bố những người cuối cùng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3287",
+      "ko": "합계",
+      "ko_original": "합계01",
+      "vi": "tổng, tổng số",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2461,
+        "number": 3287,
+        "original_values": {
+          "STT": 3287,
+          "Từ vựng": "합계01",
+          "Nghĩa tiếng Việt": "tổng, tổng số",
+          "Cụm từ": "합계를 내다",
+          "Dịch nghĩa": "tính tổng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "합계를 내다",
+      "phrase_vi": "tính tổng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3288",
+      "ko": "합의",
+      "ko_original": "합의01",
+      "vi": "sự thỏa thuận, thỏa thuận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2462,
+        "number": 3288,
+        "original_values": {
+          "STT": 3288,
+          "Từ vựng": "합의01",
+          "Nghĩa tiếng Việt": "sự thỏa thuận, thỏa thuận",
+          "Cụm từ": "합의를 보다",
+          "Dịch nghĩa": "thay vì thỏa thuận,"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "합의를 보다",
+      "phrase_vi": "thay vì thỏa thuận,",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3289",
+      "ko": "항공료",
+      "ko_original": "항공료",
+      "vi": "phí hàng không",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2463,
+        "number": 3289,
+        "original_values": {
+          "STT": 3289,
+          "Từ vựng": "항공료",
+          "Nghĩa tiếng Việt": "phí hàng không",
+          "Cụm từ": "항공료가 오르다",
+          "Dịch nghĩa": "các chuyến bay đang tăng lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "항공료가 오르다",
+      "phrase_vi": "các chuyến bay đang tăng lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3290",
+      "ko": "항공편",
+      "ko_original": "항공편",
+      "vi": "chuyến bay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2464,
+        "number": 3290,
+        "original_values": {
+          "STT": 3290,
+          "Từ vựng": "항공편",
+          "Nghĩa tiếng Việt": "chuyến bay",
+          "Cụm từ": "항공편을 알아보다",
+          "Dịch nghĩa": "tìm hiểu các chuyến bay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "항공편을 알아보다",
+      "phrase_vi": "tìm hiểu các chuyến bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3291",
+      "ko": "항의",
+      "ko_original": "항의01",
+      "vi": "phản đối, khiếu nại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2465,
+        "number": 3291,
+        "original_values": {
+          "STT": 3291,
+          "Từ vựng": "항의01",
+          "Nghĩa tiếng Việt": "phản đối, khiếu nại",
+          "Cụm từ": "항의 전화",
+          "Dịch nghĩa": "cuộc gọi khiếu nại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "항의 전화",
+      "phrase_vi": "cuộc gọi khiếu nại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3292",
+      "ko": "해",
+      "ko_original": "해11",
+      "vi": "sự tổn thất, sự hư hại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2466,
+        "number": 3292,
+        "original_values": {
+          "STT": 3292,
+          "Từ vựng": "해11",
+          "Nghĩa tiếng Việt": "sự tổn thất, sự hư hại",
+          "Cụm từ": "해를 끼치다",
+          "Dịch nghĩa": "đau lắm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해를 끼치다",
+      "phrase_vi": "đau lắm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3293",
+      "ko": "해결",
+      "ko_original": "해결02",
+      "vi": "sự giải quyết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2467,
+        "number": 3293,
+        "original_values": {
+          "STT": 3293,
+          "Từ vựng": "해결02",
+          "Nghĩa tiếng Việt": "sự giải quyết",
+          "Cụm từ": "문제 해결",
+          "Dịch nghĩa": "giải quyết vấn đề"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문제 해결",
+      "phrase_vi": "giải quyết vấn đề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3294",
+      "ko": "해결책",
+      "ko_original": "해결책",
+      "vi": "giải pháp, biện pháp giải quyết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2468,
+        "number": 3294,
+        "original_values": {
+          "STT": 3294,
+          "Từ vựng": "해결책",
+          "Nghĩa tiếng Việt": "giải pháp, biện pháp giải quyết",
+          "Cụm từ": "해결책을 마련하다",
+          "Dịch nghĩa": "chuẩn bị giải pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해결책을 마련하다",
+      "phrase_vi": "chuẩn bị giải pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3295",
+      "ko": "해당",
+      "ko_original": "해당05",
+      "vi": "cái tương ứng, cái thuộc vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2469,
+        "number": 3295,
+        "original_values": {
+          "STT": 3295,
+          "Từ vựng": "해당05",
+          "Nghĩa tiếng Việt": "cái tương ứng, cái thuộc vào",
+          "Cụm từ": "해당 부서",
+          "Dịch nghĩa": "phòng đó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해당 부서",
+      "phrase_vi": "phòng đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3296",
+      "ko": "해돋이",
+      "ko_original": "해돋이",
+      "vi": "cảnh mặt trời mọc, bình minh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2470,
+        "number": 3296,
+        "original_values": {
+          "STT": 3296,
+          "Từ vựng": "해돋이",
+          "Nghĩa tiếng Việt": "cảnh mặt trời mọc, bình minh",
+          "Cụm từ": "해돋이를 감상하다",
+          "Dịch nghĩa": "ngắm mặt trời mọc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해돋이를 감상하다",
+      "phrase_vi": "ngắm mặt trời mọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3297",
+      "ko": "해물",
+      "ko_original": "해물",
+      "vi": "sản vật biển, đồ biển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2471,
+        "number": 3297,
+        "original_values": {
+          "STT": 3297,
+          "Từ vựng": "해물",
+          "Nghĩa tiếng Việt": "sản vật biển, đồ biển",
+          "Cụm từ": "해물으로 요리를 만들다",
+          "Dịch nghĩa": "nấu ăn từ hải sản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해물으로 요리를 만들다",
+      "phrase_vi": "nấu ăn từ hải sản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3298",
+      "ko": "해방",
+      "ko_original": "해방05",
+      "vi": "sự giải phóng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2472,
+        "number": 3298,
+        "original_values": {
+          "STT": 3298,
+          "Từ vựng": "해방05",
+          "Nghĩa tiếng Việt": "sự giải phóng",
+          "Cụm từ": "해방을 맞이하다",
+          "Dịch nghĩa": "sắp được giải phóng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해방을 맞이하다",
+      "phrase_vi": "sắp được giải phóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3299",
+      "ko": "해변",
+      "ko_original": "해변",
+      "vi": "bờ biển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2473,
+        "number": 3299,
+        "original_values": {
+          "STT": 3299,
+          "Từ vựng": "해변",
+          "Nghĩa tiếng Việt": "bờ biển",
+          "Cụm từ": "해변을 거닐다",
+          "Dịch nghĩa": "đi dạo trên bãi biển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해변을 거닐다",
+      "phrase_vi": "đi dạo trên bãi biển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3300",
+      "ko": "해산물",
+      "ko_original": "해산물",
+      "vi": "hải sản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2474,
+        "number": 3300,
+        "original_values": {
+          "STT": 3300,
+          "Từ vựng": "해산물",
+          "Nghĩa tiếng Việt": "hải sản",
+          "Cụm từ": "해산물을 맛보다",
+          "Dịch nghĩa": "nó tốt hơn hải sản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해산물을 맛보다",
+      "phrase_vi": "nó tốt hơn hải sản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3301",
+      "ko": "해석",
+      "ko_original": "해석04",
+      "vi": "việc giải nghĩa, việc giải thích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2475,
+        "number": 3301,
+        "original_values": {
+          "STT": 3301,
+          "Từ vựng": "해석04",
+          "Nghĩa tiếng Việt": "việc giải nghĩa, việc giải thích",
+          "Cụm từ": "영어 해석",
+          "Dịch nghĩa": "dịch tiếng Anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영어 해석",
+      "phrase_vi": "dịch tiếng Anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3302",
+      "ko": "해설",
+      "ko_original": "해설03",
+      "vi": "sự diễn giải, sự chú giải",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2476,
+        "number": 3302,
+        "original_values": {
+          "STT": 3302,
+          "Từ vựng": "해설03",
+          "Nghĩa tiếng Việt": "sự diễn giải, sự chú giải",
+          "Cụm từ": "정답 해설",
+          "Dịch nghĩa": "câu trả lời chính xác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정답 해설",
+      "phrase_vi": "câu trả lời chính xác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3303",
+      "ko": "해소",
+      "ko_original": "해소03",
+      "vi": "sự giải tỏa, sự hủy bỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2477,
+        "number": 3303,
+        "original_values": {
+          "STT": 3303,
+          "Từ vựng": "해소03",
+          "Nghĩa tiếng Việt": "sự giải tỏa, sự hủy bỏ",
+          "Cụm từ": "스트레스 해소",
+          "Dịch nghĩa": "nó làm giảm căng thẳng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "스트레스 해소",
+      "phrase_vi": "nó làm giảm căng thẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3304",
+      "ko": "해수욕장",
+      "ko_original": "해수욕장",
+      "vi": "bãi tắm biển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2478,
+        "number": 3304,
+        "original_values": {
+          "STT": 3304,
+          "Từ vựng": "해수욕장",
+          "Nghĩa tiếng Việt": "bãi tắm biển",
+          "Cụm từ": "해수욕장을 개장하다",
+          "Dịch nghĩa": "mở cửa bãi tắm biển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해수욕장을 개장하다",
+      "phrase_vi": "mở cửa bãi tắm biển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3305",
+      "ko": "해안",
+      "ko_original": "해안02",
+      "vi": "bờ biển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2479,
+        "number": 3305,
+        "original_values": {
+          "STT": 3305,
+          "Từ vựng": "해안02",
+          "Nghĩa tiếng Việt": "bờ biển",
+          "Cụm từ": "해안 지방",
+          "Dịch nghĩa": "khu vực ven biển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "해안 지방",
+      "phrase_vi": "khu vực ven biển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3306",
+      "ko": "핵심",
+      "ko_original": "핵심",
+      "vi": "cốt lõi, trọng tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2480,
+        "number": 3306,
+        "original_values": {
+          "STT": 3306,
+          "Từ vựng": "핵심",
+          "Nghĩa tiếng Việt": "cốt lõi, trọng tâm",
+          "Cụm từ": "핵심이 되다",
+          "Dịch nghĩa": "trở thành trọng tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "핵심이 되다",
+      "phrase_vi": "trở thành trọng tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3307",
+      "ko": "핸드백",
+      "ko_original": "핸드백",
+      "vi": "túi xách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2481,
+        "number": 3307,
+        "original_values": {
+          "STT": 3307,
+          "Từ vựng": "핸드백",
+          "Nghĩa tiếng Việt": "túi xách",
+          "Cụm từ": "핸드백을 메다",
+          "Dịch nghĩa": "lấy túi xách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "핸드백을 메다",
+      "phrase_vi": "lấy túi xách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3308",
+      "ko": "햇볕",
+      "ko_original": "햇볕",
+      "vi": "ánh nắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2482,
+        "number": 3308,
+        "original_values": {
+          "STT": 3308,
+          "Từ vựng": "햇볕",
+          "Nghĩa tiếng Việt": "ánh nắng",
+          "Cụm từ": "햇볕을 쬐다",
+          "Dịch nghĩa": "phơi nắng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "햇볕을 쬐다",
+      "phrase_vi": "phơi nắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

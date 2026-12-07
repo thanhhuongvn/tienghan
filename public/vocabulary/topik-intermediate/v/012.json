@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-012",
+  "items": [
+    {
+      "id": "topik-intermediate-281",
+      "ko": "머무르다",
+      "ko_original": "머무르다",
+      "vi": "lưu lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 282,
+        "number": 281,
+        "original_values": {
+          "STT": 281,
+          "Từ vựng": "머무르다",
+          "Nghĩa tiếng Việt": "lưu lại",
+          "Cụm từ": "호텔에서 머무르다",
+          "Dịch nghĩa": "ở khách sạn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "호텔에서 머무르다",
+      "phrase_vi": "ở khách sạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-282",
+      "ko": "머물다",
+      "ko_original": "머물다",
+      "vi": "chững lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 283,
+        "number": 282,
+        "original_values": {
+          "STT": 282,
+          "Từ vựng": "머물다",
+          "Nghĩa tiếng Việt": "chững lại",
+          "Cụm từ": "휴게소에 머물다",
+          "Dịch nghĩa": "ở nhà vệ sinh"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "휴게소에 머물다",
+      "phrase_vi": "ở nhà vệ sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-283",
+      "ko": "머뭇거리다",
+      "ko_original": "머뭇거리다",
+      "vi": "ngập ngừng, do dự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 284,
+        "number": 283,
+        "original_values": {
+          "STT": 283,
+          "Từ vựng": "머뭇거리다",
+          "Nghĩa tiếng Việt": "ngập ngừng, do dự",
+          "Cụm từ": "말을 머뭇거리다",
+          "Dịch nghĩa": "ngập ngừng khi nói"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "말을 머뭇거리다",
+      "phrase_vi": "ngập ngừng khi nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-284",
+      "ko": "먹고살다",
+      "ko_original": "먹고살다",
+      "vi": "sống, kiếm sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 285,
+        "number": 284,
+        "original_values": {
+          "STT": 284,
+          "Từ vựng": "먹고살다",
+          "Nghĩa tiếng Việt": "sống, kiếm sống",
+          "Cụm từ": "겨우 먹고살다",
+          "Dịch nghĩa": "chật vật kiếm sống"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "겨우 먹고살다",
+      "phrase_vi": "chật vật kiếm sống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-285",
+      "ko": "먹이다",
+      "ko_original": "먹이다",
+      "vi": "cho ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 286,
+        "number": 285,
+        "original_values": {
+          "STT": 285,
+          "Từ vựng": "먹이다",
+          "Nghĩa tiếng Việt": "cho ăn",
+          "Cụm từ": "밥을 먹이다",
+          "Dịch nghĩa": "cho ăn cơm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밥을 먹이다",
+      "phrase_vi": "cho ăn cơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-286",
+      "ko": "먹히다",
+      "ko_original": "먹히다",
+      "vi": "bị ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 287,
+        "number": 286,
+        "original_values": {
+          "STT": 286,
+          "Từ vựng": "먹히다",
+          "Nghĩa tiếng Việt": "bị ăn",
+          "Cụm từ": "양이 늑대에게 먹히다",
+          "Dịch nghĩa": "con cừu ăn sói"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "양이 늑대에게 먹히다",
+      "phrase_vi": "con cừu ăn sói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-287",
+      "ko": "멀어지다",
+      "ko_original": "멀어지다",
+      "vi": "trở nên xa cách, trở nên xa lạ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 288,
+        "number": 287,
+        "original_values": {
+          "STT": 287,
+          "Từ vựng": "멀어지다",
+          "Nghĩa tiếng Việt": "trở nên xa cách, trở nên xa lạ",
+          "Cụm từ": "친구와 멀어지다",
+          "Dịch nghĩa": "anh đi xa bạn bè"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "친구와 멀어지다",
+      "phrase_vi": "anh đi xa bạn bè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-288",
+      "ko": "멎다",
+      "ko_original": "멎다01",
+      "vi": "(mưa) tạnh, (tuyết) ngừng rơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 289,
+        "number": 288,
+        "original_values": {
+          "STT": 288,
+          "Từ vựng": "멎다01",
+          "Nghĩa tiếng Việt": "(mưa) tạnh, (tuyết) ngừng rơi",
+          "Cụm từ": "비바람이 멎다",
+          "Dịch nghĩa": "gió đang thổi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "비바람이 멎다",
+      "phrase_vi": "gió đang thổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-289",
+      "ko": "메우다",
+      "ko_original": "메우다02",
+      "vi": "lấp, bịt kín",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 290,
+        "number": 289,
+        "original_values": {
+          "STT": 289,
+          "Từ vựng": "메우다02",
+          "Nghĩa tiếng Việt": "lấp, bịt kín",
+          "Cụm từ": "구멍을 메우다",
+          "Dịch nghĩa": "bịt lỗ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "구멍을 메우다",
+      "phrase_vi": "bịt lỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-290",
+      "ko": "면하다",
+      "ko_original": "면하다01",
+      "vi": "miễn (trách nhiệm, nghĩa vụ)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 291,
+        "number": 290,
+        "original_values": {
+          "STT": 290,
+          "Từ vựng": "면하다01",
+          "Nghĩa tiếng Việt": "miễn (trách nhiệm, nghĩa vụ)",
+          "Cụm từ": "책임을 면하다",
+          "Dịch nghĩa": "không chịu trách nhiệm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "책임을 면하다",
+      "phrase_vi": "không chịu trách nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-291",
+      "ko": "모여들다",
+      "ko_original": "모여들다",
+      "vi": "tụ tập vào, tập hợp vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 292,
+        "number": 291,
+        "original_values": {
+          "STT": 291,
+          "Từ vựng": "모여들다",
+          "Nghĩa tiếng Việt": "tụ tập vào, tập hợp vào",
+          "Cụm từ": "구름처럼 모여들다",
+          "Dịch nghĩa": "chúng tập hợp như mây"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "구름처럼 모여들다",
+      "phrase_vi": "chúng tập hợp như mây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-292",
+      "ko": "몰다",
+      "ko_original": "몰다01",
+      "vi": "dồn vào, đẩy vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 293,
+        "number": 292,
+        "original_values": {
+          "STT": 292,
+          "Từ vựng": "몰다01",
+          "Nghĩa tiếng Việt": "dồn vào, đẩy vào",
+          "Cụm từ": "구석으로 몰다",
+          "Dịch nghĩa": "lái xe tới góc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "구석으로 몰다",
+      "phrase_vi": "lái xe tới góc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-293",
+      "ko": "몰라보다",
+      "ko_original": "몰라보다",
+      "vi": "không nhìn ra, không nhận thấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 294,
+        "number": 293,
+        "original_values": {
+          "STT": 293,
+          "Từ vựng": "몰라보다",
+          "Nghĩa tiếng Việt": "không nhìn ra, không nhận thấy",
+          "Cụm từ": "몰라보게 변하다",
+          "Dịch nghĩa": "không biết, nó đang thay đổi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "몰라보게 변하다",
+      "phrase_vi": "không biết, nó đang thay đổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-294",
+      "ko": "몰려들다",
+      "ko_original": "몰려들다",
+      "vi": "kéo đến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 295,
+        "number": 294,
+        "original_values": {
+          "STT": 294,
+          "Từ vựng": "몰려들다",
+          "Nghĩa tiếng Việt": "kéo đến",
+          "Cụm từ": "사람들이 몰려들다",
+          "Dịch nghĩa": "mọi người đang đổ xô"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "사람들이 몰려들다",
+      "phrase_vi": "mọi người đang đổ xô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-295",
+      "ko": "몰려오다",
+      "ko_original": "몰려오다",
+      "vi": "đổ tới, ùn ùn kéo đến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 296,
+        "number": 295,
+        "original_values": {
+          "STT": 295,
+          "Từ vựng": "몰려오다",
+          "Nghĩa tiếng Việt": "đổ tới, ùn ùn kéo đến",
+          "Cụm từ": "피서객들이 몰려오다",
+          "Dịch nghĩa": "khách tránh nóng ùn ùn kéo đến"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "피서객들이 몰려오다",
+      "phrase_vi": "khách tránh nóng ùn ùn kéo đến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-296",
+      "ko": "몰리다",
+      "ko_original": "몰리다01",
+      "vi": "bị dồn, bị ép",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 297,
+        "number": 296,
+        "original_values": {
+          "STT": 296,
+          "Từ vựng": "몰리다01",
+          "Nghĩa tiếng Việt": "bị dồn, bị ép",
+          "Cụm từ": "구석으로 몰리다",
+          "Dịch nghĩa": "đến góc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "구석으로 몰리다",
+      "phrase_vi": "đến góc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-297",
+      "ko": "무너지다",
+      "ko_original": "무너지다",
+      "vi": "gãy đổ, sụp đổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 298,
+        "number": 297,
+        "original_values": {
+          "STT": 297,
+          "Từ vựng": "무너지다",
+          "Nghĩa tiếng Việt": "gãy đổ, sụp đổ",
+          "Cụm từ": "건물이 무너지다",
+          "Dịch nghĩa": "tòa nhà sụp đổ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "건물이 무너지다",
+      "phrase_vi": "tòa nhà sụp đổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-298",
+      "ko": "무서워하다",
+      "ko_original": "무서워하다",
+      "vi": "sợ, thấy sợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 299,
+        "number": 298,
+        "original_values": {
+          "STT": 298,
+          "Từ vựng": "무서워하다",
+          "Nghĩa tiếng Việt": "sợ, thấy sợ",
+          "Cụm từ": "사람을 무서워하다",
+          "Dịch nghĩa": "sợ con người"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "사람을 무서워하다",
+      "phrase_vi": "sợ con người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-299",
+      "ko": "묵다",
+      "ko_original": "묵다02",
+      "vi": "lưu lại, ở lại, nghỉ lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 300,
+        "number": 299,
+        "original_values": {
+          "STT": 299,
+          "Từ vựng": "묵다02",
+          "Nghĩa tiếng Việt": "lưu lại, ở lại, nghỉ lại",
+          "Cụm từ": "호텔에서 묵다",
+          "Dịch nghĩa": "ở khách sạn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "호텔에서 묵다",
+      "phrase_vi": "ở khách sạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-300",
+      "ko": "묶다",
+      "ko_original": "묶다",
+      "vi": "thắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 301,
+        "number": 300,
+        "original_values": {
+          "STT": 300,
+          "Từ vựng": "묶다",
+          "Nghĩa tiếng Việt": "thắt",
+          "Cụm từ": "끈을 묶다",
+          "Dịch nghĩa": "buộc dây"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "끈을 묶다",
+      "phrase_vi": "buộc dây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-301",
+      "ko": "묶이다",
+      "ko_original": "묶이다",
+      "vi": "được thắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 302,
+        "number": 301,
+        "original_values": {
+          "STT": 301,
+          "Từ vựng": "묶이다",
+          "Nghĩa tiếng Việt": "được thắt",
+          "Cụm từ": "끈이 묶이다",
+          "Dịch nghĩa": "sợi dây đã bị ràng buộc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "끈이 묶이다",
+      "phrase_vi": "sợi dây đã bị ràng buộc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-302",
+      "ko": "묻다",
+      "ko_original": "묻다01",
+      "vi": "vấy, bám",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 303,
+        "number": 302,
+        "original_values": {
+          "STT": 302,
+          "Từ vựng": "묻다01",
+          "Nghĩa tiếng Việt": "vấy, bám",
+          "Cụm từ": "때가 묻다",
+          "Dịch nghĩa": "tự hỏi giờ là mấy giờ rồi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "때가 묻다",
+      "phrase_vi": "tự hỏi giờ là mấy giờ rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-303",
+      "ko": "묻다",
+      "ko_original": "묻다02",
+      "vi": "chôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 304,
+        "number": 303,
+        "original_values": {
+          "STT": 303,
+          "Từ vựng": "묻다02",
+          "Nghĩa tiếng Việt": "chôn",
+          "Cụm từ": "시체를 묻다",
+          "Dịch nghĩa": "chôn thi thể"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "시체를 묻다",
+      "phrase_vi": "chôn thi thể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-304",
+      "ko": "묻히다",
+      "ko_original": "묻히다01",
+      "vi": "làm dính, làm vấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 305,
+        "number": 304,
+        "original_values": {
+          "STT": 304,
+          "Từ vựng": "묻히다01",
+          "Nghĩa tiếng Việt": "làm dính, làm vấy",
+          "Cụm từ": "손에 물을 묻히다",
+          "Dịch nghĩa": "anh ta có nước trên tay"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "손에 물을 묻히다",
+      "phrase_vi": "anh ta có nước trên tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-305",
+      "ko": "묻히다",
+      "ko_original": "묻히다02",
+      "vi": "bị chôn giấu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 306,
+        "number": 305,
+        "original_values": {
+          "STT": 305,
+          "Từ vựng": "묻히다02",
+          "Nghĩa tiếng Việt": "bị chôn giấu",
+          "Cụm từ": "땅에 묻히다",
+          "Dịch nghĩa": "được chôn cất trong đất"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "땅에 묻히다",
+      "phrase_vi": "được chôn cất trong đất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-033",
+  "items": [
+    {
+      "id": "topik-intermediate-1631",
+      "ko": "방울",
+      "ko_original": "방울01",
+      "vi": "giọt (chất lỏng)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 805,
+        "number": 1631,
+        "original_values": {
+          "STT": 1631,
+          "Từ vựng": "방울01",
+          "Nghĩa tiếng Việt": "giọt (chất lỏng)",
+          "Cụm từ": "방울이 맺히다",
+          "Dịch nghĩa": "đọng thành giọt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "방울이 맺히다",
+      "phrase_vi": "đọng thành giọt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1632",
+      "ko": "방지",
+      "ko_original": "방지04",
+      "vi": "sự phòng tránh, sự đề phòng, sự phòng ngừa, sự phòng bị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 806,
+        "number": 1632,
+        "original_values": {
+          "STT": 1632,
+          "Từ vựng": "방지04",
+          "Nghĩa tiếng Việt": "sự phòng tránh, sự đề phòng, sự phòng ngừa, sự phòng bị",
+          "Cụm từ": "사고 방지",
+          "Dịch nghĩa": "phòng ngừa tai nạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사고 방지",
+      "phrase_vi": "phòng ngừa tai nạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1633",
+      "ko": "방해",
+      "ko_original": "방해01",
+      "vi": "cản trở, quấy rầy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 807,
+        "number": 1633,
+        "original_values": {
+          "STT": 1633,
+          "Từ vựng": "방해01",
+          "Nghĩa tiếng Việt": "cản trở, quấy rầy",
+          "Cụm từ": "방해를 받다",
+          "Dịch nghĩa": "bị cản trở"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "방해를 받다",
+      "phrase_vi": "bị cản trở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1634",
+      "ko": "배경",
+      "ko_original": "배경01",
+      "vi": "nền, cảnh nền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 808,
+        "number": 1634,
+        "original_values": {
+          "STT": 1634,
+          "Từ vựng": "배경01",
+          "Nghĩa tiếng Việt": "nền, cảnh nền",
+          "Cụm từ": "배경이 좋다",
+          "Dịch nghĩa": "nền tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배경이 좋다",
+      "phrase_vi": "nền tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1635",
+      "ko": "배구",
+      "ko_original": "배구05",
+      "vi": "môn bóng chuyền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 809,
+        "number": 1635,
+        "original_values": {
+          "STT": 1635,
+          "Từ vựng": "배구05",
+          "Nghĩa tiếng Việt": "môn bóng chuyền",
+          "Cụm từ": "배구 선수",
+          "Dịch nghĩa": "một cầu thủ bóng chuyền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배구 선수",
+      "phrase_vi": "một cầu thủ bóng chuyền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1636",
+      "ko": "배꼽",
+      "ko_original": "배꼽",
+      "vi": "rốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 810,
+        "number": 1636,
+        "original_values": {
+          "STT": 1636,
+          "Từ vựng": "배꼽",
+          "Nghĩa tiếng Việt": "rốn",
+          "Cụm từ": "배꼽을 잡다",
+          "Dịch nghĩa": "bắt rốn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배꼽을 잡다",
+      "phrase_vi": "bắt rốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1637",
+      "ko": "배낭",
+      "ko_original": "배낭01",
+      "vi": "ba lô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 811,
+        "number": 1637,
+        "original_values": {
+          "STT": 1637,
+          "Từ vựng": "배낭01",
+          "Nghĩa tiếng Việt": "ba lô",
+          "Cụm từ": "배낭을 메다",
+          "Dịch nghĩa": "đeo ba lô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배낭을 메다",
+      "phrase_vi": "đeo ba lô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1638",
+      "ko": "배낭여행",
+      "ko_original": "배낭여행",
+      "vi": "du lịch ba lô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 812,
+        "number": 1638,
+        "original_values": {
+          "STT": 1638,
+          "Từ vựng": "배낭여행",
+          "Nghĩa tiếng Việt": "du lịch ba lô",
+          "Cụm từ": "배낭여행을 떠나다",
+          "Dịch nghĩa": "rời du lịch ba lô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배낭여행을 떠나다",
+      "phrase_vi": "rời du lịch ba lô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1639",
+      "ko": "배려",
+      "ko_original": "배려02",
+      "vi": "sự quan tâm, chu đáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 813,
+        "number": 1639,
+        "original_values": {
+          "STT": 1639,
+          "Từ vựng": "배려02",
+          "Nghĩa tiếng Việt": "sự quan tâm, chu đáo",
+          "Cụm từ": "세심한 배려",
+          "Dịch nghĩa": "sự quan tâm chu đáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "세심한 배려",
+      "phrase_vi": "sự quan tâm chu đáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1640",
+      "ko": "배송",
+      "ko_original": "배송04",
+      "vi": "sự vận chuyển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 814,
+        "number": 1640,
+        "original_values": {
+          "STT": 1640,
+          "Từ vựng": "배송04",
+          "Nghĩa tiếng Việt": "sự vận chuyển",
+          "Cụm từ": "배송이 빠르다",
+          "Dịch nghĩa": "chuyển nhanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배송이 빠르다",
+      "phrase_vi": "chuyển nhanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1641",
+      "ko": "배우자",
+      "ko_original": "배우자02",
+      "vi": "người bạn đời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 815,
+        "number": 1641,
+        "original_values": {
+          "STT": 1641,
+          "Từ vựng": "배우자02",
+          "Nghĩa tiếng Việt": "người bạn đời",
+          "Cụm từ": "배우자를 만나다",
+          "Dịch nghĩa": "gặp người bạn đời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배우자를 만나다",
+      "phrase_vi": "gặp người bạn đời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1642",
+      "ko": "배웅",
+      "ko_original": "배웅",
+      "vi": "sự tiễn, sự đưa tiễn, sự tiễn đưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 816,
+        "number": 1642,
+        "original_values": {
+          "STT": 1642,
+          "Từ vựng": "배웅",
+          "Nghĩa tiếng Việt": "sự tiễn, sự đưa tiễn, sự tiễn đưa",
+          "Cụm từ": "배웅을 나가다",
+          "Dịch nghĩa": "ra khỏi thuyền rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배웅을 나가다",
+      "phrase_vi": "ra khỏi thuyền rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1643",
+      "ko": "배치",
+      "ko_original": "배치03",
+      "vi": "bố trí, bày biện, sắp đặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 817,
+        "number": 1643,
+        "original_values": {
+          "STT": 1643,
+          "Từ vựng": "배치03",
+          "Nghĩa tiếng Việt": "bố trí, bày biện, sắp đặt",
+          "Cụm từ": "자리 배치",
+          "Dịch nghĩa": "đặt chỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자리 배치",
+      "phrase_vi": "đặt chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1644",
+      "ko": "배터리",
+      "ko_original": "배터리01",
+      "vi": "pin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 818,
+        "number": 1644,
+        "original_values": {
+          "STT": 1644,
+          "Từ vựng": "배터리01",
+          "Nghĩa tiếng Việt": "pin",
+          "Cụm từ": "배터리를 충전하다",
+          "Dịch nghĩa": "sạc pin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배터리를 충전하다",
+      "phrase_vi": "sạc pin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1645",
+      "ko": "배편",
+      "ko_original": "배편",
+      "vi": "chuyến tàu, đường tàu thủy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 819,
+        "number": 1645,
+        "original_values": {
+          "STT": 1645,
+          "Từ vựng": "배편",
+          "Nghĩa tiếng Việt": "chuyến tàu, đường tàu thủy",
+          "Cụm từ": "배편으로 보내다",
+          "Dịch nghĩa": "gửi bằng tàu thủy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배편으로 보내다",
+      "phrase_vi": "gửi bằng tàu thủy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1646",
+      "ko": "백",
+      "ko_original": "백08",
+      "vi": "(bag) túi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 820,
+        "number": 1646,
+        "original_values": {
+          "STT": 1646,
+          "Từ vựng": "백08",
+          "Nghĩa tiếng Việt": "(bag) túi",
+          "Cụm từ": "백에 넣다",
+          "Dịch nghĩa": "cho (bag) túi vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "백에 넣다",
+      "phrase_vi": "cho (bag) túi vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1647",
+      "ko": "뱃속",
+      "ko_original": "뱃속",
+      "vi": "lòng dạ, trong lòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 821,
+        "number": 1647,
+        "original_values": {
+          "STT": 1647,
+          "Từ vựng": "뱃속",
+          "Nghĩa tiếng Việt": "lòng dạ, trong lòng",
+          "Cụm từ": "뱃속을 모르다",
+          "Dịch nghĩa": "anh không biết cái gì trong bụng anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뱃속을 모르다",
+      "phrase_vi": "anh không biết cái gì trong bụng anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1648",
+      "ko": "버섯",
+      "ko_original": "버섯02",
+      "vi": "nấm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 822,
+        "number": 1648,
+        "original_values": {
+          "STT": 1648,
+          "Từ vựng": "버섯02",
+          "Nghĩa tiếng Việt": "nấm",
+          "Cụm từ": "버섯을 재배하다",
+          "Dịch nghĩa": "trồng nấm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "버섯을 재배하다",
+      "phrase_vi": "trồng nấm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1649",
+      "ko": "버터",
+      "ko_original": "버터",
+      "vi": "bơ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 823,
+        "number": 1649,
+        "original_values": {
+          "STT": 1649,
+          "Từ vựng": "버터",
+          "Nghĩa tiếng Việt": "bơ",
+          "Cụm từ": "버터를 바르다",
+          "Dịch nghĩa": "đặt bơ lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "버터를 바르다",
+      "phrase_vi": "đặt bơ lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1650",
+      "ko": "버튼",
+      "ko_original": "버튼",
+      "vi": "công tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 824,
+        "number": 1650,
+        "original_values": {
+          "STT": 1650,
+          "Từ vựng": "버튼",
+          "Nghĩa tiếng Việt": "công tắc",
+          "Cụm từ": "버튼을 누르다",
+          "Dịch nghĩa": "ấn công tắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "버튼을 누르다",
+      "phrase_vi": "ấn công tắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1651",
+      "ko": "번개",
+      "ko_original": "번개01",
+      "vi": "tia chớp, sét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 825,
+        "number": 1651,
+        "original_values": {
+          "STT": 1651,
+          "Từ vựng": "번개01",
+          "Nghĩa tiếng Việt": "tia chớp, sét",
+          "Cụm từ": "번개를 맞다",
+          "Dịch nghĩa": "bị sét đánh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "번개를 맞다",
+      "phrase_vi": "bị sét đánh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1652",
+      "ko": "번역",
+      "ko_original": "번역",
+      "vi": "việc biên dịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 826,
+        "number": 1652,
+        "original_values": {
+          "STT": 1652,
+          "Từ vựng": "번역",
+          "Nghĩa tiếng Việt": "việc biên dịch",
+          "Cụm từ": "번역을 하다",
+          "Dịch nghĩa": "làm việc dịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "번역을 하다",
+      "phrase_vi": "làm việc dịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1653",
+      "ko": "번지",
+      "ko_original": "번지03",
+      "vi": "số nhà, số lô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 827,
+        "number": 1653,
+        "original_values": {
+          "STT": 1653,
+          "Từ vựng": "번지03",
+          "Nghĩa tiếng Việt": "số nhà, số lô",
+          "Cụm từ": "주소에 번지를 적다",
+          "Dịch nghĩa": "ghi số nhà vào địa chỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주소에 번지를 적다",
+      "phrase_vi": "ghi số nhà vào địa chỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1654",
+      "ko": "번호표",
+      "ko_original": "번호표",
+      "vi": "phiếu số thứ tự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 828,
+        "number": 1654,
+        "original_values": {
+          "STT": 1654,
+          "Từ vựng": "번호표",
+          "Nghĩa tiếng Việt": "phiếu số thứ tự",
+          "Cụm từ": "번호표를 받다",
+          "Dịch nghĩa": "nhận phiếu số thứ tự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "번호표를 받다",
+      "phrase_vi": "nhận phiếu số thứ tự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1655",
+      "ko": "벌",
+      "ko_original": "벌03",
+      "vi": "con ong",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 829,
+        "number": 1655,
+        "original_values": {
+          "STT": 1655,
+          "Từ vựng": "벌03",
+          "Nghĩa tiếng Việt": "con ong",
+          "Cụm từ": "벌에 쏘이다",
+          "Dịch nghĩa": "tạo súng cho con ong"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벌에 쏘이다",
+      "phrase_vi": "tạo súng cho con ong",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

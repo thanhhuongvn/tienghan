@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-103",
+  "items": [
+    {
+      "id": "topik-intermediate-3384",
+      "ko": "효과",
+      "ko_original": "효과01",
+      "vi": "hiệu quả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2558,
+        "number": 3384,
+        "original_values": {
+          "STT": 3384,
+          "Từ vựng": "효과01",
+          "Nghĩa tiếng Việt": "hiệu quả",
+          "Cụm từ": "효과가 있다",
+          "Dịch nghĩa": "nó có hiệu quả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "효과가 있다",
+      "phrase_vi": "nó có hiệu quả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3385",
+      "ko": "효도",
+      "ko_original": "효도01",
+      "vi": "hiếu thảo, làm tròn đạo hiếu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2559,
+        "number": 3385,
+        "original_values": {
+          "STT": 3385,
+          "Từ vựng": "효도01",
+          "Nghĩa tiếng Việt": "hiếu thảo, làm tròn đạo hiếu",
+          "Cụm từ": "효도를 하다",
+          "Dịch nghĩa": "làm tròn đạo hiếu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "효도를 하다",
+      "phrase_vi": "làm tròn đạo hiếu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3386",
+      "ko": "효자",
+      "ko_original": "효자01",
+      "vi": "người con trai hiếu tử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2560,
+        "number": 3386,
+        "original_values": {
+          "STT": 3386,
+          "Từ vựng": "효자01",
+          "Nghĩa tiếng Việt": "người con trai hiếu tử",
+          "Cụm từ": "효자로 알려지다",
+          "Dịch nghĩa": "nó được gọi là một enzyme"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "효자로 알려지다",
+      "phrase_vi": "nó được gọi là một enzyme",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3387",
+      "ko": "후반",
+      "ko_original": "후반01",
+      "vi": "nửa sau, phần sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2561,
+        "number": 3387,
+        "original_values": {
+          "STT": 3387,
+          "Từ vựng": "후반01",
+          "Nghĩa tiếng Việt": "nửa sau, phần sau",
+          "Cụm từ": "전반과 후반",
+          "Dịch nghĩa": "nửa đầu và nửa sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "전반과 후반",
+      "phrase_vi": "nửa đầu và nửa sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3388",
+      "ko": "후보",
+      "ko_original": "후보04",
+      "vi": "việc ứng cử, ứng cử viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2562,
+        "number": 3388,
+        "original_values": {
+          "STT": 3388,
+          "Từ vựng": "후보04",
+          "Nghĩa tiếng Việt": "việc ứng cử, ứng cử viên",
+          "Cụm từ": "대통령 후보",
+          "Dịch nghĩa": "ứng cử viên tổng thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대통령 후보",
+      "phrase_vi": "ứng cử viên tổng thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3389",
+      "ko": "후식",
+      "ko_original": "후식",
+      "vi": "món tráng miệng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2563,
+        "number": 3389,
+        "original_values": {
+          "STT": 3389,
+          "Từ vựng": "후식",
+          "Nghĩa tiếng Việt": "món tráng miệng",
+          "Cụm từ": "후식을 먹다",
+          "Dịch nghĩa": "ăn món tráng miệng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "후식을 먹다",
+      "phrase_vi": "ăn món tráng miệng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3390",
+      "ko": "후추",
+      "ko_original": "후추01",
+      "vi": "hạt tiêu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2564,
+        "number": 3390,
+        "original_values": {
+          "STT": 3390,
+          "Từ vựng": "후추01",
+          "Nghĩa tiếng Việt": "hạt tiêu",
+          "Cụm từ": "후추를 뿌리다",
+          "Dịch nghĩa": "rắc tiêu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "후추를 뿌리다",
+      "phrase_vi": "rắc tiêu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3391",
+      "ko": "후회",
+      "ko_original": "후회01",
+      "vi": "sự hối hận, sự ân hận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2565,
+        "number": 3391,
+        "original_values": {
+          "STT": 3391,
+          "Từ vựng": "후회01",
+          "Nghĩa tiếng Việt": "sự hối hận, sự ân hận",
+          "Cụm từ": "후회가 되다",
+          "Dịch nghĩa": "hối tiếc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "후회가 되다",
+      "phrase_vi": "hối tiếc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3392",
+      "ko": "훈련",
+      "ko_original": "훈련",
+      "vi": "sự rèn luyện, sự tập luyện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2566,
+        "number": 3392,
+        "original_values": {
+          "STT": 3392,
+          "Từ vựng": "훈련",
+          "Nghĩa tiếng Việt": "sự rèn luyện, sự tập luyện",
+          "Cụm từ": "훈련을 마치다",
+          "Dịch nghĩa": "hoàn thành rèn luyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "훈련을 마치다",
+      "phrase_vi": "hoàn thành rèn luyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3393",
+      "ko": "휴가철",
+      "ko_original": "휴가철",
+      "vi": "kì nghỉ phép, đợt nghỉ phép",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2567,
+        "number": 3393,
+        "original_values": {
+          "STT": 3393,
+          "Từ vựng": "휴가철",
+          "Nghĩa tiếng Việt": "kì nghỉ phép, đợt nghỉ phép",
+          "Cụm từ": "휴가철을 보내다",
+          "Dịch nghĩa": "gửi kì nghỉ phép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "휴가철을 보내다",
+      "phrase_vi": "gửi kì nghỉ phép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3394",
+      "ko": "휴대",
+      "ko_original": "휴대",
+      "vi": "mang theo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2568,
+        "number": 3394,
+        "original_values": {
+          "STT": 3394,
+          "Từ vựng": "휴대",
+          "Nghĩa tiếng Việt": "mang theo",
+          "Cụm từ": "휴대가 간편하다",
+          "Dịch nghĩa": "dễ mang theo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "휴대가 간편하다",
+      "phrase_vi": "dễ mang theo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3395",
+      "ko": "휴식",
+      "ko_original": "휴식02",
+      "vi": "sự tạm nghỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2569,
+        "number": 3395,
+        "original_values": {
+          "STT": 3395,
+          "Từ vựng": "휴식02",
+          "Nghĩa tiếng Việt": "sự tạm nghỉ",
+          "Cụm từ": "휴식을 취하다",
+          "Dịch nghĩa": "nghỉ ngơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "휴식을 취하다",
+      "phrase_vi": "nghỉ ngơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3396",
+      "ko": "휴양지",
+      "ko_original": "휴양지",
+      "vi": "khu an dưỡng, khu nghỉ dưỡng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2570,
+        "number": 3396,
+        "original_values": {
+          "STT": 3396,
+          "Từ vựng": "휴양지",
+          "Nghĩa tiếng Việt": "khu an dưỡng, khu nghỉ dưỡng",
+          "Cụm từ": "휴양지로 떠나다",
+          "Dịch nghĩa": "rời khu an dưỡng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "휴양지로 떠나다",
+      "phrase_vi": "rời khu an dưỡng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3397",
+      "ko": "휴학",
+      "ko_original": "휴학",
+      "vi": "việc nghỉ học tạm thời, việc bảo lưu (kết quả học tập)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2571,
+        "number": 3397,
+        "original_values": {
+          "STT": 3397,
+          "Từ vựng": "휴학",
+          "Nghĩa tiếng Việt": "việc nghỉ học tạm thời, việc bảo lưu (kết quả học tập)",
+          "Cụm từ": "휴학을 결심하다",
+          "Dịch nghĩa": "quyết định đi nghỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "휴학을 결심하다",
+      "phrase_vi": "quyết định đi nghỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3398",
+      "ko": "흉내",
+      "ko_original": "흉내",
+      "vi": "việc bắt chước, việc mô phỏng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2572,
+        "number": 3398,
+        "original_values": {
+          "STT": 3398,
+          "Từ vựng": "흉내",
+          "Nghĩa tiếng Việt": "việc bắt chước, việc mô phỏng",
+          "Cụm từ": "흉내를 내다",
+          "Dịch nghĩa": "bắt chước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "흉내를 내다",
+      "phrase_vi": "bắt chước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3399",
+      "ko": "흐름",
+      "ko_original": "흐름",
+      "vi": "dòng chảy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2573,
+        "number": 3399,
+        "original_values": {
+          "STT": 3399,
+          "Từ vựng": "흐름",
+          "Nghĩa tiếng Việt": "dòng chảy",
+          "Cụm từ": "강물의 흐름",
+          "Dịch nghĩa": "dòng chảy của dòng sông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강물의 흐름",
+      "phrase_vi": "dòng chảy của dòng sông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3400",
+      "ko": "흑백",
+      "ko_original": "흑백",
+      "vi": "đen trắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2574,
+        "number": 3400,
+        "original_values": {
+          "STT": 3400,
+          "Từ vựng": "흑백",
+          "Nghĩa tiếng Việt": "đen trắng",
+          "Cụm từ": "흑백의 대비",
+          "Dịch nghĩa": "trái ngược với màu đen và trắng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "흑백의 대비",
+      "phrase_vi": "trái ngược với màu đen và trắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3401",
+      "ko": "흔적",
+      "ko_original": "흔적",
+      "vi": "dấu vết, vết tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2575,
+        "number": 3401,
+        "original_values": {
+          "STT": 3401,
+          "Từ vựng": "흔적",
+          "Nghĩa tiếng Việt": "dấu vết, vết tích",
+          "Cụm từ": "흔적을 남기다",
+          "Dịch nghĩa": "để lại dấu vết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "흔적을 남기다",
+      "phrase_vi": "để lại dấu vết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3402",
+      "ko": "흙",
+      "ko_original": "흙01",
+      "vi": "đất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2576,
+        "number": 3402,
+        "original_values": {
+          "STT": 3402,
+          "Từ vựng": "흙01",
+          "Nghĩa tiếng Việt": "đất",
+          "Cụm từ": "흙을 털다",
+          "Dịch nghĩa": "anh ta đang ăn cắp đất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "흙을 털다",
+      "phrase_vi": "anh ta đang ăn cắp đất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3403",
+      "ko": "흡수",
+      "ko_original": "흡수02",
+      "vi": "hấp thụ, thấm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2577,
+        "number": 3403,
+        "original_values": {
+          "STT": 3403,
+          "Từ vựng": "흡수02",
+          "Nghĩa tiếng Việt": "hấp thụ, thấm",
+          "Cụm từ": "땀 흡수",
+          "Dịch nghĩa": "thấm hút mồ hôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "땀 흡수",
+      "phrase_vi": "thấm hút mồ hôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3404",
+      "ko": "흥미",
+      "ko_original": "흥미",
+      "vi": "sự hứng thú",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2578,
+        "number": 3404,
+        "original_values": {
+          "STT": 3404,
+          "Từ vựng": "흥미",
+          "Nghĩa tiếng Việt": "sự hứng thú",
+          "Cụm từ": "흥미가 생기다",
+          "Dịch nghĩa": "hứng thú xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "흥미가 생기다",
+      "phrase_vi": "hứng thú xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3405",
+      "ko": "흥분",
+      "ko_original": "흥분",
+      "vi": "hưng phấn, kích động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2579,
+        "number": 3405,
+        "original_values": {
+          "STT": 3405,
+          "Từ vựng": "흥분",
+          "Nghĩa tiếng Việt": "hưng phấn, kích động",
+          "Cụm từ": "흥분을 가라앉히다",
+          "Dịch nghĩa": "làm dịu sự kích động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "흥분을 가라앉히다",
+      "phrase_vi": "làm dịu sự kích động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3406",
+      "ko": "희망자",
+      "ko_original": "희망자",
+      "vi": "người mong muốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2580,
+        "number": 3406,
+        "original_values": {
+          "STT": 3406,
+          "Từ vựng": "희망자",
+          "Nghĩa tiếng Việt": "người mong muốn",
+          "Cụm từ": "희망자를 모으다",
+          "Dịch nghĩa": "thu gom người mong muốn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "희망자를 모으다",
+      "phrase_vi": "thu gom người mong muốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3407",
+      "ko": "희생",
+      "ko_original": "희생",
+      "vi": "sự hy sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2581,
+        "number": 3407,
+        "original_values": {
+          "STT": 3407,
+          "Từ vựng": "희생",
+          "Nghĩa tiếng Việt": "sự hy sinh",
+          "Cụm từ": "희생을 감수하다",
+          "Dịch nghĩa": "cảm thấy sự hy sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "희생을 감수하다",
+      "phrase_vi": "cảm thấy sự hy sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3408",
+      "ko": "희생자",
+      "ko_original": "희생자",
+      "vi": "người hi sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2582,
+        "number": 3408,
+        "original_values": {
+          "STT": 3408,
+          "Từ vựng": "희생자",
+          "Nghĩa tiếng Việt": "người hi sinh",
+          "Cụm từ": "희생자가 늘다",
+          "Dịch nghĩa": "người hi sinh tăng lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "희생자가 늘다",
+      "phrase_vi": "người hi sinh tăng lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

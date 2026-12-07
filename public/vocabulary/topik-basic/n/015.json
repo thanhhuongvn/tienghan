@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-015",
+  "items": [
+    {
+      "id": "topik-basic-788",
+      "ko": "박물관",
+      "ko_original": "박물관",
+      "vi": "bảo tàng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 359,
+        "number": 788,
+        "original_values": {
+          "STT": 788,
+          "Từ vựng": "박물관",
+          "Nghĩa tiếng Việt": "bảo tàng",
+          "Cụm từ": "박물관을 구경하다",
+          "Dịch nghĩa": "tham quan bảo tàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "박물관을 구경하다",
+      "phrase_vi": "tham quan bảo tàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-789",
+      "ko": "박수",
+      "ko_original": "박수02",
+      "vi": "tiếng vỗ tay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 360,
+        "number": 789,
+        "original_values": {
+          "STT": 789,
+          "Từ vựng": "박수02",
+          "Nghĩa tiếng Việt": "tiếng vỗ tay",
+          "Cụm từ": "박수를 치다",
+          "Dịch nghĩa": "vỗ tay"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "박수를 치다",
+      "phrase_vi": "vỗ tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-790",
+      "ko": "밖",
+      "ko_original": "밖",
+      "vi": "bên ngoài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 361,
+        "number": 790,
+        "original_values": {
+          "STT": 790,
+          "Từ vựng": "밖",
+          "Nghĩa tiếng Việt": "bên ngoài",
+          "Cụm từ": "안과 밖",
+          "Dịch nghĩa": "trong và ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안과 밖",
+      "phrase_vi": "trong và ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-791",
+      "ko": "반",
+      "ko_original": "반07",
+      "vi": "một nửa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 362,
+        "number": 791,
+        "original_values": {
+          "STT": 791,
+          "Từ vựng": "반07",
+          "Nghĩa tiếng Việt": "một nửa",
+          "Cụm từ": "사과 반",
+          "Dịch nghĩa": "nửa quả táo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "사과 반",
+      "phrase_vi": "nửa quả táo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-792",
+      "ko": "반",
+      "ko_original": "반10",
+      "vi": "lớp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 363,
+        "number": 792,
+        "original_values": {
+          "STT": 792,
+          "Từ vựng": "반10",
+          "Nghĩa tiếng Việt": "lớp",
+          "Cụm từ": "우리 반",
+          "Dịch nghĩa": "lớp chúng tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "우리 반",
+      "phrase_vi": "lớp chúng tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-793",
+      "ko": "반대",
+      "ko_original": "반대03",
+      "vi": "ngược lại, đối diện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 364,
+        "number": 793,
+        "original_values": {
+          "STT": 793,
+          "Từ vựng": "반대03",
+          "Nghĩa tiếng Việt": "ngược lại, đối diện",
+          "Cụm từ": "반대로 가다",
+          "Dịch nghĩa": "đi theo hướng ngược lại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "반대로 가다",
+      "phrase_vi": "đi theo hướng ngược lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-794",
+      "ko": "반바지",
+      "ko_original": "반바지",
+      "vi": "quần soóc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 365,
+        "number": 794,
+        "original_values": {
+          "STT": 794,
+          "Từ vựng": "반바지",
+          "Nghĩa tiếng Việt": "quần soóc",
+          "Cụm từ": "반바지를 입다",
+          "Dịch nghĩa": "mặc quần soóc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "반바지를 입다",
+      "phrase_vi": "mặc quần soóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-795",
+      "ko": "반지",
+      "ko_original": "반지02",
+      "vi": "nhẫn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 366,
+        "number": 795,
+        "original_values": {
+          "STT": 795,
+          "Từ vựng": "반지02",
+          "Nghĩa tiếng Việt": "nhẫn",
+          "Cụm từ": "반지를 끼다",
+          "Dịch nghĩa": "đeo nhẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "반지를 끼다",
+      "phrase_vi": "đeo nhẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-796",
+      "ko": "반찬",
+      "ko_original": "반찬",
+      "vi": "món ăn kèm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 367,
+        "number": 796,
+        "original_values": {
+          "STT": 796,
+          "Từ vựng": "반찬",
+          "Nghĩa tiếng Việt": "món ăn kèm",
+          "Cụm từ": "반찬을 먹다",
+          "Dịch nghĩa": "ăn món ăn kèm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "반찬을 먹다",
+      "phrase_vi": "ăn món ăn kèm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-797",
+      "ko": "발",
+      "ko_original": "발01",
+      "vi": "bàn chân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 368,
+        "number": 797,
+        "original_values": {
+          "STT": 797,
+          "Từ vựng": "발01",
+          "Nghĩa tiếng Việt": "bàn chân",
+          "Cụm từ": "발이 크다",
+          "Dịch nghĩa": "bàn chân to"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "발이 크다",
+      "phrase_vi": "bàn chân to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-798",
+      "ko": "발가락",
+      "ko_original": "발가락",
+      "vi": "ngón chân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 369,
+        "number": 798,
+        "original_values": {
+          "STT": 798,
+          "Từ vựng": "발가락",
+          "Nghĩa tiếng Việt": "ngón chân",
+          "Cụm từ": "발가락이 아프다",
+          "Dịch nghĩa": "đau ngón chân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "발가락이 아프다",
+      "phrase_vi": "đau ngón chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-799",
+      "ko": "발바닥",
+      "ko_original": "발바닥",
+      "vi": "lòng bàn chân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 370,
+        "number": 799,
+        "original_values": {
+          "STT": 799,
+          "Từ vựng": "발바닥",
+          "Nghĩa tiếng Việt": "lòng bàn chân",
+          "Cụm từ": "발바닥이 아프다",
+          "Dịch nghĩa": "đau lòng bàn chân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "발바닥이 아프다",
+      "phrase_vi": "đau lòng bàn chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-800",
+      "ko": "밤",
+      "ko_original": "밤01",
+      "vi": "đêm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 371,
+        "number": 800,
+        "original_values": {
+          "STT": 800,
+          "Từ vựng": "밤01",
+          "Nghĩa tiếng Việt": "đêm",
+          "Cụm từ": "밤이 깊다",
+          "Dịch nghĩa": "đêm đã khuya"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "밤이 깊다",
+      "phrase_vi": "đêm đã khuya",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-801",
+      "ko": "밥",
+      "ko_original": "밥01",
+      "vi": "cơm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 372,
+        "number": 801,
+        "original_values": {
+          "STT": 801,
+          "Từ vựng": "밥01",
+          "Nghĩa tiếng Việt": "cơm",
+          "Cụm từ": "밥을 하다",
+          "Dịch nghĩa": "nấu cơm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "밥을 하다",
+      "phrase_vi": "nấu cơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-802",
+      "ko": "방",
+      "ko_original": "방07",
+      "vi": "phòng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 373,
+        "number": 802,
+        "original_values": {
+          "STT": 802,
+          "Từ vựng": "방07",
+          "Nghĩa tiếng Việt": "phòng",
+          "Cụm từ": "방이 넓다",
+          "Dịch nghĩa": "phòng rộng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "방이 넓다",
+      "phrase_vi": "phòng rộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-803",
+      "ko": "방문",
+      "ko_original": "방문02",
+      "vi": "cửa phòng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 374,
+        "number": 803,
+        "original_values": {
+          "STT": 803,
+          "Từ vựng": "방문02",
+          "Nghĩa tiếng Việt": "cửa phòng",
+          "Cụm từ": "방문을 닫다",
+          "Dịch nghĩa": "đóng cửa phòng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "방문을 닫다",
+      "phrase_vi": "đóng cửa phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-804",
+      "ko": "방문",
+      "ko_original": "방문03",
+      "vi": "chuyến thăm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 375,
+        "number": 804,
+        "original_values": {
+          "STT": 804,
+          "Từ vựng": "방문03",
+          "Nghĩa tiếng Việt": "chuyến thăm",
+          "Cụm từ": "고향 방문",
+          "Dịch nghĩa": "chuyến về thăm quê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고향 방문",
+      "phrase_vi": "chuyến về thăm quê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-805",
+      "ko": "방법",
+      "ko_original": "방법",
+      "vi": "phương pháp, cách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 376,
+        "number": 805,
+        "original_values": {
+          "STT": 805,
+          "Từ vựng": "방법",
+          "Nghĩa tiếng Việt": "phương pháp, cách",
+          "Cụm từ": "사용 방법",
+          "Dịch nghĩa": "cách sử dụng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "사용 방법",
+      "phrase_vi": "cách sử dụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-806",
+      "ko": "방송",
+      "ko_original": "방송01",
+      "vi": "chương trình phát sóng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 377,
+        "number": 806,
+        "original_values": {
+          "STT": 806,
+          "Từ vựng": "방송01",
+          "Nghĩa tiếng Việt": "chương trình phát sóng",
+          "Cụm từ": "방송을 보다",
+          "Dịch nghĩa": "xem chương trình"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "방송을 보다",
+      "phrase_vi": "xem chương trình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-807",
+      "ko": "방송국",
+      "ko_original": "방송국",
+      "vi": "đài phát thanh, truyền hình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 378,
+        "number": 807,
+        "original_values": {
+          "STT": 807,
+          "Từ vựng": "방송국",
+          "Nghĩa tiếng Việt": "đài phát thanh, truyền hình",
+          "Cụm từ": "라디오 방송국",
+          "Dịch nghĩa": "đài phát thanh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "라디오 방송국",
+      "phrase_vi": "đài phát thanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-808",
+      "ko": "방학",
+      "ko_original": "방학",
+      "vi": "kỳ nghỉ học",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 379,
+        "number": 808,
+        "original_values": {
+          "STT": 808,
+          "Từ vựng": "방학",
+          "Nghĩa tiếng Việt": "kỳ nghỉ học",
+          "Cụm từ": "겨울 방학",
+          "Dịch nghĩa": "kỳ nghỉ đông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "겨울 방학",
+      "phrase_vi": "kỳ nghỉ đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-809",
+      "ko": "방향",
+      "ko_original": "방향01",
+      "vi": "hướng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 380,
+        "number": 809,
+        "original_values": {
+          "STT": 809,
+          "Từ vựng": "방향01",
+          "Nghĩa tiếng Việt": "hướng",
+          "Cụm từ": "방향을 바꾸다",
+          "Dịch nghĩa": "đổi hướng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "방향을 바꾸다",
+      "phrase_vi": "đổi hướng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-810",
+      "ko": "배",
+      "ko_original": "배01",
+      "vi": "bụng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 381,
+        "number": 810,
+        "original_values": {
+          "STT": 810,
+          "Từ vựng": "배01",
+          "Nghĩa tiếng Việt": "bụng",
+          "Cụm từ": "배가 아프다",
+          "Dịch nghĩa": "đau bụng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "배가 아프다",
+      "phrase_vi": "đau bụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-811",
+      "ko": "배",
+      "ko_original": "배02",
+      "vi": "thuyền, tàu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 382,
+        "number": 811,
+        "original_values": {
+          "STT": 811,
+          "Từ vựng": "배02",
+          "Nghĩa tiếng Việt": "thuyền, tàu",
+          "Cụm từ": "배를 타다",
+          "Dịch nghĩa": "đi thuyền"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "배를 타다",
+      "phrase_vi": "đi thuyền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-812",
+      "ko": "배",
+      "ko_original": "배03",
+      "vi": "quả lê",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 383,
+        "number": 812,
+        "original_values": {
+          "STT": 812,
+          "Từ vựng": "배03",
+          "Nghĩa tiếng Việt": "quả lê",
+          "Cụm từ": "배를 먹다",
+          "Dịch nghĩa": "ăn lê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "배를 먹다",
+      "phrase_vi": "ăn lê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

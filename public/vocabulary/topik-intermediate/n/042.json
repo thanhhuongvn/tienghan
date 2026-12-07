@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-042",
+  "items": [
+    {
+      "id": "topik-intermediate-1856",
+      "ko": "사이트",
+      "ko_original": "사이트",
+      "vi": "site, trang tin điện tử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1030,
+        "number": 1856,
+        "original_values": {
+          "STT": 1856,
+          "Từ vựng": "사이트",
+          "Nghĩa tiếng Việt": "site, trang tin điện tử",
+          "Cụm từ": "사이트에 접속하다",
+          "Dịch nghĩa": "trên trang web"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사이트에 접속하다",
+      "phrase_vi": "trên trang web",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1857",
+      "ko": "사자",
+      "ko_original": "사자11",
+      "vi": "sư tử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1031,
+        "number": 1857,
+        "original_values": {
+          "STT": 1857,
+          "Từ vựng": "사자11",
+          "Nghĩa tiếng Việt": "sư tử",
+          "Cụm từ": "사자 한 마리",
+          "Dịch nghĩa": "một con sư tử"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사자 한 마리",
+      "phrase_vi": "một con sư tử",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1858",
+      "ko": "사전",
+      "ko_original": "사전12",
+      "vi": "từ điển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1032,
+        "number": 1858,
+        "original_values": {
+          "STT": 1858,
+          "Từ vựng": "사전12",
+          "Nghĩa tiếng Việt": "từ điển",
+          "Cụm từ": "사전을 찾다",
+          "Dịch nghĩa": "tìm kiếm một từ điển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사전을 찾다",
+      "phrase_vi": "tìm kiếm một từ điển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1859",
+      "ko": "사전",
+      "ko_original": "사전13",
+      "vi": "trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1033,
+        "number": 1859,
+        "original_values": {
+          "STT": 1859,
+          "Từ vựng": "사전13",
+          "Nghĩa tiếng Việt": "trước",
+          "Cụm từ": "사전 준비",
+          "Dịch nghĩa": "chuẩn bị trước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사전 준비",
+      "phrase_vi": "chuẩn bị trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1860",
+      "ko": "사정",
+      "ko_original": "사정07",
+      "vi": "lý do, hoàn cảnh, sự tình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1034,
+        "number": 1860,
+        "original_values": {
+          "STT": 1860,
+          "Từ vựng": "사정07",
+          "Nghĩa tiếng Việt": "lý do, hoàn cảnh, sự tình",
+          "Cụm từ": "사정이 좋다",
+          "Dịch nghĩa": "lý do tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사정이 좋다",
+      "phrase_vi": "lý do tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1861",
+      "ko": "사진관",
+      "ko_original": "사진관",
+      "vi": "cửa hàng ảnh, tiệm chụp hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1035,
+        "number": 1861,
+        "original_values": {
+          "STT": 1861,
+          "Từ vựng": "사진관",
+          "Nghĩa tiếng Việt": "cửa hàng ảnh, tiệm chụp hình",
+          "Cụm từ": "사진관에서 사진을 찍다",
+          "Dịch nghĩa": "chụp ảnh ở phòng trưng bày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사진관에서 사진을 찍다",
+      "phrase_vi": "chụp ảnh ở phòng trưng bày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1862",
+      "ko": "사진첩",
+      "ko_original": "사진첩",
+      "vi": "album ảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1036,
+        "number": 1862,
+        "original_values": {
+          "STT": 1862,
+          "Từ vựng": "사진첩",
+          "Nghĩa tiếng Việt": "album ảnh",
+          "Cụm từ": "사진첩에 사진을 끼우다",
+          "Dịch nghĩa": "lồng ảnh vào album"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사진첩에 사진을 끼우다",
+      "phrase_vi": "lồng ảnh vào album",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1863",
+      "ko": "사촌",
+      "ko_original": "사촌",
+      "vi": "anh chị em họ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1037,
+        "number": 1863,
+        "original_values": {
+          "STT": 1863,
+          "Từ vựng": "사촌",
+          "Nghĩa tiếng Việt": "anh chị em họ",
+          "Cụm từ": "사촌 언니",
+          "Dịch nghĩa": "anh em họ của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사촌 언니",
+      "phrase_vi": "anh em họ của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1864",
+      "ko": "사춘기",
+      "ko_original": "사춘기",
+      "vi": "tuổi dậy thì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1038,
+        "number": 1864,
+        "original_values": {
+          "STT": 1864,
+          "Từ vựng": "사춘기",
+          "Nghĩa tiếng Việt": "tuổi dậy thì",
+          "Cụm từ": "사춘기를 맞다",
+          "Dịch nghĩa": "đúng là thời thơ ấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사춘기를 맞다",
+      "phrase_vi": "đúng là thời thơ ấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1865",
+      "ko": "사태",
+      "ko_original": "사태06",
+      "vi": "tình huống, tình trạng, hoàn cảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1039,
+        "number": 1865,
+        "original_values": {
+          "STT": 1865,
+          "Từ vựng": "사태06",
+          "Nghĩa tiếng Việt": "tình huống, tình trạng, hoàn cảnh",
+          "Cụm từ": "사태를 해결하다",
+          "Dịch nghĩa": "giải quyết tình huống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사태를 해결하다",
+      "phrase_vi": "giải quyết tình huống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1866",
+      "ko": "사투리",
+      "ko_original": "사투리",
+      "vi": "tiếng địa phương, phương ngữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1040,
+        "number": 1866,
+        "original_values": {
+          "STT": 1866,
+          "Từ vựng": "사투리",
+          "Nghĩa tiếng Việt": "tiếng địa phương, phương ngữ",
+          "Cụm từ": "사투리로 말하다",
+          "Dịch nghĩa": "nói tiếng Saturi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사투리로 말하다",
+      "phrase_vi": "nói tiếng Saturi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1867",
+      "ko": "사표",
+      "ko_original": "사표07",
+      "vi": "đơn xin nghỉ việc, đơn từ chức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1041,
+        "number": 1867,
+        "original_values": {
+          "STT": 1867,
+          "Từ vựng": "사표07",
+          "Nghĩa tiếng Việt": "đơn xin nghỉ việc, đơn từ chức",
+          "Cụm từ": "사표를 내다",
+          "Dịch nghĩa": "nộp đơn xin nghỉ việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사표를 내다",
+      "phrase_vi": "nộp đơn xin nghỉ việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1868",
+      "ko": "사항",
+      "ko_original": "사항02",
+      "vi": "điều khoản, thông tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1042,
+        "number": 1868,
+        "original_values": {
+          "STT": 1868,
+          "Từ vựng": "사항02",
+          "Nghĩa tiếng Việt": "điều khoản, thông tin",
+          "Cụm từ": "주의 사항",
+          "Dịch nghĩa": "lưu ý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주의 사항",
+      "phrase_vi": "lưu ý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1869",
+      "ko": "사회",
+      "ko_original": "사회07",
+      "vi": "xã hội, cộng đồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1043,
+        "number": 1869,
+        "original_values": {
+          "STT": 1869,
+          "Từ vựng": "사회07",
+          "Nghĩa tiếng Việt": "xã hội, cộng đồng",
+          "Cụm từ": "상류 사회",
+          "Dịch nghĩa": "xã hội tầng lớp cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상류 사회",
+      "phrase_vi": "xã hội tầng lớp cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1870",
+      "ko": "사회생활",
+      "ko_original": "사회생활",
+      "vi": "đời sống xã hội",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1044,
+        "number": 1870,
+        "original_values": {
+          "STT": 1870,
+          "Từ vựng": "사회생활",
+          "Nghĩa tiếng Việt": "đời sống xã hội",
+          "Cụm từ": "사회생활에 적응하다",
+          "Dịch nghĩa": "chuẩn bị với cuộc sống xã hội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사회생활에 적응하다",
+      "phrase_vi": "chuẩn bị với cuộc sống xã hội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1871",
+      "ko": "사회자",
+      "ko_original": "사회자",
+      "vi": "người dẫn chương trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1045,
+        "number": 1871,
+        "original_values": {
+          "STT": 1871,
+          "Từ vựng": "사회자",
+          "Nghĩa tiếng Việt": "người dẫn chương trình",
+          "Cụm từ": "사회자가 진행하다",
+          "Dịch nghĩa": "nhà xã hội chủ nghĩa đang tiến về phía trước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사회자가 진행하다",
+      "phrase_vi": "nhà xã hội chủ nghĩa đang tiến về phía trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1872",
+      "ko": "삭제",
+      "ko_original": "삭제01",
+      "vi": "sự xóa bỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1046,
+        "number": 1872,
+        "original_values": {
+          "STT": 1872,
+          "Từ vựng": "삭제01",
+          "Nghĩa tiếng Việt": "sự xóa bỏ",
+          "Cụm từ": "파일 삭제",
+          "Dịch nghĩa": "các tệp bị xóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "파일 삭제",
+      "phrase_vi": "các tệp bị xóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1873",
+      "ko": "산길",
+      "ko_original": "산길02",
+      "vi": "đường núi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1047,
+        "number": 1873,
+        "original_values": {
+          "STT": 1873,
+          "Từ vựng": "산길02",
+          "Nghĩa tiếng Việt": "đường núi",
+          "Cụm từ": "산길을 오르다",
+          "Dịch nghĩa": "lên núi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "산길을 오르다",
+      "phrase_vi": "lên núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1874",
+      "ko": "산꼭대기",
+      "ko_original": "산꼭대기",
+      "vi": "đỉnh núi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1048,
+        "number": 1874,
+        "original_values": {
+          "STT": 1874,
+          "Từ vựng": "산꼭대기",
+          "Nghĩa tiếng Việt": "đỉnh núi",
+          "Cụm từ": "산꼭대기에 오르다",
+          "Dịch nghĩa": "lên đỉnh núi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "산꼭대기에 오르다",
+      "phrase_vi": "lên đỉnh núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1875",
+      "ko": "산불",
+      "ko_original": "산불02",
+      "vi": "lửa cháy rừng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1049,
+        "number": 1875,
+        "original_values": {
+          "STT": 1875,
+          "Từ vựng": "산불02",
+          "Nghĩa tiếng Việt": "lửa cháy rừng",
+          "Cụm từ": "산불이 나다",
+          "Dịch nghĩa": "hỏa hoạn rừng rất tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "산불이 나다",
+      "phrase_vi": "hỏa hoạn rừng rất tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1876",
+      "ko": "산속",
+      "ko_original": "산속",
+      "vi": "trong núi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1050,
+        "number": 1876,
+        "original_values": {
+          "STT": 1876,
+          "Từ vựng": "산속",
+          "Nghĩa tiếng Việt": "trong núi",
+          "Cụm từ": "산속을 헤매다",
+          "Dịch nghĩa": "đi lạc trong núi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "산속을 헤매다",
+      "phrase_vi": "đi lạc trong núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1877",
+      "ko": "산업",
+      "ko_original": "산업",
+      "vi": "công nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1051,
+        "number": 1877,
+        "original_values": {
+          "STT": 1877,
+          "Từ vựng": "산업",
+          "Nghĩa tiếng Việt": "công nghiệp",
+          "Cụm từ": "자동차 산업",
+          "Dịch nghĩa": "công nghiệp ô tô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자동차 산업",
+      "phrase_vi": "công nghiệp ô tô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1878",
+      "ko": "살림",
+      "ko_original": "살림01",
+      "vi": "cuộc sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1052,
+        "number": 1878,
+        "original_values": {
+          "STT": 1878,
+          "Từ vựng": "살림01",
+          "Nghĩa tiếng Việt": "cuộc sống",
+          "Cụm từ": "살림을 차리다",
+          "Dịch nghĩa": "có một cuộc sống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "살림을 차리다",
+      "phrase_vi": "có một cuộc sống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1879",
+      "ko": "살인",
+      "ko_original": "살인",
+      "vi": "giết người, sát nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1053,
+        "number": 1879,
+        "original_values": {
+          "STT": 1879,
+          "Từ vựng": "살인",
+          "Nghĩa tiếng Việt": "giết người, sát nhân",
+          "Cụm từ": "살인을 저지르다",
+          "Dịch nghĩa": "phạm tội giết người"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "살인을 저지르다",
+      "phrase_vi": "phạm tội giết người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1880",
+      "ko": "삶",
+      "ko_original": "삶",
+      "vi": "cuộc sống, đời sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1054,
+        "number": 1880,
+        "original_values": {
+          "STT": 1880,
+          "Từ vựng": "삶",
+          "Nghĩa tiếng Việt": "cuộc sống, đời sống",
+          "Cụm từ": "삶을 누리다",
+          "Dịch nghĩa": "hãy tận hưởng cuộc sống của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "삶을 누리다",
+      "phrase_vi": "hãy tận hưởng cuộc sống của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

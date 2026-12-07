@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-035",
+  "items": [
+    {
+      "id": "topik-basic-1310",
+      "ko": "정원",
+      "ko_original": "정원06",
+      "vi": "vườn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 881,
+        "number": 1310,
+        "original_values": {
+          "STT": 1310,
+          "Từ vựng": "정원06",
+          "Nghĩa tiếng Việt": "vườn",
+          "Cụm từ": "정원을 가꾸다",
+          "Dịch nghĩa": "chăm sóc vườn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "정원을 가꾸다",
+      "phrase_vi": "chăm sóc vườn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1312",
+      "ko": "정확",
+      "ko_original": "정확01",
+      "vi": "sự chính xác",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 883,
+        "number": 1312,
+        "original_values": {
+          "STT": 1312,
+          "Từ vựng": "정확01",
+          "Nghĩa tiếng Việt": "sự chính xác",
+          "Cụm từ": "발음이 정확하다",
+          "Dịch nghĩa": "phát âm chính xác"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "발음이 정확하다",
+      "phrase_vi": "phát âm chính xác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1313",
+      "ko": "제목",
+      "ko_original": "제목02",
+      "vi": "tiêu đề, nhan đề",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 884,
+        "number": 1313,
+        "original_values": {
+          "STT": 1313,
+          "Từ vựng": "제목02",
+          "Nghĩa tiếng Việt": "tiêu đề, nhan đề",
+          "Cụm từ": "제목을 짓다",
+          "Dịch nghĩa": "đặt tiêu đề"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "제목을 짓다",
+      "phrase_vi": "đặt tiêu đề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1314",
+      "ko": "제주도",
+      "ko_original": "제주도01",
+      "vi": "đảo Jeju",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 885,
+        "number": 1314,
+        "original_values": {
+          "STT": 1314,
+          "Từ vựng": "제주도01",
+          "Nghĩa tiếng Việt": "đảo Jeju",
+          "Cụm từ": "제주도 여행",
+          "Dịch nghĩa": "du lịch đảo Jeju"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "제주도 여행",
+      "phrase_vi": "du lịch đảo Jeju",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1315",
+      "ko": "조심",
+      "ko_original": "조심02",
+      "vi": "sự cẩn thận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 886,
+        "number": 1315,
+        "original_values": {
+          "STT": 1315,
+          "Từ vựng": "조심02",
+          "Nghĩa tiếng Việt": "sự cẩn thận",
+          "Cụm từ": "운전 조심하세요",
+          "Dịch nghĩa": "hãy lái xe cẩn thận"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "운전 조심하세요",
+      "phrase_vi": "hãy lái xe cẩn thận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1316",
+      "ko": "조카",
+      "ko_original": "조카",
+      "vi": "cháu (con của anh chị em)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 887,
+        "number": 1316,
+        "original_values": {
+          "STT": 1316,
+          "Từ vựng": "조카",
+          "Nghĩa tiếng Việt": "cháu (con của anh chị em)",
+          "Cụm từ": "조카를 돌보다",
+          "Dịch nghĩa": "chăm cháu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "조카를 돌보다",
+      "phrase_vi": "chăm cháu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1317",
+      "ko": "졸업",
+      "ko_original": "졸업",
+      "vi": "việc tốt nghiệp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 888,
+        "number": 1317,
+        "original_values": {
+          "STT": 1317,
+          "Từ vựng": "졸업",
+          "Nghĩa tiếng Việt": "việc tốt nghiệp",
+          "Cụm từ": "입학과 졸업",
+          "Dịch nghĩa": "nhập học và tốt nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "입학과 졸업",
+      "phrase_vi": "nhập học và tốt nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1318",
+      "ko": "종류",
+      "ko_original": "종류",
+      "vi": "chủng loại, loại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 889,
+        "number": 1318,
+        "original_values": {
+          "STT": 1318,
+          "Từ vựng": "종류",
+          "Nghĩa tiếng Việt": "chủng loại, loại",
+          "Cụm từ": "종류가 다양하다",
+          "Dịch nghĩa": "chủng loại đa dạng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "종류가 다양하다",
+      "phrase_vi": "chủng loại đa dạng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1319",
+      "ko": "종업원",
+      "ko_original": "종업원",
+      "vi": "nhân viên phục vụ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 890,
+        "number": 1319,
+        "original_values": {
+          "STT": 1319,
+          "Từ vựng": "종업원",
+          "Nghĩa tiếng Việt": "nhân viên phục vụ",
+          "Cụm từ": "종업원으로 일하다",
+          "Dịch nghĩa": "làm nhân viên phục vụ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "종업원으로 일하다",
+      "phrase_vi": "làm nhân viên phục vụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1320",
+      "ko": "종이",
+      "ko_original": "종이01",
+      "vi": "giấy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 891,
+        "number": 1320,
+        "original_values": {
+          "STT": 1320,
+          "Từ vựng": "종이01",
+          "Nghĩa tiếng Việt": "giấy",
+          "Cụm từ": "종이에 쓰다",
+          "Dịch nghĩa": "viết lên giấy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "종이에 쓰다",
+      "phrase_vi": "viết lên giấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1321",
+      "ko": "주말",
+      "ko_original": "주말02",
+      "vi": "cuối tuần",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 892,
+        "number": 1321,
+        "original_values": {
+          "STT": 1321,
+          "Từ vựng": "주말02",
+          "Nghĩa tiếng Việt": "cuối tuần",
+          "Cụm từ": "주말을 보내다",
+          "Dịch nghĩa": "dành thời gian cuối tuần"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주말을 보내다",
+      "phrase_vi": "dành thời gian cuối tuần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1322",
+      "ko": "주머니",
+      "ko_original": "주머니",
+      "vi": "túi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 893,
+        "number": 1322,
+        "original_values": {
+          "STT": 1322,
+          "Từ vựng": "주머니",
+          "Nghĩa tiếng Việt": "túi",
+          "Cụm từ": "주머니에 넣다",
+          "Dịch nghĩa": "cho vào túi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주머니에 넣다",
+      "phrase_vi": "cho vào túi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1323",
+      "ko": "주문",
+      "ko_original": "주문04",
+      "vi": "đơn đặt, việc đặt món",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 894,
+        "number": 1323,
+        "original_values": {
+          "STT": 1323,
+          "Từ vựng": "주문04",
+          "Nghĩa tiếng Việt": "đơn đặt, việc đặt món",
+          "Cụm từ": "주문을 받다",
+          "Dịch nghĩa": "nhận đơn đặt hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주문을 받다",
+      "phrase_vi": "nhận đơn đặt hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1324",
+      "ko": "주변",
+      "ko_original": "주변04",
+      "vi": "xung quanh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 895,
+        "number": 1324,
+        "original_values": {
+          "STT": 1324,
+          "Từ vựng": "주변04",
+          "Nghĩa tiếng Việt": "xung quanh",
+          "Cụm từ": "주변 환경",
+          "Dịch nghĩa": "môi trường xung quanh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주변 환경",
+      "phrase_vi": "môi trường xung quanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1325",
+      "ko": "주부",
+      "ko_original": "주부03",
+      "vi": "người nội trợ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 896,
+        "number": 1325,
+        "original_values": {
+          "STT": 1325,
+          "Từ vựng": "주부03",
+          "Nghĩa tiếng Việt": "người nội trợ",
+          "Cụm từ": "주부로 살다",
+          "Dịch nghĩa": "sống với vai trò người nội trợ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주부로 살다",
+      "phrase_vi": "sống với vai trò người nội trợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1326",
+      "ko": "주사",
+      "ko_original": "주사13",
+      "vi": "mũi tiêm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 897,
+        "number": 1326,
+        "original_values": {
+          "STT": 1326,
+          "Từ vựng": "주사13",
+          "Nghĩa tiếng Việt": "mũi tiêm",
+          "Cụm từ": "주사를 맞다",
+          "Dịch nghĩa": "tiêm thuốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주사를 맞다",
+      "phrase_vi": "tiêm thuốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1327",
+      "ko": "주소",
+      "ko_original": "주소01",
+      "vi": "địa chỉ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 898,
+        "number": 1327,
+        "original_values": {
+          "STT": 1327,
+          "Từ vựng": "주소01",
+          "Nghĩa tiếng Việt": "địa chỉ",
+          "Cụm từ": "주소를 적다",
+          "Dịch nghĩa": "ghi địa chỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주소를 적다",
+      "phrase_vi": "ghi địa chỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1328",
+      "ko": "주스",
+      "ko_original": "주스",
+      "vi": "nước ép",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 899,
+        "number": 1328,
+        "original_values": {
+          "STT": 1328,
+          "Từ vựng": "주스",
+          "Nghĩa tiếng Việt": "nước ép",
+          "Cụm từ": "주스를 마시다",
+          "Dịch nghĩa": "uống nước ép"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주스를 마시다",
+      "phrase_vi": "uống nước ép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1329",
+      "ko": "주위",
+      "ko_original": "주위02",
+      "vi": "vùng xung quanh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 900,
+        "number": 1329,
+        "original_values": {
+          "STT": 1329,
+          "Từ vựng": "주위02",
+          "Nghĩa tiếng Việt": "vùng xung quanh",
+          "Cụm từ": "눈 주위",
+          "Dịch nghĩa": "vùng quanh mắt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈 주위",
+      "phrase_vi": "vùng quanh mắt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1330",
+      "ko": "주인",
+      "ko_original": "주인01",
+      "vi": "chủ, chủ nhân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 901,
+        "number": 1330,
+        "original_values": {
+          "STT": 1330,
+          "Từ vựng": "주인01",
+          "Nghĩa tiếng Việt": "chủ, chủ nhân",
+          "Cụm từ": "가게 주인",
+          "Dịch nghĩa": "chủ cửa hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가게 주인",
+      "phrase_vi": "chủ cửa hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1331",
+      "ko": "주일",
+      "ko_original": "주일03",
+      "vi": "tuần",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 902,
+        "number": 1331,
+        "original_values": {
+          "STT": 1331,
+          "Từ vựng": "주일03",
+          "Nghĩa tiếng Việt": "tuần",
+          "Cụm từ": "이번 주일",
+          "Dịch nghĩa": "tuần này"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "이번 주일",
+      "phrase_vi": "tuần này",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1332",
+      "ko": "주차",
+      "ko_original": "주차04",
+      "vi": "việc đỗ xe",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 903,
+        "number": 1332,
+        "original_values": {
+          "STT": 1332,
+          "Từ vựng": "주차04",
+          "Nghĩa tiếng Việt": "việc đỗ xe",
+          "Cụm từ": "주차 위반",
+          "Dịch nghĩa": "vi phạm quy định đỗ xe"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주차 위반",
+      "phrase_vi": "vi phạm quy định đỗ xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1333",
+      "ko": "주차장",
+      "ko_original": "주차장",
+      "vi": "bãi đỗ xe",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 904,
+        "number": 1333,
+        "original_values": {
+          "STT": 1333,
+          "Từ vựng": "주차장",
+          "Nghĩa tiếng Việt": "bãi đỗ xe",
+          "Cụm từ": "주차장에 차를 세우다",
+          "Dịch nghĩa": "đỗ ở bãi đỗ xe"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주차장에 차를 세우다",
+      "phrase_vi": "đỗ ở bãi đỗ xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1334",
+      "ko": "주황색",
+      "ko_original": "주황색",
+      "vi": "màu cam",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 905,
+        "number": 1334,
+        "original_values": {
+          "STT": 1334,
+          "Từ vựng": "주황색",
+          "Nghĩa tiếng Việt": "màu cam",
+          "Cụm từ": "주황색 옷",
+          "Dịch nghĩa": "áo màu cam"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "주황색 옷",
+      "phrase_vi": "áo màu cam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1335",
+      "ko": "준비",
+      "ko_original": "준비",
+      "vi": "sự chuẩn bị",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 906,
+        "number": 1335,
+        "original_values": {
+          "STT": 1335,
+          "Từ vựng": "준비",
+          "Nghĩa tiếng Việt": "sự chuẩn bị",
+          "Cụm từ": "출근 준비",
+          "Dịch nghĩa": "chuẩn bị đi làm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "출근 준비",
+      "phrase_vi": "chuẩn bị đi làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

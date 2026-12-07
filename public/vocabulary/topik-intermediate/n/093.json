@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-093",
+  "items": [
+    {
+      "id": "topik-intermediate-3134",
+      "ko": "큰아버지",
+      "ko_original": "큰아버지",
+      "vi": "bác trai (anh của bố)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2308,
+        "number": 3134,
+        "original_values": {
+          "STT": 3134,
+          "Từ vựng": "큰아버지",
+          "Nghĩa tiếng Việt": "bác trai (anh của bố)",
+          "Cụm từ": "큰아버지를 만나다",
+          "Dịch nghĩa": "gặp bác trai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰아버지를 만나다",
+      "phrase_vi": "gặp bác trai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3135",
+      "ko": "큰어머니",
+      "ko_original": "큰어머니",
+      "vi": "bác gái (vợ anh của bố)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2309,
+        "number": 3135,
+        "original_values": {
+          "STT": 3135,
+          "Từ vựng": "큰어머니",
+          "Nghĩa tiếng Việt": "bác gái (vợ anh của bố)",
+          "Cụm từ": "큰어머니를 만나다",
+          "Dịch nghĩa": "gặp bác gái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰어머니를 만나다",
+      "phrase_vi": "gặp bác gái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3136",
+      "ko": "큰일",
+      "ko_original": "큰일01",
+      "vi": "chuyện lớn, chuyện nghiêm trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2310,
+        "number": 3136,
+        "original_values": {
+          "STT": 3136,
+          "Từ vựng": "큰일01",
+          "Nghĩa tiếng Việt": "chuyện lớn, chuyện nghiêm trọng",
+          "Cụm từ": "큰일이 나다",
+          "Dịch nghĩa": "xảy ra chuyện nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰일이 나다",
+      "phrase_vi": "xảy ra chuyện nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3137",
+      "ko": "큰집",
+      "ko_original": "큰집",
+      "vi": "nhà bác trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2311,
+        "number": 3137,
+        "original_values": {
+          "STT": 3137,
+          "Từ vựng": "큰집",
+          "Nghĩa tiếng Việt": "nhà bác trưởng",
+          "Cụm từ": "큰집에 가다",
+          "Dịch nghĩa": "đi đến nhà bác trưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰집에 가다",
+      "phrase_vi": "đi đến nhà bác trưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3138",
+      "ko": "클래식",
+      "ko_original": "클래식",
+      "vi": "nhạc cổ điển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2312,
+        "number": 3138,
+        "original_values": {
+          "STT": 3138,
+          "Từ vựng": "클래식",
+          "Nghĩa tiếng Việt": "nhạc cổ điển",
+          "Cụm từ": "클래식을 듣다",
+          "Dịch nghĩa": "nghe nhạc cổ điển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "클래식을 듣다",
+      "phrase_vi": "nghe nhạc cổ điển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3139",
+      "ko": "클럽",
+      "ko_original": "클럽",
+      "vi": "câu lạc bộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2313,
+        "number": 3139,
+        "original_values": {
+          "STT": 3139,
+          "Từ vựng": "클럽",
+          "Nghĩa tiếng Việt": "câu lạc bộ",
+          "Cụm từ": "클럽에서 놀다",
+          "Dịch nghĩa": "chơi ở câu lạc bộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "클럽에서 놀다",
+      "phrase_vi": "chơi ở câu lạc bộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3140",
+      "ko": "키",
+      "ko_original": "키04",
+      "vi": "chìa khóa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2314,
+        "number": 3140,
+        "original_values": {
+          "STT": 3140,
+          "Từ vựng": "키04",
+          "Nghĩa tiếng Việt": "chìa khóa",
+          "Cụm từ": "키로 문을 열다",
+          "Dịch nghĩa": "mở cửa bằng chìa khóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "키로 문을 열다",
+      "phrase_vi": "mở cửa bằng chìa khóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3141",
+      "ko": "키스",
+      "ko_original": "키스",
+      "vi": "sự hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2315,
+        "number": 3141,
+        "original_values": {
+          "STT": 3141,
+          "Từ vựng": "키스",
+          "Nghĩa tiếng Việt": "sự hôn",
+          "Cụm từ": "키스를 하다",
+          "Dịch nghĩa": "hôn cô ấy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "키스를 하다",
+      "phrase_vi": "hôn cô ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3142",
+      "ko": "타인",
+      "ko_original": "타인01",
+      "vi": "người khác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2316,
+        "number": 3142,
+        "original_values": {
+          "STT": 3142,
+          "Từ vựng": "타인01",
+          "Nghĩa tiếng Việt": "người khác",
+          "Cụm từ": "타인을 의식하다",
+          "Dịch nghĩa": "anh có ý thức về người khác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "타인을 의식하다",
+      "phrase_vi": "anh có ý thức về người khác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3143",
+      "ko": "탁자",
+      "ko_original": "탁자01",
+      "vi": "cái bàn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2317,
+        "number": 3143,
+        "original_values": {
+          "STT": 3143,
+          "Từ vựng": "탁자01",
+          "Nghĩa tiếng Việt": "cái bàn",
+          "Cụm từ": "탁자에 내려놓다",
+          "Dịch nghĩa": "đặt lên bàn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "탁자에 내려놓다",
+      "phrase_vi": "đặt lên bàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3144",
+      "ko": "탄생",
+      "ko_original": "탄생",
+      "vi": "sự sinh ra, sự ra đời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2318,
+        "number": 3144,
+        "original_values": {
+          "STT": 3144,
+          "Từ vựng": "탄생",
+          "Nghĩa tiếng Việt": "sự sinh ra, sự ra đời",
+          "Cụm từ": "아이의 탄생",
+          "Dịch nghĩa": "sinh ra một đứa trẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아이의 탄생",
+      "phrase_vi": "sinh ra một đứa trẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3145",
+      "ko": "탈출",
+      "ko_original": "탈출02",
+      "vi": "sự thoát ra, sự bỏ trốn, sự đào tẩu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2319,
+        "number": 3145,
+        "original_values": {
+          "STT": 3145,
+          "Từ vựng": "탈출02",
+          "Nghĩa tiếng Việt": "sự thoát ra, sự bỏ trốn, sự đào tẩu",
+          "Cụm từ": "비상 탈출",
+          "Dịch nghĩa": "lẩu thoát khẩn cấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비상 탈출",
+      "phrase_vi": "lẩu thoát khẩn cấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3146",
+      "ko": "탑",
+      "ko_original": "탑02",
+      "vi": "tháp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2320,
+        "number": 3146,
+        "original_values": {
+          "STT": 3146,
+          "Từ vựng": "탑02",
+          "Nghĩa tiếng Việt": "tháp",
+          "Cụm từ": "탑을 쌓다",
+          "Dịch nghĩa": "xây một tháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "탑을 쌓다",
+      "phrase_vi": "xây một tháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3147",
+      "ko": "탑승",
+      "ko_original": "탑승",
+      "vi": "sự đi, sự lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2321,
+        "number": 3147,
+        "original_values": {
+          "STT": 3147,
+          "Từ vựng": "탑승",
+          "Nghĩa tiếng Việt": "sự đi, sự lên",
+          "Cụm từ": "비행기 탑승",
+          "Dịch nghĩa": "bước lên máy bay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비행기 탑승",
+      "phrase_vi": "bước lên máy bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3148",
+      "ko": "탑승객",
+      "ko_original": "탑승객",
+      "vi": "hành khách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2322,
+        "number": 3148,
+        "original_values": {
+          "STT": 3148,
+          "Từ vựng": "탑승객",
+          "Nghĩa tiếng Việt": "hành khách",
+          "Cụm từ": "비행기 탑승객",
+          "Dịch nghĩa": "những hành khách của máy bay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비행기 탑승객",
+      "phrase_vi": "những hành khách của máy bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3149",
+      "ko": "태양",
+      "ko_original": "태양02",
+      "vi": "thái dương, mặt trời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2323,
+        "number": 3149,
+        "original_values": {
+          "STT": 3149,
+          "Từ vựng": "태양02",
+          "Nghĩa tiếng Việt": "thái dương, mặt trời",
+          "Cụm từ": "태양이 뜨다",
+          "Dịch nghĩa": "mặt trời đang mọc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "태양이 뜨다",
+      "phrase_vi": "mặt trời đang mọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3150",
+      "ko": "탤런트",
+      "ko_original": "탤런트",
+      "vi": "tài tử, diễn viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2324,
+        "number": 3150,
+        "original_values": {
+          "STT": 3150,
+          "Từ vựng": "탤런트",
+          "Nghĩa tiếng Việt": "tài tử, diễn viên",
+          "Cụm từ": "탤런트로 활동하다",
+          "Dịch nghĩa": "hoạt động bằng tài tử"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "탤런트로 활동하다",
+      "phrase_vi": "hoạt động bằng tài tử",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3151",
+      "ko": "터널",
+      "ko_original": "터널",
+      "vi": "đường hầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2325,
+        "number": 3151,
+        "original_values": {
+          "STT": 3151,
+          "Từ vựng": "터널",
+          "Nghĩa tiếng Việt": "đường hầm",
+          "Cụm từ": "터널을 지나다",
+          "Dịch nghĩa": "đi qua đường hầm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "터널을 지나다",
+      "phrase_vi": "đi qua đường hầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3152",
+      "ko": "턱",
+      "ko_original": "턱01",
+      "vi": "cằm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2326,
+        "number": 3152,
+        "original_values": {
+          "STT": 3152,
+          "Từ vựng": "턱01",
+          "Nghĩa tiếng Việt": "cằm",
+          "Cụm từ": "턱에 수염이 나다",
+          "Dịch nghĩa": "râu mọc ở cằm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "턱에 수염이 나다",
+      "phrase_vi": "râu mọc ở cằm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3153",
+      "ko": "털",
+      "ko_original": "털",
+      "vi": "lông, tóc, râu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2327,
+        "number": 3153,
+        "original_values": {
+          "STT": 3153,
+          "Từ vựng": "털",
+          "Nghĩa tiếng Việt": "lông, tóc, râu",
+          "Cụm từ": "털이 빠지다",
+          "Dịch nghĩa": "cô ấy đang mất tóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "털이 빠지다",
+      "phrase_vi": "cô ấy đang mất tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3154",
+      "ko": "테스트",
+      "ko_original": "테스트",
+      "vi": "bài kiểm tra, kiểm tra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2328,
+        "number": 3154,
+        "original_values": {
+          "STT": 3154,
+          "Từ vựng": "테스트",
+          "Nghĩa tiếng Việt": "bài kiểm tra, kiểm tra",
+          "Cụm từ": "테스트를 받다",
+          "Dịch nghĩa": "làm bài kiểm tra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "테스트를 받다",
+      "phrase_vi": "làm bài kiểm tra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3155",
+      "ko": "테이프",
+      "ko_original": "테이프",
+      "vi": "băng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2329,
+        "number": 3155,
+        "original_values": {
+          "STT": 3155,
+          "Từ vựng": "테이프",
+          "Nghĩa tiếng Việt": "băng",
+          "Cụm từ": "테이프로 장식하다",
+          "Dịch nghĩa": "nó được trang trí bằng băng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "테이프로 장식하다",
+      "phrase_vi": "nó được trang trí bằng băng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3156",
+      "ko": "토",
+      "ko_original": "토04",
+      "vi": "thứ Bảy (dạng viết tắt)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2330,
+        "number": 3156,
+        "original_values": {
+          "STT": 3156,
+          "Từ vựng": "토04",
+          "Nghĩa tiếng Việt": "thứ Bảy (dạng viết tắt)",
+          "Cụm từ": "토요일",
+          "Dịch nghĩa": "thứ Bảy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "토요일",
+      "phrase_vi": "thứ Bảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3157",
+      "ko": "토론",
+      "ko_original": "토론01",
+      "vi": "sự thảo luận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2331,
+        "number": 3157,
+        "original_values": {
+          "STT": 3157,
+          "Từ vựng": "토론01",
+          "Nghĩa tiếng Việt": "sự thảo luận",
+          "Cụm từ": "찬반 토론",
+          "Dịch nghĩa": "cuộc thảo luận ủng hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "찬반 토론",
+      "phrase_vi": "cuộc thảo luận ủng hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3158",
+      "ko": "토의",
+      "ko_original": "토의02",
+      "vi": "sự thảo luận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2332,
+        "number": 3158,
+        "original_values": {
+          "STT": 3158,
+          "Từ vựng": "토의02",
+          "Nghĩa tiếng Việt": "sự thảo luận",
+          "Cụm từ": "토의 주제",
+          "Dịch nghĩa": "chủ đề của đất đai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "토의 주제",
+      "phrase_vi": "chủ đề của đất đai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

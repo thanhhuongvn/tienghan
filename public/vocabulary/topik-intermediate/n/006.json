@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-006",
+  "items": [
+    {
+      "id": "topik-intermediate-955",
+      "ko": "계좌",
+      "ko_original": "계좌02",
+      "vi": "tài khoản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 129,
+        "number": 955,
+        "original_values": {
+          "STT": 955,
+          "Từ vựng": "계좌02",
+          "Nghĩa tiếng Việt": "tài khoản",
+          "Cụm từ": "계좌 번호",
+          "Dịch nghĩa": "số tài khoản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "계좌 번호",
+      "phrase_vi": "số tài khoản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-956",
+      "ko": "계층",
+      "ko_original": "계층",
+      "vi": "tầng lớp, giai tầng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 130,
+        "number": 956,
+        "original_values": {
+          "STT": 956,
+          "Từ vựng": "계층",
+          "Nghĩa tiếng Việt": "tầng lớp, giai tầng",
+          "Cụm từ": "상류 계층",
+          "Dịch nghĩa": "tầng lớp thượng lưu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상류 계층",
+      "phrase_vi": "tầng lớp thượng lưu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-957",
+      "ko": "고객",
+      "ko_original": "고객04",
+      "vi": "khách hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 131,
+        "number": 957,
+        "original_values": {
+          "STT": 957,
+          "Từ vựng": "고객04",
+          "Nghĩa tiếng Việt": "khách hàng",
+          "Cụm từ": "고객을 맞다",
+          "Dịch nghĩa": "khách hàng nói đúng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고객을 맞다",
+      "phrase_vi": "khách hàng nói đúng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-958",
+      "ko": "고구마",
+      "ko_original": "고구마",
+      "vi": "khoai lang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 132,
+        "number": 958,
+        "original_values": {
+          "STT": 958,
+          "Từ vựng": "고구마",
+          "Nghĩa tiếng Việt": "khoai lang",
+          "Cụm từ": "고구마를 캐다",
+          "Dịch nghĩa": "đào khoai lang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고구마를 캐다",
+      "phrase_vi": "đào khoai lang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-959",
+      "ko": "고국",
+      "ko_original": "고국02",
+      "vi": "cố hương, cố quốc, tổ quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 133,
+        "number": 959,
+        "original_values": {
+          "STT": 959,
+          "Từ vựng": "고국02",
+          "Nghĩa tiếng Việt": "cố hương, cố quốc, tổ quốc",
+          "Cụm từ": "고국으로 돌아가다",
+          "Dịch nghĩa": "trở về vùng cao nguyên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고국으로 돌아가다",
+      "phrase_vi": "trở về vùng cao nguyên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-960",
+      "ko": "고궁",
+      "ko_original": "고궁01",
+      "vi": "cố cung, cung điện cổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 134,
+        "number": 960,
+        "original_values": {
+          "STT": 960,
+          "Từ vựng": "고궁01",
+          "Nghĩa tiếng Việt": "cố cung, cung điện cổ",
+          "Cụm từ": "고궁을 산책하다",
+          "Dịch nghĩa": "đi qua bụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고궁을 산책하다",
+      "phrase_vi": "đi qua bụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-961",
+      "ko": "고급",
+      "ko_original": "고급02",
+      "vi": "cao cấp, hạng sang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 135,
+        "number": 961,
+        "original_values": {
+          "STT": 961,
+          "Từ vựng": "고급02",
+          "Nghĩa tiếng Việt": "cao cấp, hạng sang",
+          "Cụm từ": "고급 시계",
+          "Dịch nghĩa": "đồng hồ cao cấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고급 시계",
+      "phrase_vi": "đồng hồ cao cấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-962",
+      "ko": "고대",
+      "ko_original": "고대04",
+      "vi": "thời cổ đại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 136,
+        "number": 962,
+        "original_values": {
+          "STT": 962,
+          "Từ vựng": "고대04",
+          "Nghĩa tiếng Việt": "thời cổ đại",
+          "Cụm từ": "고대와 현대",
+          "Dịch nghĩa": "thời cổ đại và thời hiện đại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고대와 현대",
+      "phrase_vi": "thời cổ đại và thời hiện đại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-963",
+      "ko": "고독",
+      "ko_original": "고독02",
+      "vi": "sự cô độc, sự đơn độc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 137,
+        "number": 963,
+        "original_values": {
+          "STT": 963,
+          "Từ vựng": "고독02",
+          "Nghĩa tiếng Việt": "sự cô độc, sự đơn độc",
+          "Cụm từ": "고독을 느끼다",
+          "Dịch nghĩa": "cảm thấy cô độc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고독을 느끼다",
+      "phrase_vi": "cảm thấy cô độc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-964",
+      "ko": "고등",
+      "ko_original": "고등02",
+      "vi": "bậc cao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 138,
+        "number": 964,
+        "original_values": {
+          "STT": 964,
+          "Từ vựng": "고등02",
+          "Nghĩa tiếng Việt": "bậc cao",
+          "Cụm từ": "고등 지식",
+          "Dịch nghĩa": "giáo dục đại học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고등 지식",
+      "phrase_vi": "giáo dục đại học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-965",
+      "ko": "고등어",
+      "ko_original": "고등어",
+      "vi": "cá thu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 139,
+        "number": 965,
+        "original_values": {
+          "STT": 965,
+          "Từ vựng": "고등어",
+          "Nghĩa tiếng Việt": "cá thu",
+          "Cụm từ": "고등어구이",
+          "Dịch nghĩa": "cá thu nướng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고등어구이",
+      "phrase_vi": "cá thu nướng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-966",
+      "ko": "고래",
+      "ko_original": "고래01",
+      "vi": "cá voi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 140,
+        "number": 966,
+        "original_values": {
+          "STT": 966,
+          "Từ vựng": "고래01",
+          "Nghĩa tiếng Việt": "cá voi",
+          "Cụm từ": "고래가 헤엄치다",
+          "Dịch nghĩa": "con cá voi đang bơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고래가 헤엄치다",
+      "phrase_vi": "con cá voi đang bơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-967",
+      "ko": "고려",
+      "ko_original": "고려01",
+      "vi": "sự cân nhắc, sự đắn đo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 141,
+        "number": 967,
+        "original_values": {
+          "STT": 967,
+          "Từ vựng": "고려01",
+          "Nghĩa tiếng Việt": "sự cân nhắc, sự đắn đo",
+          "Cụm từ": "고려 사항",
+          "Dịch nghĩa": "những điều cần xem xét"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고려 사항",
+      "phrase_vi": "những điều cần xem xét",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-968",
+      "ko": "고무",
+      "ko_original": "고무01",
+      "vi": "cao su",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 142,
+        "number": 968,
+        "original_values": {
+          "STT": 968,
+          "Từ vựng": "고무01",
+          "Nghĩa tiếng Việt": "cao su",
+          "Cụm từ": "고무로 만들다",
+          "Dịch nghĩa": "nó được làm bằng cao su"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고무로 만들다",
+      "phrase_vi": "nó được làm bằng cao su",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-969",
+      "ko": "고백",
+      "ko_original": "고백",
+      "vi": "sự thổ lộ, sự bộc bạch, sự thú nhận, sự thú tội, (tôn giáo) sự xưng tội, sự tỏ tình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 143,
+        "number": 969,
+        "original_values": {
+          "STT": 969,
+          "Từ vựng": "고백",
+          "Nghĩa tiếng Việt": "sự thổ lộ, sự bộc bạch, sự thú nhận, sự thú tội, (tôn giáo) sự xưng tội, sự tỏ tình",
+          "Cụm từ": "사랑 고백",
+          "Dịch nghĩa": "hãy thú nhận tình yêu của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사랑 고백",
+      "phrase_vi": "hãy thú nhận tình yêu của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-970",
+      "ko": "고생",
+      "ko_original": "고생",
+      "vi": "nỗi khổ cực, sự cực khổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 144,
+        "number": 970,
+        "original_values": {
+          "STT": 970,
+          "Từ vựng": "고생",
+          "Nghĩa tiếng Việt": "nỗi khổ cực, sự cực khổ",
+          "Cụm từ": "고생을 참다",
+          "Dịch nghĩa": "chịu đựng nỗi đau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고생을 참다",
+      "phrase_vi": "chịu đựng nỗi đau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-971",
+      "ko": "고속",
+      "ko_original": "고속02",
+      "vi": "tốc độ cao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 145,
+        "number": 971,
+        "original_values": {
+          "STT": 971,
+          "Từ vựng": "고속02",
+          "Nghĩa tiếng Việt": "tốc độ cao",
+          "Cụm từ": "고속으로 달리다",
+          "Dịch nghĩa": "chạy với tốc độ cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고속으로 달리다",
+      "phrase_vi": "chạy với tốc độ cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-972",
+      "ko": "고요",
+      "ko_original": "고요01",
+      "vi": "sự yên tĩnh, tĩnh lặng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 146,
+        "number": 972,
+        "original_values": {
+          "STT": 972,
+          "Từ vựng": "고요01",
+          "Nghĩa tiếng Việt": "sự yên tĩnh, tĩnh lặng",
+          "Cụm từ": "고요를 깨트리다",
+          "Dịch nghĩa": "phá tan sự yên tĩnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고요를 깨트리다",
+      "phrase_vi": "phá tan sự yên tĩnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-973",
+      "ko": "고유",
+      "ko_original": "고유03",
+      "vi": "đặc hữu, đặc trưng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 147,
+        "number": 973,
+        "original_values": {
+          "STT": 973,
+          "Từ vựng": "고유03",
+          "Nghĩa tiếng Việt": "đặc hữu, đặc trưng",
+          "Cụm từ": "고유 음식",
+          "Dịch nghĩa": "món ăn đặc trưng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고유 음식",
+      "phrase_vi": "món ăn đặc trưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-974",
+      "ko": "고장",
+      "ko_original": "고장01",
+      "vi": "quê hương, vùng quê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 148,
+        "number": 974,
+        "original_values": {
+          "STT": 974,
+          "Từ vựng": "고장01",
+          "Nghĩa tiếng Việt": "quê hương, vùng quê",
+          "Cụm từ": "우리 고장",
+          "Dịch nghĩa": "quê hương của chúng ta"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "우리 고장",
+      "phrase_vi": "quê hương của chúng ta",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-975",
+      "ko": "고전",
+      "ko_original": "고전02",
+      "vi": "cổ truyền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 149,
+        "number": 975,
+        "original_values": {
+          "STT": 975,
+          "Từ vựng": "고전02",
+          "Nghĩa tiếng Việt": "cổ truyền",
+          "Cụm từ": "고전 소설",
+          "Dịch nghĩa": "một tiểu thuyết cổ điển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고전 소설",
+      "phrase_vi": "một tiểu thuyết cổ điển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-976",
+      "ko": "고정",
+      "ko_original": "고정06",
+      "vi": "cố định",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 150,
+        "number": 976,
+        "original_values": {
+          "STT": 976,
+          "Từ vựng": "고정06",
+          "Nghĩa tiếng Việt": "cố định",
+          "Cụm từ": "고정 수입",
+          "Dịch nghĩa": "thu nhập cố định"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고정 수입",
+      "phrase_vi": "thu nhập cố định",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-977",
+      "ko": "고집",
+      "ko_original": "고집02",
+      "vi": "cố chấp, bướng bỉnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 151,
+        "number": 977,
+        "original_values": {
+          "STT": 977,
+          "Từ vựng": "고집02",
+          "Nghĩa tiếng Việt": "cố chấp, bướng bỉnh",
+          "Cụm từ": "고집을 부리다",
+          "Dịch nghĩa": "tỏ ra cố chấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고집을 부리다",
+      "phrase_vi": "tỏ ra cố chấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-978",
+      "ko": "고추",
+      "ko_original": "고추01",
+      "vi": "ớt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 152,
+        "number": 978,
+        "original_values": {
+          "STT": 978,
+          "Từ vựng": "고추01",
+          "Nghĩa tiếng Việt": "ớt",
+          "Cụm từ": "고추를 따다",
+          "Dịch nghĩa": "hái ớt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고추를 따다",
+      "phrase_vi": "hái ớt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-979",
+      "ko": "고춧가루",
+      "ko_original": "고춧가루",
+      "vi": "bột ớt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 153,
+        "number": 979,
+        "original_values": {
+          "STT": 979,
+          "Từ vựng": "고춧가루",
+          "Nghĩa tiếng Việt": "bột ớt",
+          "Cụm từ": "고춧가루를 넣다",
+          "Dịch nghĩa": "cho bột ớt vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고춧가루를 넣다",
+      "phrase_vi": "cho bột ớt vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-037",
+  "items": [
+    {
+      "id": "topik-hanja-1228",
+      "ko": "의지",
+      "ko_original": "의지06",
+      "vi": "sự tựa, cái tựa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1229,
+        "number": 1228,
+        "original_values": {
+          "STT": 1228,
+          "Từ vựng": "의지06",
+          "Chữ Hán": "意志",
+          "Âm Hán–Việt": "ý chí",
+          "Nghĩa tiếng Việt": "sự tựa, cái tựa",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2560
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "意志",
+      "han_viet": "ý chí",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1229",
+      "ko": "이내",
+      "ko_original": "이내05",
+      "vi": "trong vòng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1230,
+        "number": 1229,
+        "original_values": {
+          "STT": 1229,
+          "Từ vựng": "이내05",
+          "Chữ Hán": "以內",
+          "Âm Hán–Việt": "dĩ nội",
+          "Nghĩa tiếng Việt": "trong vòng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2562
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "以內",
+      "han_viet": "dĩ nội",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1230",
+      "ko": "이념",
+      "ko_original": "이념",
+      "vi": "ý niệm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1231,
+        "number": 1230,
+        "original_values": {
+          "STT": 1230,
+          "Từ vựng": "이념",
+          "Chữ Hán": "理念",
+          "Âm Hán–Việt": "lý niệm",
+          "Nghĩa tiếng Việt": "ý niệm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2563
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "理念",
+      "han_viet": "lý niệm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1231",
+      "ko": "이동",
+      "ko_original": "이동03",
+      "vi": "sự di động, sự di chuyển",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1232,
+        "number": 1231,
+        "original_values": {
+          "STT": 1231,
+          "Từ vựng": "이동03",
+          "Chữ Hán": "移動",
+          "Âm Hán–Việt": "di động",
+          "Nghĩa tiếng Việt": "sự di động, sự di chuyển",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2565
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "移動",
+      "han_viet": "di động",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1232",
+      "ko": "이론",
+      "ko_original": "이론01",
+      "vi": "lý thuyết",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1233,
+        "number": 1232,
+        "original_values": {
+          "STT": 1232,
+          "Từ vựng": "이론01",
+          "Chữ Hán": "理論",
+          "Âm Hán–Việt": "lý luận",
+          "Nghĩa tiếng Việt": "lý thuyết",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2567
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "理論",
+      "han_viet": "lý luận",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1234",
+      "ko": "이민",
+      "ko_original": "이민03",
+      "vi": "sự di dân",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1235,
+        "number": 1234,
+        "original_values": {
+          "STT": 1234,
+          "Từ vựng": "이민03",
+          "Chữ Hán": "移民",
+          "Âm Hán–Việt": "di dân",
+          "Nghĩa tiếng Việt": "sự di dân",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2571
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "移民",
+      "han_viet": "di dân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1235",
+      "ko": "이발",
+      "ko_original": "이발03",
+      "vi": "cắt tóc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1236,
+        "number": 1235,
+        "original_values": {
+          "STT": 1235,
+          "Từ vựng": "이발03",
+          "Chữ Hán": "理髮",
+          "Âm Hán–Việt": "lý phát",
+          "Nghĩa tiếng Việt": "cắt tóc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2572
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "理髮",
+      "han_viet": "lý phát",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1236",
+      "ko": "이별",
+      "ko_original": "이별",
+      "vi": "chia tay, ly biệt",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1237,
+        "number": 1236,
+        "original_values": {
+          "STT": 1236,
+          "Từ vựng": "이별",
+          "Chữ Hán": "離別",
+          "Âm Hán–Việt": "ly biệt",
+          "Nghĩa tiếng Việt": "chia tay, ly biệt",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2574
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "離別",
+      "han_viet": "ly biệt",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1240",
+      "ko": "이성",
+      "ko_original": "이성08",
+      "vi": "lý tính",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1241,
+        "number": 1240,
+        "original_values": {
+          "STT": 1240,
+          "Từ vựng": "이성08",
+          "Chữ Hán": "理性",
+          "Âm Hán–Việt": "lý tính",
+          "Nghĩa tiếng Việt": "lý tính",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2576
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "理性",
+      "han_viet": "lý tính",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1241",
+      "ko": "이성",
+      "ko_original": "이성10",
+      "vi": "giới tính khác, khác giới",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1242,
+        "number": 1241,
+        "original_values": {
+          "STT": 1241,
+          "Từ vựng": "이성10",
+          "Chữ Hán": "異性",
+          "Âm Hán–Việt": "dị tính",
+          "Nghĩa tiếng Việt": "giới tính khác, khác giới",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2577
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "異性",
+      "han_viet": "dị tính",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1243",
+      "ko": "이왕",
+      "ko_original": "이왕02",
+      "vi": "trước đây",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1244,
+        "number": 1243,
+        "original_values": {
+          "STT": 1243,
+          "Từ vựng": "이왕02",
+          "Chữ Hán": "已往",
+          "Âm Hán–Việt": "dĩ vãng",
+          "Nghĩa tiếng Việt": "trước đây",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2578
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "已往",
+      "han_viet": "dĩ vãng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1244",
+      "ko": "이외",
+      "ko_original": "이외01",
+      "vi": "ngoài, ngoại trừ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1245,
+        "number": 1244,
+        "original_values": {
+          "STT": 1244,
+          "Từ vựng": "이외01",
+          "Chữ Hán": "以外",
+          "Âm Hán–Việt": "dĩ ngoại",
+          "Nghĩa tiếng Việt": "ngoài, ngoại trừ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2579
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "以外",
+      "han_viet": "dĩ ngoại",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1248",
+      "ko": "이익",
+      "ko_original": "이익02",
+      "vi": "lãi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1249,
+        "number": 1248,
+        "original_values": {
+          "STT": 1248,
+          "Từ vựng": "이익02",
+          "Chữ Hán": "利益",
+          "Âm Hán–Việt": "lợi ích",
+          "Nghĩa tiếng Việt": "lãi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2582
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "利益",
+      "han_viet": "lợi ích",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1249",
+      "ko": "이자",
+      "ko_original": "이자05",
+      "vi": "tiền lời, tiền lãi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1250,
+        "number": 1249,
+        "original_values": {
+          "STT": 1249,
+          "Từ vựng": "이자05",
+          "Chữ Hán": "利子",
+          "Âm Hán–Việt": "lợi tử",
+          "Nghĩa tiếng Việt": "tiền lời, tiền lãi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2583
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "利子",
+      "han_viet": "lợi tử",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1251",
+      "ko": "이전",
+      "ko_original": "이전08",
+      "vi": "sự di chuyển, chuyển",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1252,
+        "number": 1251,
+        "original_values": {
+          "STT": 1251,
+          "Từ vựng": "이전08",
+          "Chữ Hán": "移轉",
+          "Âm Hán–Việt": "di chuyển",
+          "Nghĩa tiếng Việt": "sự di chuyển, chuyển",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2584
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "移轉",
+      "han_viet": "di chuyển",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1252",
+      "ko": "이하",
+      "ko_original": "이하02",
+      "vi": "trở xuống, dưới hoặc bằng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1253,
+        "number": 1252,
+        "original_values": {
+          "STT": 1252,
+          "Từ vựng": "이하02",
+          "Chữ Hán": "以下",
+          "Âm Hán–Việt": "dĩ hạ",
+          "Nghĩa tiếng Việt": "trở xuống, dưới hoặc bằng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2586
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "以下",
+      "han_viet": "dĩ hạ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1254",
+      "ko": "이혼",
+      "ko_original": "이혼03",
+      "vi": "ly hôn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1255,
+        "number": 1254,
+        "original_values": {
+          "STT": 1254,
+          "Từ vựng": "이혼03",
+          "Chữ Hán": "離婚",
+          "Âm Hán–Việt": "ly hôn",
+          "Nghĩa tiếng Việt": "ly hôn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2589
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "離婚",
+      "han_viet": "ly hôn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1256",
+      "ko": "인간",
+      "ko_original": "인간01",
+      "vi": "con người",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1257,
+        "number": 1256,
+        "original_values": {
+          "STT": 1256,
+          "Từ vựng": "인간01",
+          "Chữ Hán": "人間",
+          "Âm Hán–Việt": "nhân gian",
+          "Nghĩa tiếng Việt": "con người",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2590
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人間",
+      "han_viet": "nhân gian",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1257",
+      "ko": "인격",
+      "ko_original": "인격",
+      "vi": "tư cách con người",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1258,
+        "number": 1257,
+        "original_values": {
+          "STT": 1257,
+          "Từ vựng": "인격",
+          "Chữ Hán": "人格",
+          "Âm Hán–Việt": "nhân cách",
+          "Nghĩa tiếng Việt": "tư cách con người",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2593
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人格",
+      "han_viet": "nhân cách",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1258",
+      "ko": "인공",
+      "ko_original": "인공01",
+      "vi": "nhân tạo",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1259,
+        "number": 1258,
+        "original_values": {
+          "STT": 1258,
+          "Từ vựng": "인공01",
+          "Chữ Hán": "人工",
+          "Âm Hán–Việt": "nhân công",
+          "Nghĩa tiếng Việt": "nhân tạo",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2594
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人工",
+      "han_viet": "nhân công",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1259",
+      "ko": "인구",
+      "ko_original": "인구01",
+      "vi": "nhân khẩu, dân số",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1260,
+        "number": 1259,
+        "original_values": {
+          "STT": 1259,
+          "Từ vựng": "인구01",
+          "Chữ Hán": "人口",
+          "Âm Hán–Việt": "nhân khẩu",
+          "Nghĩa tiếng Việt": "nhân khẩu, dân số",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2595
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人口",
+      "han_viet": "nhân khẩu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1261",
+      "ko": "인도",
+      "ko_original": "인도02",
+      "vi": "lối đi bộ, đường dành cho người đi bộ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1262,
+        "number": 1261,
+        "original_values": {
+          "STT": 1261,
+          "Từ vựng": "인도02",
+          "Chữ Hán": "人道",
+          "Âm Hán–Việt": "nhân đạo",
+          "Nghĩa tiếng Việt": "lối đi bộ, đường dành cho người đi bộ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2596
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人道",
+      "han_viet": "nhân đạo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1262",
+      "ko": "인력",
+      "ko_original": "인력01",
+      "vi": "nhân lực",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1263,
+        "number": 1262,
+        "original_values": {
+          "STT": 1262,
+          "Từ vựng": "인력01",
+          "Chữ Hán": "人力",
+          "Âm Hán–Việt": "nhân lực",
+          "Nghĩa tiếng Việt": "nhân lực",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2597
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人力",
+      "han_viet": "nhân lực",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1263",
+      "ko": "인류",
+      "ko_original": "인류01",
+      "vi": "nhân loại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1264,
+        "number": 1263,
+        "original_values": {
+          "STT": 1263,
+          "Từ vựng": "인류01",
+          "Chữ Hán": "人類",
+          "Âm Hán–Việt": "nhân loại",
+          "Nghĩa tiếng Việt": "nhân loại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2598
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人類",
+      "han_viet": "nhân loại",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1264",
+      "ko": "인물",
+      "ko_original": "인물",
+      "vi": "gương mặt, diện mạo",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1265,
+        "number": 1264,
+        "original_values": {
+          "STT": 1264,
+          "Từ vựng": "인물",
+          "Chữ Hán": "人物",
+          "Âm Hán–Việt": "nhân vật",
+          "Nghĩa tiếng Việt": "gương mặt, diện mạo",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2599
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "人物",
+      "han_viet": "nhân vật",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

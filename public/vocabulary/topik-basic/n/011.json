@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-011",
+  "items": [
+    {
+      "id": "topik-basic-687",
+      "ko": "동시",
+      "ko_original": "동시02",
+      "vi": "cùng lúc, đồng thời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 258,
+        "number": 687,
+        "original_values": {
+          "STT": 687,
+          "Từ vựng": "동시02",
+          "Nghĩa tiếng Việt": "cùng lúc, đồng thời",
+          "Cụm từ": "동시에 일어나다",
+          "Dịch nghĩa": "xảy ra cùng lúc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "동시에 일어나다",
+      "phrase_vi": "xảy ra cùng lúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-688",
+      "ko": "동안",
+      "ko_original": "동안01",
+      "vi": "khoảng thời gian, trong",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 259,
+        "number": 688,
+        "original_values": {
+          "STT": 688,
+          "Từ vựng": "동안01",
+          "Nghĩa tiếng Việt": "khoảng thời gian, trong",
+          "Cụm từ": "며칠 동안",
+          "Dịch nghĩa": "trong mấy ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "며칠 동안",
+      "phrase_vi": "trong mấy ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-689",
+      "ko": "동전",
+      "ko_original": "동전05",
+      "vi": "tiền xu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 260,
+        "number": 689,
+        "original_values": {
+          "STT": 689,
+          "Từ vựng": "동전05",
+          "Nghĩa tiếng Việt": "tiền xu",
+          "Cụm từ": "백 원짜리 동전",
+          "Dịch nghĩa": "đồng xu 100 won"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "백 원짜리 동전",
+      "phrase_vi": "đồng xu 100 won",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-690",
+      "ko": "동쪽",
+      "ko_original": "동쪽",
+      "vi": "phía đông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 261,
+        "number": 690,
+        "original_values": {
+          "STT": 690,
+          "Từ vựng": "동쪽",
+          "Nghĩa tiếng Việt": "phía đông",
+          "Cụm từ": "동쪽으로 가다",
+          "Dịch nghĩa": "đi về phía đông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "동쪽으로 가다",
+      "phrase_vi": "đi về phía đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-691",
+      "ko": "돼지",
+      "ko_original": "돼지",
+      "vi": "lợn, heo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 262,
+        "number": 691,
+        "original_values": {
+          "STT": 691,
+          "Từ vựng": "돼지",
+          "Nghĩa tiếng Việt": "lợn, heo",
+          "Cụm từ": "돼지를 기르다",
+          "Dịch nghĩa": "nuôi lợn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "돼지를 기르다",
+      "phrase_vi": "nuôi lợn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-692",
+      "ko": "돼지고기",
+      "ko_original": "돼지고기",
+      "vi": "thịt lợn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 263,
+        "number": 692,
+        "original_values": {
+          "STT": 692,
+          "Từ vựng": "돼지고기",
+          "Nghĩa tiếng Việt": "thịt lợn",
+          "Cụm từ": "돼지고기를 먹다",
+          "Dịch nghĩa": "ăn thịt lợn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "돼지고기를 먹다",
+      "phrase_vi": "ăn thịt lợn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-693",
+      "ko": "된장",
+      "ko_original": "된장",
+      "vi": "tương đậu lên men",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 264,
+        "number": 693,
+        "original_values": {
+          "STT": 693,
+          "Từ vựng": "된장",
+          "Nghĩa tiếng Việt": "tương đậu lên men",
+          "Cụm từ": "된장에 찍다",
+          "Dịch nghĩa": "chấm vào tương đậu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "된장에 찍다",
+      "phrase_vi": "chấm vào tương đậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-694",
+      "ko": "된장찌개",
+      "ko_original": "된장찌개",
+      "vi": "canh tương đậu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 265,
+        "number": 694,
+        "original_values": {
+          "STT": 694,
+          "Từ vựng": "된장찌개",
+          "Nghĩa tiếng Việt": "canh tương đậu",
+          "Cụm từ": "된장찌개를 먹다",
+          "Dịch nghĩa": "ăn canh tương đậu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "된장찌개를 먹다",
+      "phrase_vi": "ăn canh tương đậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-695",
+      "ko": "두부",
+      "ko_original": "두부01",
+      "vi": "đậu phụ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 266,
+        "number": 695,
+        "original_values": {
+          "STT": 695,
+          "Từ vựng": "두부01",
+          "Nghĩa tiếng Việt": "đậu phụ",
+          "Cụm từ": "두부를 먹다",
+          "Dịch nghĩa": "ăn đậu phụ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "두부를 먹다",
+      "phrase_vi": "ăn đậu phụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-696",
+      "ko": "두통",
+      "ko_original": "두통",
+      "vi": "chứng đau đầu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 267,
+        "number": 696,
+        "original_values": {
+          "STT": 696,
+          "Từ vựng": "두통",
+          "Nghĩa tiếng Việt": "chứng đau đầu",
+          "Cụm từ": "두통을 앓다",
+          "Dịch nghĩa": "bị đau đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "두통을 앓다",
+      "phrase_vi": "bị đau đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-697",
+      "ko": "뒤",
+      "ko_original": "뒤01",
+      "vi": "phía sau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 268,
+        "number": 697,
+        "original_values": {
+          "STT": 697,
+          "Từ vựng": "뒤01",
+          "Nghĩa tiếng Việt": "phía sau",
+          "Cụm từ": "뒤에 있다",
+          "Dịch nghĩa": "ở phía sau"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "뒤에 있다",
+      "phrase_vi": "ở phía sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-698",
+      "ko": "뒤쪽",
+      "ko_original": "뒤쪽01",
+      "vi": "phía sau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 269,
+        "number": 698,
+        "original_values": {
+          "STT": 698,
+          "Từ vựng": "뒤쪽01",
+          "Nghĩa tiếng Việt": "phía sau",
+          "Cụm từ": "뒤쪽으로 가다",
+          "Dịch nghĩa": "đi về phía sau"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "뒤쪽으로 가다",
+      "phrase_vi": "đi về phía sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-699",
+      "ko": "드라마",
+      "ko_original": "드라마",
+      "vi": "phim bộ, phim truyền hình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 270,
+        "number": 699,
+        "original_values": {
+          "STT": 699,
+          "Từ vựng": "드라마",
+          "Nghĩa tiếng Việt": "phim bộ, phim truyền hình",
+          "Cụm từ": "드라마를 보다",
+          "Dịch nghĩa": "xem phim bộ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "드라마를 보다",
+      "phrase_vi": "xem phim bộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-700",
+      "ko": "등",
+      "ko_original": "등01",
+      "vi": "lưng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 271,
+        "number": 700,
+        "original_values": {
+          "STT": 700,
+          "Từ vựng": "등01",
+          "Nghĩa tiếng Việt": "lưng",
+          "Cụm từ": "등이 아프다",
+          "Dịch nghĩa": "đau lưng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "등이 아프다",
+      "phrase_vi": "đau lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-701",
+      "ko": "등산",
+      "ko_original": "등산",
+      "vi": "việc leo núi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 272,
+        "number": 701,
+        "original_values": {
+          "STT": 701,
+          "Từ vựng": "등산",
+          "Nghĩa tiếng Việt": "việc leo núi",
+          "Cụm từ": "등산을 가다",
+          "Dịch nghĩa": "đi leo núi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "등산을 가다",
+      "phrase_vi": "đi leo núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-702",
+      "ko": "디자인",
+      "ko_original": "디자인",
+      "vi": "thiết kế",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 273,
+        "number": 702,
+        "original_values": {
+          "STT": 702,
+          "Từ vựng": "디자인",
+          "Nghĩa tiếng Việt": "thiết kế",
+          "Cụm từ": "디자인이 예쁘다",
+          "Dịch nghĩa": "thiết kế đẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "디자인이 예쁘다",
+      "phrase_vi": "thiết kế đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-703",
+      "ko": "딸",
+      "ko_original": "딸01",
+      "vi": "con gái",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 274,
+        "number": 703,
+        "original_values": {
+          "STT": 703,
+          "Từ vựng": "딸01",
+          "Nghĩa tiếng Việt": "con gái",
+          "Cụm từ": "아들과 딸",
+          "Dịch nghĩa": "con trai và con gái"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아들과 딸",
+      "phrase_vi": "con trai và con gái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-704",
+      "ko": "딸기",
+      "ko_original": "딸기",
+      "vi": "dâu tây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 275,
+        "number": 704,
+        "original_values": {
+          "STT": 704,
+          "Từ vựng": "딸기",
+          "Nghĩa tiếng Việt": "dâu tây",
+          "Cụm từ": "딸기를 먹다",
+          "Dịch nghĩa": "ăn dâu tây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "딸기를 먹다",
+      "phrase_vi": "ăn dâu tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-705",
+      "ko": "땀",
+      "ko_original": "땀01",
+      "vi": "mồ hôi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 276,
+        "number": 705,
+        "original_values": {
+          "STT": 705,
+          "Từ vựng": "땀01",
+          "Nghĩa tiếng Việt": "mồ hôi",
+          "Cụm từ": "땀이 나다",
+          "Dịch nghĩa": "đổ mồ hôi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "땀이 나다",
+      "phrase_vi": "đổ mồ hôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-706",
+      "ko": "땅",
+      "ko_original": "땅01",
+      "vi": "đất, mặt đất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 277,
+        "number": 706,
+        "original_values": {
+          "STT": 706,
+          "Từ vựng": "땅01",
+          "Nghĩa tiếng Việt": "đất, mặt đất",
+          "Cụm từ": "땅에 떨어지다",
+          "Dịch nghĩa": "rơi xuống đất"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "땅에 떨어지다",
+      "phrase_vi": "rơi xuống đất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-707",
+      "ko": "때",
+      "ko_original": "때01",
+      "vi": "lúc, thời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 278,
+        "number": 707,
+        "original_values": {
+          "STT": 707,
+          "Từ vựng": "때01",
+          "Nghĩa tiếng Việt": "lúc, thời",
+          "Cụm từ": "어릴 때",
+          "Dịch nghĩa": "lúc còn nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어릴 때",
+      "phrase_vi": "lúc còn nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-708",
+      "ko": "떡",
+      "ko_original": "떡01",
+      "vi": "bánh gạo Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 279,
+        "number": 708,
+        "original_values": {
+          "STT": 708,
+          "Từ vựng": "떡01",
+          "Nghĩa tiếng Việt": "bánh gạo Hàn Quốc",
+          "Cụm từ": "떡을 먹다",
+          "Dịch nghĩa": "ăn bánh gạo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "떡을 먹다",
+      "phrase_vi": "ăn bánh gạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-709",
+      "ko": "떡국",
+      "ko_original": "떡국",
+      "vi": "canh bánh gạo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 280,
+        "number": 709,
+        "original_values": {
+          "STT": 709,
+          "Từ vựng": "떡국",
+          "Nghĩa tiếng Việt": "canh bánh gạo",
+          "Cụm từ": "떡국을 끓이다",
+          "Dịch nghĩa": "nấu canh bánh gạo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "떡국을 끓이다",
+      "phrase_vi": "nấu canh bánh gạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-710",
+      "ko": "떡볶이",
+      "ko_original": "떡볶이",
+      "vi": "bánh gạo xào sốt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 281,
+        "number": 710,
+        "original_values": {
+          "STT": 710,
+          "Từ vựng": "떡볶이",
+          "Nghĩa tiếng Việt": "bánh gạo xào sốt",
+          "Cụm từ": "떡볶이를 먹다",
+          "Dịch nghĩa": "ăn bánh gạo xào sốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "떡볶이를 먹다",
+      "phrase_vi": "ăn bánh gạo xào sốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-711",
+      "ko": "뜻",
+      "ko_original": "뜻",
+      "vi": "nghĩa, ý nghĩa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 282,
+        "number": 711,
+        "original_values": {
+          "STT": 711,
+          "Từ vựng": "뜻",
+          "Nghĩa tiếng Việt": "nghĩa, ý nghĩa",
+          "Cụm từ": "뜻이 어렵다",
+          "Dịch nghĩa": "nghĩa khó hiểu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "뜻이 어렵다",
+      "phrase_vi": "nghĩa khó hiểu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

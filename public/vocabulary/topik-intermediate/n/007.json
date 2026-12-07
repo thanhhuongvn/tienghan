@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-007",
+  "items": [
+    {
+      "id": "topik-intermediate-980",
+      "ko": "고층",
+      "ko_original": "고층",
+      "vi": "tầng cao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 154,
+        "number": 980,
+        "original_values": {
+          "STT": 980,
+          "Từ vựng": "고층",
+          "Nghĩa tiếng Việt": "tầng cao",
+          "Cụm từ": "고층 빌딩",
+          "Dịch nghĩa": "tòa nhà cao tầng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고층 빌딩",
+      "phrase_vi": "tòa nhà cao tầng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-981",
+      "ko": "고통",
+      "ko_original": "고통",
+      "vi": "sự đau khổ, sự thống khổ, sự đau đớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 155,
+        "number": 981,
+        "original_values": {
+          "STT": 981,
+          "Từ vựng": "고통",
+          "Nghĩa tiếng Việt": "sự đau khổ, sự thống khổ, sự đau đớn",
+          "Cụm từ": "고통을 견디다",
+          "Dịch nghĩa": "nó chịu đựng nỗi đau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "고통을 견디다",
+      "phrase_vi": "nó chịu đựng nỗi đau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-982",
+      "ko": "곡",
+      "ko_original": "곡02",
+      "vi": "bản nhạc, nhạc phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 156,
+        "number": 982,
+        "original_values": {
+          "STT": 982,
+          "Từ vựng": "곡02",
+          "Nghĩa tiếng Việt": "bản nhạc, nhạc phẩm",
+          "Cụm từ": "쇼팽의 곡",
+          "Dịch nghĩa": "nhạc phẩm của Chopin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "쇼팽의 곡",
+      "phrase_vi": "nhạc phẩm của Chopin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-983",
+      "ko": "곡식",
+      "ko_original": "곡식",
+      "vi": "ngũ cốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 157,
+        "number": 983,
+        "original_values": {
+          "STT": 983,
+          "Từ vựng": "곡식",
+          "Nghĩa tiếng Việt": "ngũ cốc",
+          "Cụm từ": "곡식을 거두다",
+          "Dịch nghĩa": "thu hoạch hạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "곡식을 거두다",
+      "phrase_vi": "thu hoạch hạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-984",
+      "ko": "곤란",
+      "ko_original": "곤란",
+      "vi": "sự khó khăn, sự trở ngại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 158,
+        "number": 984,
+        "original_values": {
+          "STT": 984,
+          "Từ vựng": "곤란",
+          "Nghĩa tiếng Việt": "sự khó khăn, sự trở ngại",
+          "Cụm từ": "곤란을 당하다",
+          "Dịch nghĩa": "cô ấy đang gặp rắc rối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "곤란을 당하다",
+      "phrase_vi": "cô ấy đang gặp rắc rối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-985",
+      "ko": "골",
+      "ko_original": "골14",
+      "vi": "bàn thắng, bóng ghi điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 159,
+        "number": 985,
+        "original_values": {
+          "STT": 985,
+          "Từ vựng": "골14",
+          "Nghĩa tiếng Việt": "bàn thắng, bóng ghi điểm",
+          "Cụm từ": "골을 넣다(축구)",
+          "Dịch nghĩa": "các bàn thắng được ghi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "골을 넣다(축구)",
+      "phrase_vi": "các bàn thắng được ghi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-986",
+      "ko": "골목",
+      "ko_original": "골목01",
+      "vi": "ngõ, hẻm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 160,
+        "number": 986,
+        "original_values": {
+          "STT": 986,
+          "Từ vựng": "골목01",
+          "Nghĩa tiếng Việt": "ngõ, hẻm",
+          "Cụm từ": "좁은 골목",
+          "Dịch nghĩa": "con hẻm hẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "좁은 골목",
+      "phrase_vi": "con hẻm hẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-987",
+      "ko": "골목길",
+      "ko_original": "골목길",
+      "vi": "con đường hẻm, ngõ hẻm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 161,
+        "number": 987,
+        "original_values": {
+          "STT": 987,
+          "Từ vựng": "골목길",
+          "Nghĩa tiếng Việt": "con đường hẻm, ngõ hẻm",
+          "Cụm từ": "골목길을 걷다",
+          "Dịch nghĩa": "đi xuống hẻm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "골목길을 걷다",
+      "phrase_vi": "đi xuống hẻm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-988",
+      "ko": "골프",
+      "ko_original": "골프",
+      "vi": "môn đánh gôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 162,
+        "number": 988,
+        "original_values": {
+          "STT": 988,
+          "Từ vựng": "골프",
+          "Nghĩa tiếng Việt": "môn đánh gôn",
+          "Cụm từ": "골프 선수",
+          "Dịch nghĩa": "anh ta là một cầu thủ golf"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "골프 선수",
+      "phrase_vi": "anh ta là một cầu thủ golf",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-989",
+      "ko": "곰",
+      "ko_original": "곰03",
+      "vi": "con gấu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 163,
+        "number": 989,
+        "original_values": {
+          "STT": 989,
+          "Từ vựng": "곰03",
+          "Nghĩa tiếng Việt": "con gấu",
+          "Cụm từ": "곰 한 마리",
+          "Dịch nghĩa": "một con gấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "곰 한 마리",
+      "phrase_vi": "một con gấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-990",
+      "ko": "곳곳",
+      "ko_original": "곳곳",
+      "vi": "khắp nơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 164,
+        "number": 990,
+        "original_values": {
+          "STT": 990,
+          "Từ vựng": "곳곳",
+          "Nghĩa tiếng Việt": "khắp nơi",
+          "Cụm từ": "전국 곳곳",
+          "Dịch nghĩa": "khắp cả nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "전국 곳곳",
+      "phrase_vi": "khắp cả nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-991",
+      "ko": "공",
+      "ko_original": "공12",
+      "vi": "số không",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 165,
+        "number": 991,
+        "original_values": {
+          "STT": 991,
+          "Từ vựng": "공12",
+          "Nghĩa tiếng Việt": "số không",
+          "Cụm từ": "숫자 공",
+          "Dịch nghĩa": "số 0"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "숫자 공",
+      "phrase_vi": "số 0",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-992",
+      "ko": "공간",
+      "ko_original": "공간05",
+      "vi": "không gian",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 166,
+        "number": 992,
+        "original_values": {
+          "STT": 992,
+          "Từ vựng": "공간05",
+          "Nghĩa tiếng Việt": "không gian",
+          "Cụm từ": "공간을 차지하다",
+          "Dịch nghĩa": "nó chiếm không gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공간을 차지하다",
+      "phrase_vi": "nó chiếm không gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-993",
+      "ko": "공감",
+      "ko_original": "공감",
+      "vi": "sự đồng cảm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 167,
+        "number": 993,
+        "original_values": {
+          "STT": 993,
+          "Từ vựng": "공감",
+          "Nghĩa tiếng Việt": "sự đồng cảm",
+          "Cụm từ": "공감을 얻다",
+          "Dịch nghĩa": "nhận được một chút sự đồng cảm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공감을 얻다",
+      "phrase_vi": "nhận được một chút sự đồng cảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-994",
+      "ko": "공개",
+      "ko_original": "공개02",
+      "vi": "sự công khai",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 168,
+        "number": 994,
+        "original_values": {
+          "STT": 994,
+          "Từ vựng": "공개02",
+          "Nghĩa tiếng Việt": "sự công khai",
+          "Cụm từ": "공개 강좌",
+          "Dịch nghĩa": "khóa học công khai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공개 강좌",
+      "phrase_vi": "khóa học công khai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-995",
+      "ko": "공격",
+      "ko_original": "공격02",
+      "vi": "sự công kích, sự tấn công",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 169,
+        "number": 995,
+        "original_values": {
+          "STT": 995,
+          "Từ vựng": "공격02",
+          "Nghĩa tiếng Việt": "sự công kích, sự tấn công",
+          "Cụm từ": "공격을 받다",
+          "Dịch nghĩa": "bị tấn công"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공격을 받다",
+      "phrase_vi": "bị tấn công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-996",
+      "ko": "공공",
+      "ko_original": "공공02",
+      "vi": "công cộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 170,
+        "number": 996,
+        "original_values": {
+          "STT": 996,
+          "Từ vựng": "공공02",
+          "Nghĩa tiếng Việt": "công cộng",
+          "Cụm từ": "공공 기관",
+          "Dịch nghĩa": "cơ quan công cộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공공 기관",
+      "phrase_vi": "cơ quan công cộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-997",
+      "ko": "공공요금",
+      "ko_original": "공공요금",
+      "vi": "phí dịch vụ công cộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 171,
+        "number": 997,
+        "original_values": {
+          "STT": 997,
+          "Từ vựng": "공공요금",
+          "Nghĩa tiếng Việt": "phí dịch vụ công cộng",
+          "Cụm từ": "공공요금이 인상되다",
+          "Dịch nghĩa": "phí dịch vụ công cộng tăng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공공요금이 인상되다",
+      "phrase_vi": "phí dịch vụ công cộng tăng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-998",
+      "ko": "공공장소",
+      "ko_original": "공공장소",
+      "vi": "nơi công cộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 172,
+        "number": 998,
+        "original_values": {
+          "STT": 998,
+          "Từ vựng": "공공장소",
+          "Nghĩa tiếng Việt": "nơi công cộng",
+          "Cụm từ": "공공장소를 이용하다",
+          "Dịch nghĩa": "sử dụng nơi công cộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공공장소를 이용하다",
+      "phrase_vi": "sử dụng nơi công cộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-999",
+      "ko": "공과금",
+      "ko_original": "공과금",
+      "vi": "phí điện, nước và các khoản dịch vụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 173,
+        "number": 999,
+        "original_values": {
+          "STT": 999,
+          "Từ vựng": "공과금",
+          "Nghĩa tiếng Việt": "phí điện, nước và các khoản dịch vụ",
+          "Cụm từ": "공과금을 내다",
+          "Dịch nghĩa": "đóng phí điện, nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공과금을 내다",
+      "phrase_vi": "đóng phí điện, nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1000",
+      "ko": "공급",
+      "ko_original": "공급02",
+      "vi": "sự cung cấp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 174,
+        "number": 1000,
+        "original_values": {
+          "STT": 1000,
+          "Từ vựng": "공급02",
+          "Nghĩa tiếng Việt": "sự cung cấp",
+          "Cụm từ": "공급을 받다",
+          "Dịch nghĩa": "nhận cung cấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공급을 받다",
+      "phrase_vi": "nhận cung cấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1001",
+      "ko": "공기",
+      "ko_original": "공기06",
+      "vi": "không khí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 175,
+        "number": 1001,
+        "original_values": {
+          "STT": 1001,
+          "Từ vựng": "공기06",
+          "Nghĩa tiếng Việt": "không khí",
+          "Cụm từ": "공기를 마시다",
+          "Dịch nghĩa": "hãy lấy không khí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공기를 마시다",
+      "phrase_vi": "hãy lấy không khí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1002",
+      "ko": "공기",
+      "ko_original": "공기07",
+      "vi": "chén (bát) ăn cơm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 176,
+        "number": 1002,
+        "original_values": {
+          "STT": 1002,
+          "Từ vựng": "공기07",
+          "Nghĩa tiếng Việt": "chén (bát) ăn cơm",
+          "Cụm từ": "공기에 밥을 담다",
+          "Dịch nghĩa": "đưa thức ăn vào không khí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공기에 밥을 담다",
+      "phrase_vi": "đưa thức ăn vào không khí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1003",
+      "ko": "공동",
+      "ko_original": "공동02",
+      "vi": "chung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 177,
+        "number": 1003,
+        "original_values": {
+          "STT": 1003,
+          "Từ vựng": "공동02",
+          "Nghĩa tiếng Việt": "chung",
+          "Cụm từ": "공동 개최",
+          "Dịch nghĩa": "tổ chức chung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공동 개최",
+      "phrase_vi": "tổ chức chung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1004",
+      "ko": "공동체",
+      "ko_original": "공동체",
+      "vi": "cộng đồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 178,
+        "number": 1004,
+        "original_values": {
+          "STT": 1004,
+          "Từ vựng": "공동체",
+          "Nghĩa tiếng Việt": "cộng đồng",
+          "Cụm từ": "공동체에 속하다",
+          "Dịch nghĩa": "thuộc về cộng đồng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공동체에 속하다",
+      "phrase_vi": "thuộc về cộng đồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

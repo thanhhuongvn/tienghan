@@ -1,0 +1,733 @@
+{
+  "id": "topik-basic-n-lesson-003",
+  "items": [
+    {
+      "id": "topik-basic-483",
+      "ko": "경치",
+      "ko_original": "경치02",
+      "vi": "phong cảnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 54,
+        "number": 483,
+        "original_values": {
+          "STT": 483,
+          "Từ vựng": "경치02",
+          "Nghĩa tiếng Việt": "phong cảnh",
+          "Cụm từ": "경치가 좋다",
+          "Dịch nghĩa": "phong cảnh đẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "경치가 좋다",
+      "phrase_vi": "phong cảnh đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-484",
+      "ko": "경험",
+      "ko_original": "경험",
+      "vi": "kinh nghiệm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 55,
+        "number": 484,
+        "original_values": {
+          "STT": 484,
+          "Từ vựng": "경험",
+          "Nghĩa tiếng Việt": "kinh nghiệm",
+          "Cụm từ": "경험을 쌓다",
+          "Dịch nghĩa": "tích lũy kinh nghiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "경험을 쌓다",
+      "phrase_vi": "tích lũy kinh nghiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-485",
+      "ko": "계단",
+      "ko_original": "계단04",
+      "vi": "cầu thang, bậc thang",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 56,
+        "number": 485,
+        "original_values": {
+          "STT": 485,
+          "Từ vựng": "계단04",
+          "Nghĩa tiếng Việt": "cầu thang, bậc thang",
+          "Cụm từ": "계단을 오르다",
+          "Dịch nghĩa": "leo cầu thang"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "계단을 오르다",
+      "phrase_vi": "leo cầu thang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-486",
+      "ko": "계란",
+      "ko_original": "계란",
+      "vi": "trứng gà",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 57,
+        "number": 486,
+        "original_values": {
+          "STT": 486,
+          "Từ vựng": "계란",
+          "Nghĩa tiếng Việt": "trứng gà",
+          "Cụm từ": "계란을 먹다",
+          "Dịch nghĩa": "ăn trứng gà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "계란을 먹다",
+      "phrase_vi": "ăn trứng gà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-487",
+      "ko": "계산",
+      "ko_original": "계산01",
+      "vi": "sự tính toán",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 58,
+        "number": 487,
+        "original_values": {
+          "STT": 487,
+          "Từ vựng": "계산01",
+          "Nghĩa tiếng Việt": "sự tính toán",
+          "Cụm từ": "계산이 정확하다",
+          "Dịch nghĩa": "tính toán chính xác"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "계산이 정확하다",
+      "phrase_vi": "tính toán chính xác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-488",
+      "ko": "계절",
+      "ko_original": "계절01",
+      "vi": "mùa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 59,
+        "number": 488,
+        "original_values": {
+          "STT": 488,
+          "Từ vựng": "계절01",
+          "Nghĩa tiếng Việt": "mùa",
+          "Cụm từ": "계절이 바뀌다",
+          "Dịch nghĩa": "chuyển mùa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "계절이 바뀌다",
+      "phrase_vi": "chuyển mùa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-489",
+      "ko": "계획",
+      "ko_original": "계획01",
+      "vi": "kế hoạch",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 60,
+        "number": 489,
+        "original_values": {
+          "STT": 489,
+          "Từ vựng": "계획01",
+          "Nghĩa tiếng Việt": "kế hoạch",
+          "Cụm từ": "계획을 세우다",
+          "Dịch nghĩa": "lập kế hoạch"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "계획을 세우다",
+      "phrase_vi": "lập kế hoạch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-490",
+      "ko": "고개",
+      "ko_original": "고개01",
+      "vi": "đầu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 61,
+        "number": 490,
+        "original_values": {
+          "STT": 490,
+          "Từ vựng": "고개01",
+          "Nghĩa tiếng Việt": "đầu",
+          "Cụm từ": "고개를 들다",
+          "Dịch nghĩa": "ngẩng đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고개를 들다",
+      "phrase_vi": "ngẩng đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-491",
+      "ko": "고기",
+      "ko_original": "고기01",
+      "vi": "thịt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 62,
+        "number": 491,
+        "original_values": {
+          "STT": 491,
+          "Từ vựng": "고기01",
+          "Nghĩa tiếng Việt": "thịt",
+          "Cụm từ": "고기를 먹다",
+          "Dịch nghĩa": "ăn thịt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고기를 먹다",
+      "phrase_vi": "ăn thịt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-492",
+      "ko": "고등학교",
+      "ko_original": "고등학교",
+      "vi": "trường trung học phổ thông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 63,
+        "number": 492,
+        "original_values": {
+          "STT": 492,
+          "Từ vựng": "고등학교",
+          "Nghĩa tiếng Việt": "trường trung học phổ thông",
+          "Cụm từ": "고등학교에 입학하다",
+          "Dịch nghĩa": "vào trường trung học phổ thông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고등학교에 입학하다",
+      "phrase_vi": "vào trường trung học phổ thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-493",
+      "ko": "고등학생",
+      "ko_original": "고등학생",
+      "vi": "học sinh trung học phổ thông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 64,
+        "number": 493,
+        "original_values": {
+          "STT": 493,
+          "Từ vựng": "고등학생",
+          "Nghĩa tiếng Việt": "học sinh trung học phổ thông",
+          "Cụm từ": "고등학생이 되다",
+          "Dịch nghĩa": "trở thành học sinh trung học phổ thông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고등학생이 되다",
+      "phrase_vi": "trở thành học sinh trung học phổ thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-494",
+      "ko": "고모",
+      "ko_original": "고모01",
+      "vi": "cô, bác gái bên nội",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 65,
+        "number": 494,
+        "original_values": {
+          "STT": 494,
+          "Từ vựng": "고모01",
+          "Nghĩa tiếng Việt": "cô, bác gái bên nội",
+          "Cụm từ": "고모를 찾아뵙다",
+          "Dịch nghĩa": "đến thăm cô"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고모를 찾아뵙다",
+      "phrase_vi": "đến thăm cô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-495",
+      "ko": "고민",
+      "ko_original": "고민",
+      "vi": "nỗi băn khoăn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 66,
+        "number": 495,
+        "original_values": {
+          "STT": 495,
+          "Từ vựng": "고민",
+          "Nghĩa tiếng Việt": "nỗi băn khoăn",
+          "Cụm từ": "고민을 나누다",
+          "Dịch nghĩa": "chia sẻ nỗi băn khoăn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고민을 나누다",
+      "phrase_vi": "chia sẻ nỗi băn khoăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-496",
+      "ko": "고속버스",
+      "ko_original": "고속버스",
+      "vi": "xe khách cao tốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 67,
+        "number": 496,
+        "original_values": {
+          "STT": 496,
+          "Từ vựng": "고속버스",
+          "Nghĩa tiếng Việt": "xe khách cao tốc",
+          "Cụm từ": "고속버스를 타다",
+          "Dịch nghĩa": "đi xe khách cao tốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고속버스를 타다",
+      "phrase_vi": "đi xe khách cao tốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-497",
+      "ko": "고양이",
+      "ko_original": "고양이",
+      "vi": "mèo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 68,
+        "number": 497,
+        "original_values": {
+          "STT": 497,
+          "Từ vựng": "고양이",
+          "Nghĩa tiếng Việt": "mèo",
+          "Cụm từ": "고양이를 기르다",
+          "Dịch nghĩa": "nuôi mèo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고양이를 기르다",
+      "phrase_vi": "nuôi mèo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-498",
+      "ko": "고장",
+      "ko_original": "고장11",
+      "vi": "sự hỏng hóc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 69,
+        "number": 498,
+        "original_values": {
+          "STT": 498,
+          "Từ vựng": "고장11",
+          "Nghĩa tiếng Việt": "sự hỏng hóc",
+          "Cụm từ": "고장이 나다",
+          "Dịch nghĩa": "bị hỏng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고장이 나다",
+      "phrase_vi": "bị hỏng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-499",
+      "ko": "고추장",
+      "ko_original": "고추장",
+      "vi": "tương ớt Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 70,
+        "number": 499,
+        "original_values": {
+          "STT": 499,
+          "Từ vựng": "고추장",
+          "Nghĩa tiếng Việt": "tương ớt Hàn Quốc",
+          "Cụm từ": "고추장을 넣다",
+          "Dịch nghĩa": "cho tương ớt Hàn Quốc vào"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고추장을 넣다",
+      "phrase_vi": "cho tương ớt Hàn Quốc vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-500",
+      "ko": "고향",
+      "ko_original": "고향02",
+      "vi": "quê hương",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 71,
+        "number": 500,
+        "original_values": {
+          "STT": 500,
+          "Từ vựng": "고향02",
+          "Nghĩa tiếng Việt": "quê hương",
+          "Cụm từ": "고향에 가다",
+          "Dịch nghĩa": "về quê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "고향에 가다",
+      "phrase_vi": "về quê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-501",
+      "ko": "곳",
+      "ko_original": "곳01",
+      "vi": "nơi, chỗ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 72,
+        "number": 501,
+        "original_values": {
+          "STT": 501,
+          "Từ vựng": "곳01",
+          "Nghĩa tiếng Việt": "nơi, chỗ",
+          "Cụm từ": "어느 곳",
+          "Dịch nghĩa": "nơi nào"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어느 곳",
+      "phrase_vi": "nơi nào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-502",
+      "ko": "공",
+      "ko_original": "공01",
+      "vi": "quả bóng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 73,
+        "number": 502,
+        "original_values": {
+          "STT": 502,
+          "Từ vựng": "공01",
+          "Nghĩa tiếng Việt": "quả bóng",
+          "Cụm từ": "공을 굴리다",
+          "Dịch nghĩa": "lăn bóng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공을 굴리다",
+      "phrase_vi": "lăn bóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-503",
+      "ko": "공무원",
+      "ko_original": "공무원",
+      "vi": "công chức",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 74,
+        "number": 503,
+        "original_values": {
+          "STT": 503,
+          "Từ vựng": "공무원",
+          "Nghĩa tiếng Việt": "công chức",
+          "Cụm từ": "공무원으로 일하다",
+          "Dịch nghĩa": "làm công chức"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공무원으로 일하다",
+      "phrase_vi": "làm công chức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-504",
+      "ko": "공부",
+      "ko_original": "공부01",
+      "vi": "việc học",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 75,
+        "number": 504,
+        "original_values": {
+          "STT": 504,
+          "Từ vựng": "공부01",
+          "Nghĩa tiếng Việt": "việc học",
+          "Cụm từ": "공부를 하다",
+          "Dịch nghĩa": "học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공부를 하다",
+      "phrase_vi": "học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-505",
+      "ko": "공원",
+      "ko_original": "공원03",
+      "vi": "công viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 76,
+        "number": 505,
+        "original_values": {
+          "STT": 505,
+          "Từ vựng": "공원03",
+          "Nghĩa tiếng Việt": "công viên",
+          "Cụm từ": "공원에서 놀다",
+          "Dịch nghĩa": "chơi ở công viên"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공원에서 놀다",
+      "phrase_vi": "chơi ở công viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-506",
+      "ko": "공장",
+      "ko_original": "공장02",
+      "vi": "nhà máy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 77,
+        "number": 506,
+        "original_values": {
+          "STT": 506,
+          "Từ vựng": "공장02",
+          "Nghĩa tiếng Việt": "nhà máy",
+          "Cụm từ": "공장에서 일하다",
+          "Dịch nghĩa": "làm việc ở nhà máy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공장에서 일하다",
+      "phrase_vi": "làm việc ở nhà máy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-507",
+      "ko": "공짜",
+      "ko_original": "공짜",
+      "vi": "miễn phí",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 78,
+        "number": 507,
+        "original_values": {
+          "STT": 507,
+          "Từ vựng": "공짜",
+          "Nghĩa tiếng Việt": "miễn phí",
+          "Cụm từ": "공짜로 주다",
+          "Dịch nghĩa": "cho miễn phí"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공짜로 주다",
+      "phrase_vi": "cho miễn phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-508",
+      "ko": "공책",
+      "ko_original": "공책01",
+      "vi": "vở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 79,
+        "number": 508,
+        "original_values": {
+          "STT": 508,
+          "Từ vựng": "공책01",
+          "Nghĩa tiếng Việt": "vở",
+          "Cụm từ": "공책에 쓰다",
+          "Dịch nghĩa": "viết vào vở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공책에 쓰다",
+      "phrase_vi": "viết vào vở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

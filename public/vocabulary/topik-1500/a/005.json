@@ -1,0 +1,681 @@
+{
+  "id": "topik-1500-a-lesson-005",
+  "items": [
+    {
+      "id": "topik-1500-615",
+      "ko": "싱겁다",
+      "ko_original": "싱겁다",
+      "vi": "nhạt",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 106,
+        "number": 615,
+        "original_values": {
+          "STT": 615,
+          "Từ tiếng Hàn": "싱겁다",
+          "Nghĩa tiếng Việt": "nhạt"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-616",
+      "ko": "싱싱하다",
+      "ko_original": "싱싱하다",
+      "vi": "tươi ngon",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 107,
+        "number": 616,
+        "original_values": {
+          "STT": 616,
+          "Từ tiếng Hàn": "싱싱하다",
+          "Nghĩa tiếng Việt": "tươi ngon"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-617",
+      "ko": "쌀쌀하다",
+      "ko_original": "쌀쌀하다",
+      "vi": "se lạnh",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 108,
+        "number": 617,
+        "original_values": {
+          "STT": 617,
+          "Từ tiếng Hàn": "쌀쌀하다",
+          "Nghĩa tiếng Việt": "se lạnh"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-618",
+      "ko": "쑬스럽다",
+      "ko_original": "쑬스럽다",
+      "vi": "ngượng ngùng (theo nghĩa gốc)",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 109,
+        "number": 618,
+        "original_values": {
+          "STT": 618,
+          "Từ tiếng Hàn": "쑬스럽다",
+          "Nghĩa tiếng Việt": "ngượng ngùng (theo nghĩa gốc)"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-619",
+      "ko": "쓸모없다",
+      "ko_original": "쓸모없다",
+      "vi": "vô dụng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 110,
+        "number": 619,
+        "original_values": {
+          "STT": 619,
+          "Từ tiếng Hàn": "쓸모없다",
+          "Nghĩa tiếng Việt": "vô dụng"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-620",
+      "ko": "쓸쓸하다",
+      "ko_original": "쓸쓸하다",
+      "vi": "cô đơn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 111,
+        "number": 620,
+        "original_values": {
+          "STT": 620,
+          "Từ tiếng Hàn": "쓸쓸하다",
+          "Nghĩa tiếng Việt": "cô đơn"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-621",
+      "ko": "씩씩하다",
+      "ko_original": "씩씩하다",
+      "vi": "mạnh mẽ, hoạt bát",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 112,
+        "number": 621,
+        "original_values": {
+          "STT": 621,
+          "Từ tiếng Hàn": "씩씩하다",
+          "Nghĩa tiếng Việt": "mạnh mẽ, hoạt bát"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-622",
+      "ko": "아깝다",
+      "ko_original": "아깝다",
+      "vi": "đáng tiếc, quý",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 113,
+        "number": 622,
+        "original_values": {
+          "STT": 622,
+          "Từ tiếng Hàn": "아깝다",
+          "Nghĩa tiếng Việt": "đáng tiếc, quý"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-623",
+      "ko": "아쉽다",
+      "ko_original": "아쉽다",
+      "vi": "tiếc nuối",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 114,
+        "number": 623,
+        "original_values": {
+          "STT": 623,
+          "Từ tiếng Hàn": "아쉽다",
+          "Nghĩa tiếng Việt": "tiếc nuối"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-624",
+      "ko": "안전하다",
+      "ko_original": "안전하다",
+      "vi": "an toàn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 115,
+        "number": 624,
+        "original_values": {
+          "STT": 624,
+          "Từ tiếng Hàn": "안전하다",
+          "Nghĩa tiếng Việt": "an toàn"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-625",
+      "ko": "안타깝다",
+      "ko_original": "안타깝다",
+      "vi": "đáng tiếc, xót xa",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 116,
+        "number": 625,
+        "original_values": {
+          "STT": 625,
+          "Từ tiếng Hàn": "안타깝다",
+          "Nghĩa tiếng Việt": "đáng tiếc, xót xa"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-626",
+      "ko": "알맞다",
+      "ko_original": "알맞다",
+      "vi": "phù hợp",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 117,
+        "number": 626,
+        "original_values": {
+          "STT": 626,
+          "Từ tiếng Hàn": "알맞다",
+          "Nghĩa tiếng Việt": "phù hợp"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-627",
+      "ko": "얇다",
+      "ko_original": "얇다",
+      "vi": "mỏng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 118,
+        "number": 627,
+        "original_values": {
+          "STT": 627,
+          "Từ tiếng Hàn": "얇다",
+          "Nghĩa tiếng Việt": "mỏng"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-628",
+      "ko": "얌전하다",
+      "ko_original": "얌전하다",
+      "vi": "ngoan ngoãn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 119,
+        "number": 628,
+        "original_values": {
+          "STT": 628,
+          "Từ tiếng Hàn": "얌전하다",
+          "Nghĩa tiếng Việt": "ngoan ngoãn"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-629",
+      "ko": "얕다",
+      "ko_original": "얕다",
+      "vi": "nông",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 120,
+        "number": 629,
+        "original_values": {
+          "STT": 629,
+          "Từ tiếng Hàn": "얕다",
+          "Nghĩa tiếng Việt": "nông"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-630",
+      "ko": "어색하다",
+      "ko_original": "어색하다",
+      "vi": "gượng gạo",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 121,
+        "number": 630,
+        "original_values": {
+          "STT": 630,
+          "Từ tiếng Hàn": "어색하다",
+          "Nghĩa tiếng Việt": "gượng gạo"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-631",
+      "ko": "엄격하다",
+      "ko_original": "엄격하다",
+      "vi": "nghiêm khắc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 122,
+        "number": 631,
+        "original_values": {
+          "STT": 631,
+          "Từ tiếng Hàn": "엄격하다",
+          "Nghĩa tiếng Việt": "nghiêm khắc"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-632",
+      "ko": "엄청나다",
+      "ko_original": "엄청나다",
+      "vi": "to lớn, ghê gớm",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 123,
+        "number": 632,
+        "original_values": {
+          "STT": 632,
+          "Từ tiếng Hàn": "엄청나다",
+          "Nghĩa tiếng Việt": "to lớn, ghê gớm"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-633",
+      "ko": "엉뚱하다",
+      "ko_original": "엉뚱하다",
+      "vi": "kỳ quặc",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 124,
+        "number": 633,
+        "original_values": {
+          "STT": 633,
+          "Từ tiếng Hàn": "엉뚱하다",
+          "Nghĩa tiếng Việt": "kỳ quặc"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-634",
+      "ko": "여유롭다",
+      "ko_original": "여유롭다",
+      "vi": "thong thả, dư dả",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 125,
+        "number": 634,
+        "original_values": {
+          "STT": 634,
+          "Từ tiếng Hàn": "여유롭다",
+          "Nghĩa tiếng Việt": "thong thả, dư dả"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-635",
+      "ko": "연하다",
+      "ko_original": "연하다",
+      "vi": "mềm, nhạt",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 126,
+        "number": 635,
+        "original_values": {
+          "STT": 635,
+          "Từ tiếng Hàn": "연하다",
+          "Nghĩa tiếng Việt": "mềm, nhạt"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-636",
+      "ko": "오래되다",
+      "ko_original": "오래되다",
+      "vi": "lâu đời",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 127,
+        "number": 636,
+        "original_values": {
+          "STT": 636,
+          "Từ tiếng Hàn": "오래되다",
+          "Nghĩa tiếng Việt": "lâu đời"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-637",
+      "ko": "올바르다",
+      "ko_original": "올바르다",
+      "vi": "đúng đắn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 128,
+        "number": 637,
+        "original_values": {
+          "STT": 637,
+          "Từ tiếng Hàn": "올바르다",
+          "Nghĩa tiếng Việt": "đúng đắn"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-638",
+      "ko": "옳다",
+      "ko_original": "옳다",
+      "vi": "đúng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 129,
+        "number": 638,
+        "original_values": {
+          "STT": 638,
+          "Từ tiếng Hàn": "옳다",
+          "Nghĩa tiếng Việt": "đúng"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-639",
+      "ko": "외롭다",
+      "ko_original": "외롭다",
+      "vi": "cô đơn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 130,
+        "number": 639,
+        "original_values": {
+          "STT": 639,
+          "Từ tiếng Hàn": "외롭다",
+          "Nghĩa tiếng Việt": "cô đơn"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-640",
+      "ko": "우아하다",
+      "ko_original": "우아하다",
+      "vi": "thanh lịch",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "A - Tính từ",
+        "row": 131,
+        "number": 640,
+        "original_values": {
+          "STT": 640,
+          "Từ tiếng Hàn": "우아하다",
+          "Nghĩa tiếng Việt": "thanh lịch"
+        }
+      },
+      "pos": "A",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

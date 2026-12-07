@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-019",
+  "items": [
+    {
+      "id": "topik-hanja-608",
+      "ko": "부담",
+      "ko_original": "부담01",
+      "vi": "việc gánh (vác)",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 609,
+        "number": 608,
+        "original_values": {
+          "STT": 608,
+          "Từ vựng": "부담01",
+          "Chữ Hán": "負擔",
+          "Âm Hán–Việt": "phụ đảm",
+          "Nghĩa tiếng Việt": "việc gánh (vác)",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1734
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "負擔",
+      "han_viet": "phụ đảm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-609",
+      "ko": "부대",
+      "ko_original": "부대08",
+      "vi": "đơn vị bộ đội, doanh trại quân đội",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 610,
+        "number": 609,
+        "original_values": {
+          "STT": 609,
+          "Từ vựng": "부대08",
+          "Chữ Hán": "部隊",
+          "Âm Hán–Việt": "bộ đội",
+          "Nghĩa tiếng Việt": "đơn vị bộ đội, doanh trại quân đội",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1735
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "部隊",
+      "han_viet": "bộ đội",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-610",
+      "ko": "부모",
+      "ko_original": "부모01",
+      "vi": "phụ mẫu, cha mẹ, ba má",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 611,
+        "number": 610,
+        "original_values": {
+          "STT": 610,
+          "Từ vựng": "부모01",
+          "Chữ Hán": "父母",
+          "Âm Hán–Việt": "phụ mẫu",
+          "Nghĩa tiếng Việt": "phụ mẫu, cha mẹ, ba má",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1737
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "父母",
+      "han_viet": "phụ mẫu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-611",
+      "ko": "부문",
+      "ko_original": "부문06",
+      "vi": "phần, lĩnh vực",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 612,
+        "number": 611,
+        "original_values": {
+          "STT": 611,
+          "Từ vựng": "부문06",
+          "Chữ Hán": "部門",
+          "Âm Hán–Việt": "bộ môn",
+          "Nghĩa tiếng Việt": "phần, lĩnh vực",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1738
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "部門",
+      "han_viet": "bộ môn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-615",
+      "ko": "부상",
+      "ko_original": "부상05",
+      "vi": "bị thương",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 616,
+        "number": 615,
+        "original_values": {
+          "STT": 615,
+          "Từ vựng": "부상05",
+          "Chữ Hán": "負傷",
+          "Âm Hán–Việt": "phụ thương",
+          "Nghĩa tiếng Việt": "bị thương",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1739
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "負傷",
+      "han_viet": "phụ thương",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-616",
+      "ko": "부서",
+      "ko_original": "부서12",
+      "vi": "bộ phận, phòng, ban",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 617,
+        "number": 616,
+        "original_values": {
+          "STT": 616,
+          "Từ vựng": "부서12",
+          "Chữ Hán": "部署",
+          "Âm Hán–Việt": "bộ thự",
+          "Nghĩa tiếng Việt": "bộ phận, phòng, ban",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1740
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "部署",
+      "han_viet": "bộ thự",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-617",
+      "ko": "부위",
+      "ko_original": "부위04",
+      "vi": "bộ phận, chỗ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 618,
+        "number": 617,
+        "original_values": {
+          "STT": 617,
+          "Từ vựng": "부위04",
+          "Chữ Hán": "部位",
+          "Âm Hán–Việt": "bộ vị",
+          "Nghĩa tiếng Việt": "bộ phận, chỗ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1741
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "部位",
+      "han_viet": "bộ vị",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-619",
+      "ko": "부인",
+      "ko_original": "부인04",
+      "vi": "phụ nữ, đàn bà",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 620,
+        "number": 619,
+        "original_values": {
+          "STT": 619,
+          "Từ vựng": "부인04",
+          "Chữ Hán": "婦人",
+          "Âm Hán–Việt": "phụ nhân",
+          "Nghĩa tiếng Việt": "phụ nữ, đàn bà",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1742
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "婦人",
+      "han_viet": "phụ nhân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-620",
+      "ko": "부자",
+      "ko_original": "부자03",
+      "vi": "phụ tử, cha con",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 621,
+        "number": 620,
+        "original_values": {
+          "STT": 620,
+          "Từ vựng": "부자03",
+          "Chữ Hán": "父子",
+          "Âm Hán–Việt": "phụ tử",
+          "Nghĩa tiếng Việt": "phụ tử, cha con",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1743
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "父子",
+      "han_viet": "phụ tử",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-623",
+      "ko": "부정",
+      "ko_original": "부정02",
+      "vi": "bất chính",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 624,
+        "number": 623,
+        "original_values": {
+          "STT": 623,
+          "Từ vựng": "부정02",
+          "Chữ Hán": "不正",
+          "Âm Hán–Việt": "bất chính",
+          "Nghĩa tiếng Việt": "bất chính",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1746
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不正",
+      "han_viet": "bất chính",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-624",
+      "ko": "부정",
+      "ko_original": "부정10",
+      "vi": "phủ định",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 625,
+        "number": 624,
+        "original_values": {
+          "STT": 624,
+          "Từ vựng": "부정10",
+          "Chữ Hán": "否定",
+          "Âm Hán–Việt": "phủ định",
+          "Nghĩa tiếng Việt": "phủ định",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1747
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "否定",
+      "han_viet": "phủ định",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-626",
+      "ko": "부족",
+      "ko_original": "부족05",
+      "vi": "bộ tộc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 627,
+        "number": 626,
+        "original_values": {
+          "STT": 626,
+          "Từ vựng": "부족05",
+          "Chữ Hán": "部族",
+          "Âm Hán–Việt": "bộ tộc",
+          "Nghĩa tiếng Việt": "bộ tộc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1749
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "部族",
+      "han_viet": "bộ tộc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-627",
+      "ko": "부친",
+      "ko_original": "부친",
+      "vi": "cha, bố",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 628,
+        "number": 627,
+        "original_values": {
+          "STT": 627,
+          "Từ vựng": "부친",
+          "Chữ Hán": "父親",
+          "Âm Hán–Việt": "phụ thân",
+          "Nghĩa tiếng Việt": "cha, bố",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1754
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "父親",
+      "han_viet": "phụ thân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-629",
+      "ko": "부품",
+      "ko_original": "부품",
+      "vi": "phụ tùng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 630,
+        "number": 629,
+        "original_values": {
+          "STT": 629,
+          "Từ vựng": "부품",
+          "Chữ Hán": "部品",
+          "Âm Hán–Việt": "bộ phẩm",
+          "Nghĩa tiếng Việt": "phụ tùng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1755
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "部品",
+      "han_viet": "bộ phẩm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-630",
+      "ko": "북미",
+      "ko_original": "북미",
+      "vi": "Bắc Mỹ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 631,
+        "number": 630,
+        "original_values": {
+          "STT": 630,
+          "Từ vựng": "북미",
+          "Chữ Hán": "北美",
+          "Âm Hán–Việt": "bắc mỹ",
+          "Nghĩa tiếng Việt": "Bắc Mỹ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1757
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "北美",
+      "han_viet": "bắc mỹ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-631",
+      "ko": "북부",
+      "ko_original": "북부01",
+      "vi": "Bắc bộ, miền Bắc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 632,
+        "number": 631,
+        "original_values": {
+          "STT": 631,
+          "Từ vựng": "북부01",
+          "Chữ Hán": "北部",
+          "Âm Hán–Việt": "bắc bộ",
+          "Nghĩa tiếng Việt": "Bắc bộ, miền Bắc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1758
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "北部",
+      "han_viet": "bắc bộ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-632",
+      "ko": "분노",
+      "ko_original": "분노",
+      "vi": "sự phẫn nộ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 633,
+        "number": 632,
+        "original_values": {
+          "STT": 632,
+          "Từ vựng": "분노",
+          "Chữ Hán": "憤怒",
+          "Âm Hán–Việt": "phẫn nộ",
+          "Nghĩa tiếng Việt": "sự phẫn nộ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1759
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "憤怒",
+      "han_viet": "phẫn nộ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-633",
+      "ko": "분단",
+      "ko_original": "분단03",
+      "vi": "chia cắt",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 634,
+        "number": 633,
+        "original_values": {
+          "STT": 633,
+          "Từ vựng": "분단03",
+          "Chữ Hán": "分斷",
+          "Âm Hán–Việt": "phân đoạn",
+          "Nghĩa tiếng Việt": "chia cắt",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1760
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分斷",
+      "han_viet": "phân đoạn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-634",
+      "ko": "분량",
+      "ko_original": "분량",
+      "vi": "phân lượng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 635,
+        "number": 634,
+        "original_values": {
+          "STT": 634,
+          "Từ vựng": "분량",
+          "Chữ Hán": "分量",
+          "Âm Hán–Việt": "phân lượng",
+          "Nghĩa tiếng Việt": "phân lượng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1761
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分量",
+      "han_viet": "phân lượng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-635",
+      "ko": "분류",
+      "ko_original": "분류03",
+      "vi": "sự phân loại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 636,
+        "number": 635,
+        "original_values": {
+          "STT": 635,
+          "Từ vựng": "분류03",
+          "Chữ Hán": "分類",
+          "Âm Hán–Việt": "phân loại",
+          "Nghĩa tiếng Việt": "sự phân loại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1762
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分類",
+      "han_viet": "phân loại",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-636",
+      "ko": "분리",
+      "ko_original": "분리04",
+      "vi": "phân loại, tách riêng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 637,
+        "number": 636,
+        "original_values": {
+          "STT": 636,
+          "Từ vựng": "분리04",
+          "Chữ Hán": "分離",
+          "Âm Hán–Việt": "phân ly",
+          "Nghĩa tiếng Việt": "phân loại, tách riêng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1763
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分離",
+      "han_viet": "phân ly",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-637",
+      "ko": "분명",
+      "ko_original": "분명01",
+      "vi": "một cách rõ ràng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 638,
+        "number": 637,
+        "original_values": {
+          "STT": 637,
+          "Từ vựng": "분명01",
+          "Chữ Hán": "分明",
+          "Âm Hán–Việt": "phân minh",
+          "Nghĩa tiếng Việt": "một cách rõ ràng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 3527
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分明",
+      "han_viet": "phân minh",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-638",
+      "ko": "분석",
+      "ko_original": "분석02",
+      "vi": "sự phân tích",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 639,
+        "number": 638,
+        "original_values": {
+          "STT": 638,
+          "Từ vựng": "분석02",
+          "Chữ Hán": "分析",
+          "Âm Hán–Việt": "phân tích",
+          "Nghĩa tiếng Việt": "sự phân tích",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1764
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分析",
+      "han_viet": "phân tích",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-639",
+      "ko": "분수",
+      "ko_original": "분수05",
+      "vi": "giới hạn, vị thế hoặc khả năng của bản thân",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 640,
+        "number": 639,
+        "original_values": {
+          "STT": 639,
+          "Từ vựng": "분수05",
+          "Chữ Hán": "分數",
+          "Âm Hán–Việt": "phân số",
+          "Nghĩa tiếng Việt": "giới hạn, vị thế hoặc khả năng của bản thân",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1765
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分數",
+      "han_viet": "phân số",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-640",
+      "ko": "분수",
+      "ko_original": "분수11",
+      "vi": "tia nước phun",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 641,
+        "number": 640,
+        "original_values": {
+          "STT": 640,
+          "Từ vựng": "분수11",
+          "Chữ Hán": "噴水",
+          "Âm Hán–Việt": "phún thủy",
+          "Nghĩa tiếng Việt": "tia nước phun",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1766
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "噴水",
+      "han_viet": "phún thủy",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

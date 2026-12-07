@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-019",
+  "items": [
+    {
+      "id": "topik-basic-888",
+      "ko": "사흘",
+      "ko_original": "사흘",
+      "vi": "ba ngày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 459,
+        "number": 888,
+        "original_values": {
+          "STT": 888,
+          "Từ vựng": "사흘",
+          "Nghĩa tiếng Việt": "ba ngày",
+          "Cụm từ": "사흘이 걸리다",
+          "Dịch nghĩa": "mất ba ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "사흘이 걸리다",
+      "phrase_vi": "mất ba ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-889",
+      "ko": "산",
+      "ko_original": "산01",
+      "vi": "núi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 460,
+        "number": 889,
+        "original_values": {
+          "STT": 889,
+          "Từ vựng": "산01",
+          "Nghĩa tiếng Việt": "núi",
+          "Cụm từ": "산에 오르다",
+          "Dịch nghĩa": "leo núi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "산에 오르다",
+      "phrase_vi": "leo núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-890",
+      "ko": "산책",
+      "ko_original": "산책",
+      "vi": "việc đi dạo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 461,
+        "number": 890,
+        "original_values": {
+          "STT": 890,
+          "Từ vựng": "산책",
+          "Nghĩa tiếng Việt": "việc đi dạo",
+          "Cụm từ": "산책을 나가다",
+          "Dịch nghĩa": "ra ngoài đi dạo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "산책을 나가다",
+      "phrase_vi": "ra ngoài đi dạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-891",
+      "ko": "살",
+      "ko_original": "살01",
+      "vi": "thịt, phần cân nặng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 462,
+        "number": 891,
+        "original_values": {
+          "STT": 891,
+          "Từ vựng": "살01",
+          "Nghĩa tiếng Việt": "thịt, phần cân nặng",
+          "Cụm từ": "살이 찌다",
+          "Dịch nghĩa": "tăng cân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "살이 찌다",
+      "phrase_vi": "tăng cân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-892",
+      "ko": "삼거리",
+      "ko_original": "삼거리",
+      "vi": "ngã ba",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 463,
+        "number": 892,
+        "original_values": {
+          "STT": 892,
+          "Từ vựng": "삼거리",
+          "Nghĩa tiếng Việt": "ngã ba",
+          "Cụm từ": "삼거리가 나오다",
+          "Dịch nghĩa": "gặp một ngã ba"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "삼거리가 나오다",
+      "phrase_vi": "gặp một ngã ba",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-893",
+      "ko": "삼겹살",
+      "ko_original": "삼겹살",
+      "vi": "thịt ba chỉ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 464,
+        "number": 893,
+        "original_values": {
+          "STT": 893,
+          "Từ vựng": "삼겹살",
+          "Nghĩa tiếng Việt": "thịt ba chỉ",
+          "Cụm từ": "삼겹살을 먹다",
+          "Dịch nghĩa": "ăn thịt ba chỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "삼겹살을 먹다",
+      "phrase_vi": "ăn thịt ba chỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-894",
+      "ko": "삼계탕",
+      "ko_original": "삼계탕",
+      "vi": "gà hầm sâm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 465,
+        "number": 894,
+        "original_values": {
+          "STT": 894,
+          "Từ vựng": "삼계탕",
+          "Nghĩa tiếng Việt": "gà hầm sâm",
+          "Cụm từ": "삼계탕을 먹다",
+          "Dịch nghĩa": "ăn gà hầm sâm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "삼계탕을 먹다",
+      "phrase_vi": "ăn gà hầm sâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-895",
+      "ko": "삼월",
+      "ko_original": "삼월",
+      "vi": "tháng ba",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 466,
+        "number": 895,
+        "original_values": {
+          "STT": 895,
+          "Từ vựng": "삼월",
+          "Nghĩa tiếng Việt": "tháng ba",
+          "Cụm từ": "삼월 날씨",
+          "Dịch nghĩa": "thời tiết tháng ba"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "삼월 날씨",
+      "phrase_vi": "thời tiết tháng ba",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-896",
+      "ko": "삼촌",
+      "ko_original": "삼촌",
+      "vi": "chú, cậu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 467,
+        "number": 896,
+        "original_values": {
+          "STT": 896,
+          "Từ vựng": "삼촌",
+          "Nghĩa tiếng Việt": "chú, cậu",
+          "Cụm từ": "삼촌을 찾아뵙다",
+          "Dịch nghĩa": "thăm chú"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "삼촌을 찾아뵙다",
+      "phrase_vi": "thăm chú",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-897",
+      "ko": "상",
+      "ko_original": "상25",
+      "vi": "giải thưởng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 468,
+        "number": 897,
+        "original_values": {
+          "STT": 897,
+          "Từ vựng": "상25",
+          "Nghĩa tiếng Việt": "giải thưởng",
+          "Cụm từ": "상을 받다",
+          "Dịch nghĩa": "nhận giải thưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "상을 받다",
+      "phrase_vi": "nhận giải thưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-898",
+      "ko": "상자",
+      "ko_original": "상자09",
+      "vi": "hộp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 469,
+        "number": 898,
+        "original_values": {
+          "STT": 898,
+          "Từ vựng": "상자09",
+          "Nghĩa tiếng Việt": "hộp",
+          "Cụm từ": "상자에 넣다",
+          "Dịch nghĩa": "cho vào hộp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "상자에 넣다",
+      "phrase_vi": "cho vào hộp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-899",
+      "ko": "상처",
+      "ko_original": "상처02",
+      "vi": "vết thương",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 470,
+        "number": 899,
+        "original_values": {
+          "STT": 899,
+          "Từ vựng": "상처02",
+          "Nghĩa tiếng Việt": "vết thương",
+          "Cụm từ": "상처가 낫다",
+          "Dịch nghĩa": "vết thương lành"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "상처가 낫다",
+      "phrase_vi": "vết thương lành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-900",
+      "ko": "상추",
+      "ko_original": "상추01",
+      "vi": "rau xà lách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 471,
+        "number": 900,
+        "original_values": {
+          "STT": 900,
+          "Từ vựng": "상추01",
+          "Nghĩa tiếng Việt": "rau xà lách",
+          "Cụm từ": "상추를 기르다",
+          "Dịch nghĩa": "trồng rau xà lách"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "상추를 기르다",
+      "phrase_vi": "trồng rau xà lách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-901",
+      "ko": "상품",
+      "ko_original": "상품03",
+      "vi": "hàng hóa, sản phẩm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 472,
+        "number": 901,
+        "original_values": {
+          "STT": 901,
+          "Từ vựng": "상품03",
+          "Nghĩa tiếng Việt": "hàng hóa, sản phẩm",
+          "Cụm từ": "상품을 팔다",
+          "Dịch nghĩa": "bán sản phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "상품을 팔다",
+      "phrase_vi": "bán sản phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-902",
+      "ko": "새",
+      "ko_original": "새03",
+      "vi": "chim",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 473,
+        "number": 902,
+        "original_values": {
+          "STT": 902,
+          "Từ vựng": "새03",
+          "Nghĩa tiếng Việt": "chim",
+          "Cụm từ": "새가 날다",
+          "Dịch nghĩa": "chim bay"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "새가 날다",
+      "phrase_vi": "chim bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-903",
+      "ko": "새벽",
+      "ko_original": "새벽01",
+      "vi": "rạng sáng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 474,
+        "number": 903,
+        "original_values": {
+          "STT": 903,
+          "Từ vựng": "새벽01",
+          "Nghĩa tiếng Việt": "rạng sáng",
+          "Cụm từ": "새벽에 일어나다",
+          "Dịch nghĩa": "thức dậy lúc rạng sáng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "새벽에 일어나다",
+      "phrase_vi": "thức dậy lúc rạng sáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-904",
+      "ko": "새해",
+      "ko_original": "새해",
+      "vi": "năm mới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 475,
+        "number": 904,
+        "original_values": {
+          "STT": 904,
+          "Từ vựng": "새해",
+          "Nghĩa tiếng Việt": "năm mới",
+          "Cụm từ": "새해가 다가오다",
+          "Dịch nghĩa": "năm mới đến gần"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "새해가 다가오다",
+      "phrase_vi": "năm mới đến gần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-905",
+      "ko": "색",
+      "ko_original": "색03",
+      "vi": "màu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 476,
+        "number": 905,
+        "original_values": {
+          "STT": 905,
+          "Từ vựng": "색03",
+          "Nghĩa tiếng Việt": "màu",
+          "Cụm từ": "색을 고르다",
+          "Dịch nghĩa": "chọn màu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "색을 고르다",
+      "phrase_vi": "chọn màu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-906",
+      "ko": "색깔",
+      "ko_original": "색깔",
+      "vi": "màu sắc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 477,
+        "number": 906,
+        "original_values": {
+          "STT": 906,
+          "Từ vựng": "색깔",
+          "Nghĩa tiếng Việt": "màu sắc",
+          "Cụm từ": "색깔이 진하다",
+          "Dịch nghĩa": "màu đậm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "색깔이 진하다",
+      "phrase_vi": "màu đậm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-907",
+      "ko": "샌드위치",
+      "ko_original": "샌드위치",
+      "vi": "bánh mì kẹp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 478,
+        "number": 907,
+        "original_values": {
+          "STT": 907,
+          "Từ vựng": "샌드위치",
+          "Nghĩa tiếng Việt": "bánh mì kẹp",
+          "Cụm từ": "샌드위치를 먹다",
+          "Dịch nghĩa": "ăn bánh mì kẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "샌드위치를 먹다",
+      "phrase_vi": "ăn bánh mì kẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-908",
+      "ko": "생각",
+      "ko_original": "생각01",
+      "vi": "suy nghĩ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 479,
+        "number": 908,
+        "original_values": {
+          "STT": 908,
+          "Từ vựng": "생각01",
+          "Nghĩa tiếng Việt": "suy nghĩ",
+          "Cụm từ": "생각에 빠지다",
+          "Dịch nghĩa": "chìm vào suy nghĩ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "생각에 빠지다",
+      "phrase_vi": "chìm vào suy nghĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-909",
+      "ko": "생선",
+      "ko_original": "생선",
+      "vi": "cá (làm thực phẩm)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 480,
+        "number": 909,
+        "original_values": {
+          "STT": 909,
+          "Từ vựng": "생선",
+          "Nghĩa tiếng Việt": "cá (làm thực phẩm)",
+          "Cụm từ": "생선을 굽다",
+          "Dịch nghĩa": "nướng cá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "생선을 굽다",
+      "phrase_vi": "nướng cá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-910",
+      "ko": "생신",
+      "ko_original": "생신02",
+      "vi": "sinh nhật (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 481,
+        "number": 910,
+        "original_values": {
+          "STT": 910,
+          "Từ vựng": "생신02",
+          "Nghĩa tiếng Việt": "sinh nhật (kính ngữ)",
+          "Cụm từ": "생신을 축하드리다",
+          "Dịch nghĩa": "mừng sinh nhật (kính ngữ)"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "생신을 축하드리다",
+      "phrase_vi": "mừng sinh nhật (kính ngữ)",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-911",
+      "ko": "생일",
+      "ko_original": "생일02",
+      "vi": "sinh nhật",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 482,
+        "number": 911,
+        "original_values": {
+          "STT": 911,
+          "Từ vựng": "생일02",
+          "Nghĩa tiếng Việt": "sinh nhật",
+          "Cụm từ": "생일 파티",
+          "Dịch nghĩa": "tiệc sinh nhật"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "생일 파티",
+      "phrase_vi": "tiệc sinh nhật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-912",
+      "ko": "생활",
+      "ko_original": "생활",
+      "vi": "cuộc sống, sinh hoạt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 483,
+        "number": 912,
+        "original_values": {
+          "STT": 912,
+          "Từ vựng": "생활",
+          "Nghĩa tiếng Việt": "cuộc sống, sinh hoạt",
+          "Cụm từ": "직장 생활",
+          "Dịch nghĩa": "cuộc sống công sở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "직장 생활",
+      "phrase_vi": "cuộc sống công sở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

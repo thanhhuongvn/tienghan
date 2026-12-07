@@ -1,0 +1,733 @@
+{
+  "id": "topik-intermediate-v-lesson-002",
+  "items": [
+    {
+      "id": "topik-intermediate-27",
+      "ko": "걸치다",
+      "ko_original": "걸치다",
+      "vi": "lơ lửng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 28,
+        "number": 27,
+        "original_values": {
+          "STT": 27,
+          "Từ vựng": "걸치다",
+          "Nghĩa tiếng Việt": "lơ lửng",
+          "Cụm từ": "구름 위에 걸치다",
+          "Dịch nghĩa": "anh ta đi trên mây"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "구름 위에 걸치다",
+      "phrase_vi": "anh ta đi trên mây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-28",
+      "ko": "겁나다",
+      "ko_original": "겁나다02",
+      "vi": "sợ hãi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 29,
+        "number": 28,
+        "original_values": {
+          "STT": 28,
+          "Từ vựng": "겁나다02",
+          "Nghĩa tiếng Việt": "sợ hãi",
+          "Cụm từ": "말하기가 겁나다",
+          "Dịch nghĩa": "sợ phải nói"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "말하기가 겁나다",
+      "phrase_vi": "sợ phải nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-29",
+      "ko": "겪다",
+      "ko_original": "겪다",
+      "vi": "trải qua, trải nghiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 30,
+        "number": 29,
+        "original_values": {
+          "STT": 29,
+          "Từ vựng": "겪다",
+          "Nghĩa tiếng Việt": "trải qua, trải nghiệm",
+          "Cụm từ": "고통을 겪다",
+          "Dịch nghĩa": "trải qua đau khổ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "고통을 겪다",
+      "phrase_vi": "trải qua đau khổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-30",
+      "ko": "견디다",
+      "ko_original": "견디다",
+      "vi": "chịu đựng, cầm cự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 31,
+        "number": 30,
+        "original_values": {
+          "STT": 30,
+          "Từ vựng": "견디다",
+          "Nghĩa tiếng Việt": "chịu đựng, cầm cự",
+          "Cụm từ": "고통을 견디다",
+          "Dịch nghĩa": "nó chịu đựng nỗi đau"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "고통을 견디다",
+      "phrase_vi": "nó chịu đựng nỗi đau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-31",
+      "ko": "겹치다",
+      "ko_original": "겹치다01",
+      "vi": "trùng nhau, nối tiếp nhau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 32,
+        "number": 31,
+        "original_values": {
+          "STT": 31,
+          "Từ vựng": "겹치다01",
+          "Nghĩa tiếng Việt": "trùng nhau, nối tiếp nhau",
+          "Cụm từ": "행운이 겹치다",
+          "Dịch nghĩa": "may mắn đến liên tiếp"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "행운이 겹치다",
+      "phrase_vi": "may mắn đến liên tiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-32",
+      "ko": "고마워하다",
+      "ko_original": "고마워하다",
+      "vi": "mang ơn, biết ơn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 33,
+        "number": 32,
+        "original_values": {
+          "STT": 32,
+          "Từ vựng": "고마워하다",
+          "Nghĩa tiếng Việt": "mang ơn, biết ơn",
+          "Cụm từ": "부모님에게 고마워하다",
+          "Dịch nghĩa": "cảm ơn bố mẹ tôi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "부모님에게 고마워하다",
+      "phrase_vi": "cảm ơn bố mẹ tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-33",
+      "ko": "골다",
+      "ko_original": "골다01",
+      "vi": "ngáy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 34,
+        "number": 33,
+        "original_values": {
+          "STT": 33,
+          "Từ vựng": "골다01",
+          "Nghĩa tiếng Việt": "ngáy",
+          "Cụm từ": "코를 골다",
+          "Dịch nghĩa": "ngáy"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "코를 골다",
+      "phrase_vi": "ngáy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-34",
+      "ko": "곱하다",
+      "ko_original": "곱하다",
+      "vi": "nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 35,
+        "number": 34,
+        "original_values": {
+          "STT": 34,
+          "Từ vựng": "곱하다",
+          "Nghĩa tiếng Việt": "nhân",
+          "Cụm từ": "7에 3을 곱하다",
+          "Dịch nghĩa": "vì vậy chúng ta sẽ nhân 7 nhân 3"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "7에 3을 곱하다",
+      "phrase_vi": "vì vậy chúng ta sẽ nhân 7 nhân 3",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-35",
+      "ko": "괴롭히다",
+      "ko_original": "괴롭히다",
+      "vi": "làm đau buồn, gây đau đớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 36,
+        "number": 35,
+        "original_values": {
+          "STT": 35,
+          "Từ vựng": "괴롭히다",
+          "Nghĩa tiếng Việt": "làm đau buồn, gây đau đớn",
+          "Cụm từ": "동생을 괴롭히다",
+          "Dịch nghĩa": "anh ta đang làm phiền em trai mình"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "동생을 괴롭히다",
+      "phrase_vi": "anh ta đang làm phiền em trai mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-36",
+      "ko": "구르다",
+      "ko_original": "구르다01",
+      "vi": "lăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 37,
+        "number": 36,
+        "original_values": {
+          "STT": 36,
+          "Từ vựng": "구르다01",
+          "Nghĩa tiếng Việt": "lăn",
+          "Cụm từ": "공이 구르다",
+          "Dịch nghĩa": "bóng lăn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "공이 구르다",
+      "phrase_vi": "bóng lăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-37",
+      "ko": "구부리다",
+      "ko_original": "구부리다01",
+      "vi": "gập, cúi, uốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 38,
+        "number": 37,
+        "original_values": {
+          "STT": 37,
+          "Từ vựng": "구부리다01",
+          "Nghĩa tiếng Việt": "gập, cúi, uốn",
+          "Cụm từ": "허리를 구부리다",
+          "Dịch nghĩa": "cúi gập lưng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "허리를 구부리다",
+      "phrase_vi": "cúi gập lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-38",
+      "ko": "구하다",
+      "ko_original": "구하다01",
+      "vi": "tìm, tìm kiếm, tìm thấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 39,
+        "number": 38,
+        "original_values": {
+          "STT": 38,
+          "Từ vựng": "구하다01",
+          "Nghĩa tiếng Việt": "tìm, tìm kiếm, tìm thấy",
+          "Cụm từ": "일자리를 구하다",
+          "Dịch nghĩa": "tìm việc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "일자리를 구하다",
+      "phrase_vi": "tìm việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-39",
+      "ko": "구하다",
+      "ko_original": "구하다03",
+      "vi": "cứu, cứu vớt, giải cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 40,
+        "number": 39,
+        "original_values": {
+          "STT": 39,
+          "Từ vựng": "구하다03",
+          "Nghĩa tiếng Việt": "cứu, cứu vớt, giải cứu",
+          "Cụm từ": "목숨을 구하다",
+          "Dịch nghĩa": "cứu mạng anh"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "목숨을 구하다",
+      "phrase_vi": "cứu mạng anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-40",
+      "ko": "굳어지다",
+      "ko_original": "굳어지다",
+      "vi": "trở nên đông, trở nên cứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 41,
+        "number": 40,
+        "original_values": {
+          "STT": 40,
+          "Từ vựng": "굳어지다",
+          "Nghĩa tiếng Việt": "trở nên đông, trở nên cứng",
+          "Cụm từ": "땅이 굳어지다",
+          "Dịch nghĩa": "đất cứng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "땅이 굳어지다",
+      "phrase_vi": "đất cứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-41",
+      "ko": "굶다",
+      "ko_original": "굶다",
+      "vi": "nhịn ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 42,
+        "number": 41,
+        "original_values": {
+          "STT": 41,
+          "Từ vựng": "굶다",
+          "Nghĩa tiếng Việt": "nhịn ăn",
+          "Cụm từ": "밥을 굶다",
+          "Dịch nghĩa": "chết đói"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밥을 굶다",
+      "phrase_vi": "chết đói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-42",
+      "ko": "굽히다",
+      "ko_original": "굽히다",
+      "vi": "cúi, khom",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 43,
+        "number": 42,
+        "original_values": {
+          "STT": 42,
+          "Từ vựng": "굽히다",
+          "Nghĩa tiếng Việt": "cúi, khom",
+          "Cụm từ": "허리를 굽히다",
+          "Dịch nghĩa": "cúi người"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "허리를 굽히다",
+      "phrase_vi": "cúi người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-43",
+      "ko": "권하다",
+      "ko_original": "권하다",
+      "vi": "khuyên, khuyên nhủ, khuyên bảo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 44,
+        "number": 43,
+        "original_values": {
+          "STT": 43,
+          "Từ vựng": "권하다",
+          "Nghĩa tiếng Việt": "khuyên, khuyên nhủ, khuyên bảo",
+          "Cụm từ": "입원을 권하다",
+          "Dịch nghĩa": "khuyên bạn nên vào"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "입원을 권하다",
+      "phrase_vi": "khuyên bạn nên vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-44",
+      "ko": "그러다",
+      "ko_original": "그러다",
+      "vi": "làm vậy, nói vậy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 45,
+        "number": 44,
+        "original_values": {
+          "STT": 44,
+          "Từ vựng": "그러다",
+          "Nghĩa tiếng Việt": "làm vậy, nói vậy",
+          "Cụm từ": "그러다가 큰일 나다",
+          "Dịch nghĩa": "cứ làm vậy rồi sẽ gặp chuyện lớn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "그러다가 큰일 나다",
+      "phrase_vi": "cứ làm vậy rồi sẽ gặp chuyện lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-45",
+      "ko": "그만하다",
+      "ko_original": "그만하다01",
+      "vi": "ngừng, thôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 46,
+        "number": 45,
+        "original_values": {
+          "STT": 45,
+          "Từ vựng": "그만하다01",
+          "Nghĩa tiếng Việt": "ngừng, thôi",
+          "Cụm từ": "공부를 그만하다",
+          "Dịch nghĩa": "ngừng học"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "공부를 그만하다",
+      "phrase_vi": "ngừng học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-46",
+      "ko": "긁다",
+      "ko_original": "긁다",
+      "vi": "gãi, cạy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 47,
+        "number": 46,
+        "original_values": {
+          "STT": 46,
+          "Từ vựng": "긁다",
+          "Nghĩa tiếng Việt": "gãi, cạy",
+          "Cụm từ": "머리를 긁다",
+          "Dịch nghĩa": "xước đầu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "머리를 긁다",
+      "phrase_vi": "xước đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-47",
+      "ko": "금하다",
+      "ko_original": "금하다02",
+      "vi": "cấm, cấm đoán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 48,
+        "number": 47,
+        "original_values": {
+          "STT": 47,
+          "Từ vựng": "금하다02",
+          "Nghĩa tiếng Việt": "cấm, cấm đoán",
+          "Cụm từ": "출입을 금하다",
+          "Dịch nghĩa": "anh không được vào"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "출입을 금하다",
+      "phrase_vi": "anh không được vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-48",
+      "ko": "긋다",
+      "ko_original": "긋다01",
+      "vi": "vạch, kẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 49,
+        "number": 48,
+        "original_values": {
+          "STT": 48,
+          "Từ vựng": "긋다01",
+          "Nghĩa tiếng Việt": "vạch, kẻ",
+          "Cụm từ": "줄을 긋다",
+          "Dịch nghĩa": "kẻ một đường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "줄을 긋다",
+      "phrase_vi": "kẻ một đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-49",
+      "ko": "기다",
+      "ko_original": "기다01",
+      "vi": "trườn, bò, lê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 50,
+        "number": 49,
+        "original_values": {
+          "STT": 49,
+          "Từ vựng": "기다01",
+          "Nghĩa tiếng Việt": "trườn, bò, lê",
+          "Cụm từ": "아기가 기다",
+          "Dịch nghĩa": "em yêu, chờ đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아기가 기다",
+      "phrase_vi": "em yêu, chờ đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-50",
+      "ko": "기대다",
+      "ko_original": "기대다01",
+      "vi": "dựa, chống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 51,
+        "number": 50,
+        "original_values": {
+          "STT": 50,
+          "Từ vựng": "기대다01",
+          "Nghĩa tiếng Việt": "dựa, chống",
+          "Cụm từ": "벽에 기대다",
+          "Dịch nghĩa": "trọng trên tường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "벽에 기대다",
+      "phrase_vi": "trọng trên tường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-51",
+      "ko": "기울다",
+      "ko_original": "기울다",
+      "vi": "nghiêng, dốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 52,
+        "number": 51,
+        "original_values": {
+          "STT": 51,
+          "Từ vựng": "기울다",
+          "Nghĩa tiếng Việt": "nghiêng, dốc",
+          "Cụm từ": "액자가 기울다",
+          "Dịch nghĩa": "trục nghiêng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "액자가 기울다",
+      "phrase_vi": "trục nghiêng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-52",
+      "ko": "기울이다",
+      "ko_original": "기울이다",
+      "vi": "làm nghiêng, làm xiên, làm dốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 53,
+        "number": 52,
+        "original_values": {
+          "STT": 52,
+          "Từ vựng": "기울이다",
+          "Nghĩa tiếng Việt": "làm nghiêng, làm xiên, làm dốc",
+          "Cụm từ": "몸을 기울이다",
+          "Dịch nghĩa": "bắn cơ thể đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "몸을 기울이다",
+      "phrase_vi": "bắn cơ thể đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

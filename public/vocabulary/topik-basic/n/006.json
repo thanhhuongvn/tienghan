@@ -1,0 +1,733 @@
+{
+  "id": "topik-basic-n-lesson-006",
+  "items": [
+    {
+      "id": "topik-basic-561",
+      "ko": "기분",
+      "ko_original": "기분01",
+      "vi": "tâm trạng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 132,
+        "number": 561,
+        "original_values": {
+          "STT": 561,
+          "Từ vựng": "기분01",
+          "Nghĩa tiếng Việt": "tâm trạng",
+          "Cụm từ": "기분이 좋다",
+          "Dịch nghĩa": "tâm trạng tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기분이 좋다",
+      "phrase_vi": "tâm trạng tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-562",
+      "ko": "기쁨",
+      "ko_original": "기쁨",
+      "vi": "niềm vui",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 133,
+        "number": 562,
+        "original_values": {
+          "STT": 562,
+          "Từ vựng": "기쁨",
+          "Nghĩa tiếng Việt": "niềm vui",
+          "Cụm từ": "기쁨을 나누다",
+          "Dịch nghĩa": "chia sẻ niềm vui"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기쁨을 나누다",
+      "phrase_vi": "chia sẻ niềm vui",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-563",
+      "ko": "기숙사",
+      "ko_original": "기숙사",
+      "vi": "ký túc xá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 134,
+        "number": 563,
+        "original_values": {
+          "STT": 563,
+          "Từ vựng": "기숙사",
+          "Nghĩa tiếng Việt": "ký túc xá",
+          "Cụm từ": "기숙사에서 살다",
+          "Dịch nghĩa": "sống trong ký túc xá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기숙사에서 살다",
+      "phrase_vi": "sống trong ký túc xá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-564",
+      "ko": "기억",
+      "ko_original": "기억02",
+      "vi": "ký ức, sự ghi nhớ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 135,
+        "number": 564,
+        "original_values": {
+          "STT": 564,
+          "Từ vựng": "기억02",
+          "Nghĩa tiếng Việt": "ký ức, sự ghi nhớ",
+          "Cụm từ": "기억이 나다",
+          "Dịch nghĩa": "nhớ ra"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기억이 나다",
+      "phrase_vi": "nhớ ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-565",
+      "ko": "기온",
+      "ko_original": "기온",
+      "vi": "nhiệt độ không khí",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 136,
+        "number": 565,
+        "original_values": {
+          "STT": 565,
+          "Từ vựng": "기온",
+          "Nghĩa tiếng Việt": "nhiệt độ không khí",
+          "Cụm từ": "기온이 높다",
+          "Dịch nghĩa": "nhiệt độ cao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기온이 높다",
+      "phrase_vi": "nhiệt độ cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-566",
+      "ko": "기자",
+      "ko_original": "기자05",
+      "vi": "phóng viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 137,
+        "number": 566,
+        "original_values": {
+          "STT": 566,
+          "Từ vựng": "기자05",
+          "Nghĩa tiếng Việt": "phóng viên",
+          "Cụm từ": "신문 기자",
+          "Dịch nghĩa": "phóng viên báo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "신문 기자",
+      "phrase_vi": "phóng viên báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-567",
+      "ko": "기차",
+      "ko_original": "기차01",
+      "vi": "tàu hỏa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 138,
+        "number": 567,
+        "original_values": {
+          "STT": 567,
+          "Từ vựng": "기차01",
+          "Nghĩa tiếng Việt": "tàu hỏa",
+          "Cụm từ": "기차를 타다",
+          "Dịch nghĩa": "đi tàu hỏa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기차를 타다",
+      "phrase_vi": "đi tàu hỏa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-568",
+      "ko": "기차역",
+      "ko_original": "기차역",
+      "vi": "ga tàu hỏa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 139,
+        "number": 568,
+        "original_values": {
+          "STT": 568,
+          "Từ vựng": "기차역",
+          "Nghĩa tiếng Việt": "ga tàu hỏa",
+          "Cụm từ": "기차역에 도착하다",
+          "Dịch nghĩa": "đến ga tàu hỏa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기차역에 도착하다",
+      "phrase_vi": "đến ga tàu hỏa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-569",
+      "ko": "기차표",
+      "ko_original": "기차표",
+      "vi": "vé tàu hỏa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 140,
+        "number": 569,
+        "original_values": {
+          "STT": 569,
+          "Từ vựng": "기차표",
+          "Nghĩa tiếng Việt": "vé tàu hỏa",
+          "Cụm từ": "기차표를 끊다",
+          "Dịch nghĩa": "mua vé tàu hỏa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기차표를 끊다",
+      "phrase_vi": "mua vé tàu hỏa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-570",
+      "ko": "기침",
+      "ko_original": "기침01",
+      "vi": "cơn ho",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 141,
+        "number": 570,
+        "original_values": {
+          "STT": 570,
+          "Từ vựng": "기침01",
+          "Nghĩa tiếng Việt": "cơn ho",
+          "Cụm từ": "기침이 나다",
+          "Dịch nghĩa": "bị ho"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기침이 나다",
+      "phrase_vi": "bị ho",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-571",
+      "ko": "기타",
+      "ko_original": "기타02",
+      "vi": "đàn ghi-ta",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 142,
+        "number": 571,
+        "original_values": {
+          "STT": 571,
+          "Từ vựng": "기타02",
+          "Nghĩa tiếng Việt": "đàn ghi-ta",
+          "Cụm từ": "기타를 치다",
+          "Dịch nghĩa": "chơi ghi-ta"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기타를 치다",
+      "phrase_vi": "chơi ghi-ta",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-572",
+      "ko": "기회",
+      "ko_original": "기회03",
+      "vi": "cơ hội",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 143,
+        "number": 572,
+        "original_values": {
+          "STT": 572,
+          "Từ vựng": "기회03",
+          "Nghĩa tiếng Việt": "cơ hội",
+          "Cụm từ": "기회를 놓치다",
+          "Dịch nghĩa": "bỏ lỡ cơ hội"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기회를 놓치다",
+      "phrase_vi": "bỏ lỡ cơ hội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-573",
+      "ko": "긴장",
+      "ko_original": "긴장",
+      "vi": "sự căng thẳng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 144,
+        "number": 573,
+        "original_values": {
+          "STT": 573,
+          "Từ vựng": "긴장",
+          "Nghĩa tiếng Việt": "sự căng thẳng",
+          "Cụm từ": "긴장을 풀다",
+          "Dịch nghĩa": "giải tỏa căng thẳng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "긴장을 풀다",
+      "phrase_vi": "giải tỏa căng thẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-574",
+      "ko": "길",
+      "ko_original": "길01",
+      "vi": "đường",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 145,
+        "number": 574,
+        "original_values": {
+          "STT": 574,
+          "Từ vựng": "길01",
+          "Nghĩa tiếng Việt": "đường",
+          "Cụm từ": "길이 막히다",
+          "Dịch nghĩa": "tắc đường"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "길이 막히다",
+      "phrase_vi": "tắc đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-575",
+      "ko": "길이",
+      "ko_original": "길이01",
+      "vi": "chiều dài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 146,
+        "number": 575,
+        "original_values": {
+          "STT": 575,
+          "Từ vựng": "길이01",
+          "Nghĩa tiếng Việt": "chiều dài",
+          "Cụm từ": "길이를 재다",
+          "Dịch nghĩa": "đo chiều dài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "길이를 재다",
+      "phrase_vi": "đo chiều dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-576",
+      "ko": "김",
+      "ko_original": "김03",
+      "vi": "rong biển khô",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 147,
+        "number": 576,
+        "original_values": {
+          "STT": 576,
+          "Từ vựng": "김03",
+          "Nghĩa tiếng Việt": "rong biển khô",
+          "Cụm từ": "김을 먹다",
+          "Dịch nghĩa": "ăn rong biển khô"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "김을 먹다",
+      "phrase_vi": "ăn rong biển khô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-577",
+      "ko": "김밥",
+      "ko_original": "김밥",
+      "vi": "cơm cuộn rong biển",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 148,
+        "number": 577,
+        "original_values": {
+          "STT": 577,
+          "Từ vựng": "김밥",
+          "Nghĩa tiếng Việt": "cơm cuộn rong biển",
+          "Cụm từ": "김밥을 싸다",
+          "Dịch nghĩa": "cuộn cơm rong biển"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "김밥을 싸다",
+      "phrase_vi": "cuộn cơm rong biển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-578",
+      "ko": "김치",
+      "ko_original": "김치01",
+      "vi": "kim chi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 149,
+        "number": 578,
+        "original_values": {
+          "STT": 578,
+          "Từ vựng": "김치01",
+          "Nghĩa tiếng Việt": "kim chi",
+          "Cụm từ": "김치를 담그다",
+          "Dịch nghĩa": "muối kim chi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "김치를 담그다",
+      "phrase_vi": "muối kim chi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-579",
+      "ko": "김치찌개",
+      "ko_original": "김치찌개",
+      "vi": "canh kim chi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 150,
+        "number": 579,
+        "original_values": {
+          "STT": 579,
+          "Từ vựng": "김치찌개",
+          "Nghĩa tiếng Việt": "canh kim chi",
+          "Cụm từ": "김치찌개를 끓이다",
+          "Dịch nghĩa": "nấu canh kim chi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "김치찌개를 끓이다",
+      "phrase_vi": "nấu canh kim chi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-580",
+      "ko": "까만색",
+      "ko_original": "까만색",
+      "vi": "màu đen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 151,
+        "number": 580,
+        "original_values": {
+          "STT": 580,
+          "Từ vựng": "까만색",
+          "Nghĩa tiếng Việt": "màu đen",
+          "Cụm từ": "까만색 가방",
+          "Dịch nghĩa": "túi màu đen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "까만색 가방",
+      "phrase_vi": "túi màu đen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-581",
+      "ko": "껌",
+      "ko_original": "껌",
+      "vi": "kẹo cao su",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 152,
+        "number": 581,
+        "original_values": {
+          "STT": 581,
+          "Từ vựng": "껌",
+          "Nghĩa tiếng Việt": "kẹo cao su",
+          "Cụm từ": "껌을 씹다",
+          "Dịch nghĩa": "nhai kẹo cao su"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "껌을 씹다",
+      "phrase_vi": "nhai kẹo cao su",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-582",
+      "ko": "꽃",
+      "ko_original": "꽃01",
+      "vi": "hoa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 153,
+        "number": 582,
+        "original_values": {
+          "STT": 582,
+          "Từ vựng": "꽃01",
+          "Nghĩa tiếng Việt": "hoa",
+          "Cụm từ": "꽃이 피다",
+          "Dịch nghĩa": "hoa nở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃이 피다",
+      "phrase_vi": "hoa nở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-583",
+      "ko": "꽃다발",
+      "ko_original": "꽃다발",
+      "vi": "bó hoa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 154,
+        "number": 583,
+        "original_values": {
+          "STT": 583,
+          "Từ vựng": "꽃다발",
+          "Nghĩa tiếng Việt": "bó hoa",
+          "Cụm từ": "꽃다발을 선물하다",
+          "Dịch nghĩa": "tặng bó hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃다발을 선물하다",
+      "phrase_vi": "tặng bó hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-584",
+      "ko": "꽃병",
+      "ko_original": "꽃병",
+      "vi": "lọ hoa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 155,
+        "number": 584,
+        "original_values": {
+          "STT": 584,
+          "Từ vựng": "꽃병",
+          "Nghĩa tiếng Việt": "lọ hoa",
+          "Cụm từ": "꽃병을 깨뜨리다",
+          "Dịch nghĩa": "làm vỡ lọ hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃병을 깨뜨리다",
+      "phrase_vi": "làm vỡ lọ hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-585",
+      "ko": "꽃집",
+      "ko_original": "꽃집",
+      "vi": "tiệm hoa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 156,
+        "number": 585,
+        "original_values": {
+          "STT": 585,
+          "Từ vựng": "꽃집",
+          "Nghĩa tiếng Việt": "tiệm hoa",
+          "Cụm từ": "꽃집을 열다",
+          "Dịch nghĩa": "mở tiệm hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃집을 열다",
+      "phrase_vi": "mở tiệm hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-586",
+      "ko": "꿈",
+      "ko_original": "꿈01",
+      "vi": "giấc mơ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 157,
+        "number": 586,
+        "original_values": {
+          "STT": 586,
+          "Từ vựng": "꿈01",
+          "Nghĩa tiếng Việt": "giấc mơ",
+          "Cụm từ": "꿈을 꾸다",
+          "Dịch nghĩa": "nằm mơ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "꿈을 꾸다",
+      "phrase_vi": "nằm mơ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

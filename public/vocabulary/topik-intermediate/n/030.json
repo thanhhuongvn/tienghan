@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-030",
+  "items": [
+    {
+      "id": "topik-intermediate-1556",
+      "ko": "미소",
+      "ko_original": "미소05",
+      "vi": "nụ cười mỉm, nụ cười chúm chím",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 730,
+        "number": 1556,
+        "original_values": {
+          "STT": 1556,
+          "Từ vựng": "미소05",
+          "Nghĩa tiếng Việt": "nụ cười mỉm, nụ cười chúm chím",
+          "Cụm từ": "미소를 짓다",
+          "Dịch nghĩa": "anh ấy mỉm cười"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미소를 짓다",
+      "phrase_vi": "anh ấy mỉm cười",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1557",
+      "ko": "미술",
+      "ko_original": "미술",
+      "vi": "mỹ thuật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 731,
+        "number": 1557,
+        "original_values": {
+          "STT": 1557,
+          "Từ vựng": "미술",
+          "Nghĩa tiếng Việt": "mỹ thuật",
+          "Cụm từ": "미술을 배우다",
+          "Dịch nghĩa": "học mỹ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미술을 배우다",
+      "phrase_vi": "học mỹ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1558",
+      "ko": "미용사",
+      "ko_original": "미용사",
+      "vi": "nhân viên thẩm mỹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 732,
+        "number": 1558,
+        "original_values": {
+          "STT": 1558,
+          "Từ vựng": "미용사",
+          "Nghĩa tiếng Việt": "nhân viên thẩm mỹ",
+          "Cụm từ": "미용사가 되다",
+          "Dịch nghĩa": "trở thành một nhà thẩm mỹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미용사가 되다",
+      "phrase_vi": "trở thành một nhà thẩm mỹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1559",
+      "ko": "미움",
+      "ko_original": "미움",
+      "vi": "sự ghét bỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 733,
+        "number": 1559,
+        "original_values": {
+          "STT": 1559,
+          "Từ vựng": "미움",
+          "Nghĩa tiếng Việt": "sự ghét bỏ",
+          "Cụm từ": "미움이 쌓이다",
+          "Dịch nghĩa": "ghét bỏ tích tụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미움이 쌓이다",
+      "phrase_vi": "ghét bỏ tích tụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1560",
+      "ko": "미인",
+      "ko_original": "미인01",
+      "vi": "người đẹp, mỹ nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 734,
+        "number": 1560,
+        "original_values": {
+          "STT": 1560,
+          "Từ vựng": "미인01",
+          "Nghĩa tiếng Việt": "người đẹp, mỹ nhân",
+          "Cụm từ": "미인 대회",
+          "Dịch nghĩa": "cuộc thi sắc đẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미인 대회",
+      "phrase_vi": "cuộc thi sắc đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1561",
+      "ko": "미장원",
+      "ko_original": "미장원",
+      "vi": "tiệm làm tóc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 735,
+        "number": 1561,
+        "original_values": {
+          "STT": 1561,
+          "Từ vựng": "미장원",
+          "Nghĩa tiếng Việt": "tiệm làm tóc",
+          "Cụm từ": "미장원에서 머리를 하다",
+          "Dịch nghĩa": "làm tóc ở tiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미장원에서 머리를 하다",
+      "phrase_vi": "làm tóc ở tiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1562",
+      "ko": "미팅",
+      "ko_original": "미팅",
+      "vi": "cuộc gặp, buổi gặp mặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 736,
+        "number": 1562,
+        "original_values": {
+          "STT": 1562,
+          "Từ vựng": "미팅",
+          "Nghĩa tiếng Việt": "cuộc gặp, buổi gặp mặt",
+          "Cụm từ": "미팅을 하다",
+          "Dịch nghĩa": "gặp mặt, họp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미팅을 하다",
+      "phrase_vi": "gặp mặt, họp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1563",
+      "ko": "미혼",
+      "ko_original": "미혼01",
+      "vi": "chưa kết hôn, người chưa kết hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 737,
+        "number": 1563,
+        "original_values": {
+          "STT": 1563,
+          "Từ vựng": "미혼01",
+          "Nghĩa tiếng Việt": "chưa kết hôn, người chưa kết hôn",
+          "Cụm từ": "미혼으로 지내다",
+          "Dịch nghĩa": "còn độc thân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미혼으로 지내다",
+      "phrase_vi": "còn độc thân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1564",
+      "ko": "민속놀이",
+      "ko_original": "민속놀이",
+      "vi": "trò chơi dân gian",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 738,
+        "number": 1564,
+        "original_values": {
+          "STT": 1564,
+          "Từ vựng": "민속놀이",
+          "Nghĩa tiếng Việt": "trò chơi dân gian",
+          "Cụm từ": "민속놀이를 하다",
+          "Dịch nghĩa": "chơi trò chơi dân gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "민속놀이를 하다",
+      "phrase_vi": "chơi trò chơi dân gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1565",
+      "ko": "민족",
+      "ko_original": "민족",
+      "vi": "dân tộc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 739,
+        "number": 1565,
+        "original_values": {
+          "STT": 1565,
+          "Từ vựng": "민족",
+          "Nghĩa tiếng Việt": "dân tộc",
+          "Cụm từ": "단일 민족",
+          "Dịch nghĩa": "một dân tộc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "단일 민족",
+      "phrase_vi": "một dân tộc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1566",
+      "ko": "민주주의",
+      "ko_original": "민주주의",
+      "vi": "chủ nghĩa dân chủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 740,
+        "number": 1566,
+        "original_values": {
+          "STT": 1566,
+          "Từ vựng": "민주주의",
+          "Nghĩa tiếng Việt": "chủ nghĩa dân chủ",
+          "Cụm từ": "민주주의를 실현하다",
+          "Dịch nghĩa": "thực hiện dân chủ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "민주주의를 실현하다",
+      "phrase_vi": "thực hiện dân chủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1567",
+      "ko": "믿음",
+      "ko_original": "믿음",
+      "vi": "niềm tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 741,
+        "number": 1567,
+        "original_values": {
+          "STT": 1567,
+          "Từ vựng": "믿음",
+          "Nghĩa tiếng Việt": "niềm tin",
+          "Cụm từ": "믿음이 생기다",
+          "Dịch nghĩa": "niềm tin xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "믿음이 생기다",
+      "phrase_vi": "niềm tin xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1568",
+      "ko": "밑바닥",
+      "ko_original": "밑바닥",
+      "vi": "đáy, bản chất sâu bên trong",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 742,
+        "number": 1568,
+        "original_values": {
+          "STT": 1568,
+          "Từ vựng": "밑바닥",
+          "Nghĩa tiếng Việt": "đáy, bản chất sâu bên trong",
+          "Cụm từ": "밑바닥이 드러나다",
+          "Dịch nghĩa": "bản chất thật lộ ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "밑바닥이 드러나다",
+      "phrase_vi": "bản chất thật lộ ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1569",
+      "ko": "밑줄",
+      "ko_original": "밑줄",
+      "vi": "gạch chân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 743,
+        "number": 1569,
+        "original_values": {
+          "STT": 1569,
+          "Từ vựng": "밑줄",
+          "Nghĩa tiếng Việt": "gạch chân",
+          "Cụm từ": "밑줄을 치다",
+          "Dịch nghĩa": "gạch chân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "밑줄을 치다",
+      "phrase_vi": "gạch chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1570",
+      "ko": "바가지",
+      "ko_original": "바가지01",
+      "vi": "gáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 744,
+        "number": 1570,
+        "original_values": {
+          "STT": 1570,
+          "Từ vựng": "바가지01",
+          "Nghĩa tiếng Việt": "gáo",
+          "Cụm từ": "바가지에 담다",
+          "Dịch nghĩa": "múc đựng vào gáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바가지에 담다",
+      "phrase_vi": "múc đựng vào gáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1571",
+      "ko": "바구니",
+      "ko_original": "바구니",
+      "vi": "cái rổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 745,
+        "number": 1571,
+        "original_values": {
+          "STT": 1571,
+          "Từ vựng": "바구니",
+          "Nghĩa tiếng Việt": "cái rổ",
+          "Cụm từ": "바구니에 담다",
+          "Dịch nghĩa": "đựng cái rổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바구니에 담다",
+      "phrase_vi": "đựng cái rổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1572",
+      "ko": "바늘",
+      "ko_original": "바늘",
+      "vi": "kim",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 746,
+        "number": 1572,
+        "original_values": {
+          "STT": 1572,
+          "Từ vựng": "바늘",
+          "Nghĩa tiếng Việt": "kim",
+          "Cụm từ": "바늘로 꿰매다",
+          "Dịch nghĩa": "cần một cái kim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바늘로 꿰매다",
+      "phrase_vi": "cần một cái kim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1573",
+      "ko": "바닷물",
+      "ko_original": "바닷물",
+      "vi": "nước biển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 747,
+        "number": 1573,
+        "original_values": {
+          "STT": 1573,
+          "Từ vựng": "바닷물",
+          "Nghĩa tiếng Việt": "nước biển",
+          "Cụm từ": "바닷물이 출렁이다",
+          "Dịch nghĩa": "nước biển đang tràn ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바닷물이 출렁이다",
+      "phrase_vi": "nước biển đang tràn ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1574",
+      "ko": "바둑",
+      "ko_original": "바둑",
+      "vi": "cờ vây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 748,
+        "number": 1574,
+        "original_values": {
+          "STT": 1574,
+          "Từ vựng": "바둑",
+          "Nghĩa tiếng Việt": "cờ vây",
+          "Cụm từ": "바둑을 두다",
+          "Dịch nghĩa": "chơi trò chơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바둑을 두다",
+      "phrase_vi": "chơi trò chơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1575",
+      "ko": "바람",
+      "ko_original": "바람02",
+      "vi": "mong muốn, nguyện vọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 749,
+        "number": 1575,
+        "original_values": {
+          "STT": 1575,
+          "Từ vựng": "바람02",
+          "Nghĩa tiếng Việt": "mong muốn, nguyện vọng",
+          "Cụm từ": "간절한 바람",
+          "Dịch nghĩa": "nguyện vọng thiết tha"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간절한 바람",
+      "phrase_vi": "nguyện vọng thiết tha",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1576",
+      "ko": "바보",
+      "ko_original": "바보",
+      "vi": "kẻ ngốc, kẻ ngu ngốc, kẻ ngốc nghếch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 750,
+        "number": 1576,
+        "original_values": {
+          "STT": 1576,
+          "Từ vựng": "바보",
+          "Nghĩa tiếng Việt": "kẻ ngốc, kẻ ngu ngốc, kẻ ngốc nghếch",
+          "Cụm từ": "바보가 되다",
+          "Dịch nghĩa": "anh ta là một kẻ ngốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바보가 되다",
+      "phrase_vi": "anh ta là một kẻ ngốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1577",
+      "ko": "바위",
+      "ko_original": "바위01",
+      "vi": "tảng đá, đá tảng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 751,
+        "number": 1577,
+        "original_values": {
+          "STT": 1577,
+          "Từ vựng": "바위01",
+          "Nghĩa tiếng Việt": "tảng đá, đá tảng",
+          "Cụm từ": "바위에 걸터앉다",
+          "Dịch nghĩa": "ngồi ghé trên tảng đá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바위에 걸터앉다",
+      "phrase_vi": "ngồi ghé trên tảng đá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1578",
+      "ko": "바퀴",
+      "ko_original": "바퀴01",
+      "vi": "vòng quay, bánh xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 752,
+        "number": 1578,
+        "original_values": {
+          "STT": 1578,
+          "Từ vựng": "바퀴01",
+          "Nghĩa tiếng Việt": "vòng quay, bánh xe",
+          "Cụm từ": "바퀴가 돌다",
+          "Dịch nghĩa": "đường xe đang quay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바퀴가 돌다",
+      "phrase_vi": "đường xe đang quay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1579",
+      "ko": "바탕",
+      "ko_original": "바탕01",
+      "vi": "nền tảng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 753,
+        "number": 1579,
+        "original_values": {
+          "STT": 1579,
+          "Từ vựng": "바탕01",
+          "Nghĩa tiếng Việt": "nền tảng",
+          "Cụm từ": "바탕을 이루다",
+          "Dịch nghĩa": "đó là nền tảng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "바탕을 이루다",
+      "phrase_vi": "đó là nền tảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1580",
+      "ko": "박사",
+      "ko_original": "박사01",
+      "vi": "tiến sĩ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 754,
+        "number": 1580,
+        "original_values": {
+          "STT": 1580,
+          "Từ vựng": "박사01",
+          "Nghĩa tiếng Việt": "tiến sĩ",
+          "Cụm từ": "박사 학위",
+          "Dịch nghĩa": "tiến sĩ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "박사 학위",
+      "phrase_vi": "tiến sĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

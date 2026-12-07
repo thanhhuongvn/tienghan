@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-082",
+  "items": [
+    {
+      "id": "topik-intermediate-2859",
+      "ko": "존재",
+      "ko_original": "존재",
+      "vi": "sự tồn tại, đối tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2033,
+        "number": 2859,
+        "original_values": {
+          "STT": 2859,
+          "Từ vựng": "존재",
+          "Nghĩa tiếng Việt": "sự tồn tại, đối tượng",
+          "Cụm từ": "존재를 인정하다",
+          "Dịch nghĩa": "nhận ra sự tồn tại của nó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "존재를 인정하다",
+      "phrase_vi": "nhận ra sự tồn tại của nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2860",
+      "ko": "존중",
+      "ko_original": "존중",
+      "vi": "sự tôn trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2034,
+        "number": 2860,
+        "original_values": {
+          "STT": 2860,
+          "Từ vựng": "존중",
+          "Nghĩa tiếng Việt": "sự tôn trọng",
+          "Cụm từ": "존중을 받다",
+          "Dịch nghĩa": "nhận tôn trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "존중을 받다",
+      "phrase_vi": "nhận tôn trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2861",
+      "ko": "졸업생",
+      "ko_original": "졸업생",
+      "vi": "người tốt nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2035,
+        "number": 2861,
+        "original_values": {
+          "STT": 2861,
+          "Từ vựng": "졸업생",
+          "Nghĩa tiếng Việt": "người tốt nghiệp",
+          "Cụm từ": "졸업생을 배출하다",
+          "Dịch nghĩa": "đào tạo ra học sinh tốt nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "졸업생을 배출하다",
+      "phrase_vi": "đào tạo ra học sinh tốt nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2862",
+      "ko": "졸업식",
+      "ko_original": "졸업식",
+      "vi": "lễ tốt nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2036,
+        "number": 2862,
+        "original_values": {
+          "STT": 2862,
+          "Từ vựng": "졸업식",
+          "Nghĩa tiếng Việt": "lễ tốt nghiệp",
+          "Cụm từ": "졸업식을 치르다",
+          "Dịch nghĩa": "tiệc tốt nghiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "졸업식을 치르다",
+      "phrase_vi": "tiệc tốt nghiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2863",
+      "ko": "졸음",
+      "ko_original": "졸음01",
+      "vi": "cơn buồn ngủ, sự buồn ngủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2037,
+        "number": 2863,
+        "original_values": {
+          "STT": 2863,
+          "Từ vựng": "졸음01",
+          "Nghĩa tiếng Việt": "cơn buồn ngủ, sự buồn ngủ",
+          "Cụm từ": "졸음이 쏟아지다",
+          "Dịch nghĩa": "đủ buồn ngủ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "졸음이 쏟아지다",
+      "phrase_vi": "đủ buồn ngủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2864",
+      "ko": "종교",
+      "ko_original": "종교",
+      "vi": "tôn giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2038,
+        "number": 2864,
+        "original_values": {
+          "STT": 2864,
+          "Từ vựng": "종교",
+          "Nghĩa tiếng Việt": "tôn giáo",
+          "Cụm từ": "종교를 믿다",
+          "Dịch nghĩa": "tin vào tôn giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "종교를 믿다",
+      "phrase_vi": "tin vào tôn giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2865",
+      "ko": "종아리",
+      "ko_original": "종아리",
+      "vi": "bắp chân, bọng chân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2039,
+        "number": 2865,
+        "original_values": {
+          "STT": 2865,
+          "Từ vựng": "종아리",
+          "Nghĩa tiếng Việt": "bắp chân, bọng chân",
+          "Cụm từ": "종아리가 굵다",
+          "Dịch nghĩa": "bắp chân to"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "종아리가 굵다",
+      "phrase_vi": "bắp chân to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2866",
+      "ko": "종이컵",
+      "ko_original": "종이컵",
+      "vi": "ly giấy, cốc giấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2040,
+        "number": 2866,
+        "original_values": {
+          "STT": 2866,
+          "Từ vựng": "종이컵",
+          "Nghĩa tiếng Việt": "ly giấy, cốc giấy",
+          "Cụm từ": "종이컵을 쓰다",
+          "Dịch nghĩa": "dùng cốc giấy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "종이컵을 쓰다",
+      "phrase_vi": "dùng cốc giấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2867",
+      "ko": "종합",
+      "ko_original": "종합",
+      "vi": "tổng hợp, toàn diện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2041,
+        "number": 2867,
+        "original_values": {
+          "STT": 2867,
+          "Từ vựng": "종합",
+          "Nghĩa tiếng Việt": "tổng hợp, toàn diện",
+          "Cụm từ": "종합 검사",
+          "Dịch nghĩa": "kiểm tra toàn diện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "종합 검사",
+      "phrase_vi": "kiểm tra toàn diện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2868",
+      "ko": "좌석",
+      "ko_original": "좌석",
+      "vi": "chỗ ngồi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2042,
+        "number": 2868,
+        "original_values": {
+          "STT": 2868,
+          "Từ vựng": "좌석",
+          "Nghĩa tiếng Việt": "chỗ ngồi",
+          "Cụm từ": "좌석에 앉다",
+          "Dịch nghĩa": "ngồi ở chỗ ngồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "좌석에 앉다",
+      "phrase_vi": "ngồi ở chỗ ngồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2869",
+      "ko": "좌우",
+      "ko_original": "좌우01",
+      "vi": "trái phải",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2043,
+        "number": 2869,
+        "original_values": {
+          "STT": 2869,
+          "Từ vựng": "좌우01",
+          "Nghĩa tiếng Việt": "trái phải",
+          "Cụm từ": "좌우 날개",
+          "Dịch nghĩa": "cánh trái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "좌우 날개",
+      "phrase_vi": "cánh trái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2870",
+      "ko": "좌측",
+      "ko_original": "좌측",
+      "vi": "phía trái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2044,
+        "number": 2870,
+        "original_values": {
+          "STT": 2870,
+          "Từ vựng": "좌측",
+          "Nghĩa tiếng Việt": "phía trái",
+          "Cụm từ": "좌측에 배치되다",
+          "Dịch nghĩa": "ở bên trái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "좌측에 배치되다",
+      "phrase_vi": "ở bên trái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2871",
+      "ko": "좌회전",
+      "ko_original": "좌회전",
+      "vi": "rẽ trái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2045,
+        "number": 2871,
+        "original_values": {
+          "STT": 2871,
+          "Từ vựng": "좌회전",
+          "Nghĩa tiếng Việt": "rẽ trái",
+          "Cụm từ": "좌회전을 하다",
+          "Dịch nghĩa": "rẽ trái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "좌회전을 하다",
+      "phrase_vi": "rẽ trái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2872",
+      "ko": "죄",
+      "ko_original": "죄03",
+      "vi": "tội, tội lỗi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2046,
+        "number": 2872,
+        "original_values": {
+          "STT": 2872,
+          "Từ vựng": "죄03",
+          "Nghĩa tiếng Việt": "tội, tội lỗi",
+          "Cụm từ": "죄를 짓다",
+          "Dịch nghĩa": "anh là một kẻ tội lỗi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "죄를 짓다",
+      "phrase_vi": "anh là một kẻ tội lỗi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2873",
+      "ko": "주간",
+      "ko_original": "주간05",
+      "vi": "trong tuần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2047,
+        "number": 2873,
+        "original_values": {
+          "STT": 2873,
+          "Từ vựng": "주간05",
+          "Nghĩa tiếng Việt": "trong tuần",
+          "Cụm từ": "주간 계획",
+          "Dịch nghĩa": "kế hoạch hàng tuần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주간 계획",
+      "phrase_vi": "kế hoạch hàng tuần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2874",
+      "ko": "주름",
+      "ko_original": "주름01",
+      "vi": "nếp nhăn, vết nhăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2048,
+        "number": 2874,
+        "original_values": {
+          "STT": 2874,
+          "Từ vựng": "주름01",
+          "Nghĩa tiếng Việt": "nếp nhăn, vết nhăn",
+          "Cụm từ": "주름이 생기다",
+          "Dịch nghĩa": "nếp nhăn xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주름이 생기다",
+      "phrase_vi": "nếp nhăn xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2875",
+      "ko": "주먹",
+      "ko_original": "주먹",
+      "vi": "nắm đấm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2049,
+        "number": 2875,
+        "original_values": {
+          "STT": 2875,
+          "Từ vựng": "주먹",
+          "Nghĩa tiếng Việt": "nắm đấm",
+          "Cụm từ": "주먹을 쥐다",
+          "Dịch nghĩa": "siết chặt nắm đấm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주먹을 쥐다",
+      "phrase_vi": "siết chặt nắm đấm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2876",
+      "ko": "주목",
+      "ko_original": "주목03",
+      "vi": "sự chăm chú quan sát, sự quan tâm theo dõi, ánh mắt dõi theo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2050,
+        "number": 2876,
+        "original_values": {
+          "STT": 2876,
+          "Từ vựng": "주목03",
+          "Nghĩa tiếng Việt": "sự chăm chú quan sát, sự quan tâm theo dõi, ánh mắt dõi theo",
+          "Cụm từ": "주목을 끌다",
+          "Dịch nghĩa": "thu hút sự chú ý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주목을 끌다",
+      "phrase_vi": "thu hút sự chú ý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2877",
+      "ko": "주민",
+      "ko_original": "주민",
+      "vi": "cư dân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2051,
+        "number": 2877,
+        "original_values": {
+          "STT": 2877,
+          "Từ vựng": "주민",
+          "Nghĩa tiếng Việt": "cư dân",
+          "Cụm từ": "주민이 모이다",
+          "Dịch nghĩa": "cư dân tụ lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주민이 모이다",
+      "phrase_vi": "cư dân tụ lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2878",
+      "ko": "주방",
+      "ko_original": "주방05",
+      "vi": "gian bếp, nhà bếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2052,
+        "number": 2878,
+        "original_values": {
+          "STT": 2878,
+          "Từ vựng": "주방05",
+          "Nghĩa tiếng Việt": "gian bếp, nhà bếp",
+          "Cụm từ": "주방에서 요리하다",
+          "Dịch nghĩa": "nấu ăn trong bếp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주방에서 요리하다",
+      "phrase_vi": "nấu ăn trong bếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2879",
+      "ko": "주식",
+      "ko_original": "주식03",
+      "vi": "cổ phần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2053,
+        "number": 2879,
+        "original_values": {
+          "STT": 2879,
+          "Từ vựng": "주식03",
+          "Nghĩa tiếng Việt": "cổ phần",
+          "Cụm từ": "주식에 투자하다",
+          "Dịch nghĩa": "đầu tư vào cổ phần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주식에 투자하다",
+      "phrase_vi": "đầu tư vào cổ phần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2880",
+      "ko": "주요",
+      "ko_original": "주요01",
+      "vi": "chủ yếu, chủ chốt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2054,
+        "number": 2880,
+        "original_values": {
+          "STT": 2880,
+          "Từ vựng": "주요01",
+          "Nghĩa tiếng Việt": "chủ yếu, chủ chốt",
+          "Cụm từ": "주요 인물",
+          "Dịch nghĩa": "nhân vật chính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주요 인물",
+      "phrase_vi": "nhân vật chính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2881",
+      "ko": "주유소",
+      "ko_original": "주유소",
+      "vi": "trạm xăng dầu, cây xăng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2055,
+        "number": 2881,
+        "original_values": {
+          "STT": 2881,
+          "Từ vựng": "주유소",
+          "Nghĩa tiếng Việt": "trạm xăng dầu, cây xăng",
+          "Cụm từ": "주유소에서 일하다",
+          "Dịch nghĩa": "làm việc ở trạm xăng dầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주유소에서 일하다",
+      "phrase_vi": "làm việc ở trạm xăng dầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2882",
+      "ko": "주의",
+      "ko_original": "주의07",
+      "vi": "sự chú ý, sự lưu ý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2056,
+        "number": 2882,
+        "original_values": {
+          "STT": 2882,
+          "Từ vựng": "주의07",
+          "Nghĩa tiếng Việt": "sự chú ý, sự lưu ý",
+          "Cụm từ": "주의를 시카다",
+          "Dịch nghĩa": "hãy chú ý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주의를 시카다",
+      "phrase_vi": "hãy chú ý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2883",
+      "ko": "주인공",
+      "ko_original": "주인공",
+      "vi": "nhân vật chính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2057,
+        "number": 2883,
+        "original_values": {
+          "STT": 2883,
+          "Từ vựng": "주인공",
+          "Nghĩa tiếng Việt": "nhân vật chính",
+          "Cụm từ": "주인공으로 나오다",
+          "Dịch nghĩa": "anh ấy là nhân vật chính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주인공으로 나오다",
+      "phrase_vi": "anh ấy là nhân vật chính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

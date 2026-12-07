@@ -1,0 +1,655 @@
+{
+  "id": "topik-1500-v-lesson-018",
+  "items": [
+    {
+      "id": "topik-1500-436",
+      "ko": "줍다",
+      "ko_original": "줍다",
+      "vi": "nhặt",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 437,
+        "number": 436,
+        "original_values": {
+          "STT": 436,
+          "Từ tiếng Hàn": "줍다",
+          "Nghĩa tiếng Việt": "nhặt"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-437",
+      "ko": "중단하다",
+      "ko_original": "중단하다",
+      "vi": "dừng lại",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 438,
+        "number": 437,
+        "original_values": {
+          "STT": 437,
+          "Từ tiếng Hàn": "중단하다",
+          "Nghĩa tiếng Việt": "dừng lại"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-438",
+      "ko": "지나가다",
+      "ko_original": "지나가다",
+      "vi": "đi qua",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 439,
+        "number": 438,
+        "original_values": {
+          "STT": 438,
+          "Từ tiếng Hàn": "지나가다",
+          "Nghĩa tiếng Việt": "đi qua"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-439",
+      "ko": "지나치다",
+      "ko_original": "지나치다",
+      "vi": "đi ngang, quá mức",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 440,
+        "number": 439,
+        "original_values": {
+          "STT": 439,
+          "Từ tiếng Hàn": "지나치다",
+          "Nghĩa tiếng Việt": "đi ngang, quá mức"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-440",
+      "ko": "지내다",
+      "ko_original": "지내다",
+      "vi": "sinh sống",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 441,
+        "number": 440,
+        "original_values": {
+          "STT": 440,
+          "Từ tiếng Hàn": "지내다",
+          "Nghĩa tiếng Việt": "sinh sống"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-441",
+      "ko": "지다",
+      "ko_original": "지다",
+      "vi": "thua",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 442,
+        "number": 441,
+        "original_values": {
+          "STT": 441,
+          "Từ tiếng Hàn": "지다",
+          "Nghĩa tiếng Việt": "thua"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-442",
+      "ko": "지르다",
+      "ko_original": "지르다",
+      "vi": "hét, hét lên",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 443,
+        "number": 442,
+        "original_values": {
+          "STT": 442,
+          "Từ tiếng Hàn": "지르다",
+          "Nghĩa tiếng Việt": "hét, hét lên"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-443",
+      "ko": "지우다",
+      "ko_original": "지우다",
+      "vi": "xóa",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 444,
+        "number": 443,
+        "original_values": {
+          "STT": 443,
+          "Từ tiếng Hàn": "지우다",
+          "Nghĩa tiếng Việt": "xóa"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-444",
+      "ko": "지치다",
+      "ko_original": "지치다",
+      "vi": "kiệt sức",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 445,
+        "number": 444,
+        "original_values": {
+          "STT": 444,
+          "Từ tiếng Hàn": "지치다",
+          "Nghĩa tiếng Việt": "kiệt sức"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-445",
+      "ko": "지켜보다",
+      "ko_original": "지켜보다",
+      "vi": "theo dõi",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 446,
+        "number": 445,
+        "original_values": {
+          "STT": 445,
+          "Từ tiếng Hàn": "지켜보다",
+          "Nghĩa tiếng Việt": "theo dõi"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-446",
+      "ko": "지키다",
+      "ko_original": "지키다",
+      "vi": "giữ gìn, tuân thủ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 447,
+        "number": 446,
+        "original_values": {
+          "STT": 446,
+          "Từ tiếng Hàn": "지키다",
+          "Nghĩa tiếng Việt": "giữ gìn, tuân thủ"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-447",
+      "ko": "집다",
+      "ko_original": "집다",
+      "vi": "gắp, nhặt",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 448,
+        "number": 447,
+        "original_values": {
+          "STT": 447,
+          "Từ tiếng Hàn": "집다",
+          "Nghĩa tiếng Việt": "gắp, nhặt"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-448",
+      "ko": "짓다",
+      "ko_original": "짓다",
+      "vi": "xây, đặt tên",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 449,
+        "number": 448,
+        "original_values": {
+          "STT": 448,
+          "Từ tiếng Hàn": "짓다",
+          "Nghĩa tiếng Việt": "xây, đặt tên"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-449",
+      "ko": "쫓기다",
+      "ko_original": "쫓기다",
+      "vi": "bị đuổi",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 450,
+        "number": 449,
+        "original_values": {
+          "STT": 449,
+          "Từ tiếng Hàn": "쫓기다",
+          "Nghĩa tiếng Việt": "bị đuổi"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-450",
+      "ko": "쫓다",
+      "ko_original": "쫓다",
+      "vi": "đuổi theo",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 451,
+        "number": 450,
+        "original_values": {
+          "STT": 450,
+          "Từ tiếng Hàn": "쫓다",
+          "Nghĩa tiếng Việt": "đuổi theo"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-451",
+      "ko": "쫓아내다",
+      "ko_original": "쫓아내다",
+      "vi": "đuổi ra",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 452,
+        "number": 451,
+        "original_values": {
+          "STT": 451,
+          "Từ tiếng Hàn": "쫓아내다",
+          "Nghĩa tiếng Việt": "đuổi ra"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-452",
+      "ko": "쫓아다니다",
+      "ko_original": "쫓아다니다",
+      "vi": "đi theo",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 453,
+        "number": 452,
+        "original_values": {
+          "STT": 452,
+          "Từ tiếng Hàn": "쫓아다니다",
+          "Nghĩa tiếng Việt": "đi theo"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-453",
+      "ko": "찌다",
+      "ko_original": "찌다",
+      "vi": "tăng cân, hấp",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 454,
+        "number": 453,
+        "original_values": {
+          "STT": 453,
+          "Từ tiếng Hàn": "찌다",
+          "Nghĩa tiếng Việt": "tăng cân, hấp"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-454",
+      "ko": "찍히다",
+      "ko_original": "찍히다",
+      "vi": "được đóng dấu, chụp",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 455,
+        "number": 454,
+        "original_values": {
+          "STT": 454,
+          "Từ tiếng Hàn": "찍히다",
+          "Nghĩa tiếng Việt": "được đóng dấu, chụp"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-455",
+      "ko": "찢기다",
+      "ko_original": "찢기다",
+      "vi": "bị xé",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 456,
+        "number": 455,
+        "original_values": {
+          "STT": 455,
+          "Từ tiếng Hàn": "찢기다",
+          "Nghĩa tiếng Việt": "bị xé"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-456",
+      "ko": "찢다",
+      "ko_original": "찢다",
+      "vi": "xé",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 457,
+        "number": 456,
+        "original_values": {
+          "STT": 456,
+          "Từ tiếng Hàn": "찢다",
+          "Nghĩa tiếng Việt": "xé"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-457",
+      "ko": "찢어지다",
+      "ko_original": "찢어지다",
+      "vi": "bị rách",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 458,
+        "number": 457,
+        "original_values": {
+          "STT": 457,
+          "Từ tiếng Hàn": "찢어지다",
+          "Nghĩa tiếng Việt": "bị rách"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-458",
+      "ko": "차다",
+      "ko_original": "차다",
+      "vi": "đá",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 459,
+        "number": 458,
+        "original_values": {
+          "STT": 458,
+          "Từ tiếng Hàn": "차다",
+          "Nghĩa tiếng Việt": "đá"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-459",
+      "ko": "차리다",
+      "ko_original": "차리다",
+      "vi": "chuẩn bị, dọn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 460,
+        "number": 459,
+        "original_values": {
+          "STT": 459,
+          "Từ tiếng Hàn": "차리다",
+          "Nghĩa tiếng Việt": "chuẩn bị, dọn"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-460",
+      "ko": "차지하다",
+      "ko_original": "차지하다",
+      "vi": "chiếm",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "V - Động từ",
+        "row": 461,
+        "number": 460,
+        "original_values": {
+          "STT": 460,
+          "Từ tiếng Hàn": "차지하다",
+          "Nghĩa tiếng Việt": "chiếm"
+        }
+      },
+      "pos": "V",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "id": "topik-basic-adv-lesson-003",
+  "items": [
+    {
+      "id": "topik-basic-1615",
+      "ko": "못",
+      "ko_original": "못04",
+      "vi": "không thể",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 50,
+        "number": 1615,
+        "original_values": {
+          "STT": 1615,
+          "Từ vựng": "못04",
+          "Nghĩa tiếng Việt": "không thể",
+          "Cụm từ": "못 마시다",
+          "Dịch nghĩa": "không uống được"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "못 마시다",
+      "phrase_vi": "không uống được",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1616",
+      "ko": "무척",
+      "ko_original": "무척01",
+      "vi": "rất, vô cùng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 51,
+        "number": 1616,
+        "original_values": {
+          "STT": 1616,
+          "Từ vựng": "무척01",
+          "Nghĩa tiếng Việt": "rất, vô cùng",
+          "Cụm từ": "무척 길다",
+          "Dịch nghĩa": "rất dài"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "무척 길다",
+      "phrase_vi": "rất dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1617",
+      "ko": "물론",
+      "ko_original": "물론01",
+      "vi": "tất nhiên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 52,
+        "number": 1617,
+        "original_values": {
+          "STT": 1617,
+          "Từ vựng": "물론01",
+          "Nghĩa tiếng Việt": "tất nhiên",
+          "Cụm từ": "물론 그렇다",
+          "Dịch nghĩa": "tất nhiên là như vậy"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "물론 그렇다",
+      "phrase_vi": "tất nhiên là như vậy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1618",
+      "ko": "미리",
+      "ko_original": "미리01",
+      "vi": "trước, từ trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 53,
+        "number": 1618,
+        "original_values": {
+          "STT": 1618,
+          "Từ vựng": "미리01",
+          "Nghĩa tiếng Việt": "trước, từ trước",
+          "Cụm từ": "미리 알리다",
+          "Dịch nghĩa": "báo trước"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "미리 알리다",
+      "phrase_vi": "báo trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1619",
+      "ko": "바로",
+      "ko_original": "바로02",
+      "vi": "ngay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 54,
+        "number": 1619,
+        "original_values": {
+          "STT": 1619,
+          "Từ vựng": "바로02",
+          "Nghĩa tiếng Việt": "ngay",
+          "Cụm từ": "바로 시작하다",
+          "Dịch nghĩa": "bắt đầu ngay"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "바로 시작하다",
+      "phrase_vi": "bắt đầu ngay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1620",
+      "ko": "반드시",
+      "ko_original": "반드시",
+      "vi": "nhất định",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 55,
+        "number": 1620,
+        "original_values": {
+          "STT": 1620,
+          "Từ vựng": "반드시",
+          "Nghĩa tiếng Việt": "nhất định",
+          "Cụm từ": "반드시 가다",
+          "Dịch nghĩa": "nhất định đi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "반드시 가다",
+      "phrase_vi": "nhất định đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1621",
+      "ko": "방금",
+      "ko_original": "방금01",
+      "vi": "vừa mới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 56,
+        "number": 1621,
+        "original_values": {
+          "STT": 1621,
+          "Từ vựng": "방금01",
+          "Nghĩa tiếng Việt": "vừa mới",
+          "Cụm từ": "방금 가다",
+          "Dịch nghĩa": "vừa mới đi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "방금 가다",
+      "phrase_vi": "vừa mới đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1622",
+      "ko": "벌써",
+      "ko_original": "벌써",
+      "vi": "đã, đã sớm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 57,
+        "number": 1622,
+        "original_values": {
+          "STT": 1622,
+          "Từ vựng": "벌써",
+          "Nghĩa tiếng Việt": "đã, đã sớm",
+          "Cụm từ": "벌써 가다",
+          "Dịch nghĩa": "đã đi rồi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "벌써 가다",
+      "phrase_vi": "đã đi rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1623",
+      "ko": "별로",
+      "ko_original": "별로01",
+      "vi": "không mấy, chẳng bao nhiêu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 58,
+        "number": 1623,
+        "original_values": {
+          "STT": 1623,
+          "Từ vựng": "별로01",
+          "Nghĩa tiếng Việt": "không mấy, chẳng bao nhiêu",
+          "Cụm từ": "별로 없다",
+          "Dịch nghĩa": "không có mấy"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "별로 없다",
+      "phrase_vi": "không có mấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1624",
+      "ko": "보다",
+      "ko_original": "보다02",
+      "vi": "hơn, càng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 59,
+        "number": 1624,
+        "original_values": {
+          "STT": 1624,
+          "Từ vựng": "보다02",
+          "Nghĩa tiếng Việt": "hơn, càng",
+          "Cụm từ": "보다 높이",
+          "Dịch nghĩa": "cao hơn"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "보다 높이",
+      "phrase_vi": "cao hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1625",
+      "ko": "빨리",
+      "ko_original": "빨리",
+      "vi": "nhanh, mau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 60,
+        "number": 1625,
+        "original_values": {
+          "STT": 1625,
+          "Từ vựng": "빨리",
+          "Nghĩa tiếng Việt": "nhanh, mau",
+          "Cụm từ": "빨리 걷다",
+          "Dịch nghĩa": "đi bộ nhanh"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "빨리 걷다",
+      "phrase_vi": "đi bộ nhanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1626",
+      "ko": "새로",
+      "ko_original": "새로",
+      "vi": "mới, lại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 61,
+        "number": 1626,
+        "original_values": {
+          "STT": 1626,
+          "Từ vựng": "새로",
+          "Nghĩa tiếng Việt": "mới, lại",
+          "Cụm từ": "새로 사다",
+          "Dịch nghĩa": "mua cái mới"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "새로 사다",
+      "phrase_vi": "mua cái mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1627",
+      "ko": "서로",
+      "ko_original": "서로01",
+      "vi": "lẫn nhau, với nhau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 62,
+        "number": 1627,
+        "original_values": {
+          "STT": 1627,
+          "Từ vựng": "서로01",
+          "Nghĩa tiếng Việt": "lẫn nhau, với nhau",
+          "Cụm từ": "서로 믿다",
+          "Dịch nghĩa": "tin tưởng lẫn nhau"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "서로 믿다",
+      "phrase_vi": "tin tưởng lẫn nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1628",
+      "ko": "스스로",
+      "ko_original": "스스로",
+      "vi": "tự mình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 63,
+        "number": 1628,
+        "original_values": {
+          "STT": 1628,
+          "Từ vựng": "스스로",
+          "Nghĩa tiếng Việt": "tự mình",
+          "Cụm từ": "나 스스로",
+          "Dịch nghĩa": "chính tôi, tự tôi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "나 스스로",
+      "phrase_vi": "chính tôi, tự tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1629",
+      "ko": "아까",
+      "ko_original": "아까",
+      "vi": "lúc nãy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 64,
+        "number": 1629,
+        "original_values": {
+          "STT": 1629,
+          "Từ vựng": "아까",
+          "Nghĩa tiếng Việt": "lúc nãy",
+          "Cụm từ": "아까 먹다",
+          "Dịch nghĩa": "ăn lúc nãy"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "아까 먹다",
+      "phrase_vi": "ăn lúc nãy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1630",
+      "ko": "아마",
+      "ko_original": "아마01",
+      "vi": "có lẽ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 65,
+        "number": 1630,
+        "original_values": {
+          "STT": 1630,
+          "Từ vựng": "아마01",
+          "Nghĩa tiếng Việt": "có lẽ",
+          "Cụm từ": "아마 내일 비가 올 것이다",
+          "Dịch nghĩa": "có lẽ ngày mai trời mưa"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "아마 내일 비가 올 것이다",
+      "phrase_vi": "có lẽ ngày mai trời mưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1631",
+      "ko": "아무리",
+      "ko_original": "아무리",
+      "vi": "dù có, cho dù",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 66,
+        "number": 1631,
+        "original_values": {
+          "STT": 1631,
+          "Từ vựng": "아무리",
+          "Nghĩa tiếng Việt": "dù có, cho dù",
+          "Cụm từ": "아무리 아이라고 해도",
+          "Dịch nghĩa": "dù là trẻ con đi nữa"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "아무리 아이라고 해도",
+      "phrase_vi": "dù là trẻ con đi nữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1632",
+      "ko": "아주",
+      "ko_original": "아주01",
+      "vi": "rất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 67,
+        "number": 1632,
+        "original_values": {
+          "STT": 1632,
+          "Từ vựng": "아주01",
+          "Nghĩa tiếng Việt": "rất",
+          "Cụm từ": "아주 쉽다",
+          "Dịch nghĩa": "rất dễ"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "아주 쉽다",
+      "phrase_vi": "rất dễ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1633",
+      "ko": "아직",
+      "ko_original": "아직01",
+      "vi": "vẫn chưa, còn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 68,
+        "number": 1633,
+        "original_values": {
+          "STT": 1633,
+          "Từ vựng": "아직01",
+          "Nghĩa tiếng Việt": "vẫn chưa, còn",
+          "Cụm từ": "아직 없다",
+          "Dịch nghĩa": "vẫn chưa có"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "아직 없다",
+      "phrase_vi": "vẫn chưa có",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1634",
+      "ko": "안",
+      "ko_original": "안02",
+      "vi": "không",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 69,
+        "number": 1634,
+        "original_values": {
+          "STT": 1634,
+          "Từ vựng": "안02",
+          "Nghĩa tiếng Việt": "không",
+          "Cụm từ": "안 춥다",
+          "Dịch nghĩa": "không lạnh"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "안 춥다",
+      "phrase_vi": "không lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1635",
+      "ko": "안녕히",
+      "ko_original": "안녕히",
+      "vi": "bình an",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 70,
+        "number": 1635,
+        "original_values": {
+          "STT": 1635,
+          "Từ vựng": "안녕히",
+          "Nghĩa tiếng Việt": "bình an",
+          "Cụm từ": "안녕히 계세요",
+          "Dịch nghĩa": "tạm biệt người ở lại"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "안녕히 계세요",
+      "phrase_vi": "tạm biệt người ở lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1636",
+      "ko": "약간",
+      "ko_original": "약간",
+      "vi": "hơi, một chút",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 71,
+        "number": 1636,
+        "original_values": {
+          "STT": 1636,
+          "Từ vựng": "약간",
+          "Nghĩa tiếng Việt": "hơi, một chút",
+          "Cụm từ": "약간 크다",
+          "Dịch nghĩa": "hơi to"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "약간 크다",
+      "phrase_vi": "hơi to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1637",
+      "ko": "어서",
+      "ko_original": "어서01",
+      "vi": "mau, nhanh lên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 72,
+        "number": 1637,
+        "original_values": {
+          "STT": 1637,
+          "Từ vựng": "어서01",
+          "Nghĩa tiếng Việt": "mau, nhanh lên",
+          "Cụm từ": "어서 일어나",
+          "Dịch nghĩa": "mau dậy đi"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "어서 일어나",
+      "phrase_vi": "mau dậy đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1638",
+      "ko": "어제",
+      "ko_original": "어제01",
+      "vi": "hôm qua",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ADV",
+        "row": 73,
+        "number": 1638,
+        "original_values": {
+          "STT": 1638,
+          "Từ vựng": "어제01",
+          "Nghĩa tiếng Việt": "hôm qua",
+          "Cụm từ": "어제와 오늘",
+          "Dịch nghĩa": "hôm qua và hôm nay"
+        }
+      },
+      "pos": "ADV",
+      "level": "Sơ cấp",
+      "phrase_ko": "어제와 오늘",
+      "phrase_vi": "hôm qua và hôm nay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

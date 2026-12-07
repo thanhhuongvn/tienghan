@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-025",
+  "items": [
+    {
+      "id": "topik-intermediate-1431",
+      "ko": "마음속",
+      "ko_original": "마음속",
+      "vi": "trong lòng, thầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 605,
+        "number": 1431,
+        "original_values": {
+          "STT": 1431,
+          "Từ vựng": "마음속",
+          "Nghĩa tiếng Việt": "trong lòng, thầm",
+          "Cụm từ": "마음속으로 다짐하다",
+          "Dịch nghĩa": "thầm quyết tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마음속으로 다짐하다",
+      "phrase_vi": "thầm quyết tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1432",
+      "ko": "마음씨",
+      "ko_original": "마음씨",
+      "vi": "tấm lòng, tính nết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 606,
+        "number": 1432,
+        "original_values": {
+          "STT": 1432,
+          "Từ vựng": "마음씨",
+          "Nghĩa tiếng Việt": "tấm lòng, tính nết",
+          "Cụm từ": "마음씨가 곱다",
+          "Dịch nghĩa": "có tấm lòng nhân hậu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마음씨가 곱다",
+      "phrase_vi": "có tấm lòng nhân hậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1433",
+      "ko": "마이크",
+      "ko_original": "마이크",
+      "vi": "micro, míc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 607,
+        "number": 1433,
+        "original_values": {
+          "STT": 1433,
+          "Từ vựng": "마이크",
+          "Nghĩa tiếng Việt": "micro, míc",
+          "Cụm từ": "마이크를 잡다",
+          "Dịch nghĩa": "bắt micro"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마이크를 잡다",
+      "phrase_vi": "bắt micro",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1434",
+      "ko": "마찬가지",
+      "ko_original": "마찬가지",
+      "vi": "sự giống nhau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 608,
+        "number": 1434,
+        "original_values": {
+          "STT": 1434,
+          "Từ vựng": "마찬가지",
+          "Nghĩa tiếng Việt": "sự giống nhau",
+          "Cụm từ": "예전과 마찬가지이다",
+          "Dịch nghĩa": "nó giống như trước đây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예전과 마찬가지이다",
+      "phrase_vi": "nó giống như trước đây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1435",
+      "ko": "마찰",
+      "ko_original": "마찰",
+      "vi": "sự va chạm, sự xung đột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 609,
+        "number": 1435,
+        "original_values": {
+          "STT": 1435,
+          "Từ vựng": "마찰",
+          "Nghĩa tiếng Việt": "sự va chạm, sự xung đột",
+          "Cụm từ": "마찰이 생기다",
+          "Dịch nghĩa": "va chạm xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마찰이 생기다",
+      "phrase_vi": "va chạm xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1436",
+      "ko": "막내",
+      "ko_original": "막내",
+      "vi": "con út, út",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 610,
+        "number": 1436,
+        "original_values": {
+          "STT": 1436,
+          "Từ vựng": "막내",
+          "Nghĩa tiếng Việt": "con út, út",
+          "Cụm từ": "막내로 태어나다",
+          "Dịch nghĩa": "sinh ra trong bụng mẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "막내로 태어나다",
+      "phrase_vi": "sinh ra trong bụng mẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1437",
+      "ko": "막대기",
+      "ko_original": "막대기01",
+      "vi": "gậy, cây gậy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 611,
+        "number": 1437,
+        "original_values": {
+          "STT": 1437,
+          "Từ vựng": "막대기01",
+          "Nghĩa tiếng Việt": "gậy, cây gậy",
+          "Cụm từ": "막대기로 치다",
+          "Dịch nghĩa": "đánh cậu bằng một cái gậy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "막대기로 치다",
+      "phrase_vi": "đánh cậu bằng một cái gậy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1438",
+      "ko": "막차",
+      "ko_original": "막차01",
+      "vi": "chuyến xe cuối, chuyến xe cuối ngày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 612,
+        "number": 1438,
+        "original_values": {
+          "STT": 1438,
+          "Từ vựng": "막차01",
+          "Nghĩa tiếng Việt": "chuyến xe cuối, chuyến xe cuối ngày",
+          "Cụm từ": "막차를 타다",
+          "Dịch nghĩa": "đi bằng chuyến xe cuối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "막차를 타다",
+      "phrase_vi": "đi bằng chuyến xe cuối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1439",
+      "ko": "만",
+      "ko_original": "만07",
+      "vi": "tròn, đủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 613,
+        "number": 1439,
+        "original_values": {
+          "STT": 1439,
+          "Từ vựng": "만07",
+          "Nghĩa tiếng Việt": "tròn, đủ",
+          "Cụm từ": "만 3주",
+          "Dịch nghĩa": "tròn ba tuần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만 3주",
+      "phrase_vi": "tròn ba tuần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1440",
+      "ko": "만남",
+      "ko_original": "만남",
+      "vi": "sự gặp gỡ, cuộc gặp gỡ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 614,
+        "number": 1440,
+        "original_values": {
+          "STT": 1440,
+          "Từ vựng": "만남",
+          "Nghĩa tiếng Việt": "sự gặp gỡ, cuộc gặp gỡ",
+          "Cụm từ": "만남을 갖다",
+          "Dịch nghĩa": "có một cuộc họp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만남을 갖다",
+      "phrase_vi": "có một cuộc họp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1441",
+      "ko": "만원",
+      "ko_original": "만원01",
+      "vi": "kín chỗ, hết chỗ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 615,
+        "number": 1441,
+        "original_values": {
+          "STT": 1441,
+          "Từ vựng": "만원01",
+          "Nghĩa tiếng Việt": "kín chỗ, hết chỗ",
+          "Cụm từ": "만원을 이루다",
+          "Dịch nghĩa": "chật kín chỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만원을 이루다",
+      "phrase_vi": "chật kín chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1442",
+      "ko": "만점",
+      "ko_original": "만점",
+      "vi": "điểm tối đa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 616,
+        "number": 1442,
+        "original_values": {
+          "STT": 1442,
+          "Từ vựng": "만점",
+          "Nghĩa tiếng Việt": "điểm tối đa",
+          "Cụm từ": "만점을 받다",
+          "Dịch nghĩa": "nhận điểm tối đa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만점을 받다",
+      "phrase_vi": "nhận điểm tối đa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1443",
+      "ko": "만족",
+      "ko_original": "만족01",
+      "vi": "sự mãn nguyện, sự thỏa mãn, sự hài lòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 617,
+        "number": 1443,
+        "original_values": {
+          "STT": 1443,
+          "Từ vựng": "만족01",
+          "Nghĩa tiếng Việt": "sự mãn nguyện, sự thỏa mãn, sự hài lòng",
+          "Cụm từ": "만족을 느끼다",
+          "Dịch nghĩa": "cảm thấy mãn nguyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만족을 느끼다",
+      "phrase_vi": "cảm thấy mãn nguyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1444",
+      "ko": "만족감",
+      "ko_original": "만족감",
+      "vi": "cảm giác mãn nguyện, cảm giác thoả mãn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 618,
+        "number": 1444,
+        "original_values": {
+          "STT": 1444,
+          "Từ vựng": "만족감",
+          "Nghĩa tiếng Việt": "cảm giác mãn nguyện, cảm giác thoả mãn",
+          "Cụm từ": "만족감이 들다",
+          "Dịch nghĩa": "rất hài lòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만족감이 들다",
+      "phrase_vi": "rất hài lòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1445",
+      "ko": "만화책",
+      "ko_original": "만화책",
+      "vi": "truyện tranh, truyện tranh hoạt hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 619,
+        "number": 1445,
+        "original_values": {
+          "STT": 1445,
+          "Từ vựng": "만화책",
+          "Nghĩa tiếng Việt": "truyện tranh, truyện tranh hoạt hình",
+          "Cụm từ": "만화책을 보다",
+          "Dịch nghĩa": "nó giống như một truyện tranh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "만화책을 보다",
+      "phrase_vi": "nó giống như một truyện tranh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1446",
+      "ko": "말기",
+      "ko_original": "말기05",
+      "vi": "cuối kỳ, cuối thời kỳ, giai đoạn cuối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 620,
+        "number": 1446,
+        "original_values": {
+          "STT": 1446,
+          "Từ vựng": "말기05",
+          "Nghĩa tiếng Việt": "cuối kỳ, cuối thời kỳ, giai đoạn cuối",
+          "Cụm từ": "임신 말기",
+          "Dịch nghĩa": "kết thúc thai kỳ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "임신 말기",
+      "phrase_vi": "kết thúc thai kỳ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1447",
+      "ko": "말다툼",
+      "ko_original": "말다툼",
+      "vi": "sự cãi cọ, sự tranh cãi, sự cãi cọ, sự đôi co",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 621,
+        "number": 1447,
+        "original_values": {
+          "STT": 1447,
+          "Từ vựng": "말다툼",
+          "Nghĩa tiếng Việt": "sự cãi cọ, sự tranh cãi, sự cãi cọ, sự đôi co",
+          "Cụm từ": "말다툼이 생기다",
+          "Dịch nghĩa": "cãi cọ xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "말다툼이 생기다",
+      "phrase_vi": "cãi cọ xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1448",
+      "ko": "말투",
+      "ko_original": "말투",
+      "vi": "giọng điệu, cách nói",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 622,
+        "number": 1448,
+        "original_values": {
+          "STT": 1448,
+          "Từ vựng": "말투",
+          "Nghĩa tiếng Việt": "giọng điệu, cách nói",
+          "Cụm từ": "말투가 거칠다",
+          "Dịch nghĩa": "giọng điệu thô lỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "말투가 거칠다",
+      "phrase_vi": "giọng điệu thô lỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1449",
+      "ko": "말하기",
+      "ko_original": "말하기",
+      "vi": "môn nói",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 623,
+        "number": 1449,
+        "original_values": {
+          "STT": 1449,
+          "Từ vựng": "말하기",
+          "Nghĩa tiếng Việt": "môn nói",
+          "Cụm từ": "말하기 평가",
+          "Dịch nghĩa": "đánh giá nói"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "말하기 평가",
+      "phrase_vi": "đánh giá nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1450",
+      "ko": "맘",
+      "ko_original": "맘01",
+      "vi": "tâm tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 624,
+        "number": 1450,
+        "original_values": {
+          "STT": 1450,
+          "Từ vựng": "맘01",
+          "Nghĩa tiếng Việt": "tâm tính",
+          "Cụm từ": "맘이 좋다",
+          "Dịch nghĩa": "tâm tính tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "맘이 좋다",
+      "phrase_vi": "tâm tính tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1451",
+      "ko": "맞벌이",
+      "ko_original": "맞벌이",
+      "vi": "việc vợ chồng cùng kiếm tiền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 625,
+        "number": 1451,
+        "original_values": {
+          "STT": 1451,
+          "Từ vựng": "맞벌이",
+          "Nghĩa tiếng Việt": "việc vợ chồng cùng kiếm tiền",
+          "Cụm từ": "맞벌이 부부",
+          "Dịch nghĩa": "các cặp vợ chồng bị trừng phạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "맞벌이 부부",
+      "phrase_vi": "các cặp vợ chồng bị trừng phạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1452",
+      "ko": "맞은편",
+      "ko_original": "맞은편",
+      "vi": "bên đối diện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 626,
+        "number": 1452,
+        "original_values": {
+          "STT": 1452,
+          "Từ vựng": "맞은편",
+          "Nghĩa tiếng Việt": "bên đối diện",
+          "Cụm từ": "맞은편에 앉다",
+          "Dịch nghĩa": "ngồi ở bên đối diện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "맞은편에 앉다",
+      "phrase_vi": "ngồi ở bên đối diện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1453",
+      "ko": "맞춤법",
+      "ko_original": "맞춤법",
+      "vi": "quy tắc chính tả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 627,
+        "number": 1453,
+        "original_values": {
+          "STT": 1453,
+          "Từ vựng": "맞춤법",
+          "Nghĩa tiếng Việt": "quy tắc chính tả",
+          "Cụm từ": "맞춤법에 맞다",
+          "Dịch nghĩa": "nó được tùy chỉnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "맞춤법에 맞다",
+      "phrase_vi": "nó được tùy chỉnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1454",
+      "ko": "매",
+      "ko_original": "매01",
+      "vi": "roi, đòn roi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 628,
+        "number": 1454,
+        "original_values": {
+          "STT": 1454,
+          "Từ vựng": "매01",
+          "Nghĩa tiếng Việt": "roi, đòn roi",
+          "Cụm từ": "매를 맞다",
+          "Dịch nghĩa": "bị đánh đòn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매를 맞다",
+      "phrase_vi": "bị đánh đòn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1455",
+      "ko": "매력",
+      "ko_original": "매력",
+      "vi": "sức hấp dẫn, sự lôi cuốn, sự thu hút",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 629,
+        "number": 1455,
+        "original_values": {
+          "STT": 1455,
+          "Từ vựng": "매력",
+          "Nghĩa tiếng Việt": "sức hấp dẫn, sự lôi cuốn, sự thu hút",
+          "Cụm từ": "매력을 느끼다",
+          "Dịch nghĩa": "cảm thấy sức hấp dẫn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매력을 느끼다",
+      "phrase_vi": "cảm thấy sức hấp dẫn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

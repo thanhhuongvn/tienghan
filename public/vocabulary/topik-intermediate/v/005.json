@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-005",
+  "items": [
+    {
+      "id": "topik-intermediate-105",
+      "ko": "낳다",
+      "ko_original": "낳다01",
+      "vi": "sinh, đẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 106,
+        "number": 105,
+        "original_values": {
+          "STT": 105,
+          "Từ vựng": "낳다01",
+          "Nghĩa tiếng Việt": "sinh, đẻ",
+          "Cụm từ": "아기를 낳다",
+          "Dịch nghĩa": "nó sinh con"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아기를 낳다",
+      "phrase_vi": "nó sinh con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-106",
+      "ko": "내놓다",
+      "ko_original": "내놓다",
+      "vi": "đặt, đem ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 107,
+        "number": 106,
+        "original_values": {
+          "STT": 106,
+          "Từ vựng": "내놓다",
+          "Nghĩa tiếng Việt": "đặt, đem ra",
+          "Cụm từ": "밖으로 내놓다",
+          "Dịch nghĩa": "mang ra ngoài"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밖으로 내놓다",
+      "phrase_vi": "mang ra ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-107",
+      "ko": "내다보다",
+      "ko_original": "내다보다",
+      "vi": "nhìn ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 108,
+        "number": 107,
+        "original_values": {
+          "STT": 107,
+          "Từ vựng": "내다보다",
+          "Nghĩa tiếng Việt": "nhìn ra",
+          "Cụm từ": "창밖을 내다보다",
+          "Dịch nghĩa": "muốn ra ngoài cửa sổ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "창밖을 내다보다",
+      "phrase_vi": "muốn ra ngoài cửa sổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-108",
+      "ko": "내려놓다",
+      "ko_original": "내려놓다",
+      "vi": "đặt xuống, để xuống, bỏ xuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 109,
+        "number": 108,
+        "original_values": {
+          "STT": 108,
+          "Từ vựng": "내려놓다",
+          "Nghĩa tiếng Việt": "đặt xuống, để xuống, bỏ xuống",
+          "Cụm từ": "책을 내려놓다",
+          "Dịch nghĩa": "đặt cuốn sách xuống"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "책을 내려놓다",
+      "phrase_vi": "đặt cuốn sách xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-109",
+      "ko": "내려다보다",
+      "ko_original": "내려다보다",
+      "vi": "nhìn xuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 110,
+        "number": 109,
+        "original_values": {
+          "STT": 109,
+          "Từ vựng": "내려다보다",
+          "Nghĩa tiếng Việt": "nhìn xuống",
+          "Cụm từ": "아래를 내려다보다",
+          "Dịch nghĩa": "nhìn xuống phía dưới"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아래를 내려다보다",
+      "phrase_vi": "nhìn xuống phía dưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-110",
+      "ko": "내려앉다",
+      "ko_original": "내려앉다",
+      "vi": "đậu xuống, bậu xuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 111,
+        "number": 110,
+        "original_values": {
+          "STT": 110,
+          "Từ vựng": "내려앉다",
+          "Nghĩa tiếng Việt": "đậu xuống, bậu xuống",
+          "Cụm từ": "나비가 내려앉다",
+          "Dịch nghĩa": "con bướm đang xuống"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나비가 내려앉다",
+      "phrase_vi": "con bướm đang xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-111",
+      "ko": "내밀다",
+      "ko_original": "내밀다",
+      "vi": "chìa ra, giơ ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 112,
+        "number": 111,
+        "original_values": {
+          "STT": 111,
+          "Từ vựng": "내밀다",
+          "Nghĩa tiếng Việt": "chìa ra, giơ ra",
+          "Cụm từ": "손을 내밀다",
+          "Dịch nghĩa": "giơ tay lên"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "손을 내밀다",
+      "phrase_vi": "giơ tay lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-112",
+      "ko": "내버리다",
+      "ko_original": "내버리다",
+      "vi": "bỏ ra, vứt đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 113,
+        "number": 112,
+        "original_values": {
+          "STT": 112,
+          "Từ vựng": "내버리다",
+          "Nghĩa tiếng Việt": "bỏ ra, vứt đi",
+          "Cụm từ": "쓰레기를 내버리다",
+          "Dịch nghĩa": "ném rác đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "쓰레기를 내버리다",
+      "phrase_vi": "ném rác đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-113",
+      "ko": "내보내다",
+      "ko_original": "내보내다",
+      "vi": "cho ra, đưa ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 114,
+        "number": 113,
+        "original_values": {
+          "STT": 113,
+          "Từ vựng": "내보내다",
+          "Nghĩa tiếng Việt": "cho ra, đưa ra",
+          "Cụm từ": "밖으로 내보내다",
+          "Dịch nghĩa": "đưa ra ngoài"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밖으로 내보내다",
+      "phrase_vi": "đưa ra ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-114",
+      "ko": "내세우다",
+      "ko_original": "내세우다",
+      "vi": "cho đứng ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 115,
+        "number": 114,
+        "original_values": {
+          "STT": 114,
+          "Từ vựng": "내세우다",
+          "Nghĩa tiếng Việt": "cho đứng ra",
+          "Cụm từ": "무대에 내세우다",
+          "Dịch nghĩa": "đưa anh lên sân khấu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "무대에 내세우다",
+      "phrase_vi": "đưa anh lên sân khấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-115",
+      "ko": "내주다",
+      "ko_original": "내주다",
+      "vi": "đưa ra, trả lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 116,
+        "number": 115,
+        "original_values": {
+          "STT": 115,
+          "Từ vựng": "내주다",
+          "Nghĩa tiếng Việt": "đưa ra, trả lại",
+          "Cụm từ": "거스름돈을 내주다",
+          "Dịch nghĩa": "trả tiền thừa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "거스름돈을 내주다",
+      "phrase_vi": "trả tiền thừa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-116",
+      "ko": "내쫓다",
+      "ko_original": "내쫓다",
+      "vi": "đuổi đi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 117,
+        "number": 116,
+        "original_values": {
+          "STT": 116,
+          "Từ vựng": "내쫓다",
+          "Nghĩa tiếng Việt": "đuổi đi",
+          "Cụm từ": "밖으로 내쫓다",
+          "Dịch nghĩa": "đuổi ra ngoài"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밖으로 내쫓다",
+      "phrase_vi": "đuổi ra ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-117",
+      "ko": "널다",
+      "ko_original": "널다01",
+      "vi": "phơi, giăng ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 118,
+        "number": 117,
+        "original_values": {
+          "STT": 117,
+          "Từ vựng": "널다01",
+          "Nghĩa tiếng Việt": "phơi, giăng ra",
+          "Cụm từ": "빨래를 널다",
+          "Dịch nghĩa": "phơi quần áo đã giặt"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "빨래를 널다",
+      "phrase_vi": "phơi quần áo đã giặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-118",
+      "ko": "넓어지다",
+      "ko_original": "넓어지다",
+      "vi": "rộng ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 119,
+        "number": 118,
+        "original_values": {
+          "STT": 118,
+          "Từ vựng": "넓어지다",
+          "Nghĩa tiếng Việt": "rộng ra",
+          "Cụm từ": "폭이 넓어지다",
+          "Dịch nghĩa": "nó mở rộng ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "폭이 넓어지다",
+      "phrase_vi": "nó mở rộng ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-119",
+      "ko": "넓히다",
+      "ko_original": "넓히다",
+      "vi": "mở rộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 120,
+        "number": 119,
+        "original_values": {
+          "STT": 119,
+          "Từ vựng": "넓히다",
+          "Nghĩa tiếng Việt": "mở rộng",
+          "Cụm từ": "길을 넓히다",
+          "Dịch nghĩa": "mở rộng con đường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "길을 넓히다",
+      "phrase_vi": "mở rộng con đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-120",
+      "ko": "넘겨주다",
+      "ko_original": "넘겨주다",
+      "vi": "giao cho, trao cho",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 121,
+        "number": 120,
+        "original_values": {
+          "STT": 120,
+          "Từ vựng": "넘겨주다",
+          "Nghĩa tiếng Việt": "giao cho, trao cho",
+          "Cụm từ": "물건을 넘겨주다",
+          "Dịch nghĩa": "cho anh những thứ đó"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "물건을 넘겨주다",
+      "phrase_vi": "cho anh những thứ đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-121",
+      "ko": "넘기다",
+      "ko_original": "넘기다",
+      "vi": "làm vượt, cho vượt, vượt qua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 122,
+        "number": 121,
+        "original_values": {
+          "STT": 121,
+          "Từ vựng": "넘기다",
+          "Nghĩa tiếng Việt": "làm vượt, cho vượt, vượt qua",
+          "Cụm từ": "해를 넘기다",
+          "Dịch nghĩa": "hơn một năm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "해를 넘기다",
+      "phrase_vi": "hơn một năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-122",
+      "ko": "넘어가다",
+      "ko_original": "넘어가다01",
+      "vi": "đổ, ngã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 123,
+        "number": 122,
+        "original_values": {
+          "STT": 122,
+          "Từ vựng": "넘어가다01",
+          "Nghĩa tiếng Việt": "đổ, ngã",
+          "Cụm từ": "막대기가 넘어가다",
+          "Dịch nghĩa": "cây gậy đổ xuống"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "막대기가 넘어가다",
+      "phrase_vi": "cây gậy đổ xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-123",
+      "ko": "넘어뜨리다",
+      "ko_original": "넘어뜨리다",
+      "vi": "xô ngã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 124,
+        "number": 123,
+        "original_values": {
+          "STT": 123,
+          "Từ vựng": "넘어뜨리다",
+          "Nghĩa tiếng Việt": "xô ngã",
+          "Cụm từ": "나무를 넘어뜨리다",
+          "Dịch nghĩa": "anh ta sẽ đập xuống một cái cây"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나무를 넘어뜨리다",
+      "phrase_vi": "anh ta sẽ đập xuống một cái cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-124",
+      "ko": "넘어서다",
+      "ko_original": "넘어서다",
+      "vi": "băng qua, vượt qua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 125,
+        "number": 124,
+        "original_values": {
+          "STT": 124,
+          "Từ vựng": "넘어서다",
+          "Nghĩa tiếng Việt": "băng qua, vượt qua",
+          "Cụm từ": "산을 넘어서다",
+          "Dịch nghĩa": "vượt qua núi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "산을 넘어서다",
+      "phrase_vi": "vượt qua núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-125",
+      "ko": "넘어오다",
+      "ko_original": "넘어오다",
+      "vi": "ngã, nghiêng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 126,
+        "number": 125,
+        "original_values": {
+          "STT": 125,
+          "Từ vựng": "넘어오다",
+          "Nghĩa tiếng Việt": "ngã, nghiêng",
+          "Cụm từ": "나무가 넘어오다",
+          "Dịch nghĩa": "cây đang rơi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나무가 넘어오다",
+      "phrase_vi": "cây đang rơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-126",
+      "ko": "넘치다",
+      "ko_original": "넘치다",
+      "vi": "tràn, đầy tràn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 127,
+        "number": 126,
+        "original_values": {
+          "STT": 126,
+          "Từ vựng": "넘치다",
+          "Nghĩa tiếng Việt": "tràn, đầy tràn",
+          "Cụm từ": "강물이 넘치다",
+          "Dịch nghĩa": "con sông tràn ngập"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "강물이 넘치다",
+      "phrase_vi": "con sông tràn ngập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-127",
+      "ko": "노려보다",
+      "ko_original": "노려보다",
+      "vi": "nhìn hằn học, lườm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 128,
+        "number": 127,
+        "original_values": {
+          "STT": 127,
+          "Từ vựng": "노려보다",
+          "Nghĩa tiếng Việt": "nhìn hằn học, lườm",
+          "Cụm từ": "상대를 노려보다",
+          "Dịch nghĩa": "trừng mắt nhìn đối phương"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "상대를 노려보다",
+      "phrase_vi": "trừng mắt nhìn đối phương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-128",
+      "ko": "녹다",
+      "ko_original": "녹다01",
+      "vi": "tan, tan ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 129,
+        "number": 128,
+        "original_values": {
+          "STT": 128,
+          "Từ vựng": "녹다01",
+          "Nghĩa tiếng Việt": "tan, tan ra",
+          "Cụm từ": "얼음이 녹다",
+          "Dịch nghĩa": "đội băng đang tan chảy"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "얼음이 녹다",
+      "phrase_vi": "đội băng đang tan chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-129",
+      "ko": "녹이다",
+      "ko_original": "녹이다",
+      "vi": "làm tan ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 130,
+        "number": 129,
+        "original_values": {
+          "STT": 129,
+          "Từ vựng": "녹이다",
+          "Nghĩa tiếng Việt": "làm tan ra",
+          "Cụm từ": "얼음을 녹이다",
+          "Dịch nghĩa": "đội băng đang tan chảy"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "얼음을 녹이다",
+      "phrase_vi": "đội băng đang tan chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

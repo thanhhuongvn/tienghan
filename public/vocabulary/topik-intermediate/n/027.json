@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-027",
+  "items": [
+    {
+      "id": "topik-intermediate-1481",
+      "ko": "면허",
+      "ko_original": "면허01",
+      "vi": "giấy phép, giấy chứng nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 655,
+        "number": 1481,
+        "original_values": {
+          "STT": 1481,
+          "Từ vựng": "면허01",
+          "Nghĩa tiếng Việt": "giấy phép, giấy chứng nhận",
+          "Cụm từ": "면허를 따다",
+          "Dịch nghĩa": "lấy giấy phép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면허를 따다",
+      "phrase_vi": "lấy giấy phép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1482",
+      "ko": "면허증",
+      "ko_original": "면허증",
+      "vi": "giấy phép, giấy chứng nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 656,
+        "number": 1482,
+        "original_values": {
+          "STT": 1482,
+          "Từ vựng": "면허증",
+          "Nghĩa tiếng Việt": "giấy phép, giấy chứng nhận",
+          "Cụm từ": "면허증을 따다",
+          "Dịch nghĩa": "lấy giấy phép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면허증을 따다",
+      "phrase_vi": "lấy giấy phép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1483",
+      "ko": "멸치",
+      "ko_original": "멸치",
+      "vi": "con cá cơm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 657,
+        "number": 1483,
+        "original_values": {
+          "STT": 1483,
+          "Từ vựng": "멸치",
+          "Nghĩa tiếng Việt": "con cá cơm",
+          "Cụm từ": "멸치를 볶다",
+          "Dịch nghĩa": "rang con cá cơm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "멸치를 볶다",
+      "phrase_vi": "rang con cá cơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1484",
+      "ko": "명",
+      "ko_original": "명02",
+      "vi": "tên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 658,
+        "number": 1484,
+        "original_values": {
+          "STT": 1484,
+          "Từ vựng": "명02",
+          "Nghĩa tiếng Việt": "tên",
+          "Cụm từ": "작품명",
+          "Dịch nghĩa": "tên tác phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작품명",
+      "phrase_vi": "tên tác phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1485",
+      "ko": "명단",
+      "ko_original": "명단01",
+      "vi": "danh sách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 659,
+        "number": 1485,
+        "original_values": {
+          "STT": 1485,
+          "Từ vựng": "명단01",
+          "Nghĩa tiếng Việt": "danh sách",
+          "Cụm từ": "합격자 명단",
+          "Dịch nghĩa": "danh sách người tham gia"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "합격자 명단",
+      "phrase_vi": "danh sách người tham gia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1486",
+      "ko": "명령",
+      "ko_original": "명령01",
+      "vi": "sự ra lệnh, mệnh lệnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 660,
+        "number": 1486,
+        "original_values": {
+          "STT": 1486,
+          "Từ vựng": "명령01",
+          "Nghĩa tiếng Việt": "sự ra lệnh, mệnh lệnh",
+          "Cụm từ": "명령을 내리다",
+          "Dịch nghĩa": "ra lệnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "명령을 내리다",
+      "phrase_vi": "ra lệnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1487",
+      "ko": "명예",
+      "ko_original": "명예01",
+      "vi": "danh dự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 661,
+        "number": 1487,
+        "original_values": {
+          "STT": 1487,
+          "Từ vựng": "명예01",
+          "Nghĩa tiếng Việt": "danh dự",
+          "Cụm từ": "명예를 지키다",
+          "Dịch nghĩa": "giữ danh dự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "명예를 지키다",
+      "phrase_vi": "giữ danh dự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1488",
+      "ko": "명함",
+      "ko_original": "명함",
+      "vi": "danh thiếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 662,
+        "number": 1488,
+        "original_values": {
+          "STT": 1488,
+          "Từ vựng": "명함",
+          "Nghĩa tiếng Việt": "danh thiếp",
+          "Cụm từ": "명함을 교환하다",
+          "Dịch nghĩa": "đổi tên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "명함을 교환하다",
+      "phrase_vi": "đổi tên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1489",
+      "ko": "모금",
+      "ko_original": "모금02",
+      "vi": "quyên góp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 663,
+        "number": 1489,
+        "original_values": {
+          "STT": 1489,
+          "Từ vựng": "모금02",
+          "Nghĩa tiếng Việt": "quyên góp",
+          "Cụm từ": "모금 운동",
+          "Dịch nghĩa": "phong trào quyên góp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모금 운동",
+      "phrase_vi": "phong trào quyên góp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1490",
+      "ko": "모니터",
+      "ko_original": "모니터",
+      "vi": "màn hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 664,
+        "number": 1490,
+        "original_values": {
+          "STT": 1490,
+          "Từ vựng": "모니터",
+          "Nghĩa tiếng Việt": "màn hình",
+          "Cụm từ": "모니터를 보다",
+          "Dịch nghĩa": "nó giống như một màn hình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모니터를 보다",
+      "phrase_vi": "nó giống như một màn hình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1491",
+      "ko": "모델",
+      "ko_original": "모델",
+      "vi": "kiểu mẫu, hình mẫu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 665,
+        "number": 1491,
+        "original_values": {
+          "STT": 1491,
+          "Từ vựng": "모델",
+          "Nghĩa tiếng Việt": "kiểu mẫu, hình mẫu",
+          "Cụm từ": "모델을 개발하다",
+          "Dịch nghĩa": "phát triển kiểu mẫu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모델을 개발하다",
+      "phrase_vi": "phát triển kiểu mẫu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1492",
+      "ko": "모래",
+      "ko_original": "모래01",
+      "vi": "cát, hạt cát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 666,
+        "number": 1492,
+        "original_values": {
+          "STT": 1492,
+          "Từ vựng": "모래01",
+          "Nghĩa tiếng Việt": "cát, hạt cát",
+          "Cụm từ": "모래 사막",
+          "Dịch nghĩa": "sa mạc cát"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모래 사막",
+      "phrase_vi": "sa mạc cát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1493",
+      "ko": "모범",
+      "ko_original": "모범02",
+      "vi": "sự mô phạm, hình mẫu, sự gương mẫu, người gương mẫu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 667,
+        "number": 1493,
+        "original_values": {
+          "STT": 1493,
+          "Từ vựng": "모범02",
+          "Nghĩa tiếng Việt": "sự mô phạm, hình mẫu, sự gương mẫu, người gương mẫu",
+          "Cụm từ": "모범이 되다",
+          "Dịch nghĩa": "cho bạn một ví dụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모범이 되다",
+      "phrase_vi": "cho bạn một ví dụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1494",
+      "ko": "모자",
+      "ko_original": "모자02",
+      "vi": "mẫu tử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 668,
+        "number": 1494,
+        "original_values": {
+          "STT": 1494,
+          "Từ vựng": "모자02",
+          "Nghĩa tiếng Việt": "mẫu tử",
+          "Cụm từ": "모자가 닮다",
+          "Dịch nghĩa": "nó trông giống như một chiếc mũ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모자가 닮다",
+      "phrase_vi": "nó trông giống như một chiếc mũ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1495",
+      "ko": "모집",
+      "ko_original": "모집",
+      "vi": "việc chiêu mộ, việc tuyển dụng, việc tuyển sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 669,
+        "number": 1495,
+        "original_values": {
+          "STT": 1495,
+          "Từ vựng": "모집",
+          "Nghĩa tiếng Việt": "việc chiêu mộ, việc tuyển dụng, việc tuyển sinh",
+          "Cụm từ": "학생 모집",
+          "Dịch nghĩa": "việc tuyển dụng sinh viên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "학생 모집",
+      "phrase_vi": "việc tuyển dụng sinh viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1496",
+      "ko": "모험",
+      "ko_original": "모험",
+      "vi": "sự mạo hiểm, sự phiêu lưu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 670,
+        "number": 1496,
+        "original_values": {
+          "STT": 1496,
+          "Từ vựng": "모험",
+          "Nghĩa tiếng Việt": "sự mạo hiểm, sự phiêu lưu",
+          "Cụm từ": "모험을 즐기다",
+          "Dịch nghĩa": "hãy tận hưởng cuộc phiêu lưu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모험을 즐기다",
+      "phrase_vi": "hãy tận hưởng cuộc phiêu lưu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1497",
+      "ko": "목",
+      "ko_original": "목10",
+      "vi": "thứ Năm (dạng viết tắt)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 671,
+        "number": 1497,
+        "original_values": {
+          "STT": 1497,
+          "Từ vựng": "목10",
+          "Nghĩa tiếng Việt": "thứ Năm (dạng viết tắt)",
+          "Cụm từ": "목요일",
+          "Dịch nghĩa": "thứ Năm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목요일",
+      "phrase_vi": "thứ Năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1498",
+      "ko": "목구멍",
+      "ko_original": "목구멍",
+      "vi": "cổ họng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 672,
+        "number": 1498,
+        "original_values": {
+          "STT": 1498,
+          "Từ vựng": "목구멍",
+          "Nghĩa tiếng Việt": "cổ họng",
+          "Cụm từ": "목구멍이 아프다",
+          "Dịch nghĩa": "đau cổ họng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목구멍이 아프다",
+      "phrase_vi": "đau cổ họng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1499",
+      "ko": "목록",
+      "ko_original": "목록",
+      "vi": "mục lục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 673,
+        "number": 1499,
+        "original_values": {
+          "STT": 1499,
+          "Từ vựng": "목록",
+          "Nghĩa tiếng Việt": "mục lục",
+          "Cụm từ": "목록을 작성하다",
+          "Dịch nghĩa": "soạn mục lục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목록을 작성하다",
+      "phrase_vi": "soạn mục lục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1500",
+      "ko": "목사",
+      "ko_original": "목사05",
+      "vi": "mục sư",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 674,
+        "number": 1500,
+        "original_values": {
+          "STT": 1500,
+          "Từ vựng": "목사05",
+          "Nghĩa tiếng Việt": "mục sư",
+          "Cụm từ": "목사가 설교하다",
+          "Dịch nghĩa": "mục sư rao giảng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목사가 설교하다",
+      "phrase_vi": "mục sư rao giảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1501",
+      "ko": "목숨",
+      "ko_original": "목숨",
+      "vi": "tính mạng, mạng sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 675,
+        "number": 1501,
+        "original_values": {
+          "STT": 1501,
+          "Từ vựng": "목숨",
+          "Nghĩa tiếng Việt": "tính mạng, mạng sống",
+          "Cụm từ": "목숨을 지키다",
+          "Dịch nghĩa": "giữ tính mạng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목숨을 지키다",
+      "phrase_vi": "giữ tính mạng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1502",
+      "ko": "목적지",
+      "ko_original": "목적지",
+      "vi": "nơi đến, điểm đến, đích đến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 676,
+        "number": 1502,
+        "original_values": {
+          "STT": 1502,
+          "Từ vựng": "목적지",
+          "Nghĩa tiếng Việt": "nơi đến, điểm đến, đích đến",
+          "Cụm từ": "목적지에 도착하다",
+          "Dịch nghĩa": "trên đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목적지에 도착하다",
+      "phrase_vi": "trên đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1503",
+      "ko": "목표",
+      "ko_original": "목표",
+      "vi": "mục tiêu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 677,
+        "number": 1503,
+        "original_values": {
+          "STT": 1503,
+          "Từ vựng": "목표",
+          "Nghĩa tiếng Việt": "mục tiêu",
+          "Cụm từ": "목표를 세우다",
+          "Dịch nghĩa": "đặt mục tiêu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "목표를 세우다",
+      "phrase_vi": "đặt mục tiêu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1504",
+      "ko": "몫",
+      "ko_original": "몫",
+      "vi": "phần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 678,
+        "number": 1504,
+        "original_values": {
+          "STT": 1504,
+          "Từ vựng": "몫",
+          "Nghĩa tiếng Việt": "phần",
+          "Cụm từ": "몫을 챙기다",
+          "Dịch nghĩa": "nhận được phần của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몫을 챙기다",
+      "phrase_vi": "nhận được phần của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1505",
+      "ko": "몸매",
+      "ko_original": "몸매",
+      "vi": "vóc dáng, dáng người",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 679,
+        "number": 1505,
+        "original_values": {
+          "STT": 1505,
+          "Từ vựng": "몸매",
+          "Nghĩa tiếng Việt": "vóc dáng, dáng người",
+          "Cụm từ": "몸매가 좋다",
+          "Dịch nghĩa": "có vóc dáng đẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "몸매가 좋다",
+      "phrase_vi": "có vóc dáng đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

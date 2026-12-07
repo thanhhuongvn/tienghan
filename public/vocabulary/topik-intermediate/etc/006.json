@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-etc-lesson-006",
+  "items": [
+    {
+      "id": "topik-intermediate-3835",
+      "ko": "정신적",
+      "ko_original": "정신적",
+      "vi": "về mặt tinh thần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 179,
+        "number": 3835,
+        "original_values": {
+          "STT": 3835,
+          "Từ vựng": "정신적",
+          "Nghĩa tiếng Việt": "về mặt tinh thần",
+          "Cụm từ": "정신적 여유",
+          "Dịch nghĩa": "sự thư thái về tinh thần"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "정신적 여유",
+      "phrase_vi": "sự thư thái về tinh thần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3836",
+      "ko": "정치적",
+      "ko_original": "정치적",
+      "vi": "mang tính chính trị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 180,
+        "number": 3836,
+        "original_values": {
+          "STT": 3836,
+          "Từ vựng": "정치적",
+          "Nghĩa tiếng Việt": "mang tính chính trị",
+          "Cụm từ": "정치적 대립",
+          "Dịch nghĩa": "cuộc đối đầu chính trị"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "정치적 대립",
+      "phrase_vi": "cuộc đối đầu chính trị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3840",
+      "ko": "제",
+      "ko_original": "제26",
+      "vi": "của tôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 184,
+        "number": 3840,
+        "original_values": {
+          "STT": 3840,
+          "Từ vựng": "제26",
+          "Nghĩa tiếng Việt": "của tôi",
+          "Cụm từ": "제 생각",
+          "Dịch nghĩa": "suy nghĩ của tôi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "제 생각",
+      "phrase_vi": "suy nghĩ của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3841",
+      "ko": "조",
+      "ko_original": "조05",
+      "vi": "nghìn tỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 185,
+        "number": 3841,
+        "original_values": {
+          "STT": 3841,
+          "Từ vựng": "조05",
+          "Nghĩa tiếng Việt": "nghìn tỉ",
+          "Cụm từ": "오조 이천억",
+          "Dịch nghĩa": "năm nghìn tỉ hai trăm tỉ"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "오조 이천억",
+      "phrase_vi": "năm nghìn tỉ hai trăm tỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3842",
+      "ko": "종교적",
+      "ko_original": "종교적",
+      "vi": "mang tính tôn giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 186,
+        "number": 3842,
+        "original_values": {
+          "STT": 3842,
+          "Từ vựng": "종교적",
+          "Nghĩa tiếng Việt": "mang tính tôn giáo",
+          "Cụm từ": "종교적 신념",
+          "Dịch nghĩa": "các niềm tin tôn giáo"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "종교적 신념",
+      "phrase_vi": "các niềm tin tôn giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3843",
+      "ko": "주관적",
+      "ko_original": "주관적",
+      "vi": "tính chủ quan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 187,
+        "number": 3843,
+        "original_values": {
+          "STT": 3843,
+          "Từ vựng": "주관적",
+          "Nghĩa tiếng Việt": "tính chủ quan",
+          "Cụm từ": "주관적 생각",
+          "Dịch nghĩa": "những suy nghĩ chủ quan"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "주관적 생각",
+      "phrase_vi": "những suy nghĩ chủ quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3844",
+      "ko": "직접적",
+      "ko_original": "직접적",
+      "vi": "mang tính trực tiếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 188,
+        "number": 3844,
+        "original_values": {
+          "STT": 3844,
+          "Từ vựng": "직접적",
+          "Nghĩa tiếng Việt": "mang tính trực tiếp",
+          "Cụm từ": "직접적 이유",
+          "Dịch nghĩa": "lý do trực tiếp"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "직접적 이유",
+      "phrase_vi": "lý do trực tiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3846",
+      "ko": "집중적",
+      "ko_original": "집중적",
+      "vi": "mang tính tập trung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 190,
+        "number": 3846,
+        "original_values": {
+          "STT": 3846,
+          "Từ vựng": "집중적",
+          "Nghĩa tiếng Việt": "mang tính tập trung",
+          "Cụm từ": "집중적 관심",
+          "Dịch nghĩa": "tập trung chú ý"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "집중적 관심",
+      "phrase_vi": "tập trung chú ý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3849",
+      "ko": "쪽",
+      "ko_original": "쪽03",
+      "vi": "mảnh, mẩu, miếng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 193,
+        "number": 3849,
+        "original_values": {
+          "STT": 3849,
+          "Từ vựng": "쪽03",
+          "Nghĩa tiếng Việt": "mảnh, mẩu, miếng",
+          "Cụm từ": "사과 몇 쪽",
+          "Dịch nghĩa": "một vài quả táo"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "사과 몇 쪽",
+      "phrase_vi": "một vài quả táo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3852",
+      "ko": "총",
+      "ko_original": "총06",
+      "vi": "tổng, tổng cộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 196,
+        "number": 3852,
+        "original_values": {
+          "STT": 3852,
+          "Từ vựng": "총06",
+          "Nghĩa tiếng Việt": "tổng, tổng cộng",
+          "Cụm từ": "총 인원",
+          "Dịch nghĩa": "tổng số người"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "총 인원",
+      "phrase_vi": "tổng số người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3853",
+      "ko": "충격적",
+      "ko_original": "충격적",
+      "vi": "mang tính gây sốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 197,
+        "number": 3853,
+        "original_values": {
+          "STT": 3853,
+          "Từ vựng": "충격적",
+          "Nghĩa tiếng Việt": "mang tính gây sốc",
+          "Cụm từ": "충격적 사실",
+          "Dịch nghĩa": "một sự thật đáng kinh ngạc"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "충격적 사실",
+      "phrase_vi": "một sự thật đáng kinh ngạc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3854",
+      "ko": "측",
+      "ko_original": "측",
+      "vi": "phía, bên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 198,
+        "number": 3854,
+        "original_values": {
+          "STT": 3854,
+          "Từ vựng": "측",
+          "Nghĩa tiếng Việt": "phía, bên",
+          "Cụm từ": "학교 측",
+          "Dịch nghĩa": "trường học"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "학교 측",
+      "phrase_vi": "trường học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3856",
+      "ko": "퍼센트",
+      "ko_original": "퍼센트",
+      "vi": "phần trăm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 200,
+        "number": 3856,
+        "original_values": {
+          "STT": 3856,
+          "Từ vựng": "퍼센트",
+          "Nghĩa tiếng Việt": "phần trăm",
+          "Cụm từ": "백 퍼센트",
+          "Dịch nghĩa": "trăm phần trăm"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "백 퍼센트",
+      "phrase_vi": "trăm phần trăm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3857",
+      "ko": "편",
+      "ko_original": "편04",
+      "vi": "phe, phái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 201,
+        "number": 3857,
+        "original_values": {
+          "STT": 3857,
+          "Từ vựng": "편04",
+          "Nghĩa tiếng Việt": "phe, phái",
+          "Cụm từ": "저쪽 편",
+          "Dịch nghĩa": "bên kia"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "저쪽 편",
+      "phrase_vi": "bên kia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3859",
+      "ko": "필수적",
+      "ko_original": "필수적",
+      "vi": "mang tính cần thiết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 203,
+        "number": 3859,
+        "original_values": {
+          "STT": 3859,
+          "Từ vựng": "필수적",
+          "Nghĩa tiếng Việt": "mang tính cần thiết",
+          "Cụm từ": "필수적 과정",
+          "Dịch nghĩa": "một quá trình cần thiết"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "필수적 과정",
+      "phrase_vi": "một quá trình cần thiết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3861",
+      "ko": "한국적",
+      "ko_original": "한국적",
+      "vi": "mang tính Hàn Quốc, có kiểu Hàn Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 205,
+        "number": 3861,
+        "original_values": {
+          "STT": 3861,
+          "Từ vựng": "한국적",
+          "Nghĩa tiếng Việt": "mang tính Hàn Quốc, có kiểu Hàn Quốc",
+          "Cụm từ": "한국적 교육",
+          "Dịch nghĩa": "giáo dục Hàn Quốc"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "한국적 교육",
+      "phrase_vi": "giáo dục Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3862",
+      "ko": "한둘",
+      "ko_original": "한둘",
+      "vi": "một hai, một vài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 206,
+        "number": 3862,
+        "original_values": {
+          "STT": 3862,
+          "Từ vựng": "한둘",
+          "Nghĩa tiếng Việt": "một hai, một vài",
+          "Cụm từ": "한둘이 아니다",
+          "Dịch nghĩa": "không phải hai người"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "한둘이 아니다",
+      "phrase_vi": "không phải hai người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3863",
+      "ko": "합리적",
+      "ko_original": "합리적",
+      "vi": "mang tính hợp lý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 207,
+        "number": 3863,
+        "original_values": {
+          "STT": 3863,
+          "Từ vựng": "합리적",
+          "Nghĩa tiếng Việt": "mang tính hợp lý",
+          "Cụm từ": "합리적 방법",
+          "Dịch nghĩa": "cách hợp lý"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "합리적 방법",
+      "phrase_vi": "cách hợp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3865",
+      "ko": "헌",
+      "ko_original": "헌",
+      "vi": "cũ, đã qua sử dụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 209,
+        "number": 3865,
+        "original_values": {
+          "STT": 3865,
+          "Từ vựng": "헌",
+          "Nghĩa tiếng Việt": "cũ, đã qua sử dụng",
+          "Cụm từ": "헌 책",
+          "Dịch nghĩa": "sách cũ"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "헌 책",
+      "phrase_vi": "sách cũ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3866",
+      "ko": "현대적",
+      "ko_original": "현대적",
+      "vi": "mang tính hiện đại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 210,
+        "number": 3866,
+        "original_values": {
+          "STT": 3866,
+          "Từ vựng": "현대적",
+          "Nghĩa tiếng Việt": "mang tính hiện đại",
+          "Cụm từ": "현대적 감각",
+          "Dịch nghĩa": "ý thức hiện đại"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "현대적 감각",
+      "phrase_vi": "ý thức hiện đại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3867",
+      "ko": "현실적",
+      "ko_original": "현실적",
+      "vi": "mang tính thực tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 211,
+        "number": 3867,
+        "original_values": {
+          "STT": 3867,
+          "Từ vựng": "현실적",
+          "Nghĩa tiếng Việt": "mang tính thực tế",
+          "Cụm từ": "현실적 조건",
+          "Dịch nghĩa": "điều kiện thực tế"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "현실적 조건",
+      "phrase_vi": "điều kiện thực tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3870",
+      "ko": "환상적",
+      "ko_original": "환상적",
+      "vi": "mang tính ảo tưởng, mang tính hoang tưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 214,
+        "number": 3870,
+        "original_values": {
+          "STT": 3870,
+          "Từ vựng": "환상적",
+          "Nghĩa tiếng Việt": "mang tính ảo tưởng, mang tính hoang tưởng",
+          "Cụm từ": "환상적 소설",
+          "Dịch nghĩa": "một tiểu thuyết tưởng tượng"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "환상적 소설",
+      "phrase_vi": "một tiểu thuyết tưởng tượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3871",
+      "ko": "활동적",
+      "ko_original": "활동적",
+      "vi": "mang tính vận động, mang tính tích cực hoạt động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 215,
+        "number": 3871,
+        "original_values": {
+          "STT": 3871,
+          "Từ vựng": "활동적",
+          "Nghĩa tiếng Việt": "mang tính vận động, mang tính tích cực hoạt động",
+          "Cụm từ": "활동적 스포츠",
+          "Dịch nghĩa": "thể thao hoạt động"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "활동적 스포츠",
+      "phrase_vi": "thể thao hoạt động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3872",
+      "ko": "효과적",
+      "ko_original": "효과적",
+      "vi": "có tính hiệu quả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 216,
+        "number": 3872,
+        "original_values": {
+          "STT": 3872,
+          "Từ vựng": "효과적",
+          "Nghĩa tiếng Việt": "có tính hiệu quả",
+          "Cụm từ": "효과적 사용",
+          "Dịch nghĩa": "sử dụng hiệu quả"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "효과적 사용",
+      "phrase_vi": "sử dụng hiệu quả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3873",
+      "ko": "효율적",
+      "ko_original": "효율적",
+      "vi": "mang tính hiệu suất, mang tính năng suất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 217,
+        "number": 3873,
+        "original_values": {
+          "STT": 3873,
+          "Từ vựng": "효율적",
+          "Nghĩa tiếng Việt": "mang tính hiệu suất, mang tính năng suất",
+          "Cụm từ": "효율적 방법",
+          "Dịch nghĩa": "cách hiệu quả"
+        }
+      },
+      "pos": "ETC",
+      "level": "Trung cấp",
+      "phrase_ko": "효율적 방법",
+      "phrase_vi": "cách hiệu quả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

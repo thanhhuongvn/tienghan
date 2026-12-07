@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-v-lesson-009",
+  "items": [
+    {
+      "id": "topik-basic-212",
+      "ko": "읽다",
+      "ko_original": "읽다",
+      "vi": "đọc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 213,
+        "number": 212,
+        "original_values": {
+          "STT": 212,
+          "Từ vựng": "읽다",
+          "Nghĩa tiếng Việt": "đọc",
+          "Cụm từ": "책을 읽다",
+          "Dịch nghĩa": "đọc sách"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "책을 읽다",
+      "phrase_vi": "đọc sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-213",
+      "ko": "잃다",
+      "ko_original": "잃다",
+      "vi": "mất, đánh mất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 214,
+        "number": 213,
+        "original_values": {
+          "STT": 213,
+          "Từ vựng": "잃다",
+          "Nghĩa tiếng Việt": "mất, đánh mất",
+          "Cụm từ": "물건을 잃다",
+          "Dịch nghĩa": "làm mất đồ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물건을 잃다",
+      "phrase_vi": "làm mất đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-215",
+      "ko": "입다",
+      "ko_original": "입다01",
+      "vi": "mặc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 216,
+        "number": 215,
+        "original_values": {
+          "STT": 215,
+          "Từ vựng": "입다01",
+          "Nghĩa tiếng Việt": "mặc",
+          "Cụm từ": "옷을 입다",
+          "Dịch nghĩa": "mặc quần áo"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "옷을 입다",
+      "phrase_vi": "mặc quần áo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-216",
+      "ko": "있다",
+      "ko_original": "있다01",
+      "vi": "có, ở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 217,
+        "number": 216,
+        "original_values": {
+          "STT": 216,
+          "Từ vựng": "있다01",
+          "Nghĩa tiếng Việt": "có, ở",
+          "Cụm từ": "집에 있다",
+          "Dịch nghĩa": "ở nhà"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "집에 있다",
+      "phrase_vi": "ở nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-217",
+      "ko": "잊다",
+      "ko_original": "잊다01",
+      "vi": "quên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 218,
+        "number": 217,
+        "original_values": {
+          "STT": 217,
+          "Từ vựng": "잊다01",
+          "Nghĩa tiếng Việt": "quên",
+          "Cụm từ": "번호를 잊다",
+          "Dịch nghĩa": "quên số"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "번호를 잊다",
+      "phrase_vi": "quên số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-219",
+      "ko": "자다",
+      "ko_original": "자다01",
+      "vi": "ngủ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 220,
+        "number": 219,
+        "original_values": {
+          "STT": 219,
+          "Từ vựng": "자다01",
+          "Nghĩa tiếng Việt": "ngủ",
+          "Cụm từ": "잠을 자다",
+          "Dịch nghĩa": "ngủ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "잠을 자다",
+      "phrase_vi": "ngủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-220",
+      "ko": "자라다",
+      "ko_original": "자라다01",
+      "vi": "lớn lên, phát triển",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 221,
+        "number": 220,
+        "original_values": {
+          "STT": 220,
+          "Từ vựng": "자라다01",
+          "Nghĩa tiếng Việt": "lớn lên, phát triển",
+          "Cụm từ": "나무가 자라다",
+          "Dịch nghĩa": "cây lớn lên"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "나무가 자라다",
+      "phrase_vi": "cây lớn lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-221",
+      "ko": "자르다",
+      "ko_original": "자르다01",
+      "vi": "cắt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 222,
+        "number": 221,
+        "original_values": {
+          "STT": 221,
+          "Từ vựng": "자르다01",
+          "Nghĩa tiếng Việt": "cắt",
+          "Cụm từ": "머리를 자르다",
+          "Dịch nghĩa": "cắt tóc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "머리를 자르다",
+      "phrase_vi": "cắt tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-222",
+      "ko": "잘되다",
+      "ko_original": "잘되다",
+      "vi": "suôn sẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 223,
+        "number": 222,
+        "original_values": {
+          "STT": 222,
+          "Từ vựng": "잘되다",
+          "Nghĩa tiếng Việt": "suôn sẻ",
+          "Cụm từ": "일이 잘되다",
+          "Dịch nghĩa": "công việc suôn sẻ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "일이 잘되다",
+      "phrase_vi": "công việc suôn sẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-223",
+      "ko": "잘못되다",
+      "ko_original": "잘못되다",
+      "vi": "sai, bị sai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 224,
+        "number": 223,
+        "original_values": {
+          "STT": 223,
+          "Từ vựng": "잘못되다",
+          "Nghĩa tiếng Việt": "sai, bị sai",
+          "Cụm từ": "순서가 잘못되다",
+          "Dịch nghĩa": "thứ tự bị sai"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "순서가 잘못되다",
+      "phrase_vi": "thứ tự bị sai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-224",
+      "ko": "잘못하다",
+      "ko_original": "잘못하다",
+      "vi": "làm sai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 225,
+        "number": 224,
+        "original_values": {
+          "STT": 224,
+          "Từ vựng": "잘못하다",
+          "Nghĩa tiếng Việt": "làm sai",
+          "Cụm từ": "선택을 잘못하다",
+          "Dịch nghĩa": "chọn sai"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "선택을 잘못하다",
+      "phrase_vi": "chọn sai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-225",
+      "ko": "잘하다",
+      "ko_original": "잘하다",
+      "vi": "giỏi, làm tốt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 226,
+        "number": 225,
+        "original_values": {
+          "STT": 225,
+          "Từ vựng": "잘하다",
+          "Nghĩa tiếng Việt": "giỏi, làm tốt",
+          "Cụm từ": "외국어를 잘하다",
+          "Dịch nghĩa": "giỏi ngoại ngữ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "외국어를 잘하다",
+      "phrase_vi": "giỏi ngoại ngữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-226",
+      "ko": "잠자다",
+      "ko_original": "잠자다",
+      "vi": "ngủ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 227,
+        "number": 226,
+        "original_values": {
+          "STT": 226,
+          "Từ vựng": "잠자다",
+          "Nghĩa tiếng Việt": "ngủ",
+          "Cụm từ": "새근새근 잠자다",
+          "Dịch nghĩa": "ngủ ngon, thở đều"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "새근새근 잠자다",
+      "phrase_vi": "ngủ ngon, thở đều",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-227",
+      "ko": "잡다",
+      "ko_original": "잡다01",
+      "vi": "nắm, cầm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 228,
+        "number": 227,
+        "original_values": {
+          "STT": 227,
+          "Từ vựng": "잡다01",
+          "Nghĩa tiếng Việt": "nắm, cầm",
+          "Cụm từ": "손을 잡다",
+          "Dịch nghĩa": "nắm tay"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "손을 잡다",
+      "phrase_vi": "nắm tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-228",
+      "ko": "잡수시다",
+      "ko_original": "잡수시다",
+      "vi": "ăn, dùng (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 229,
+        "number": 228,
+        "original_values": {
+          "STT": 228,
+          "Từ vựng": "잡수시다",
+          "Nghĩa tiếng Việt": "ăn, dùng (kính ngữ)",
+          "Cụm từ": "진지를 잡수시다",
+          "Dịch nghĩa": "dùng bữa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "진지를 잡수시다",
+      "phrase_vi": "dùng bữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-229",
+      "ko": "적다",
+      "ko_original": "적다01",
+      "vi": "ghi, viết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 230,
+        "number": 229,
+        "original_values": {
+          "STT": 229,
+          "Từ vựng": "적다01",
+          "Nghĩa tiếng Việt": "ghi, viết",
+          "Cụm từ": "이름을 적다",
+          "Dịch nghĩa": "ghi tên"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "이름을 적다",
+      "phrase_vi": "ghi tên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-230",
+      "ko": "전하다",
+      "ko_original": "전하다",
+      "vi": "truyền, chuyển",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 231,
+        "number": 230,
+        "original_values": {
+          "STT": 230,
+          "Từ vựng": "전하다",
+          "Nghĩa tiếng Việt": "truyền, chuyển",
+          "Cụm từ": "편지를 전하다",
+          "Dịch nghĩa": "chuyển thư"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "편지를 전하다",
+      "phrase_vi": "chuyển thư",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-231",
+      "ko": "접다",
+      "ko_original": "접다01",
+      "vi": "gấp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 232,
+        "number": 231,
+        "original_values": {
+          "STT": 231,
+          "Từ vựng": "접다01",
+          "Nghĩa tiếng Việt": "gấp",
+          "Cụm từ": "종이를 접다",
+          "Dịch nghĩa": "gấp giấy"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "종이를 접다",
+      "phrase_vi": "gấp giấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-232",
+      "ko": "정하다",
+      "ko_original": "정하다03",
+      "vi": "định, ấn định",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 233,
+        "number": 232,
+        "original_values": {
+          "STT": 232,
+          "Từ vựng": "정하다03",
+          "Nghĩa tiếng Việt": "định, ấn định",
+          "Cụm từ": "약속 시간을 정하다",
+          "Dịch nghĩa": "ấn định giờ hẹn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "약속 시간을 정하다",
+      "phrase_vi": "ấn định giờ hẹn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-233",
+      "ko": "젖다",
+      "ko_original": "젖다01",
+      "vi": "ướt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 234,
+        "number": 233,
+        "original_values": {
+          "STT": 233,
+          "Từ vựng": "젖다01",
+          "Nghĩa tiếng Việt": "ướt",
+          "Cụm từ": "옷이 젖다",
+          "Dịch nghĩa": "quần áo ướt"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "옷이 젖다",
+      "phrase_vi": "quần áo ướt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-234",
+      "ko": "졸다",
+      "ko_original": "졸다01",
+      "vi": "ngủ gật",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 235,
+        "number": 234,
+        "original_values": {
+          "STT": 234,
+          "Từ vựng": "졸다01",
+          "Nghĩa tiếng Việt": "ngủ gật",
+          "Cụm từ": "깜빡 졸다",
+          "Dịch nghĩa": "chợp mắt, ngủ gật"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "깜빡 졸다",
+      "phrase_vi": "chợp mắt, ngủ gật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-235",
+      "ko": "좋아하다",
+      "ko_original": "좋아하다",
+      "vi": "thích",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 236,
+        "number": 235,
+        "original_values": {
+          "STT": 235,
+          "Từ vựng": "좋아하다",
+          "Nghĩa tiếng Việt": "thích",
+          "Cụm từ": "꽃을 좋아하다",
+          "Dịch nghĩa": "thích hoa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃을 좋아하다",
+      "phrase_vi": "thích hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-236",
+      "ko": "주다",
+      "ko_original": "주다01",
+      "vi": "cho, tặng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 237,
+        "number": 236,
+        "original_values": {
+          "STT": 236,
+          "Từ vựng": "주다01",
+          "Nghĩa tiếng Việt": "cho, tặng",
+          "Cụm từ": "선물을 주다",
+          "Dịch nghĩa": "tặng quà"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "선물을 주다",
+      "phrase_vi": "tặng quà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-237",
+      "ko": "주무시다",
+      "ko_original": "주무시다",
+      "vi": "ngủ (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 238,
+        "number": 237,
+        "original_values": {
+          "STT": 237,
+          "Từ vựng": "주무시다",
+          "Nghĩa tiếng Việt": "ngủ (kính ngữ)",
+          "Cụm từ": "잠을 주무시다",
+          "Dịch nghĩa": "ngủ (kính ngữ)"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "잠을 주무시다",
+      "phrase_vi": "ngủ (kính ngữ)",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-238",
+      "ko": "죽다",
+      "ko_original": "죽다01",
+      "vi": "chết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 239,
+        "number": 238,
+        "original_values": {
+          "STT": 238,
+          "Từ vựng": "죽다01",
+          "Nghĩa tiếng Việt": "chết",
+          "Cụm từ": "사람이 죽다",
+          "Dịch nghĩa": "có người chết"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "사람이 죽다",
+      "phrase_vi": "có người chết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-035",
+  "items": [
+    {
+      "id": "topik-intermediate-1681",
+      "ko": "별명",
+      "ko_original": "별명01",
+      "vi": "biệt danh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 855,
+        "number": 1681,
+        "original_values": {
+          "STT": 1681,
+          "Từ vựng": "별명01",
+          "Nghĩa tiếng Việt": "biệt danh",
+          "Cụm từ": "별명을 짓다",
+          "Dịch nghĩa": "anh ta có biệt danh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "별명을 짓다",
+      "phrase_vi": "anh ta có biệt danh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1682",
+      "ko": "별일",
+      "ko_original": "별일",
+      "vi": "việc lạ thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 856,
+        "number": 1682,
+        "original_values": {
+          "STT": 1682,
+          "Từ vựng": "별일",
+          "Nghĩa tiếng Việt": "việc lạ thường",
+          "Cụm từ": "별일 없다",
+          "Dịch nghĩa": "không sao đâu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "별일 없다",
+      "phrase_vi": "không sao đâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1683",
+      "ko": "병실",
+      "ko_original": "병실02",
+      "vi": "phòng bệnh, buồng bệnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 857,
+        "number": 1683,
+        "original_values": {
+          "STT": 1683,
+          "Từ vựng": "병실02",
+          "Nghĩa tiếng Việt": "phòng bệnh, buồng bệnh",
+          "Cụm từ": "병실에 문병을 가다",
+          "Dịch nghĩa": "đến bệnh viện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "병실에 문병을 가다",
+      "phrase_vi": "đến bệnh viện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1684",
+      "ko": "보고",
+      "ko_original": "보고03",
+      "vi": "việc báo cáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 858,
+        "number": 1684,
+        "original_values": {
+          "STT": 1684,
+          "Từ vựng": "보고03",
+          "Nghĩa tiếng Việt": "việc báo cáo",
+          "Cụm từ": "보고를 받다",
+          "Dịch nghĩa": "nhận được báo cáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보고를 받다",
+      "phrase_vi": "nhận được báo cáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1685",
+      "ko": "보고서",
+      "ko_original": "보고서",
+      "vi": "bản báo cáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 859,
+        "number": 1685,
+        "original_values": {
+          "STT": 1685,
+          "Từ vựng": "보고서",
+          "Nghĩa tiếng Việt": "bản báo cáo",
+          "Cụm từ": "보고서를 작성하다",
+          "Dịch nghĩa": "soạn bản báo cáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보고서를 작성하다",
+      "phrase_vi": "soạn bản báo cáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1686",
+      "ko": "보관",
+      "ko_original": "보관01",
+      "vi": "sự bảo quản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 860,
+        "number": 1686,
+        "original_values": {
+          "STT": 1686,
+          "Từ vựng": "보관01",
+          "Nghĩa tiếng Việt": "sự bảo quản",
+          "Cụm từ": "냉장 보관",
+          "Dịch nghĩa": "để trong tủ lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "냉장 보관",
+      "phrase_vi": "để trong tủ lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1687",
+      "ko": "보급",
+      "ko_original": "보급01",
+      "vi": "sự phổ biến, sự lan truyền, sự truyền bá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 861,
+        "number": 1687,
+        "original_values": {
+          "STT": 1687,
+          "Từ vựng": "보급01",
+          "Nghĩa tiếng Việt": "sự phổ biến, sự lan truyền, sự truyền bá",
+          "Cụm từ": "기술 보급",
+          "Dịch nghĩa": "việc cung cấp kỹ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기술 보급",
+      "phrase_vi": "việc cung cấp kỹ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1688",
+      "ko": "보기",
+      "ko_original": "보기01",
+      "vi": "ví dụ, mẫu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 862,
+        "number": 1688,
+        "original_values": {
+          "STT": 1688,
+          "Từ vựng": "보기01",
+          "Nghĩa tiếng Việt": "ví dụ, mẫu",
+          "Cụm từ": "보기를 보이다",
+          "Dịch nghĩa": "cho xem mẫu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보기를 보이다",
+      "phrase_vi": "cho xem mẫu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1689",
+      "ko": "보너스",
+      "ko_original": "보너스",
+      "vi": "tiền thưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 863,
+        "number": 1689,
+        "original_values": {
+          "STT": 1689,
+          "Từ vựng": "보너스",
+          "Nghĩa tiếng Việt": "tiền thưởng",
+          "Cụm từ": "보너스를 받다",
+          "Dịch nghĩa": "nhận được tiền thưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보너스를 받다",
+      "phrase_vi": "nhận được tiền thưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1690",
+      "ko": "보도",
+      "ko_original": "보도04",
+      "vi": "đưa tin, bản tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 864,
+        "number": 1690,
+        "original_values": {
+          "STT": 1690,
+          "Từ vựng": "보도04",
+          "Nghĩa tiếng Việt": "đưa tin, bản tin",
+          "Cụm từ": "신문 보도",
+          "Dịch nghĩa": "tin đưa trên báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신문 보도",
+      "phrase_vi": "tin đưa trên báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1691",
+      "ko": "보람",
+      "ko_original": "보람",
+      "vi": "sự hài lòng, sự bổ ích, cảm giác có ý nghĩa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 865,
+        "number": 1691,
+        "original_values": {
+          "STT": 1691,
+          "Từ vựng": "보람",
+          "Nghĩa tiếng Việt": "sự hài lòng, sự bổ ích, cảm giác có ý nghĩa",
+          "Cụm từ": "보람을 느끼다",
+          "Dịch nghĩa": "cảm thấy hài lòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보람을 느끼다",
+      "phrase_vi": "cảm thấy hài lòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1692",
+      "ko": "보름",
+      "ko_original": "보름01",
+      "vi": "rằm, ngày 15 âm lịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 866,
+        "number": 1692,
+        "original_values": {
+          "STT": 1692,
+          "Từ vựng": "보름01",
+          "Nghĩa tiếng Việt": "rằm, ngày 15 âm lịch",
+          "Cụm từ": "정월 보름",
+          "Dịch nghĩa": "rằm tháng Giêng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "정월 보름",
+      "phrase_vi": "rằm tháng Giêng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1693",
+      "ko": "보름달",
+      "ko_original": "보름달",
+      "vi": "trăng rằm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 867,
+        "number": 1693,
+        "original_values": {
+          "STT": 1693,
+          "Từ vựng": "보름달",
+          "Nghĩa tiếng Việt": "trăng rằm",
+          "Cụm từ": "보름달이 뜨다",
+          "Dịch nghĩa": "mặt trăng tròn đang mọc lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보름달이 뜨다",
+      "phrase_vi": "mặt trăng tròn đang mọc lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1694",
+      "ko": "보리",
+      "ko_original": "보리01",
+      "vi": "lúa mạch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 868,
+        "number": 1694,
+        "original_values": {
+          "STT": 1694,
+          "Từ vựng": "보리01",
+          "Nghĩa tiếng Việt": "lúa mạch",
+          "Cụm từ": "보리를 재배하다",
+          "Dịch nghĩa": "trồng lúa mạch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보리를 재배하다",
+      "phrase_vi": "trồng lúa mạch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1695",
+      "ko": "보리차",
+      "ko_original": "보리차",
+      "vi": "trà lúa mạch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 869,
+        "number": 1695,
+        "original_values": {
+          "STT": 1695,
+          "Từ vựng": "보리차",
+          "Nghĩa tiếng Việt": "trà lúa mạch",
+          "Cụm từ": "보리차를 마시다",
+          "Dịch nghĩa": "uống trà lúa mạch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보리차를 마시다",
+      "phrase_vi": "uống trà lúa mạch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1696",
+      "ko": "보물",
+      "ko_original": "보물04",
+      "vi": "báu vật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 870,
+        "number": 1696,
+        "original_values": {
+          "STT": 1696,
+          "Từ vựng": "보물04",
+          "Nghĩa tiếng Việt": "báu vật",
+          "Cụm từ": "보물을 찾다",
+          "Dịch nghĩa": "tìm kiếm một kho báu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보물을 찾다",
+      "phrase_vi": "tìm kiếm một kho báu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1697",
+      "ko": "보상",
+      "ko_original": "보상01",
+      "vi": "sự trả lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 871,
+        "number": 1697,
+        "original_values": {
+          "STT": 1697,
+          "Từ vựng": "보상01",
+          "Nghĩa tiếng Việt": "sự trả lại",
+          "Cụm từ": "보상을 받다",
+          "Dịch nghĩa": "nhận trả lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보상을 받다",
+      "phrase_vi": "nhận trả lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1698",
+      "ko": "보석",
+      "ko_original": "보석04",
+      "vi": "đá quý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 872,
+        "number": 1698,
+        "original_values": {
+          "STT": 1698,
+          "Từ vựng": "보석04",
+          "Nghĩa tiếng Việt": "đá quý",
+          "Cụm từ": "보석이 반짝이다",
+          "Dịch nghĩa": "đá quý lấp lánh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보석이 반짝이다",
+      "phrase_vi": "đá quý lấp lánh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1699",
+      "ko": "보수",
+      "ko_original": "보수09",
+      "vi": "tiền công, vật trả công",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 873,
+        "number": 1699,
+        "original_values": {
+          "STT": 1699,
+          "Từ vựng": "보수09",
+          "Nghĩa tiếng Việt": "tiền công, vật trả công",
+          "Cụm từ": "보수를 받다. ",
+          "Dịch nghĩa": "được trả tiền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보수를 받다. ",
+      "phrase_vi": "được trả tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1700",
+      "ko": "보안",
+      "ko_original": "보안01",
+      "vi": "bảo an",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 874,
+        "number": 1700,
+        "original_values": {
+          "STT": 1700,
+          "Từ vựng": "보안01",
+          "Nghĩa tiếng Việt": "bảo an",
+          "Cụm từ": "보안을 유지하다",
+          "Dịch nghĩa": "duy trì bảo an"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보안을 유지하다",
+      "phrase_vi": "duy trì bảo an",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1701",
+      "ko": "보완",
+      "ko_original": "보완",
+      "vi": "sự hoàn thiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 875,
+        "number": 1701,
+        "original_values": {
+          "STT": 1701,
+          "Từ vựng": "보완",
+          "Nghĩa tiếng Việt": "sự hoàn thiện",
+          "Cụm từ": "문제점 보완",
+          "Dịch nghĩa": "thêm các vấn đề"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문제점 보완",
+      "phrase_vi": "thêm các vấn đề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1702",
+      "ko": "보장",
+      "ko_original": "보장01",
+      "vi": "sự bảo đảm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 876,
+        "number": 1702,
+        "original_values": {
+          "STT": 1702,
+          "Từ vựng": "보장01",
+          "Nghĩa tiếng Việt": "sự bảo đảm",
+          "Cụm từ": "보장을 받다",
+          "Dịch nghĩa": "nhận bảo đảm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보장을 받다",
+      "phrase_vi": "nhận bảo đảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1703",
+      "ko": "보전",
+      "ko_original": "보전03",
+      "vi": "sự bảo tồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 877,
+        "number": 1703,
+        "original_values": {
+          "STT": 1703,
+          "Từ vựng": "보전03",
+          "Nghĩa tiếng Việt": "sự bảo tồn",
+          "Cụm từ": "생태계 보전",
+          "Dịch nghĩa": "bảo vệ hệ sinh thái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생태계 보전",
+      "phrase_vi": "bảo vệ hệ sinh thái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1704",
+      "ko": "보조",
+      "ko_original": "보조02",
+      "vi": "sự hỗ trợ, sự bổ trợ, sự giúp đỡ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 878,
+        "number": 1704,
+        "original_values": {
+          "STT": 1704,
+          "Từ vựng": "보조02",
+          "Nghĩa tiếng Việt": "sự hỗ trợ, sự bổ trợ, sự giúp đỡ",
+          "Cụm từ": "보조를 받다",
+          "Dịch nghĩa": "nhận được sự giúp đỡ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보조를 받다",
+      "phrase_vi": "nhận được sự giúp đỡ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1705",
+      "ko": "보존",
+      "ko_original": "보존",
+      "vi": "bảo quản, bảo tồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 879,
+        "number": 1705,
+        "original_values": {
+          "STT": 1705,
+          "Từ vựng": "보존",
+          "Nghĩa tiếng Việt": "bảo quản, bảo tồn",
+          "Cụm từ": "보존 상태",
+          "Dịch nghĩa": "tình trạng bảo quản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보존 상태",
+      "phrase_vi": "tình trạng bảo quản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

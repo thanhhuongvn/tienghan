@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-029",
+  "items": [
+    {
+      "id": "topik-intermediate-1531",
+      "ko": "문병",
+      "ko_original": "문병02",
+      "vi": "việc thăm bệnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 705,
+        "number": 1531,
+        "original_values": {
+          "STT": 1531,
+          "Từ vựng": "문병02",
+          "Nghĩa tiếng Việt": "việc thăm bệnh",
+          "Cụm từ": "문병을 가다",
+          "Dịch nghĩa": "đến nhà búp bê"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문병을 가다",
+      "phrase_vi": "đến nhà búp bê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1532",
+      "ko": "문서",
+      "ko_original": "문서",
+      "vi": "tư liệu, tài liệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 706,
+        "number": 1532,
+        "original_values": {
+          "STT": 1532,
+          "Từ vựng": "문서",
+          "Nghĩa tiếng Việt": "tư liệu, tài liệu",
+          "Cụm từ": "문서를 위조하다",
+          "Dịch nghĩa": "giả mạo tài liệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문서를 위조하다",
+      "phrase_vi": "giả mạo tài liệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1533",
+      "ko": "문의",
+      "ko_original": "문의03",
+      "vi": "hỏi thông tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 707,
+        "number": 1533,
+        "original_values": {
+          "STT": 1533,
+          "Từ vựng": "문의03",
+          "Nghĩa tiếng Việt": "hỏi thông tin",
+          "Cụm từ": "문의 전화",
+          "Dịch nghĩa": "cuộc gọi hỏi thông tin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문의 전화",
+      "phrase_vi": "cuộc gọi hỏi thông tin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1534",
+      "ko": "문자",
+      "ko_original": "문자02",
+      "vi": "văn tự, chữ viết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 708,
+        "number": 1534,
+        "original_values": {
+          "STT": 1534,
+          "Từ vựng": "문자02",
+          "Nghĩa tiếng Việt": "văn tự, chữ viết",
+          "Cụm từ": "문자 메시지",
+          "Dịch nghĩa": "tin nhắn tin nhắn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문자 메시지",
+      "phrase_vi": "tin nhắn tin nhắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1535",
+      "ko": "문장",
+      "ko_original": "문장02",
+      "vi": "người văn hay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 709,
+        "number": 1535,
+        "original_values": {
+          "STT": 1535,
+          "Từ vựng": "문장02",
+          "Nghĩa tiếng Việt": "người văn hay",
+          "Cụm từ": "문장을 쓰다",
+          "Dịch nghĩa": "viết câu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문장을 쓰다",
+      "phrase_vi": "viết câu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1536",
+      "ko": "문제점",
+      "ko_original": "문제점",
+      "vi": "vấn đề",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 710,
+        "number": 1536,
+        "original_values": {
+          "STT": 1536,
+          "Từ vựng": "문제점",
+          "Nghĩa tiếng Việt": "vấn đề",
+          "Cụm từ": "문제점을 해결하다",
+          "Dịch nghĩa": "giải quyết vấn đề"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문제점을 해결하다",
+      "phrase_vi": "giải quyết vấn đề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1537",
+      "ko": "문학",
+      "ko_original": "문학01",
+      "vi": "văn học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 711,
+        "number": 1537,
+        "original_values": {
+          "STT": 1537,
+          "Từ vựng": "문학01",
+          "Nghĩa tiếng Việt": "văn học",
+          "Cụm từ": "문학을 창작하다",
+          "Dịch nghĩa": "sáng tạo văn học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문학을 창작하다",
+      "phrase_vi": "sáng tạo văn học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1538",
+      "ko": "문화재",
+      "ko_original": "문화재",
+      "vi": "di sản văn hóa, tài sản văn hóa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 712,
+        "number": 1538,
+        "original_values": {
+          "STT": 1538,
+          "Từ vựng": "문화재",
+          "Nghĩa tiếng Việt": "di sản văn hóa, tài sản văn hóa",
+          "Cụm từ": "문화재를 보호하다",
+          "Dịch nghĩa": "bảo vệ tài sản văn hóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "문화재를 보호하다",
+      "phrase_vi": "bảo vệ tài sản văn hóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1539",
+      "ko": "물가",
+      "ko_original": "물가01",
+      "vi": "bờ nước, mép nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 713,
+        "number": 1539,
+        "original_values": {
+          "STT": 1539,
+          "Từ vựng": "물가01",
+          "Nghĩa tiếng Việt": "bờ nước, mép nước",
+          "Cụm từ": "물가에 앉다",
+          "Dịch nghĩa": "ngồi ở bờ nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물가에 앉다",
+      "phrase_vi": "ngồi ở bờ nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1540",
+      "ko": "물가",
+      "ko_original": "물가02",
+      "vi": "vật giá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 714,
+        "number": 1540,
+        "original_values": {
+          "STT": 1540,
+          "Từ vựng": "물가02",
+          "Nghĩa tiếng Việt": "vật giá",
+          "Cụm từ": "물가가 비싸다",
+          "Dịch nghĩa": "nó đắt lắm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물가가 비싸다",
+      "phrase_vi": "nó đắt lắm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1541",
+      "ko": "물감",
+      "ko_original": "물감02",
+      "vi": "mực nhuộm, màu mực, màu nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 715,
+        "number": 1541,
+        "original_values": {
+          "STT": 1541,
+          "Từ vựng": "물감02",
+          "Nghĩa tiếng Việt": "mực nhuộm, màu mực, màu nước",
+          "Cụm từ": "물감으로 색칠하다",
+          "Dịch nghĩa": "tô màu mực nhuộm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물감으로 색칠하다",
+      "phrase_vi": "tô màu mực nhuộm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1542",
+      "ko": "물결",
+      "ko_original": "물결",
+      "vi": "sóng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 716,
+        "number": 1542,
+        "original_values": {
+          "STT": 1542,
+          "Từ vựng": "물결",
+          "Nghĩa tiếng Việt": "sóng",
+          "Cụm từ": "물결이 잔잔하다",
+          "Dịch nghĩa": "những con sóng im lặng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물결이 잔잔하다",
+      "phrase_vi": "những con sóng im lặng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1543",
+      "ko": "물기",
+      "ko_original": "물기",
+      "vi": "hơi nước, nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 717,
+        "number": 1543,
+        "original_values": {
+          "STT": 1543,
+          "Từ vựng": "물기",
+          "Nghĩa tiếng Việt": "hơi nước, nước",
+          "Cụm từ": "물기가 마르다",
+          "Dịch nghĩa": "mùi đã khô rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물기가 마르다",
+      "phrase_vi": "mùi đã khô rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1544",
+      "ko": "물소리",
+      "ko_original": "물소리",
+      "vi": "tiếng nước chảy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 718,
+        "number": 1544,
+        "original_values": {
+          "STT": 1544,
+          "Từ vựng": "물소리",
+          "Nghĩa tiếng Việt": "tiếng nước chảy",
+          "Cụm từ": "물소리가 나다",
+          "Dịch nghĩa": "âm thanh của nước rất tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물소리가 나다",
+      "phrase_vi": "âm thanh của nước rất tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1545",
+      "ko": "물속",
+      "ko_original": "물속",
+      "vi": "trong nước, dưới nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 719,
+        "number": 1545,
+        "original_values": {
+          "STT": 1545,
+          "Từ vựng": "물속",
+          "Nghĩa tiếng Việt": "trong nước, dưới nước",
+          "Cụm từ": "물속에서 헤엄치다",
+          "Dịch nghĩa": "bơi trong nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물속에서 헤엄치다",
+      "phrase_vi": "bơi trong nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1546",
+      "ko": "물약",
+      "ko_original": "물약03",
+      "vi": "thuốc nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 720,
+        "number": 1546,
+        "original_values": {
+          "STT": 1546,
+          "Từ vựng": "물약03",
+          "Nghĩa tiếng Việt": "thuốc nước",
+          "Cụm từ": "물약을 마시다",
+          "Dịch nghĩa": "hãy uống thuốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물약을 마시다",
+      "phrase_vi": "hãy uống thuốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1547",
+      "ko": "물음",
+      "ko_original": "물음01",
+      "vi": "sự hỏi, câu hỏi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 721,
+        "number": 1547,
+        "original_values": {
+          "STT": 1547,
+          "Từ vựng": "물음01",
+          "Nghĩa tiếng Việt": "sự hỏi, câu hỏi",
+          "Cụm từ": "물음에 답하다",
+          "Dịch nghĩa": "trả lời câu hỏi của anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물음에 답하다",
+      "phrase_vi": "trả lời câu hỏi của anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1548",
+      "ko": "물질",
+      "ko_original": "물질02",
+      "vi": "vật chất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 722,
+        "number": 1548,
+        "original_values": {
+          "STT": 1548,
+          "Từ vựng": "물질02",
+          "Nghĩa tiếng Việt": "vật chất",
+          "Cụm từ": "물질을 추구하다",
+          "Dịch nghĩa": "theo đuổi những thứ vật chất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "물질을 추구하다",
+      "phrase_vi": "theo đuổi những thứ vật chất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1549",
+      "ko": "뮤지컬",
+      "ko_original": "뮤지컬",
+      "vi": "musical, ca kịch, ca vũ kịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 723,
+        "number": 1549,
+        "original_values": {
+          "STT": 1549,
+          "Từ vựng": "뮤지컬",
+          "Nghĩa tiếng Việt": "musical, ca kịch, ca vũ kịch",
+          "Cụm từ": "뮤지컬을 보다",
+          "Dịch nghĩa": "nó giống như một vở nhạc kịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뮤지컬을 보다",
+      "phrase_vi": "nó giống như một vở nhạc kịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1550",
+      "ko": "미국인",
+      "ko_original": "미국인",
+      "vi": "người Mỹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 724,
+        "number": 1550,
+        "original_values": {
+          "STT": 1550,
+          "Từ vựng": "미국인",
+          "Nghĩa tiếng Việt": "người Mỹ",
+          "Cụm từ": "미국인을 만나다",
+          "Dịch nghĩa": "gặp một người Mỹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미국인을 만나다",
+      "phrase_vi": "gặp một người Mỹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1551",
+      "ko": "미니",
+      "ko_original": "미니02",
+      "vi": "mini, loại nhỏ, cỡ nhỏ, kiểu nhỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 725,
+        "number": 1551,
+        "original_values": {
+          "STT": 1551,
+          "Từ vựng": "미니02",
+          "Nghĩa tiếng Việt": "mini, loại nhỏ, cỡ nhỏ, kiểu nhỏ",
+          "Cụm từ": "미니 자동차",
+          "Dịch nghĩa": "chiếc xe nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미니 자동차",
+      "phrase_vi": "chiếc xe nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1552",
+      "ko": "미디어",
+      "ko_original": "미디어",
+      "vi": "truyền thông, media",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 726,
+        "number": 1552,
+        "original_values": {
+          "STT": 1552,
+          "Từ vựng": "미디어",
+          "Nghĩa tiếng Việt": "truyền thông, media",
+          "Cụm từ": "영상 미디어",
+          "Dịch nghĩa": "truyền thông video"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영상 미디어",
+      "phrase_vi": "truyền thông video",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1553",
+      "ko": "미련",
+      "ko_original": "미련02",
+      "vi": "sự luyến tiếc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 727,
+        "number": 1553,
+        "original_values": {
+          "STT": 1553,
+          "Từ vựng": "미련02",
+          "Nghĩa tiếng Việt": "sự luyến tiếc",
+          "Cụm từ": "미련을 버리다",
+          "Dịch nghĩa": "loại bỏ những thứ khốn nạn này"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미련을 버리다",
+      "phrase_vi": "loại bỏ những thứ khốn nạn này",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1554",
+      "ko": "미만",
+      "ko_original": "미만01",
+      "vi": "dưới, chưa đến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 728,
+        "number": 1554,
+        "original_values": {
+          "STT": 1554,
+          "Từ vựng": "미만01",
+          "Nghĩa tiếng Việt": "dưới, chưa đến",
+          "Cụm từ": "30세 미만",
+          "Dịch nghĩa": "trở dưới 30 tuổi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "30세 미만",
+      "phrase_vi": "trở dưới 30 tuổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1555",
+      "ko": "미성년자",
+      "ko_original": "미성년자",
+      "vi": "người vị thành niên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 729,
+        "number": 1555,
+        "original_values": {
+          "STT": 1555,
+          "Từ vựng": "미성년자",
+          "Nghĩa tiếng Việt": "người vị thành niên",
+          "Cụm từ": "미성년자 관람 불가",
+          "Dịch nghĩa": "không mở cửa cho trẻ vị thành niên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "미성년자 관람 불가",
+      "phrase_vi": "không mở cửa cho trẻ vị thành niên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

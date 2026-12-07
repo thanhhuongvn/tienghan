@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-019",
+  "items": [
+    {
+      "id": "topik-intermediate-1280",
+      "ko": "당일",
+      "ko_original": "당일",
+      "vi": "trong ngày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 454,
+        "number": 1280,
+        "original_values": {
+          "STT": 1280,
+          "Từ vựng": "당일",
+          "Nghĩa tiếng Việt": "trong ngày",
+          "Cụm từ": "당일로 다녀오다",
+          "Dịch nghĩa": "ở đó trong ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "당일로 다녀오다",
+      "phrase_vi": "ở đó trong ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1281",
+      "ko": "당장",
+      "ko_original": "당장02",
+      "vi": "ngay lập tức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 455,
+        "number": 1281,
+        "original_values": {
+          "STT": 1281,
+          "Từ vựng": "당장02",
+          "Nghĩa tiếng Việt": "ngay lập tức",
+          "Cụm từ": "지금 당장",
+          "Dịch nghĩa": "ngay bây giờ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지금 당장",
+      "phrase_vi": "ngay bây giờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1282",
+      "ko": "당첨",
+      "ko_original": "당첨",
+      "vi": "trúng thưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 456,
+        "number": 1282,
+        "original_values": {
+          "STT": 1282,
+          "Từ vựng": "당첨",
+          "Nghĩa tiếng Việt": "trúng thưởng",
+          "Cụm từ": "복권 당첨",
+          "Dịch nghĩa": "trúng xổ số"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "복권 당첨",
+      "phrase_vi": "trúng xổ số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1283",
+      "ko": "당황",
+      "ko_original": "당황02",
+      "vi": "bối rối, luống cuống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 457,
+        "number": 1283,
+        "original_values": {
+          "STT": 1283,
+          "Từ vựng": "당황02",
+          "Nghĩa tiếng Việt": "bối rối, luống cuống",
+          "Cụm từ": "당황을 하다",
+          "Dịch nghĩa": "bối rối"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "당황을 하다",
+      "phrase_vi": "bối rối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1284",
+      "ko": "대",
+      "ko_original": "대01",
+      "vi": "thân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 458,
+        "number": 1284,
+        "original_values": {
+          "STT": 1284,
+          "Từ vựng": "대01",
+          "Nghĩa tiếng Việt": "thân",
+          "Cụm từ": "대가 굵다",
+          "Dịch nghĩa": "thân to"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대가 굵다",
+      "phrase_vi": "thân to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1285",
+      "ko": "대가",
+      "ko_original": "대가06",
+      "vi": "giá, khoản phải trả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 459,
+        "number": 1285,
+        "original_values": {
+          "STT": 1285,
+          "Từ vựng": "대가06",
+          "Nghĩa tiếng Việt": "giá, khoản phải trả",
+          "Cụm từ": "대가를 지불하다",
+          "Dịch nghĩa": "trả tiền cho món đồ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대가를 지불하다",
+      "phrase_vi": "trả tiền cho món đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1286",
+      "ko": "대강",
+      "ko_original": "대강02",
+      "vi": "đại thể, sơ lược",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 460,
+        "number": 1286,
+        "original_values": {
+          "STT": 1286,
+          "Từ vựng": "대강02",
+          "Nghĩa tiếng Việt": "đại thể, sơ lược",
+          "Cụm từ": "대강 정리하다",
+          "Dịch nghĩa": "dọn dẹp sông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대강 정리하다",
+      "phrase_vi": "dọn dẹp sông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1287",
+      "ko": "대개",
+      "ko_original": "대개03",
+      "vi": "phần lớn, đa số",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 461,
+        "number": 1287,
+        "original_values": {
+          "STT": 1287,
+          "Từ vựng": "대개03",
+          "Nghĩa tiếng Việt": "phần lớn, đa số",
+          "Cụm từ": "대개의 경우",
+          "Dịch nghĩa": "trong đa số trường hợp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대개의 경우",
+      "phrase_vi": "trong đa số trường hợp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1288",
+      "ko": "대규모",
+      "ko_original": "대규모",
+      "vi": "đại quy mô, quy mô lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 462,
+        "number": 1288,
+        "original_values": {
+          "STT": 1288,
+          "Từ vựng": "대규모",
+          "Nghĩa tiếng Việt": "đại quy mô, quy mô lớn",
+          "Cụm từ": "대규모 행사",
+          "Dịch nghĩa": "một sự kiện lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대규모 행사",
+      "phrase_vi": "một sự kiện lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1289",
+      "ko": "대기",
+      "ko_original": "대기07",
+      "vi": "bầu khí quyển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 463,
+        "number": 1289,
+        "original_values": {
+          "STT": 1289,
+          "Từ vựng": "대기07",
+          "Nghĩa tiếng Việt": "bầu khí quyển",
+          "Cụm từ": "대기가 오염되다",
+          "Dịch nghĩa": "không khí bị ô nhiễm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대기가 오염되다",
+      "phrase_vi": "không khí bị ô nhiễm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1290",
+      "ko": "대기",
+      "ko_original": "대기16",
+      "vi": "chờ đợi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 464,
+        "number": 1290,
+        "original_values": {
+          "STT": 1290,
+          "Từ vựng": "대기16",
+          "Nghĩa tiếng Việt": "chờ đợi",
+          "Cụm từ": "대기를 시키다",
+          "Dịch nghĩa": "yêu cầu chờ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대기를 시키다",
+      "phrase_vi": "yêu cầu chờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1291",
+      "ko": "대기업",
+      "ko_original": "대기업",
+      "vi": "công ty lớn, doanh nghiệp lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 465,
+        "number": 1291,
+        "original_values": {
+          "STT": 1291,
+          "Từ vựng": "대기업",
+          "Nghĩa tiếng Việt": "công ty lớn, doanh nghiệp lớn",
+          "Cụm từ": "대기업에 취직하다",
+          "Dịch nghĩa": "làm việc cho một công ty lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대기업에 취직하다",
+      "phrase_vi": "làm việc cho một công ty lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1292",
+      "ko": "대낮",
+      "ko_original": "대낮",
+      "vi": "giữa ban ngày, thanh thiên bạch nhật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 466,
+        "number": 1292,
+        "original_values": {
+          "STT": 1292,
+          "Từ vựng": "대낮",
+          "Nghĩa tiếng Việt": "giữa ban ngày, thanh thiên bạch nhật",
+          "Cụm từ": "대낮처럼 밝다",
+          "Dịch nghĩa": "nó sáng như ánh sáng ban ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대낮처럼 밝다",
+      "phrase_vi": "nó sáng như ánh sáng ban ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1293",
+      "ko": "대다수",
+      "ko_original": "대다수",
+      "vi": "đại đa số",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 467,
+        "number": 1293,
+        "original_values": {
+          "STT": 1293,
+          "Từ vựng": "대다수",
+          "Nghĩa tiếng Việt": "đại đa số",
+          "Cụm từ": "대다수가 찬성하다",
+          "Dịch nghĩa": "phần lớn ủng hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대다수가 찬성하다",
+      "phrase_vi": "phần lớn ủng hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1294",
+      "ko": "대도시",
+      "ko_original": "대도시",
+      "vi": "đô thị lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 468,
+        "number": 1294,
+        "original_values": {
+          "STT": 1294,
+          "Từ vựng": "대도시",
+          "Nghĩa tiếng Việt": "đô thị lớn",
+          "Cụm từ": "대도시에 살다",
+          "Dịch nghĩa": "sống trong một thành phố lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대도시에 살다",
+      "phrase_vi": "sống trong một thành phố lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1295",
+      "ko": "대략",
+      "ko_original": "대략",
+      "vi": "sơ lược, đại khái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 469,
+        "number": 1295,
+        "original_values": {
+          "STT": 1295,
+          "Từ vựng": "대략",
+          "Nghĩa tiếng Việt": "sơ lược, đại khái",
+          "Cụm từ": "대략 설명하다",
+          "Dịch nghĩa": "nó giải thích khá rõ ràng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대략 설명하다",
+      "phrase_vi": "nó giải thích khá rõ ràng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1296",
+      "ko": "대량",
+      "ko_original": "대량01",
+      "vi": "số lượng lớn, đại lượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 470,
+        "number": 1296,
+        "original_values": {
+          "STT": 1296,
+          "Từ vựng": "대량01",
+          "Nghĩa tiếng Việt": "số lượng lớn, đại lượng",
+          "Cụm từ": "대량으로 생산하다",
+          "Dịch nghĩa": "nó được sản xuất hàng loạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대량으로 생산하다",
+      "phrase_vi": "nó được sản xuất hàng loạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1297",
+      "ko": "대로",
+      "ko_original": "대로05",
+      "vi": "đại lộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 471,
+        "number": 1297,
+        "original_values": {
+          "STT": 1297,
+          "Từ vựng": "대로05",
+          "Nghĩa tiếng Việt": "đại lộ",
+          "Cụm từ": "대로로 나서다",
+          "Dịch nghĩa": "trên đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대로로 나서다",
+      "phrase_vi": "trên đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1298",
+      "ko": "대리",
+      "ko_original": "대리05",
+      "vi": "dae-ri, phó trưởng phòng, trợ lí trưởng phòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 472,
+        "number": 1298,
+        "original_values": {
+          "STT": 1298,
+          "Từ vựng": "대리05",
+          "Nghĩa tiếng Việt": "dae-ri, phó trưởng phòng, trợ lí trưởng phòng",
+          "Cụm từ": "대리로 참석하다",
+          "Dịch nghĩa": "ở bữa tiệc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대리로 참석하다",
+      "phrase_vi": "ở bữa tiệc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1299",
+      "ko": "대립",
+      "ko_original": "대립03",
+      "vi": "sự đối lập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 473,
+        "number": 1299,
+        "original_values": {
+          "STT": 1299,
+          "Từ vựng": "대립03",
+          "Nghĩa tiếng Việt": "sự đối lập",
+          "Cụm từ": "대립이 심하다",
+          "Dịch nghĩa": "đối lập nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대립이 심하다",
+      "phrase_vi": "đối lập nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1300",
+      "ko": "대문",
+      "ko_original": "대문03",
+      "vi": "cửa lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 474,
+        "number": 1300,
+        "original_values": {
+          "STT": 1300,
+          "Từ vựng": "대문03",
+          "Nghĩa tiếng Việt": "cửa lớn",
+          "Cụm từ": "대문을 열다",
+          "Dịch nghĩa": "mở cửa lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대문을 열다",
+      "phrase_vi": "mở cửa lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1301",
+      "ko": "대비",
+      "ko_original": "대비09",
+      "vi": "tương phản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 475,
+        "number": 1301,
+        "original_values": {
+          "STT": 1301,
+          "Từ vựng": "대비09",
+          "Nghĩa tiếng Việt": "tương phản",
+          "Cụm từ": "색채 대비",
+          "Dịch nghĩa": "sự tương phản màu sắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "색채 대비",
+      "phrase_vi": "sự tương phản màu sắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1302",
+      "ko": "대비",
+      "ko_original": "대비10",
+      "vi": "chuẩn bị, dự phòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 476,
+        "number": 1302,
+        "original_values": {
+          "STT": 1302,
+          "Từ vựng": "대비10",
+          "Nghĩa tiếng Việt": "chuẩn bị, dự phòng",
+          "Cụm từ": "노후 대비",
+          "Dịch nghĩa": "chuẩn bị cho tuổi già"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노후 대비",
+      "phrase_vi": "chuẩn bị cho tuổi già",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1303",
+      "ko": "대사",
+      "ko_original": "대사04",
+      "vi": "đại sứ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 477,
+        "number": 1303,
+        "original_values": {
+          "STT": 1303,
+          "Từ vựng": "대사04",
+          "Nghĩa tiếng Việt": "đại sứ",
+          "Cụm từ": "대사로 일하다",
+          "Dịch nghĩa": "làm đại sứ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대사로 일하다",
+      "phrase_vi": "làm đại sứ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1304",
+      "ko": "대사",
+      "ko_original": "대사17",
+      "vi": "lời thoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 478,
+        "number": 1304,
+        "original_values": {
+          "STT": 1304,
+          "Từ vựng": "대사17",
+          "Nghĩa tiếng Việt": "lời thoại",
+          "Cụm từ": "대사를 외우다",
+          "Dịch nghĩa": "học thuộc lời thoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대사를 외우다",
+      "phrase_vi": "học thuộc lời thoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

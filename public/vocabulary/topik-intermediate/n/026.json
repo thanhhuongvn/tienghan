@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-026",
+  "items": [
+    {
+      "id": "topik-intermediate-1456",
+      "ko": "매번",
+      "ko_original": "매번",
+      "vi": "mỗi lần, mỗi lượt, mỗi độ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 630,
+        "number": 1456,
+        "original_values": {
+          "STT": 1456,
+          "Từ vựng": "매번",
+          "Nghĩa tiếng Việt": "mỗi lần, mỗi lượt, mỗi độ",
+          "Cụm từ": "매번 찾다",
+          "Dịch nghĩa": "mỗi lần tìm kiếm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매번 찾다",
+      "phrase_vi": "mỗi lần tìm kiếm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1457",
+      "ko": "매운맛",
+      "ko_original": "매운맛",
+      "vi": "vị cay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 631,
+        "number": 1457,
+        "original_values": {
+          "STT": 1457,
+          "Từ vựng": "매운맛",
+          "Nghĩa tiếng Việt": "vị cay",
+          "Cụm từ": "매운맛이 나다",
+          "Dịch nghĩa": "có vị cay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매운맛이 나다",
+      "phrase_vi": "có vị cay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1458",
+      "ko": "매운탕",
+      "ko_original": "매운탕",
+      "vi": "canh cá cay, lẩu cá cay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 632,
+        "number": 1458,
+        "original_values": {
+          "STT": 1458,
+          "Từ vựng": "매운탕",
+          "Nghĩa tiếng Việt": "canh cá cay, lẩu cá cay",
+          "Cụm từ": "매운탕을 먹다",
+          "Dịch nghĩa": "ăn canh cá cay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매운탕을 먹다",
+      "phrase_vi": "ăn canh cá cay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1459",
+      "ko": "매장",
+      "ko_original": "매장06",
+      "vi": "tiệm, cửa hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 633,
+        "number": 1459,
+        "original_values": {
+          "STT": 1459,
+          "Từ vựng": "매장06",
+          "Nghĩa tiếng Việt": "tiệm, cửa hàng",
+          "Cụm từ": "매장을 열다",
+          "Dịch nghĩa": "mở cửa hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매장을 열다",
+      "phrase_vi": "mở cửa hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1460",
+      "ko": "매점",
+      "ko_original": "매점02",
+      "vi": "cửa hàng, quầy hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 634,
+        "number": 1460,
+        "original_values": {
+          "STT": 1460,
+          "Từ vựng": "매점02",
+          "Nghĩa tiếng Việt": "cửa hàng, quầy hàng",
+          "Cụm từ": "매점을 운영하다",
+          "Dịch nghĩa": "điều hành một cửa hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매점을 운영하다",
+      "phrase_vi": "điều hành một cửa hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1461",
+      "ko": "매진",
+      "ko_original": "매진03",
+      "vi": "bán hết, hết vé",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 635,
+        "number": 1461,
+        "original_values": {
+          "STT": 1461,
+          "Từ vựng": "매진03",
+          "Nghĩa tiếng Việt": "bán hết, hết vé",
+          "Cụm từ": "매진이 되다",
+          "Dịch nghĩa": "bán hết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "매진이 되다",
+      "phrase_vi": "bán hết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1462",
+      "ko": "매체",
+      "ko_original": "매체",
+      "vi": "phương tiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 636,
+        "number": 1462,
+        "original_values": {
+          "STT": 1462,
+          "Từ vựng": "매체",
+          "Nghĩa tiếng Việt": "phương tiện",
+          "Cụm từ": "대중 매체",
+          "Dịch nghĩa": "truyền thông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대중 매체",
+      "phrase_vi": "truyền thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1463",
+      "ko": "맨발",
+      "ko_original": "맨발",
+      "vi": "chân không, chân trần, chân đất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 637,
+        "number": 1463,
+        "original_values": {
+          "STT": 1463,
+          "Từ vựng": "맨발",
+          "Nghĩa tiếng Việt": "chân không, chân trần, chân đất",
+          "Cụm từ": "맨발으로 걷다",
+          "Dịch nghĩa": "đi bộ chân trần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "맨발으로 걷다",
+      "phrase_vi": "đi bộ chân trần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1464",
+      "ko": "머리칼",
+      "ko_original": "머리칼",
+      "vi": "sợi tóc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 638,
+        "number": 1464,
+        "original_values": {
+          "STT": 1464,
+          "Từ vựng": "머리칼",
+          "Nghĩa tiếng Việt": "sợi tóc",
+          "Cụm từ": "머리칼을 자르다",
+          "Dịch nghĩa": "cắt sợi tóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "머리칼을 자르다",
+      "phrase_vi": "cắt sợi tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1465",
+      "ko": "머릿속",
+      "ko_original": "머릿속",
+      "vi": "trong đầu, trong lòng, trong suy nghĩ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 639,
+        "number": 1465,
+        "original_values": {
+          "STT": 1465,
+          "Từ vựng": "머릿속",
+          "Nghĩa tiếng Việt": "trong đầu, trong lòng, trong suy nghĩ",
+          "Cụm từ": "머릿속에 남아 있다",
+          "Dịch nghĩa": "nó ở trong đầu tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "머릿속에 남아 있다",
+      "phrase_vi": "nó ở trong đầu tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1466",
+      "ko": "먹이",
+      "ko_original": "먹이",
+      "vi": "thức ăn, đồ ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 640,
+        "number": 1466,
+        "original_values": {
+          "STT": 1466,
+          "Từ vựng": "먹이",
+          "Nghĩa tiếng Việt": "thức ăn, đồ ăn",
+          "Cụm từ": "먹이를 주다",
+          "Dịch nghĩa": "cho họ thức ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "먹이를 주다",
+      "phrase_vi": "cho họ thức ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1467",
+      "ko": "먼지",
+      "ko_original": "먼지01",
+      "vi": "bụi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 641,
+        "number": 1467,
+        "original_values": {
+          "STT": 1467,
+          "Từ vựng": "먼지01",
+          "Nghĩa tiếng Việt": "bụi",
+          "Cụm từ": "먼지를 닦다",
+          "Dịch nghĩa": "lau bụi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "먼지를 닦다",
+      "phrase_vi": "lau bụi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1468",
+      "ko": "멀미",
+      "ko_original": "멀미01",
+      "vi": "chứng say (tàu xe)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 642,
+        "number": 1468,
+        "original_values": {
+          "STT": 1468,
+          "Từ vựng": "멀미01",
+          "Nghĩa tiếng Việt": "chứng say (tàu xe)",
+          "Cụm từ": "멀미가 나다",
+          "Dịch nghĩa": "mulmy ổn thôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "멀미가 나다",
+      "phrase_vi": "mulmy ổn thôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1469",
+      "ko": "멍",
+      "ko_original": "멍01",
+      "vi": "vết bầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 643,
+        "number": 1469,
+        "original_values": {
+          "STT": 1469,
+          "Từ vựng": "멍01",
+          "Nghĩa tiếng Việt": "vết bầm",
+          "Cụm từ": "멍이 들다",
+          "Dịch nghĩa": "bị bầm tím"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "멍이 들다",
+      "phrase_vi": "bị bầm tím",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1470",
+      "ko": "메뉴판",
+      "ko_original": "메뉴판",
+      "vi": "bảng thực đơn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 644,
+        "number": 1470,
+        "original_values": {
+          "STT": 1470,
+          "Từ vựng": "메뉴판",
+          "Nghĩa tiếng Việt": "bảng thực đơn",
+          "Cụm từ": "메뉴판에서 고르다",
+          "Dịch nghĩa": "chọn bảng thực đơn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "메뉴판에서 고르다",
+      "phrase_vi": "chọn bảng thực đơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1471",
+      "ko": "메달",
+      "ko_original": "메달02",
+      "vi": "huy chương",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 645,
+        "number": 1471,
+        "original_values": {
+          "STT": 1471,
+          "Từ vựng": "메달02",
+          "Nghĩa tiếng Việt": "huy chương",
+          "Cụm từ": "메달을 따다",
+          "Dịch nghĩa": "đi lấy huy chương"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "메달을 따다",
+      "phrase_vi": "đi lấy huy chương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1472",
+      "ko": "메모지",
+      "ko_original": "메모지",
+      "vi": "giấy nhớ, giấy ghi chú",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 646,
+        "number": 1472,
+        "original_values": {
+          "STT": 1472,
+          "Từ vựng": "메모지",
+          "Nghĩa tiếng Việt": "giấy nhớ, giấy ghi chú",
+          "Cụm từ": "메모지에 쓰다",
+          "Dịch nghĩa": "nó nằm trong sổ ghi chép của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "메모지에 쓰다",
+      "phrase_vi": "nó nằm trong sổ ghi chép của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1473",
+      "ko": "멜로디",
+      "ko_original": "멜로디",
+      "vi": "giai điệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 647,
+        "number": 1473,
+        "original_values": {
+          "STT": 1473,
+          "Từ vựng": "멜로디",
+          "Nghĩa tiếng Việt": "giai điệu",
+          "Cụm từ": "멜로디가 아름답다",
+          "Dịch nghĩa": "bài hát rất đẹp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "멜로디가 아름답다",
+      "phrase_vi": "bài hát rất đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1474",
+      "ko": "며느리",
+      "ko_original": "며느리",
+      "vi": "con dâu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 648,
+        "number": 1474,
+        "original_values": {
+          "STT": 1474,
+          "Từ vựng": "며느리",
+          "Nghĩa tiếng Việt": "con dâu",
+          "Cụm từ": "며느리를 맞다",
+          "Dịch nghĩa": "anh ấy đúng với con dâu của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "며느리를 맞다",
+      "phrase_vi": "anh ấy đúng với con dâu của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1475",
+      "ko": "면",
+      "ko_original": "면05",
+      "vi": "mặt, bề mặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 649,
+        "number": 1475,
+        "original_values": {
+          "STT": 1475,
+          "Từ vựng": "면05",
+          "Nghĩa tiếng Việt": "mặt, bề mặt",
+          "Cụm từ": "벽의 면",
+          "Dịch nghĩa": "bề mặt tường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "벽의 면",
+      "phrase_vi": "bề mặt tường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1476",
+      "ko": "면담",
+      "ko_original": "면담",
+      "vi": "sự tư vấn, sự trao đổi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 650,
+        "number": 1476,
+        "original_values": {
+          "STT": 1476,
+          "Từ vựng": "면담",
+          "Nghĩa tiếng Việt": "sự tư vấn, sự trao đổi",
+          "Cụm từ": "면담을 요청하다",
+          "Dịch nghĩa": "yêu cầu tư vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면담을 요청하다",
+      "phrase_vi": "yêu cầu tư vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1477",
+      "ko": "면도",
+      "ko_original": "면도",
+      "vi": "cạo râu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 651,
+        "number": 1477,
+        "original_values": {
+          "STT": 1477,
+          "Từ vựng": "면도",
+          "Nghĩa tiếng Việt": "cạo râu",
+          "Cụm từ": "면도를 하다",
+          "Dịch nghĩa": "cạo râu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면도를 하다",
+      "phrase_vi": "cạo râu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1478",
+      "ko": "면적",
+      "ko_original": "면적",
+      "vi": "diện tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 652,
+        "number": 1478,
+        "original_values": {
+          "STT": 1478,
+          "Từ vựng": "면적",
+          "Nghĩa tiếng Việt": "diện tích",
+          "Cụm từ": "면적이 넓다",
+          "Dịch nghĩa": "nó rộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면적이 넓다",
+      "phrase_vi": "nó rộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1479",
+      "ko": "면접",
+      "ko_original": "면접",
+      "vi": "sự tiếp xúc, sự gặp gỡ trực tiếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 653,
+        "number": 1479,
+        "original_values": {
+          "STT": 1479,
+          "Từ vựng": "면접",
+          "Nghĩa tiếng Việt": "sự tiếp xúc, sự gặp gỡ trực tiếp",
+          "Cụm từ": "면접을 요구하다",
+          "Dịch nghĩa": "yêu cầu phỏng vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면접을 요구하다",
+      "phrase_vi": "yêu cầu phỏng vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1480",
+      "ko": "면접관",
+      "ko_original": "면접관",
+      "vi": "người phỏng vấn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 654,
+        "number": 1480,
+        "original_values": {
+          "STT": 1480,
+          "Từ vựng": "면접관",
+          "Nghĩa tiếng Việt": "người phỏng vấn",
+          "Cụm từ": "면접관이 질문하다",
+          "Dịch nghĩa": "người phỏng vấn đang đặt câu hỏi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "면접관이 질문하다",
+      "phrase_vi": "người phỏng vấn đang đặt câu hỏi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

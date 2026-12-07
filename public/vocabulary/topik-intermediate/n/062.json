@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-062",
+  "items": [
+    {
+      "id": "topik-intermediate-2358",
+      "ko": "영상",
+      "ko_original": "영상03",
+      "vi": "trên không độ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1532,
+        "number": 2358,
+        "original_values": {
+          "STT": 2358,
+          "Từ vựng": "영상03",
+          "Nghĩa tiếng Việt": "trên không độ",
+          "Cụm từ": "영상 5도",
+          "Dịch nghĩa": "5 độ trên không"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영상 5도",
+      "phrase_vi": "5 độ trên không",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2359",
+      "ko": "영양",
+      "ko_original": "영양05",
+      "vi": "dinh dưỡng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1533,
+        "number": 2359,
+        "original_values": {
+          "STT": 2359,
+          "Từ vựng": "영양05",
+          "Nghĩa tiếng Việt": "dinh dưỡng",
+          "Cụm từ": "영양이 풍부하다",
+          "Dịch nghĩa": "nó giàu chất dinh dưỡng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영양이 풍부하다",
+      "phrase_vi": "nó giàu chất dinh dưỡng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2360",
+      "ko": "영양제",
+      "ko_original": "영양제",
+      "vi": "thuốc bổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1534,
+        "number": 2360,
+        "original_values": {
+          "STT": 2360,
+          "Từ vựng": "영양제",
+          "Nghĩa tiếng Việt": "thuốc bổ",
+          "Cụm từ": "영양제를 먹다",
+          "Dịch nghĩa": "ăn thuốc bổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영양제를 먹다",
+      "phrase_vi": "ăn thuốc bổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2361",
+      "ko": "영업",
+      "ko_original": "영업",
+      "vi": "việc kinh doanh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1535,
+        "number": 2361,
+        "original_values": {
+          "STT": 2361,
+          "Từ vựng": "영업",
+          "Nghĩa tiếng Việt": "việc kinh doanh",
+          "Cụm từ": "영업을 마치다",
+          "Dịch nghĩa": "hoàn thành kinh doanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영업을 마치다",
+      "phrase_vi": "hoàn thành kinh doanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2362",
+      "ko": "영역",
+      "ko_original": "영역03",
+      "vi": "lĩnh vực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1536,
+        "number": 2362,
+        "original_values": {
+          "STT": 2362,
+          "Từ vựng": "영역03",
+          "Nghĩa tiếng Việt": "lĩnh vực",
+          "Cụm từ": "활동 영역",
+          "Dịch nghĩa": "khu vực hoạt động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "활동 영역",
+      "phrase_vi": "khu vực hoạt động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2363",
+      "ko": "영웅",
+      "ko_original": "영웅",
+      "vi": "anh hùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1537,
+        "number": 2363,
+        "original_values": {
+          "STT": 2363,
+          "Từ vựng": "영웅",
+          "Nghĩa tiếng Việt": "anh hùng",
+          "Cụm từ": "전쟁 영웅",
+          "Dịch nghĩa": "một anh hùng chiến tranh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "전쟁 영웅",
+      "phrase_vi": "một anh hùng chiến tranh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2364",
+      "ko": "영원",
+      "ko_original": "영원02",
+      "vi": "sự vĩnh viễn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1538,
+        "number": 2364,
+        "original_values": {
+          "STT": 2364,
+          "Từ vựng": "영원02",
+          "Nghĩa tiếng Việt": "sự vĩnh viễn",
+          "Cụm từ": "영원을 약속하다",
+          "Dịch nghĩa": "hứa với anh mãi mãi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영원을 약속하다",
+      "phrase_vi": "hứa với anh mãi mãi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2365",
+      "ko": "영향",
+      "ko_original": "영향04",
+      "vi": "sự ảnh hưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1539,
+        "number": 2365,
+        "original_values": {
+          "STT": 2365,
+          "Từ vựng": "영향04",
+          "Nghĩa tiếng Việt": "sự ảnh hưởng",
+          "Cụm từ": "영향을 미치다",
+          "Dịch nghĩa": "nó ảnh hưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영향을 미치다",
+      "phrase_vi": "nó ảnh hưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2366",
+      "ko": "영향력",
+      "ko_original": "영향력",
+      "vi": "sức ảnh hưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1540,
+        "number": 2366,
+        "original_values": {
+          "STT": 2366,
+          "Từ vựng": "영향력",
+          "Nghĩa tiếng Việt": "sức ảnh hưởng",
+          "Cụm từ": "영향력을 미치다",
+          "Dịch nghĩa": "nó có ảnh hưởng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영향력을 미치다",
+      "phrase_vi": "nó có ảnh hưởng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2367",
+      "ko": "영혼",
+      "ko_original": "영혼02",
+      "vi": "linh hồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1541,
+        "number": 2367,
+        "original_values": {
+          "STT": 2367,
+          "Từ vựng": "영혼02",
+          "Nghĩa tiếng Việt": "linh hồn",
+          "Cụm từ": "영혼이 되다. ",
+          "Dịch nghĩa": "con là linh hồn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영혼이 되다. ",
+      "phrase_vi": "con là linh hồn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2368",
+      "ko": "영화감독",
+      "ko_original": "영화감독",
+      "vi": "đạo diễn phim",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1542,
+        "number": 2368,
+        "original_values": {
+          "STT": 2368,
+          "Từ vựng": "영화감독",
+          "Nghĩa tiếng Việt": "đạo diễn phim",
+          "Cụm từ": "영화감독으로 데뷔하다",
+          "Dịch nghĩa": "ra mắt với vai trò đạo diễn phim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영화감독으로 데뷔하다",
+      "phrase_vi": "ra mắt với vai trò đạo diễn phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2369",
+      "ko": "예",
+      "ko_original": "예01",
+      "vi": "xưa, thời xưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1543,
+        "number": 2369,
+        "original_values": {
+          "STT": 2369,
+          "Từ vựng": "예01",
+          "Nghĩa tiếng Việt": "xưa, thời xưa",
+          "Cụm từ": "예로부터",
+          "Dịch nghĩa": "từ xa xưa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예로부터",
+      "phrase_vi": "từ xa xưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2370",
+      "ko": "예",
+      "ko_original": "예08",
+      "vi": "ví dụ cụ thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1544,
+        "number": 2370,
+        "original_values": {
+          "STT": 2370,
+          "Từ vựng": "예08",
+          "Nghĩa tiếng Việt": "ví dụ cụ thể",
+          "Cụm từ": "예를 들다",
+          "Dịch nghĩa": "ví dụ:"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예를 들다",
+      "phrase_vi": "ví dụ:",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2371",
+      "ko": "예",
+      "ko_original": "예15",
+      "vi": "lễ, phép tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1545,
+        "number": 2371,
+        "original_values": {
+          "STT": 2371,
+          "Từ vựng": "예15",
+          "Nghĩa tiếng Việt": "lễ, phép tắc",
+          "Cụm từ": "예가 바르다",
+          "Dịch nghĩa": "cư xử lễ phép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예가 바르다",
+      "phrase_vi": "cư xử lễ phép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2372",
+      "ko": "예감",
+      "ko_original": "예감03",
+      "vi": "linh cảm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1546,
+        "number": 2372,
+        "original_values": {
+          "STT": 2372,
+          "Từ vựng": "예감03",
+          "Nghĩa tiếng Việt": "linh cảm",
+          "Cụm từ": "불길한 예감",
+          "Dịch nghĩa": "linh cảm chẳng lành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불길한 예감",
+      "phrase_vi": "linh cảm chẳng lành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2373",
+      "ko": "예고",
+      "ko_original": "예고01",
+      "vi": "sự cảnh báo, sự báo trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1547,
+        "number": 2373,
+        "original_values": {
+          "STT": 2373,
+          "Từ vựng": "예고01",
+          "Nghĩa tiếng Việt": "sự cảnh báo, sự báo trước",
+          "Cụm từ": "예고를 보다",
+          "Dịch nghĩa": "đó không chỉ là cảnh báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예고를 보다",
+      "phrase_vi": "đó không chỉ là cảnh báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2374",
+      "ko": "예금",
+      "ko_original": "예금01",
+      "vi": "sự gửi tiền, tiền gửi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1548,
+        "number": 2374,
+        "original_values": {
+          "STT": 2374,
+          "Từ vựng": "예금01",
+          "Nghĩa tiếng Việt": "sự gửi tiền, tiền gửi",
+          "Cụm từ": "예금을 찾다",
+          "Dịch nghĩa": "tìm kiếm tiền gửi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예금을 찾다",
+      "phrase_vi": "tìm kiếm tiền gửi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2375",
+      "ko": "예방",
+      "ko_original": "예방02",
+      "vi": "sự dự phòng, sự phòng ngừa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1549,
+        "number": 2375,
+        "original_values": {
+          "STT": 2375,
+          "Từ vựng": "예방02",
+          "Nghĩa tiếng Việt": "sự dự phòng, sự phòng ngừa",
+          "Cụm từ": "산불 예방",
+          "Dịch nghĩa": "phòng ngừa cháy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "산불 예방",
+      "phrase_vi": "phòng ngừa cháy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2376",
+      "ko": "예보",
+      "ko_original": "예보",
+      "vi": "dự báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1550,
+        "number": 2376,
+        "original_values": {
+          "STT": 2376,
+          "Từ vựng": "예보",
+          "Nghĩa tiếng Việt": "dự báo",
+          "Cụm từ": "일기 예보",
+          "Dịch nghĩa": "dự báo thời tiết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일기 예보",
+      "phrase_vi": "dự báo thời tiết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2377",
+      "ko": "예비",
+      "ko_original": "예비02",
+      "vi": "sự dự bị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1551,
+        "number": 2377,
+        "original_values": {
+          "STT": 2377,
+          "Từ vựng": "예비02",
+          "Nghĩa tiếng Việt": "sự dự bị",
+          "Cụm từ": "예비 식량",
+          "Dịch nghĩa": "thực phẩm dự trữ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예비 식량",
+      "phrase_vi": "thực phẩm dự trữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2378",
+      "ko": "예산",
+      "ko_original": "예산02",
+      "vi": "ngân sách, dự toán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1552,
+        "number": 2378,
+        "original_values": {
+          "STT": 2378,
+          "Từ vựng": "예산02",
+          "Nghĩa tiếng Việt": "ngân sách, dự toán",
+          "Cụm từ": "예산을 짜다",
+          "Dịch nghĩa": "lập ngân sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예산을 짜다",
+      "phrase_vi": "lập ngân sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2379",
+      "ko": "예상",
+      "ko_original": "예상02",
+      "vi": "việc dự đoán, việc dự kiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1553,
+        "number": 2379,
+        "original_values": {
+          "STT": 2379,
+          "Từ vựng": "예상02",
+          "Nghĩa tiếng Việt": "việc dự đoán, việc dự kiến",
+          "Cụm từ": "예상과 다르다",
+          "Dịch nghĩa": "không giống như dự kiến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예상과 다르다",
+      "phrase_vi": "không giống như dự kiến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2380",
+      "ko": "예선",
+      "ko_original": "예선02",
+      "vi": "cuộc thi vòng loại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1554,
+        "number": 2380,
+        "original_values": {
+          "STT": 2380,
+          "Từ vựng": "예선02",
+          "Nghĩa tiếng Việt": "cuộc thi vòng loại",
+          "Cụm từ": "예선에 통과하다",
+          "Dịch nghĩa": "vượt qua kỳ thi sơ bộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예선에 통과하다",
+      "phrase_vi": "vượt qua kỳ thi sơ bộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2381",
+      "ko": "예술가",
+      "ko_original": "예술가",
+      "vi": "nghệ sỹ, nghệ nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1555,
+        "number": 2381,
+        "original_values": {
+          "STT": 2381,
+          "Từ vựng": "예술가",
+          "Nghĩa tiếng Việt": "nghệ sỹ, nghệ nhân",
+          "Cụm từ": "예술가로 활동하다",
+          "Dịch nghĩa": "hoạt động bằng nghệ sỹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예술가로 활동하다",
+      "phrase_vi": "hoạt động bằng nghệ sỹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2382",
+      "ko": "예식장",
+      "ko_original": "예식장",
+      "vi": "sảnh cưới, nơi tổ chức lễ cưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1556,
+        "number": 2382,
+        "original_values": {
+          "STT": 2382,
+          "Từ vựng": "예식장",
+          "Nghĩa tiếng Việt": "sảnh cưới, nơi tổ chức lễ cưới",
+          "Cụm từ": "예식장을 예약하다",
+          "Dịch nghĩa": "đặt sảnh cưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예식장을 예약하다",
+      "phrase_vi": "đặt sảnh cưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

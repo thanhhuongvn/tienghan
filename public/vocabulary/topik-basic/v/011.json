@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-v-lesson-011",
+  "items": [
+    {
+      "id": "topik-basic-265",
+      "ko": "춤추다",
+      "ko_original": "춤추다",
+      "vi": "nhảy múa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 266,
+        "number": 265,
+        "original_values": {
+          "STT": 265,
+          "Từ vựng": "춤추다",
+          "Nghĩa tiếng Việt": "nhảy múa",
+          "Cụm từ": "가수들이 춤추다",
+          "Dịch nghĩa": "các ca sĩ nhảy múa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "가수들이 춤추다",
+      "phrase_vi": "các ca sĩ nhảy múa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-266",
+      "ko": "치다",
+      "ko_original": "치다02",
+      "vi": "đánh, đập",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 267,
+        "number": 266,
+        "original_values": {
+          "STT": 266,
+          "Từ vựng": "치다02",
+          "Nghĩa tiếng Việt": "đánh, đập",
+          "Cụm từ": "책상을 치다",
+          "Dịch nghĩa": "đập bàn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "책상을 치다",
+      "phrase_vi": "đập bàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-267",
+      "ko": "켜다",
+      "ko_original": "켜다01",
+      "vi": "bật, thắp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 268,
+        "number": 267,
+        "original_values": {
+          "STT": 267,
+          "Từ vựng": "켜다01",
+          "Nghĩa tiếng Việt": "bật, thắp",
+          "Cụm từ": "불을 켜다",
+          "Dịch nghĩa": "bật đèn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "불을 켜다",
+      "phrase_vi": "bật đèn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-268",
+      "ko": "켜다",
+      "ko_original": "켜다02",
+      "vi": "kéo, chơi đàn dây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 269,
+        "number": 268,
+        "original_values": {
+          "STT": 268,
+          "Từ vựng": "켜다02",
+          "Nghĩa tiếng Việt": "kéo, chơi đàn dây",
+          "Cụm từ": "바이올린을 켜다",
+          "Dịch nghĩa": "kéo đàn vi-ô-lông"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "바이올린을 켜다",
+      "phrase_vi": "kéo đàn vi-ô-lông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-269",
+      "ko": "키우다",
+      "ko_original": "키우다",
+      "vi": "nuôi, nuôi lớn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 270,
+        "number": 269,
+        "original_values": {
+          "STT": 269,
+          "Từ vựng": "키우다",
+          "Nghĩa tiếng Việt": "nuôi, nuôi lớn",
+          "Cụm từ": "강아지를 키우다",
+          "Dịch nghĩa": "nuôi chó con"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "강아지를 키우다",
+      "phrase_vi": "nuôi chó con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-270",
+      "ko": "타다",
+      "ko_original": "타다01",
+      "vi": "cháy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 271,
+        "number": 270,
+        "original_values": {
+          "STT": 270,
+          "Từ vựng": "타다01",
+          "Nghĩa tiếng Việt": "cháy",
+          "Cụm từ": "불에 타다",
+          "Dịch nghĩa": "cháy trong lửa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "불에 타다",
+      "phrase_vi": "cháy trong lửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-271",
+      "ko": "타다",
+      "ko_original": "타다02",
+      "vi": "lên, đi bằng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 272,
+        "number": 271,
+        "original_values": {
+          "STT": 271,
+          "Từ vựng": "타다02",
+          "Nghĩa tiếng Việt": "lên, đi bằng",
+          "Cụm từ": "차에 타다",
+          "Dịch nghĩa": "lên xe"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "차에 타다",
+      "phrase_vi": "lên xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-272",
+      "ko": "타다",
+      "ko_original": "타다03",
+      "vi": "pha",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 273,
+        "number": 272,
+        "original_values": {
+          "STT": 272,
+          "Từ vựng": "타다03",
+          "Nghĩa tiếng Việt": "pha",
+          "Cụm từ": "커피를 타다",
+          "Dịch nghĩa": "pha cà phê"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "커피를 타다",
+      "phrase_vi": "pha cà phê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-273",
+      "ko": "태어나다",
+      "ko_original": "태어나다",
+      "vi": "sinh ra, chào đời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 274,
+        "number": 273,
+        "original_values": {
+          "STT": 273,
+          "Từ vựng": "태어나다",
+          "Nghĩa tiếng Việt": "sinh ra, chào đời",
+          "Cụm từ": "아이가 태어나다",
+          "Dịch nghĩa": "đứa trẻ chào đời"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "아이가 태어나다",
+      "phrase_vi": "đứa trẻ chào đời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-274",
+      "ko": "튀기다",
+      "ko_original": "튀기다02",
+      "vi": "chiên, rán",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 275,
+        "number": 274,
+        "original_values": {
+          "STT": 274,
+          "Từ vựng": "튀기다02",
+          "Nghĩa tiếng Việt": "chiên, rán",
+          "Cụm từ": "기름에 튀기다",
+          "Dịch nghĩa": "chiên trong dầu"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "기름에 튀기다",
+      "phrase_vi": "chiên trong dầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-275",
+      "ko": "틀다",
+      "ko_original": "틀다",
+      "vi": "bật, mở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 276,
+        "number": 275,
+        "original_values": {
+          "STT": 275,
+          "Từ vựng": "틀다",
+          "Nghĩa tiếng Việt": "bật, mở",
+          "Cụm từ": "텔레비전을 틀다",
+          "Dịch nghĩa": "bật ti vi"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "텔레비전을 틀다",
+      "phrase_vi": "bật ti vi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-276",
+      "ko": "틀리다",
+      "ko_original": "틀리다01",
+      "vi": "sai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 277,
+        "number": 276,
+        "original_values": {
+          "STT": 276,
+          "Từ vựng": "틀리다01",
+          "Nghĩa tiếng Việt": "sai",
+          "Cụm từ": "답이 틀리다",
+          "Dịch nghĩa": "đáp án sai"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "답이 틀리다",
+      "phrase_vi": "đáp án sai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-277",
+      "ko": "팔다",
+      "ko_original": "팔다",
+      "vi": "bán",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 278,
+        "number": 277,
+        "original_values": {
+          "STT": 277,
+          "Từ vựng": "팔다",
+          "Nghĩa tiếng Việt": "bán",
+          "Cụm từ": "책을 팔다",
+          "Dịch nghĩa": "bán sách"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "책을 팔다",
+      "phrase_vi": "bán sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-278",
+      "ko": "팔리다",
+      "ko_original": "팔리다",
+      "vi": "được bán, bán được",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 279,
+        "number": 278,
+        "original_values": {
+          "STT": 278,
+          "Từ vựng": "팔리다",
+          "Nghĩa tiếng Việt": "được bán, bán được",
+          "Cụm từ": "물건이 팔리다",
+          "Dịch nghĩa": "hàng bán được"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물건이 팔리다",
+      "phrase_vi": "hàng bán được",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-279",
+      "ko": "펴다",
+      "ko_original": "펴다",
+      "vi": "mở ra, giở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 280,
+        "number": 279,
+        "original_values": {
+          "STT": 279,
+          "Từ vựng": "펴다",
+          "Nghĩa tiếng Việt": "mở ra, giở",
+          "Cụm từ": "책을 펴다",
+          "Dịch nghĩa": "mở sách"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "책을 펴다",
+      "phrase_vi": "mở sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-280",
+      "ko": "풀다",
+      "ko_original": "풀다",
+      "vi": "tháo, nới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 281,
+        "number": 280,
+        "original_values": {
+          "STT": 280,
+          "Từ vựng": "풀다",
+          "Nghĩa tiếng Việt": "tháo, nới",
+          "Cụm từ": "나사를 풀다",
+          "Dịch nghĩa": "tháo vít"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "나사를 풀다",
+      "phrase_vi": "tháo vít",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-281",
+      "ko": "피다",
+      "ko_original": "피다01",
+      "vi": "nở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 282,
+        "number": 281,
+        "original_values": {
+          "STT": 281,
+          "Từ vựng": "피다01",
+          "Nghĩa tiếng Việt": "nở",
+          "Cụm từ": "꽃이 피다",
+          "Dịch nghĩa": "hoa nở"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃이 피다",
+      "phrase_vi": "hoa nở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-282",
+      "ko": "피우다",
+      "ko_original": "피우다01",
+      "vi": "làm nở, trổ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 283,
+        "number": 282,
+        "original_values": {
+          "STT": 282,
+          "Từ vựng": "피우다01",
+          "Nghĩa tiếng Việt": "làm nở, trổ",
+          "Cụm từ": "꽃을 피우다",
+          "Dịch nghĩa": "trổ hoa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "꽃을 피우다",
+      "phrase_vi": "trổ hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-283",
+      "ko": "하다",
+      "ko_original": "하다01",
+      "vi": "làm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 284,
+        "number": 283,
+        "original_values": {
+          "STT": 283,
+          "Từ vựng": "하다01",
+          "Nghĩa tiếng Việt": "làm",
+          "Cụm từ": "운동을 하다",
+          "Dịch nghĩa": "tập thể dục"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "운동을 하다",
+      "phrase_vi": "tập thể dục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-284",
+      "ko": "헤어지다",
+      "ko_original": "헤어지다",
+      "vi": "chia tay, tạm biệt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 285,
+        "number": 284,
+        "original_values": {
+          "STT": 284,
+          "Từ vựng": "헤어지다",
+          "Nghĩa tiếng Việt": "chia tay, tạm biệt",
+          "Cụm từ": "친구와 헤어지다",
+          "Dịch nghĩa": "chia tay bạn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구와 헤어지다",
+      "phrase_vi": "chia tay bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-285",
+      "ko": "화나다",
+      "ko_original": "화나다",
+      "vi": "tức giận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 286,
+        "number": 285,
+        "original_values": {
+          "STT": 285,
+          "Từ vựng": "화나다",
+          "Nghĩa tiếng Việt": "tức giận",
+          "Cụm từ": "친구가 화나다",
+          "Dịch nghĩa": "bạn nổi giận"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구가 화나다",
+      "phrase_vi": "bạn nổi giận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-286",
+      "ko": "화내다",
+      "ko_original": "화내다",
+      "vi": "nổi giận, nổi nóng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 287,
+        "number": 286,
+        "original_values": {
+          "STT": 286,
+          "Từ vựng": "화내다",
+          "Nghĩa tiếng Việt": "nổi giận, nổi nóng",
+          "Cụm từ": "친구에게 화내다",
+          "Dịch nghĩa": "nổi nóng với bạn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구에게 화내다",
+      "phrase_vi": "nổi nóng với bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-287",
+      "ko": "흐르다",
+      "ko_original": "흐르다01",
+      "vi": "chảy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 288,
+        "number": 287,
+        "original_values": {
+          "STT": 287,
+          "Từ vựng": "흐르다01",
+          "Nghĩa tiếng Việt": "chảy",
+          "Cụm từ": "물이 흐르다",
+          "Dịch nghĩa": "nước chảy"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물이 흐르다",
+      "phrase_vi": "nước chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-288",
+      "ko": "흔들다",
+      "ko_original": "흔들다",
+      "vi": "vẫy, lắc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 289,
+        "number": 288,
+        "original_values": {
+          "STT": 288,
+          "Từ vựng": "흔들다",
+          "Nghĩa tiếng Việt": "vẫy, lắc",
+          "Cụm từ": "손을 흔들다",
+          "Dịch nghĩa": "vẫy tay"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "손을 흔들다",
+      "phrase_vi": "vẫy tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-289",
+      "ko": "흘리다",
+      "ko_original": "흘리다",
+      "vi": "để rơi, để chảy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 290,
+        "number": 289,
+        "original_values": {
+          "STT": 289,
+          "Từ vựng": "흘리다",
+          "Nghĩa tiếng Việt": "để rơi, để chảy",
+          "Cụm từ": "눈물을 흘리다",
+          "Dịch nghĩa": "rơi nước mắt"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈물을 흘리다",
+      "phrase_vi": "rơi nước mắt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

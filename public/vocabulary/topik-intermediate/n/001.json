@@ -1,0 +1,733 @@
+{
+  "id": "topik-intermediate-n-lesson-001",
+  "items": [
+    {
+      "id": "topik-intermediate-828",
+      "ko": "가난",
+      "ko_original": "가난01",
+      "vi": "cảnh nghèo, sự nghèo khó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2,
+        "number": 828,
+        "original_values": {
+          "STT": 828,
+          "Từ vựng": "가난01",
+          "Nghĩa tiếng Việt": "cảnh nghèo, sự nghèo khó",
+          "Cụm từ": "가난에 찌들다",
+          "Dịch nghĩa": "sống chìm trong cảnh nghèo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가난에 찌들다",
+      "phrase_vi": "sống chìm trong cảnh nghèo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-829",
+      "ko": "가능",
+      "ko_original": "가능",
+      "vi": "khả năng, có thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 3,
+        "number": 829,
+        "original_values": {
+          "STT": 829,
+          "Từ vựng": "가능",
+          "Nghĩa tiếng Việt": "khả năng, có thể",
+          "Cụm từ": "주차 가능",
+          "Dịch nghĩa": "có thể đỗ xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주차 가능",
+      "phrase_vi": "có thể đỗ xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-830",
+      "ko": "가능성",
+      "ko_original": "가능성",
+      "vi": "khả năng, triển vọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 4,
+        "number": 830,
+        "original_values": {
+          "STT": 830,
+          "Từ vựng": "가능성",
+          "Nghĩa tiếng Việt": "khả năng, triển vọng",
+          "Cụm từ": "가능성이 높다",
+          "Dịch nghĩa": "khả năng cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가능성이 높다",
+      "phrase_vi": "khả năng cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-831",
+      "ko": "가로",
+      "ko_original": "가로01",
+      "vi": "chiều ngang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 5,
+        "number": 831,
+        "original_values": {
+          "STT": 831,
+          "Từ vựng": "가로01",
+          "Nghĩa tiếng Việt": "chiều ngang",
+          "Cụm từ": "가로와 세로",
+          "Dịch nghĩa": "ngang và dọc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가로와 세로",
+      "phrase_vi": "ngang và dọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-832",
+      "ko": "가로등",
+      "ko_original": "가로등",
+      "vi": "đèn đường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 6,
+        "number": 832,
+        "original_values": {
+          "STT": 832,
+          "Từ vựng": "가로등",
+          "Nghĩa tiếng Việt": "đèn đường",
+          "Cụm từ": "가로등이 켜지다",
+          "Dịch nghĩa": "đèn đường bật sáng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가로등이 켜지다",
+      "phrase_vi": "đèn đường bật sáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-833",
+      "ko": "가루",
+      "ko_original": "가루01",
+      "vi": "bột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 7,
+        "number": 833,
+        "original_values": {
+          "STT": 833,
+          "Từ vựng": "가루01",
+          "Nghĩa tiếng Việt": "bột",
+          "Cụm từ": "가루로 만들다",
+          "Dịch nghĩa": "nghiền thành bột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가루로 만들다",
+      "phrase_vi": "nghiền thành bột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-834",
+      "ko": "가뭄",
+      "ko_original": "가뭄",
+      "vi": "hạn hán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 8,
+        "number": 834,
+        "original_values": {
+          "STT": 834,
+          "Từ vựng": "가뭄",
+          "Nghĩa tiếng Việt": "hạn hán",
+          "Cụm từ": "가뭄이 들다",
+          "Dịch nghĩa": "xảy ra hạn hán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가뭄이 들다",
+      "phrase_vi": "xảy ra hạn hán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-835",
+      "ko": "가사",
+      "ko_original": "가사09",
+      "vi": "lời bài hát, ca từ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 9,
+        "number": 835,
+        "original_values": {
+          "STT": 835,
+          "Từ vựng": "가사09",
+          "Nghĩa tiếng Việt": "lời bài hát, ca từ",
+          "Cụm từ": "노래 가사",
+          "Dịch nghĩa": "lời bài hát"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "노래 가사",
+      "phrase_vi": "lời bài hát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-836",
+      "ko": "가스",
+      "ko_original": "가스",
+      "vi": "ga, khí đốt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 10,
+        "number": 836,
+        "original_values": {
+          "STT": 836,
+          "Từ vựng": "가스",
+          "Nghĩa tiếng Việt": "ga, khí đốt",
+          "Cụm từ": "가스가 떨어지다",
+          "Dịch nghĩa": "hết ga"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가스가 떨어지다",
+      "phrase_vi": "hết ga",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-837",
+      "ko": "가스레인지",
+      "ko_original": "가스레인지",
+      "vi": "bếp ga",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 11,
+        "number": 837,
+        "original_values": {
+          "STT": 837,
+          "Từ vựng": "가스레인지",
+          "Nghĩa tiếng Việt": "bếp ga",
+          "Cụm từ": "가스레인지를 켜다",
+          "Dịch nghĩa": "bật bếp ga"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가스레인지를 켜다",
+      "phrase_vi": "bật bếp ga",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-838",
+      "ko": "가습기",
+      "ko_original": "가습기",
+      "vi": "máy tạo ẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 12,
+        "number": 838,
+        "original_values": {
+          "STT": 838,
+          "Từ vựng": "가습기",
+          "Nghĩa tiếng Việt": "máy tạo ẩm",
+          "Cụm từ": "가습기를 켜다",
+          "Dịch nghĩa": "bật máy tạo ẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가습기를 켜다",
+      "phrase_vi": "bật máy tạo ẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-839",
+      "ko": "가입",
+      "ko_original": "가입",
+      "vi": "gia nhập, tham gia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 13,
+        "number": 839,
+        "original_values": {
+          "STT": 839,
+          "Từ vựng": "가입",
+          "Nghĩa tiếng Việt": "gia nhập, tham gia",
+          "Cụm từ": "가입을 권유하다",
+          "Dịch nghĩa": "khuyên gia nhập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가입을 권유하다",
+      "phrase_vi": "khuyên gia nhập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-840",
+      "ko": "가입자",
+      "ko_original": "가입자",
+      "vi": "người gia nhập, người tham gia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 14,
+        "number": 840,
+        "original_values": {
+          "STT": 840,
+          "Từ vựng": "가입자",
+          "Nghĩa tiếng Việt": "người gia nhập, người tham gia",
+          "Cụm từ": "가입자를 모집하다",
+          "Dịch nghĩa": "tuyển người gia nhập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가입자를 모집하다",
+      "phrase_vi": "tuyển người gia nhập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-841",
+      "ko": "가장",
+      "ko_original": "가장07",
+      "vi": "chủ gia đình, trụ cột gia đình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 15,
+        "number": 841,
+        "original_values": {
+          "STT": 841,
+          "Từ vựng": "가장07",
+          "Nghĩa tiếng Việt": "chủ gia đình, trụ cột gia đình",
+          "Cụm từ": "집안의 가장",
+          "Dịch nghĩa": "trụ cột của gia đình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "집안의 가장",
+      "phrase_vi": "trụ cột của gia đình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-842",
+      "ko": "가전제품",
+      "ko_original": "가전제품",
+      "vi": "sản phẩm điện gia dụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 16,
+        "number": 842,
+        "original_values": {
+          "STT": 842,
+          "Từ vựng": "가전제품",
+          "Nghĩa tiếng Việt": "sản phẩm điện gia dụng",
+          "Cụm từ": "가전제품을 구입하다",
+          "Dịch nghĩa": "mua sản phẩm điện gia dụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가전제품을 구입하다",
+      "phrase_vi": "mua sản phẩm điện gia dụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-843",
+      "ko": "가정",
+      "ko_original": "가정06",
+      "vi": "gia đình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 17,
+        "number": 843,
+        "original_values": {
+          "STT": 843,
+          "Từ vựng": "가정06",
+          "Nghĩa tiếng Việt": "gia đình",
+          "Cụm từ": "가정을 이루다",
+          "Dịch nghĩa": "lập gia đình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가정을 이루다",
+      "phrase_vi": "lập gia đình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-844",
+      "ko": "가정",
+      "ko_original": "가정07",
+      "vi": "giả định",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 18,
+        "number": 844,
+        "original_values": {
+          "STT": 844,
+          "Từ vựng": "가정07",
+          "Nghĩa tiếng Việt": "giả định",
+          "Cụm từ": "가정을 해 보다",
+          "Dịch nghĩa": "thử đặt giả định"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가정을 해 보다",
+      "phrase_vi": "thử đặt giả định",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-845",
+      "ko": "가정주부",
+      "ko_original": "가정주부",
+      "vi": "người nội trợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 19,
+        "number": 845,
+        "original_values": {
+          "STT": 845,
+          "Từ vựng": "가정주부",
+          "Nghĩa tiếng Việt": "người nội trợ",
+          "Cụm từ": "가정주부로 살다",
+          "Dịch nghĩa": "làm nội trợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가정주부로 살다",
+      "phrase_vi": "làm nội trợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-846",
+      "ko": "가죽",
+      "ko_original": "가죽01",
+      "vi": "da thuộc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 20,
+        "number": 846,
+        "original_values": {
+          "STT": 846,
+          "Từ vựng": "가죽01",
+          "Nghĩa tiếng Việt": "da thuộc",
+          "Cụm từ": "가죽 잠바",
+          "Dịch nghĩa": "áo khoác da"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가죽 잠바",
+      "phrase_vi": "áo khoác da",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-847",
+      "ko": "가지",
+      "ko_original": "가지01",
+      "vi": "cành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 21,
+        "number": 847,
+        "original_values": {
+          "STT": 847,
+          "Từ vựng": "가지01",
+          "Nghĩa tiếng Việt": "cành",
+          "Cụm từ": "가지를 꺾다",
+          "Dịch nghĩa": "bẻ cành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가지를 꺾다",
+      "phrase_vi": "bẻ cành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-848",
+      "ko": "가짜",
+      "ko_original": "가짜",
+      "vi": "giả, đồ giả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 22,
+        "number": 848,
+        "original_values": {
+          "STT": 848,
+          "Từ vựng": "가짜",
+          "Nghĩa tiếng Việt": "giả, đồ giả",
+          "Cụm từ": "가짜로 꾸미다",
+          "Dịch nghĩa": "dựng chuyện giả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가짜로 꾸미다",
+      "phrase_vi": "dựng chuyện giả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-849",
+      "ko": "가치",
+      "ko_original": "가치06",
+      "vi": "giá trị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 23,
+        "number": 849,
+        "original_values": {
+          "STT": 849,
+          "Từ vựng": "가치06",
+          "Nghĩa tiếng Việt": "giá trị",
+          "Cụm từ": "가치가 높다",
+          "Dịch nghĩa": "giá trị cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가치가 높다",
+      "phrase_vi": "giá trị cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-850",
+      "ko": "가치관",
+      "ko_original": "가치관",
+      "vi": "quan niệm về giá trị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 24,
+        "number": 850,
+        "original_values": {
+          "STT": 850,
+          "Từ vựng": "가치관",
+          "Nghĩa tiếng Việt": "quan niệm về giá trị",
+          "Cụm từ": "가치관이 바뀌다",
+          "Dịch nghĩa": "thay đổi quan niệm về giá trị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가치관이 바뀌다",
+      "phrase_vi": "thay đổi quan niệm về giá trị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-851",
+      "ko": "가톨릭",
+      "ko_original": "가톨릭",
+      "vi": "Công giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 25,
+        "number": 851,
+        "original_values": {
+          "STT": 851,
+          "Từ vựng": "가톨릭",
+          "Nghĩa tiếng Việt": "Công giáo",
+          "Cụm từ": "가톨릭 신자",
+          "Dịch nghĩa": "tín đồ Công giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가톨릭 신자",
+      "phrase_vi": "tín đồ Công giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-852",
+      "ko": "각국",
+      "ko_original": "각국",
+      "vi": "mỗi nước, mỗi quốc gia, từng quốc gia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 26,
+        "number": 852,
+        "original_values": {
+          "STT": 852,
+          "Từ vựng": "각국",
+          "Nghĩa tiếng Việt": "mỗi nước, mỗi quốc gia, từng quốc gia",
+          "Cụm từ": "아시아 각국",
+          "Dịch nghĩa": "các nước châu Á"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "아시아 각국",
+      "phrase_vi": "các nước châu Á",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-853",
+      "ko": "각오",
+      "ko_original": "각오01",
+      "vi": "quyết tâm, sự sẵn sàng tinh thần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 27,
+        "number": 853,
+        "original_values": {
+          "STT": 853,
+          "Từ vựng": "각오01",
+          "Nghĩa tiếng Việt": "quyết tâm, sự sẵn sàng tinh thần",
+          "Cụm từ": "각오를 다지다",
+          "Dịch nghĩa": "củng cố quyết tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "각오를 다지다",
+      "phrase_vi": "củng cố quyết tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

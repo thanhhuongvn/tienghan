@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-068",
+  "items": [
+    {
+      "id": "topik-intermediate-2508",
+      "ko": "윗글",
+      "ko_original": "윗글",
+      "vi": "đoạn văn trên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1682,
+        "number": 2508,
+        "original_values": {
+          "STT": 2508,
+          "Từ vựng": "윗글",
+          "Nghĩa tiếng Việt": "đoạn văn trên",
+          "Cụm từ": "윗글을 읽다",
+          "Dịch nghĩa": "đọc đoạn văn trên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "윗글을 읽다",
+      "phrase_vi": "đọc đoạn văn trên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2509",
+      "ko": "윗사람",
+      "ko_original": "윗사람",
+      "vi": "bậc trên, người vai trên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1683,
+        "number": 2509,
+        "original_values": {
+          "STT": 2509,
+          "Từ vựng": "윗사람",
+          "Nghĩa tiếng Việt": "bậc trên, người vai trên",
+          "Cụm từ": "윗사람을 모시다",
+          "Dịch nghĩa": "phụng dưỡng, chăm sóc người bề trên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "윗사람을 모시다",
+      "phrase_vi": "phụng dưỡng, chăm sóc người bề trên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2510",
+      "ko": "유교",
+      "ko_original": "유교02",
+      "vi": "Nho giáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1684,
+        "number": 2510,
+        "original_values": {
+          "STT": 2510,
+          "Từ vựng": "유교02",
+          "Nghĩa tiếng Việt": "Nho giáo",
+          "Cụm từ": "유교 문화",
+          "Dịch nghĩa": "văn hóa Phật giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유교 문화",
+      "phrase_vi": "văn hóa Phật giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2511",
+      "ko": "유능",
+      "ko_original": "유능01",
+      "vi": "sự có năng lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1685,
+        "number": 2511,
+        "original_values": {
+          "STT": 2511,
+          "Từ vựng": "유능01",
+          "Nghĩa tiếng Việt": "sự có năng lực",
+          "Cụm từ": "유능과 무능",
+          "Dịch nghĩa": "có năng lực và không năng lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유능과 무능",
+      "phrase_vi": "có năng lực và không năng lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2512",
+      "ko": "유도",
+      "ko_original": "유도08",
+      "vi": "dẫn dắt, hướng dẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1686,
+        "number": 2512,
+        "original_values": {
+          "STT": 2512,
+          "Từ vựng": "유도08",
+          "Nghĩa tiếng Việt": "dẫn dắt, hướng dẫn",
+          "Cụm từ": "대화 유도",
+          "Dịch nghĩa": "gợi mở cuộc trò chuyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대화 유도",
+      "phrase_vi": "gợi mở cuộc trò chuyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2513",
+      "ko": "유람선",
+      "ko_original": "유람선",
+      "vi": "tàu tham quan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1687,
+        "number": 2513,
+        "original_values": {
+          "STT": 2513,
+          "Từ vựng": "유람선",
+          "Nghĩa tiếng Việt": "tàu tham quan",
+          "Cụm từ": "유람선을 타다",
+          "Dịch nghĩa": "đi bằng tàu tham quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유람선을 타다",
+      "phrase_vi": "đi bằng tàu tham quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2514",
+      "ko": "유럽",
+      "ko_original": "유럽02",
+      "vi": "châu Âu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1688,
+        "number": 2514,
+        "original_values": {
+          "STT": 2514,
+          "Từ vựng": "유럽02",
+          "Nghĩa tiếng Việt": "châu Âu",
+          "Cụm từ": "유럽에 가다",
+          "Dịch nghĩa": "đến châu Âu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유럽에 가다",
+      "phrase_vi": "đến châu Âu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2515",
+      "ko": "유료",
+      "ko_original": "유료01",
+      "vi": "có thu phí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1689,
+        "number": 2515,
+        "original_values": {
+          "STT": 2515,
+          "Từ vựng": "유료01",
+          "Nghĩa tiếng Việt": "có thu phí",
+          "Cụm từ": "유료와 무료",
+          "Dịch nghĩa": "có thu phí và miễn phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유료와 무료",
+      "phrase_vi": "có thu phí và miễn phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2516",
+      "ko": "유리",
+      "ko_original": "유리05",
+      "vi": "có lợi, thuận lợi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1690,
+        "number": 2516,
+        "original_values": {
+          "STT": 2516,
+          "Từ vựng": "유리05",
+          "Nghĩa tiếng Việt": "có lợi, thuận lợi",
+          "Cụm từ": "유리와 불리",
+          "Dịch nghĩa": "có lợi và bất lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유리와 불리",
+      "phrase_vi": "có lợi và bất lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2517",
+      "ko": "유리창",
+      "ko_original": "유리창01",
+      "vi": "cửa sổ kính, cửa kính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1691,
+        "number": 2517,
+        "original_values": {
+          "STT": 2517,
+          "Từ vựng": "유리창01",
+          "Nghĩa tiếng Việt": "cửa sổ kính, cửa kính",
+          "Cụm từ": "유리창을 닦다",
+          "Dịch nghĩa": "lau cửa sổ kính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유리창을 닦다",
+      "phrase_vi": "lau cửa sổ kính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2518",
+      "ko": "유머",
+      "ko_original": "유머",
+      "vi": "sự khôi hài, sự hài hước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1692,
+        "number": 2518,
+        "original_values": {
+          "STT": 2518,
+          "Từ vựng": "유머",
+          "Nghĩa tiếng Việt": "sự khôi hài, sự hài hước",
+          "Cụm từ": "유머가 있다",
+          "Dịch nghĩa": "có rất nhiều hài hước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유머가 있다",
+      "phrase_vi": "có rất nhiều hài hước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2519",
+      "ko": "유물",
+      "ko_original": "유물04",
+      "vi": "di vật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1693,
+        "number": 2519,
+        "original_values": {
+          "STT": 2519,
+          "Từ vựng": "유물04",
+          "Nghĩa tiếng Việt": "di vật",
+          "Cụm từ": "유물을 전시하다",
+          "Dịch nghĩa": "trưng bày các di tích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유물을 전시하다",
+      "phrase_vi": "trưng bày các di tích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2520",
+      "ko": "유산",
+      "ko_original": "유산07",
+      "vi": "di sản",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1694,
+        "number": 2520,
+        "original_values": {
+          "STT": 2520,
+          "Từ vựng": "유산07",
+          "Nghĩa tiếng Việt": "di sản",
+          "Cụm từ": "유산을 물려받다",
+          "Dịch nghĩa": "anh sẽ thừa kế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유산을 물려받다",
+      "phrase_vi": "anh sẽ thừa kế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2521",
+      "ko": "유일",
+      "ko_original": "유일06",
+      "vi": "sự duy nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1695,
+        "number": 2521,
+        "original_values": {
+          "STT": 2521,
+          "Từ vựng": "유일06",
+          "Nghĩa tiếng Việt": "sự duy nhất",
+          "Cụm từ": "세계 유일",
+          "Dịch nghĩa": "là người duy nhất trên thế giới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "세계 유일",
+      "phrase_vi": "là người duy nhất trên thế giới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2522",
+      "ko": "유적",
+      "ko_original": "유적08",
+      "vi": "di tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1696,
+        "number": 2522,
+        "original_values": {
+          "STT": 2522,
+          "Từ vựng": "유적08",
+          "Nghĩa tiếng Việt": "di tích",
+          "Cụm từ": "유적이 발견되다",
+          "Dịch nghĩa": "phát hiện di tích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유적이 발견되다",
+      "phrase_vi": "phát hiện di tích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2523",
+      "ko": "유적지",
+      "ko_original": "유적지",
+      "vi": "khu di tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1697,
+        "number": 2523,
+        "original_values": {
+          "STT": 2523,
+          "Từ vựng": "유적지",
+          "Nghĩa tiếng Việt": "khu di tích",
+          "Cụm từ": "유적지를 조사하다",
+          "Dịch nghĩa": "khảo sát khu di tích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유적지를 조사하다",
+      "phrase_vi": "khảo sát khu di tích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2524",
+      "ko": "유지",
+      "ko_original": "유지09",
+      "vi": "sự duy trì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1698,
+        "number": 2524,
+        "original_values": {
+          "STT": 2524,
+          "Từ vựng": "유지09",
+          "Nghĩa tiếng Việt": "sự duy trì",
+          "Cụm từ": "질서 유지",
+          "Dịch nghĩa": "giữ trật tự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "질서 유지",
+      "phrase_vi": "giữ trật tự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2525",
+      "ko": "유쾌",
+      "ko_original": "유쾌",
+      "vi": "vui vẻ, dễ chịu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1699,
+        "number": 2525,
+        "original_values": {
+          "STT": 2525,
+          "Từ vựng": "유쾌",
+          "Nghĩa tiếng Việt": "vui vẻ, dễ chịu",
+          "Cụm từ": "유쾌한 대화",
+          "Dịch nghĩa": "một cuộc trò chuyện vui vẻ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유쾌한 대화",
+      "phrase_vi": "một cuộc trò chuyện vui vẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2526",
+      "ko": "유통",
+      "ko_original": "유통04",
+      "vi": "sự lưu thông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1700,
+        "number": 2526,
+        "original_values": {
+          "STT": 2526,
+          "Từ vựng": "유통04",
+          "Nghĩa tiếng Việt": "sự lưu thông",
+          "Cụm từ": "자본의 유통",
+          "Dịch nghĩa": "phân phối vốn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자본의 유통",
+      "phrase_vi": "phân phối vốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2527",
+      "ko": "유형",
+      "ko_original": "유형07",
+      "vi": "loại hình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1701,
+        "number": 2527,
+        "original_values": {
+          "STT": 2527,
+          "Từ vựng": "유형07",
+          "Nghĩa tiếng Việt": "loại hình",
+          "Cụm từ": "유형을 나누다",
+          "Dịch nghĩa": "chia theo loại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유형을 나누다",
+      "phrase_vi": "chia theo loại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2528",
+      "ko": "유혹",
+      "ko_original": "유혹02",
+      "vi": "sự cám dỗ, sự rủ rê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1702,
+        "number": 2528,
+        "original_values": {
+          "STT": 2528,
+          "Từ vựng": "유혹02",
+          "Nghĩa tiếng Việt": "sự cám dỗ, sự rủ rê",
+          "Cụm từ": "뇌물의 유혹",
+          "Dịch nghĩa": "sự cám dỗ của hối lộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뇌물의 유혹",
+      "phrase_vi": "sự cám dỗ của hối lộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2529",
+      "ko": "육군",
+      "ko_original": "육군02",
+      "vi": "lục quân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1703,
+        "number": 2529,
+        "original_values": {
+          "STT": 2529,
+          "Từ vựng": "육군02",
+          "Nghĩa tiếng Việt": "lục quân",
+          "Cụm từ": "육군 부대",
+          "Dịch nghĩa": "quân đội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "육군 부대",
+      "phrase_vi": "quân đội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2530",
+      "ko": "육지",
+      "ko_original": "육지02",
+      "vi": "đất liền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1704,
+        "number": 2530,
+        "original_values": {
+          "STT": 2530,
+          "Từ vựng": "육지02",
+          "Nghĩa tiếng Việt": "đất liền",
+          "Cụm từ": "육지에서 살다",
+          "Dịch nghĩa": "anh ta sống trên đất liền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "육지에서 살다",
+      "phrase_vi": "anh ta sống trên đất liền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2531",
+      "ko": "육체",
+      "ko_original": "육체03",
+      "vi": "thân thể, thể xác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1705,
+        "number": 2531,
+        "original_values": {
+          "STT": 2531,
+          "Từ vựng": "육체03",
+          "Nghĩa tiếng Việt": "thân thể, thể xác",
+          "Cụm từ": "건강한 육체",
+          "Dịch nghĩa": "cơ thể khỏe mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건강한 육체",
+      "phrase_vi": "cơ thể khỏe mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2532",
+      "ko": "은",
+      "ko_original": "은04",
+      "vi": "bạc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1706,
+        "number": 2532,
+        "original_values": {
+          "STT": 2532,
+          "Từ vựng": "은04",
+          "Nghĩa tiếng Việt": "bạc",
+          "Cụm từ": "금과 은",
+          "Dịch nghĩa": "vàng và bạc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "금과 은",
+      "phrase_vi": "vàng và bạc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

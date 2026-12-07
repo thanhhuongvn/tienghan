@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-011",
+  "items": [
+    {
+      "id": "topik-intermediate-256",
+      "ko": "띄다",
+      "ko_original": "띄다01",
+      "vi": "đập vào mắt, dễ nhận thấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 257,
+        "number": 256,
+        "original_values": {
+          "STT": 256,
+          "Từ vựng": "띄다01",
+          "Nghĩa tiếng Việt": "đập vào mắt, dễ nhận thấy",
+          "Cụm từ": "눈에 띄다",
+          "Dịch nghĩa": "bắt mắt, dễ nhận thấy"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "눈에 띄다",
+      "phrase_vi": "bắt mắt, dễ nhận thấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-257",
+      "ko": "띠다",
+      "ko_original": "띠다01",
+      "vi": "đeo, thắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 258,
+        "number": 257,
+        "original_values": {
+          "STT": 257,
+          "Từ vựng": "띠다01",
+          "Nghĩa tiếng Việt": "đeo, thắt",
+          "Cụm từ": "허리띠를 띠다",
+          "Dịch nghĩa": "thắt thắt lưng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "허리띠를 띠다",
+      "phrase_vi": "thắt thắt lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-258",
+      "ko": "마음먹다",
+      "ko_original": "마음먹다",
+      "vi": "quyết tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 259,
+        "number": 258,
+        "original_values": {
+          "STT": 258,
+          "Từ vựng": "마음먹다",
+          "Nghĩa tiếng Việt": "quyết tâm",
+          "Cụm từ": "굳게 마음먹다",
+          "Dịch nghĩa": "hạ quyết tâm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "굳게 마음먹다",
+      "phrase_vi": "hạ quyết tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-259",
+      "ko": "마주치다",
+      "ko_original": "마주치다",
+      "vi": "đập vào nhau, chạm vào nhau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 260,
+        "number": 259,
+        "original_values": {
+          "STT": 259,
+          "Từ vựng": "마주치다",
+          "Nghĩa tiếng Việt": "đập vào nhau, chạm vào nhau",
+          "Cụm từ": "손바닥을 마주치다",
+          "Dịch nghĩa": "vỗ hai lòng bàn tay vào nhau"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "손바닥을 마주치다",
+      "phrase_vi": "vỗ hai lòng bàn tay vào nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-260",
+      "ko": "막다",
+      "ko_original": "막다01",
+      "vi": "chặn, ngăn, bịt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 261,
+        "number": 260,
+        "original_values": {
+          "STT": 260,
+          "Từ vựng": "막다01",
+          "Nghĩa tiếng Việt": "chặn, ngăn, bịt",
+          "Cụm từ": "귀를 막다",
+          "Dịch nghĩa": "chặn tai"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "귀를 막다",
+      "phrase_vi": "chặn tai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-261",
+      "ko": "많아지다",
+      "ko_original": "많아지다",
+      "vi": "trở nên nhiều",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 262,
+        "number": 261,
+        "original_values": {
+          "STT": 261,
+          "Từ vựng": "많아지다",
+          "Nghĩa tiếng Việt": "trở nên nhiều",
+          "Cụm từ": "나이가 많아지다",
+          "Dịch nghĩa": "già đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나이가 많아지다",
+      "phrase_vi": "già đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-262",
+      "ko": "말다",
+      "ko_original": "말다01",
+      "vi": "cuốn, gói",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 263,
+        "number": 262,
+        "original_values": {
+          "STT": 262,
+          "Từ vựng": "말다01",
+          "Nghĩa tiếng Việt": "cuốn, gói",
+          "Cụm từ": "신문을 말다",
+          "Dịch nghĩa": "nói cho báo"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "신문을 말다",
+      "phrase_vi": "nói cho báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-263",
+      "ko": "말다",
+      "ko_original": "말다02",
+      "vi": "chan, trộn vào nước dùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 264,
+        "number": 263,
+        "original_values": {
+          "STT": 263,
+          "Từ vựng": "말다02",
+          "Nghĩa tiếng Việt": "chan, trộn vào nước dùng",
+          "Cụm từ": "국에 밥을 말다",
+          "Dịch nghĩa": "chan canh vào cơm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "국에 밥을 말다",
+      "phrase_vi": "chan canh vào cơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-264",
+      "ko": "말리다",
+      "ko_original": "말리다02",
+      "vi": "can, ngăn, can ngăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 265,
+        "number": 264,
+        "original_values": {
+          "STT": 264,
+          "Từ vựng": "말리다02",
+          "Nghĩa tiếng Việt": "can, ngăn, can ngăn",
+          "Cụm từ": "싸움을 말리다",
+          "Dịch nghĩa": "không muốn đánh nhau"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "싸움을 말리다",
+      "phrase_vi": "không muốn đánh nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-265",
+      "ko": "말리다",
+      "ko_original": "말리다03",
+      "vi": "phơi, hong, làm khô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 266,
+        "number": 265,
+        "original_values": {
+          "STT": 265,
+          "Từ vựng": "말리다03",
+          "Nghĩa tiếng Việt": "phơi, hong, làm khô",
+          "Cụm từ": "빨래를 말리다",
+          "Dịch nghĩa": "phơi khô quần áo đã giặt"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "빨래를 말리다",
+      "phrase_vi": "phơi khô quần áo đã giặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-266",
+      "ko": "망가지다",
+      "ko_original": "망가지다",
+      "vi": "tàn phế, hư hại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 267,
+        "number": 266,
+        "original_values": {
+          "STT": 266,
+          "Từ vựng": "망가지다",
+          "Nghĩa tiếng Việt": "tàn phế, hư hại",
+          "Cụm từ": "자전거가 망가지다",
+          "Dịch nghĩa": "xe đạp bị hỏng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "자전거가 망가지다",
+      "phrase_vi": "xe đạp bị hỏng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-267",
+      "ko": "망설이다",
+      "ko_original": "망설이다",
+      "vi": "lưỡng lự, do dự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 268,
+        "number": 267,
+        "original_values": {
+          "STT": 267,
+          "Từ vựng": "망설이다",
+          "Nghĩa tiếng Việt": "lưỡng lự, do dự",
+          "Cụm từ": "잠시 망설이다",
+          "Dịch nghĩa": "ngần ngại một giây"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "잠시 망설이다",
+      "phrase_vi": "ngần ngại một giây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-268",
+      "ko": "망치다",
+      "ko_original": "망치다",
+      "vi": "làm tiêu vong, hủy hoại, phá hỏng, làm hỏng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 269,
+        "number": 268,
+        "original_values": {
+          "STT": 268,
+          "Từ vựng": "망치다",
+          "Nghĩa tiếng Việt": "làm tiêu vong, hủy hoại, phá hỏng, làm hỏng",
+          "Cụm từ": "일을 망치다",
+          "Dịch nghĩa": "anh ta đang làm hỏng công việc của mình"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "일을 망치다",
+      "phrase_vi": "anh ta đang làm hỏng công việc của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-269",
+      "ko": "망하다",
+      "ko_original": "망하다",
+      "vi": "tiêu vong, sụp đổ, tan rã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 270,
+        "number": 269,
+        "original_values": {
+          "STT": 269,
+          "Từ vựng": "망하다",
+          "Nghĩa tiếng Việt": "tiêu vong, sụp đổ, tan rã",
+          "Cụm từ": "나라가 망하다",
+          "Dịch nghĩa": "quốc gia đã sụp đổ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나라가 망하다",
+      "phrase_vi": "quốc gia đã sụp đổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-270",
+      "ko": "맞다",
+      "ko_original": "맞다02",
+      "vi": "đón, đón tiếp, nghênh tiếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 271,
+        "number": 270,
+        "original_values": {
+          "STT": 270,
+          "Từ vựng": "맞다02",
+          "Nghĩa tiếng Việt": "đón, đón tiếp, nghênh tiếp",
+          "Cụm từ": "손님을 맞다",
+          "Dịch nghĩa": "anh nói đúng về khách"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "손님을 맞다",
+      "phrase_vi": "anh nói đúng về khách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-271",
+      "ko": "맞다",
+      "ko_original": "맞다03",
+      "vi": "chịu, bị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 272,
+        "number": 271,
+        "original_values": {
+          "STT": 271,
+          "Từ vựng": "맞다03",
+          "Nghĩa tiếng Việt": "chịu, bị",
+          "Cụm từ": "매를 맞다",
+          "Dịch nghĩa": "ăn đòn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "매를 맞다",
+      "phrase_vi": "ăn đòn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-272",
+      "ko": "맞서다",
+      "ko_original": "맞서다",
+      "vi": "đối đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 273,
+        "number": 272,
+        "original_values": {
+          "STT": 272,
+          "Từ vựng": "맞서다",
+          "Nghĩa tiếng Việt": "đối đầu",
+          "Cụm từ": "적과 맞서다",
+          "Dịch nghĩa": "đối đầu với kẻ thù"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "적과 맞서다",
+      "phrase_vi": "đối đầu với kẻ thù",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-273",
+      "ko": "맞이하다",
+      "ko_original": "맞이하다",
+      "vi": "đón",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 274,
+        "number": 273,
+        "original_values": {
+          "STT": 273,
+          "Từ vựng": "맞이하다",
+          "Nghĩa tiếng Việt": "đón",
+          "Cụm từ": "새해를 맞이하다",
+          "Dịch nghĩa": "chào mừng năm mới"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "새해를 맞이하다",
+      "phrase_vi": "chào mừng năm mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-274",
+      "ko": "맞히다",
+      "ko_original": "맞히다01",
+      "vi": "đáp đúng, đoán đúng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 275,
+        "number": 274,
+        "original_values": {
+          "STT": 274,
+          "Từ vựng": "맞히다01",
+          "Nghĩa tiếng Việt": "đáp đúng, đoán đúng",
+          "Cụm từ": "정답을 맞히다",
+          "Dịch nghĩa": "câu trả lời chính xác"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "정답을 맞히다",
+      "phrase_vi": "câu trả lời chính xác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-275",
+      "ko": "맡기다",
+      "ko_original": "맡기다",
+      "vi": "giao, giao phó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 276,
+        "number": 275,
+        "original_values": {
+          "STT": 275,
+          "Từ vựng": "맡기다",
+          "Nghĩa tiếng Việt": "giao, giao phó",
+          "Cụm từ": "수리를 맡기다",
+          "Dịch nghĩa": "sửa chữa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "수리를 맡기다",
+      "phrase_vi": "sửa chữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-276",
+      "ko": "맡다",
+      "ko_original": "맡다01",
+      "vi": "đảm nhiệm, phụ trách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 277,
+        "number": 276,
+        "original_values": {
+          "STT": 276,
+          "Từ vựng": "맡다01",
+          "Nghĩa tiếng Việt": "đảm nhiệm, phụ trách",
+          "Cụm từ": "업무를 맡다",
+          "Dịch nghĩa": "đảm nhiệm công việc"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "업무를 맡다",
+      "phrase_vi": "đảm nhiệm công việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-277",
+      "ko": "맡다",
+      "ko_original": "맡다02",
+      "vi": "đánh mùi, dò xét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 278,
+        "number": 277,
+        "original_values": {
+          "STT": 277,
+          "Từ vựng": "맡다02",
+          "Nghĩa tiếng Việt": "đánh mùi, dò xét",
+          "Cụm từ": "냄새를 맡다",
+          "Dịch nghĩa": "ngửi thấy mùi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "냄새를 맡다",
+      "phrase_vi": "ngửi thấy mùi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-278",
+      "ko": "매달다",
+      "ko_original": "매달다",
+      "vi": "treo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 279,
+        "number": 278,
+        "original_values": {
+          "STT": 278,
+          "Từ vựng": "매달다",
+          "Nghĩa tiếng Việt": "treo",
+          "Cụm từ": "문에 매달다",
+          "Dịch nghĩa": "trọng trên cửa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "문에 매달다",
+      "phrase_vi": "trọng trên cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-279",
+      "ko": "매달리다",
+      "ko_original": "매달리다",
+      "vi": "bám, đu, treo mình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 280,
+        "number": 279,
+        "original_values": {
+          "STT": 279,
+          "Từ vựng": "매달리다",
+          "Nghĩa tiếng Việt": "bám, đu, treo mình",
+          "Cụm từ": "철봉에 매달리다",
+          "Dịch nghĩa": "đu người trên xà đơn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "철봉에 매달리다",
+      "phrase_vi": "đu người trên xà đơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-280",
+      "ko": "맺다",
+      "ko_original": "맺다",
+      "vi": "đọng, kết lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 281,
+        "number": 280,
+        "original_values": {
+          "STT": 280,
+          "Từ vựng": "맺다",
+          "Nghĩa tiếng Việt": "đọng, kết lại",
+          "Cụm từ": "빗방울이 맺다",
+          "Dịch nghĩa": "giọt mưa đọng lại"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "빗방울이 맺다",
+      "phrase_vi": "giọt mưa đọng lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

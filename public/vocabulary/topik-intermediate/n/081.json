@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-081",
+  "items": [
+    {
+      "id": "topik-intermediate-2834",
+      "ko": "제약",
+      "ko_original": "제약01",
+      "vi": "sự giới hạn, sự thu hẹp, giới hạn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2008,
+        "number": 2834,
+        "original_values": {
+          "STT": 2834,
+          "Từ vựng": "제약01",
+          "Nghĩa tiếng Việt": "sự giới hạn, sự thu hẹp, giới hạn",
+          "Cụm từ": "제약이 많다",
+          "Dịch nghĩa": "có nhiều giới hạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제약이 많다",
+      "phrase_vi": "có nhiều giới hạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2835",
+      "ko": "제외",
+      "ko_original": "제외02",
+      "vi": "sự trừ ra, sự loại ra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2009,
+        "number": 2835,
+        "original_values": {
+          "STT": 2835,
+          "Từ vựng": "제외02",
+          "Nghĩa tiếng Việt": "sự trừ ra, sự loại ra",
+          "Cụm từ": "제외 대상",
+          "Dịch nghĩa": "không có"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제외 대상",
+      "phrase_vi": "không có",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2836",
+      "ko": "제자",
+      "ko_original": "제자01",
+      "vi": "đệ tử,học trò",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2010,
+        "number": 2836,
+        "original_values": {
+          "STT": 2836,
+          "Từ vựng": "제자01",
+          "Nghĩa tiếng Việt": "đệ tử,học trò",
+          "Cụm từ": "스승과 제자",
+          "Dịch nghĩa": "giáo viên và môn đệ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "스승과 제자",
+      "phrase_vi": "giáo viên và môn đệ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2837",
+      "ko": "제자리",
+      "ko_original": "제자리",
+      "vi": "đúng vị trí, chỗ cũ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2011,
+        "number": 2837,
+        "original_values": {
+          "STT": 2837,
+          "Từ vựng": "제자리",
+          "Nghĩa tiếng Việt": "đúng vị trí, chỗ cũ",
+          "Cụm từ": "제자리에 꽂다",
+          "Dịch nghĩa": "cắm lại đúng vị trí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제자리에 꽂다",
+      "phrase_vi": "cắm lại đúng vị trí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2838",
+      "ko": "제작",
+      "ko_original": "제작02",
+      "vi": "sự chế tác, sự sản xuất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2012,
+        "number": 2838,
+        "original_values": {
+          "STT": 2838,
+          "Từ vựng": "제작02",
+          "Nghĩa tiếng Việt": "sự chế tác, sự sản xuất",
+          "Cụm từ": "음반 제작",
+          "Dịch nghĩa": "sản xuất đĩa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "음반 제작",
+      "phrase_vi": "sản xuất đĩa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2839",
+      "ko": "제출",
+      "ko_original": "제출02",
+      "vi": "sự nộp, sự trình, sự đệ trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2013,
+        "number": 2839,
+        "original_values": {
+          "STT": 2839,
+          "Từ vựng": "제출02",
+          "Nghĩa tiếng Việt": "sự nộp, sự trình, sự đệ trình",
+          "Cụm từ": "보고서 제출",
+          "Dịch nghĩa": "đưa ra báo cáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보고서 제출",
+      "phrase_vi": "đưa ra báo cáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2840",
+      "ko": "제품",
+      "ko_original": "제품02",
+      "vi": "sự chế phẩm, sản phẩm, chế phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2014,
+        "number": 2840,
+        "original_values": {
+          "STT": 2840,
+          "Từ vựng": "제품02",
+          "Nghĩa tiếng Việt": "sự chế phẩm, sản phẩm, chế phẩm",
+          "Cụm từ": "가죽 제품",
+          "Dịch nghĩa": "sản phẩm da"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가죽 제품",
+      "phrase_vi": "sản phẩm da",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2841",
+      "ko": "제한",
+      "ko_original": "제한01",
+      "vi": "sự hạn chế, sự giới hạn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2015,
+        "number": 2841,
+        "original_values": {
+          "STT": 2841,
+          "Từ vựng": "제한01",
+          "Nghĩa tiếng Việt": "sự hạn chế, sự giới hạn",
+          "Cụm từ": "나이 제한",
+          "Dịch nghĩa": "giới hạn tuổi tác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나이 제한",
+      "phrase_vi": "giới hạn tuổi tác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2842",
+      "ko": "조각",
+      "ko_original": "조각01",
+      "vi": "mảnh, miếng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2016,
+        "number": 2842,
+        "original_values": {
+          "STT": 2842,
+          "Từ vựng": "조각01",
+          "Nghĩa tiếng Việt": "mảnh, miếng",
+          "Cụm từ": "조각이 나다",
+          "Dịch nghĩa": "vỡ thành từng mảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조각이 나다",
+      "phrase_vi": "vỡ thành từng mảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2843",
+      "ko": "조건",
+      "ko_original": "조건02",
+      "vi": "điều kiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2017,
+        "number": 2843,
+        "original_values": {
+          "STT": 2843,
+          "Từ vựng": "조건02",
+          "Nghĩa tiếng Việt": "điều kiện",
+          "Cụm từ": "성공 조건",
+          "Dịch nghĩa": "điều kiện thành công"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "성공 조건",
+      "phrase_vi": "điều kiện thành công",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2844",
+      "ko": "조기",
+      "ko_original": "조기05",
+      "vi": "giai đoạn sớm, từ sớm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2018,
+        "number": 2844,
+        "original_values": {
+          "STT": 2844,
+          "Từ vựng": "조기05",
+          "Nghĩa tiếng Việt": "giai đoạn sớm, từ sớm",
+          "Cụm từ": "조기 발견",
+          "Dịch nghĩa": "phát hiện sớm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조기 발견",
+      "phrase_vi": "phát hiện sớm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2845",
+      "ko": "조깅",
+      "ko_original": "조깅",
+      "vi": "chạy bộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2019,
+        "number": 2845,
+        "original_values": {
+          "STT": 2845,
+          "Từ vựng": "조깅",
+          "Nghĩa tiếng Việt": "chạy bộ",
+          "Cụm từ": "조깅을 하다",
+          "Dịch nghĩa": "chạy bộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조깅을 하다",
+      "phrase_vi": "chạy bộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2846",
+      "ko": "조끼",
+      "ko_original": "조끼01",
+      "vi": "áo ghi-lê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2020,
+        "number": 2846,
+        "original_values": {
+          "STT": 2846,
+          "Từ vựng": "조끼01",
+          "Nghĩa tiếng Việt": "áo ghi-lê",
+          "Cụm từ": "조끼를 입다",
+          "Dịch nghĩa": "mặc áo ghi-lê"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조끼를 입다",
+      "phrase_vi": "mặc áo ghi-lê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2847",
+      "ko": "조리",
+      "ko_original": "조리09",
+      "vi": "việc nấu ăn, cách nấu ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2021,
+        "number": 2847,
+        "original_values": {
+          "STT": 2847,
+          "Từ vựng": "조리09",
+          "Nghĩa tiếng Việt": "việc nấu ăn, cách nấu ăn",
+          "Cụm từ": "조리 시간",
+          "Dịch nghĩa": "thời gian nấu ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조리 시간",
+      "phrase_vi": "thời gian nấu ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2848",
+      "ko": "조림",
+      "ko_original": "조림01",
+      "vi": "món kho, món rim",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2022,
+        "number": 2848,
+        "original_values": {
+          "STT": 2848,
+          "Từ vựng": "조림01",
+          "Nghĩa tiếng Việt": "món kho, món rim",
+          "Cụm từ": "생선 조림",
+          "Dịch nghĩa": "cá kho"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생선 조림",
+      "phrase_vi": "cá kho",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2849",
+      "ko": "조명",
+      "ko_original": "조명06",
+      "vi": "sự chiếu sáng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2023,
+        "number": 2849,
+        "original_values": {
+          "STT": 2849,
+          "Từ vựng": "조명06",
+          "Nghĩa tiếng Việt": "sự chiếu sáng",
+          "Cụm từ": "실내 조명",
+          "Dịch nghĩa": "ánh sáng trong nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실내 조명",
+      "phrase_vi": "ánh sáng trong nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2850",
+      "ko": "조미료",
+      "ko_original": "조미료",
+      "vi": "gia vị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2024,
+        "number": 2850,
+        "original_values": {
+          "STT": 2850,
+          "Từ vựng": "조미료",
+          "Nghĩa tiếng Việt": "gia vị",
+          "Cụm từ": "조미료를 넣다",
+          "Dịch nghĩa": "cho gia vị vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조미료를 넣다",
+      "phrase_vi": "cho gia vị vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2851",
+      "ko": "조사",
+      "ko_original": "조사30",
+      "vi": "sự điều tra",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2025,
+        "number": 2851,
+        "original_values": {
+          "STT": 2851,
+          "Từ vựng": "조사30",
+          "Nghĩa tiếng Việt": "sự điều tra",
+          "Cụm từ": "조사 결과",
+          "Dịch nghĩa": "kết quả điều tra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조사 결과",
+      "phrase_vi": "kết quả điều tra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2852",
+      "ko": "조상",
+      "ko_original": "조상07",
+      "vi": "tổ tiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2026,
+        "number": 2852,
+        "original_values": {
+          "STT": 2852,
+          "Từ vựng": "조상07",
+          "Nghĩa tiếng Việt": "tổ tiên",
+          "Cụm từ": "조상을 모시다",
+          "Dịch nghĩa": "hãy đi tìm tổ tiên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조상을 모시다",
+      "phrase_vi": "hãy đi tìm tổ tiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2853",
+      "ko": "조언",
+      "ko_original": "조언01",
+      "vi": "sự khuyên bảo, lời khuyên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2027,
+        "number": 2853,
+        "original_values": {
+          "STT": 2853,
+          "Từ vựng": "조언01",
+          "Nghĩa tiếng Việt": "sự khuyên bảo, lời khuyên",
+          "Cụm từ": "조언을 구하다",
+          "Dịch nghĩa": "tìm kiếm lời khuyên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조언을 구하다",
+      "phrase_vi": "tìm kiếm lời khuyên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2854",
+      "ko": "조작",
+      "ko_original": "조작02",
+      "vi": "chỉnh sửa, làm giả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2028,
+        "number": 2854,
+        "original_values": {
+          "STT": 2854,
+          "Từ vựng": "조작02",
+          "Nghĩa tiếng Việt": "chỉnh sửa, làm giả",
+          "Cụm từ": "음성 조작",
+          "Dịch nghĩa": "chỉnh sửa, làm giả giọng nói"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "음성 조작",
+      "phrase_vi": "chỉnh sửa, làm giả giọng nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2855",
+      "ko": "조절",
+      "ko_original": "조절02",
+      "vi": "sự điều tiết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2029,
+        "number": 2855,
+        "original_values": {
+          "STT": 2855,
+          "Từ vựng": "조절02",
+          "Nghĩa tiếng Việt": "sự điều tiết",
+          "Cụm từ": "컨디션 조절",
+          "Dịch nghĩa": "điều chỉnh điều kiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "컨디션 조절",
+      "phrase_vi": "điều chỉnh điều kiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2856",
+      "ko": "조정",
+      "ko_original": "조정09",
+      "vi": "sự điều chỉnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2030,
+        "number": 2856,
+        "original_values": {
+          "STT": 2856,
+          "Từ vựng": "조정09",
+          "Nghĩa tiếng Việt": "sự điều chỉnh",
+          "Cụm từ": "시간 조정",
+          "Dịch nghĩa": "điều chỉnh thời gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시간 조정",
+      "phrase_vi": "điều chỉnh thời gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2857",
+      "ko": "조화",
+      "ko_original": "조화07",
+      "vi": "hài hòa, hòa hợp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2031,
+        "number": 2857,
+        "original_values": {
+          "STT": 2857,
+          "Từ vựng": "조화07",
+          "Nghĩa tiếng Việt": "hài hòa, hòa hợp",
+          "Cụm từ": "조화를 이루다",
+          "Dịch nghĩa": "tạo sự hài hòa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "조화를 이루다",
+      "phrase_vi": "tạo sự hài hòa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2858",
+      "ko": "존경",
+      "ko_original": "존경",
+      "vi": "sự kính trọng, sự tôn kính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2032,
+        "number": 2858,
+        "original_values": {
+          "STT": 2858,
+          "Từ vựng": "존경",
+          "Nghĩa tiếng Việt": "sự kính trọng, sự tôn kính",
+          "Cụm từ": "존경을 받다",
+          "Dịch nghĩa": "nhận kính trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "존경을 받다",
+      "phrase_vi": "nhận kính trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-024",
+  "items": [
+    {
+      "id": "topik-intermediate-1406",
+      "ko": "똥",
+      "ko_original": "똥",
+      "vi": "phân, cứt (khẩu ngữ)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 580,
+        "number": 1406,
+        "original_values": {
+          "STT": 1406,
+          "Từ vựng": "똥",
+          "Nghĩa tiếng Việt": "phân, cứt (khẩu ngữ)",
+          "Cụm từ": "똥을 싸다",
+          "Dịch nghĩa": "đi đại tiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "똥을 싸다",
+      "phrase_vi": "đi đại tiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1407",
+      "ko": "뚜껑",
+      "ko_original": "뚜껑",
+      "vi": "nắp, vung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 581,
+        "number": 1407,
+        "original_values": {
+          "STT": 1407,
+          "Từ vựng": "뚜껑",
+          "Nghĩa tiếng Việt": "nắp, vung",
+          "Cụm từ": "뚜껑을 닫다",
+          "Dịch nghĩa": "đóng tấm bìa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뚜껑을 닫다",
+      "phrase_vi": "đóng tấm bìa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1408",
+      "ko": "뜰",
+      "ko_original": "뜰01",
+      "vi": "sân trống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 582,
+        "number": 1408,
+        "original_values": {
+          "STT": 1408,
+          "Từ vựng": "뜰01",
+          "Nghĩa tiếng Việt": "sân trống",
+          "Cụm từ": "뜰을 거닐다",
+          "Dịch nghĩa": "đi dạo trong sân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뜰을 거닐다",
+      "phrase_vi": "đi dạo trong sân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1409",
+      "ko": "뜻밖",
+      "ko_original": "뜻밖",
+      "vi": "bất ngờ, không ngờ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 583,
+        "number": 1409,
+        "original_values": {
+          "STT": 1409,
+          "Từ vựng": "뜻밖",
+          "Nghĩa tiếng Việt": "bất ngờ, không ngờ",
+          "Cụm từ": "뜻밖의 사실",
+          "Dịch nghĩa": "một sự thật bất ngờ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뜻밖의 사실",
+      "phrase_vi": "một sự thật bất ngờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1410",
+      "ko": "띠",
+      "ko_original": "띠01",
+      "vi": "thắt lưng, đai",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 584,
+        "number": 1410,
+        "original_values": {
+          "STT": 1410,
+          "Từ vựng": "띠01",
+          "Nghĩa tiếng Việt": "thắt lưng, đai",
+          "Cụm từ": "띠를 매다",
+          "Dịch nghĩa": "thắt đai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "띠를 매다",
+      "phrase_vi": "thắt đai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1411",
+      "ko": "띠",
+      "ko_original": "띠04",
+      "vi": "con giáp, tuổi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 585,
+        "number": 1411,
+        "original_values": {
+          "STT": 1411,
+          "Từ vựng": "띠04",
+          "Nghĩa tiếng Việt": "con giáp, tuổi",
+          "Cụm từ": "돼지띠",
+          "Dịch nghĩa": "tuổi Hợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "돼지띠",
+      "phrase_vi": "tuổi Hợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1412",
+      "ko": "량",
+      "ko_original": "량05",
+      "vi": "lượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 586,
+        "number": 1412,
+        "original_values": {
+          "STT": 1412,
+          "Từ vựng": "량05",
+          "Nghĩa tiếng Việt": "lượng",
+          "Cụm từ": "작업량",
+          "Dịch nghĩa": "số lượng công việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작업량",
+      "phrase_vi": "số lượng công việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1413",
+      "ko": "레몬",
+      "ko_original": "레몬",
+      "vi": "trái chanh, quả chanh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 587,
+        "number": 1413,
+        "original_values": {
+          "STT": 1413,
+          "Từ vựng": "레몬",
+          "Nghĩa tiếng Việt": "trái chanh, quả chanh",
+          "Cụm từ": "레몬을 먹다",
+          "Dịch nghĩa": "ăn trái chanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "레몬을 먹다",
+      "phrase_vi": "ăn trái chanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1414",
+      "ko": "렌즈",
+      "ko_original": "렌즈",
+      "vi": "kính áp tròng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 588,
+        "number": 1414,
+        "original_values": {
+          "STT": 1414,
+          "Từ vựng": "렌즈",
+          "Nghĩa tiếng Việt": "kính áp tròng",
+          "Cụm từ": "렌즈를 끼다",
+          "Dịch nghĩa": "đeo kính áp tròng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "렌즈를 끼다",
+      "phrase_vi": "đeo kính áp tròng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1415",
+      "ko": "렌터카",
+      "ko_original": "렌터카",
+      "vi": "xe ô tô thuê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 589,
+        "number": 1415,
+        "original_values": {
+          "STT": 1415,
+          "Từ vựng": "렌터카",
+          "Nghĩa tiếng Việt": "xe ô tô thuê",
+          "Cụm từ": "렌터카를 빌리다",
+          "Dịch nghĩa": "thuê xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "렌터카를 빌리다",
+      "phrase_vi": "thuê xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1416",
+      "ko": "로그인",
+      "ko_original": "로그인",
+      "vi": "đăng nhập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 590,
+        "number": 1416,
+        "original_values": {
+          "STT": 1416,
+          "Từ vựng": "로그인",
+          "Nghĩa tiếng Việt": "đăng nhập",
+          "Cụm từ": "로그인을 하다",
+          "Dịch nghĩa": "đăng nhập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "로그인을 하다",
+      "phrase_vi": "đăng nhập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1417",
+      "ko": "로봇",
+      "ko_original": "로봇",
+      "vi": "rô bốt, người máy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 591,
+        "number": 1417,
+        "original_values": {
+          "STT": 1417,
+          "Từ vựng": "로봇",
+          "Nghĩa tiếng Việt": "rô bốt, người máy",
+          "Cụm từ": "로봇 장난감",
+          "Dịch nghĩa": "những đồ chơi robot"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "로봇 장난감",
+      "phrase_vi": "những đồ chơi robot",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1418",
+      "ko": "리듬",
+      "ko_original": "리듬",
+      "vi": "nhịp, nhịp điệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 592,
+        "number": 1418,
+        "original_values": {
+          "STT": 1418,
+          "Từ vựng": "리듬",
+          "Nghĩa tiếng Việt": "nhịp, nhịp điệu",
+          "Cụm từ": "리듬에 맞추다",
+          "Dịch nghĩa": "nó đi theo nhịp điệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "리듬에 맞추다",
+      "phrase_vi": "nó đi theo nhịp điệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1419",
+      "ko": "리모컨",
+      "ko_original": "리모컨",
+      "vi": "cái điều khiển, rờ-mốt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 593,
+        "number": 1419,
+        "original_values": {
+          "STT": 1419,
+          "Từ vựng": "리모컨",
+          "Nghĩa tiếng Việt": "cái điều khiển, rờ-mốt",
+          "Cụm từ": "리모컨으로 켜다",
+          "Dịch nghĩa": "bật cái điều khiển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "리모컨으로 켜다",
+      "phrase_vi": "bật cái điều khiển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1420",
+      "ko": "리본",
+      "ko_original": "리본",
+      "vi": "dải ruy băng, nơ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 594,
+        "number": 1420,
+        "original_values": {
+          "STT": 1420,
+          "Từ vựng": "리본",
+          "Nghĩa tiếng Việt": "dải ruy băng, nơ",
+          "Cụm từ": "리본으로 묶다",
+          "Dịch nghĩa": "nó bị ràng buộc bằng băng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "리본으로 묶다",
+      "phrase_vi": "nó bị ràng buộc bằng băng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1421",
+      "ko": "마늘",
+      "ko_original": "마늘",
+      "vi": "tỏi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 595,
+        "number": 1421,
+        "original_values": {
+          "STT": 1421,
+          "Từ vựng": "마늘",
+          "Nghĩa tiếng Việt": "tỏi",
+          "Cụm từ": "마늘을 까다",
+          "Dịch nghĩa": "bóc vỏ tỏi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마늘을 까다",
+      "phrase_vi": "bóc vỏ tỏi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1422",
+      "ko": "마디",
+      "ko_original": "마디01",
+      "vi": "đốt, mắt (cây)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 596,
+        "number": 1422,
+        "original_values": {
+          "STT": 1422,
+          "Từ vựng": "마디01",
+          "Nghĩa tiếng Việt": "đốt, mắt (cây)",
+          "Cụm từ": "마디가 굵다",
+          "Dịch nghĩa": "mắt cây to"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마디가 굵다",
+      "phrase_vi": "mắt cây to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1423",
+      "ko": "마라톤",
+      "ko_original": "마라톤",
+      "vi": "marathon",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 597,
+        "number": 1423,
+        "original_values": {
+          "STT": 1423,
+          "Từ vựng": "마라톤",
+          "Nghĩa tiếng Việt": "marathon",
+          "Cụm từ": "마라톤을 완주하다",
+          "Dịch nghĩa": "kết thúc cuộc marathon"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마라톤을 완주하다",
+      "phrase_vi": "kết thúc cuộc marathon",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1424",
+      "ko": "마련",
+      "ko_original": "마련",
+      "vi": "chuẩn bị, thu xếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 598,
+        "number": 1424,
+        "original_values": {
+          "STT": 1424,
+          "Từ vựng": "마련",
+          "Nghĩa tiếng Việt": "chuẩn bị, thu xếp",
+          "Cụm từ": "학비 마련",
+          "Dịch nghĩa": "thu xếp học phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "학비 마련",
+      "phrase_vi": "thu xếp học phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1425",
+      "ko": "마루",
+      "ko_original": "마루03",
+      "vi": "sàn gỗ, hiên gỗ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 599,
+        "number": 1425,
+        "original_values": {
+          "STT": 1425,
+          "Từ vựng": "마루03",
+          "Nghĩa tiếng Việt": "sàn gỗ, hiên gỗ",
+          "Cụm từ": "마루에 앉다",
+          "Dịch nghĩa": "ngồi trên sàn gỗ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마루에 앉다",
+      "phrase_vi": "ngồi trên sàn gỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1426",
+      "ko": "마무리",
+      "ko_original": "마무리",
+      "vi": "sự hoàn tất, sự hoàn thành, sự kết thúc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 600,
+        "number": 1426,
+        "original_values": {
+          "STT": 1426,
+          "Từ vựng": "마무리",
+          "Nghĩa tiếng Việt": "sự hoàn tất, sự hoàn thành, sự kết thúc",
+          "Cụm từ": "마무리를 짓다",
+          "Dịch nghĩa": "sắp kết thúc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마무리를 짓다",
+      "phrase_vi": "sắp kết thúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1427",
+      "ko": "마사지",
+      "ko_original": "마사지",
+      "vi": "mát-xa, xoa bóp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 601,
+        "number": 1427,
+        "original_values": {
+          "STT": 1427,
+          "Từ vựng": "마사지",
+          "Nghĩa tiếng Việt": "mát-xa, xoa bóp",
+          "Cụm từ": "마사지를 받다",
+          "Dịch nghĩa": "được mát-xa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마사지를 받다",
+      "phrase_vi": "được mát-xa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1428",
+      "ko": "마약",
+      "ko_original": "마약",
+      "vi": "ma túy, thuốc phiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 602,
+        "number": 1428,
+        "original_values": {
+          "STT": 1428,
+          "Từ vựng": "마약",
+          "Nghĩa tiếng Việt": "ma túy, thuốc phiện",
+          "Cụm từ": "마약에 중독되다",
+          "Dịch nghĩa": "anh ta nghiện ma túy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마약에 중독되다",
+      "phrase_vi": "anh ta nghiện ma túy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1429",
+      "ko": "마우스",
+      "ko_original": "마우스02",
+      "vi": "chuột máy tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 603,
+        "number": 1429,
+        "original_values": {
+          "STT": 1429,
+          "Từ vựng": "마우스02",
+          "Nghĩa tiếng Việt": "chuột máy tính",
+          "Cụm từ": "마우스를 누르다",
+          "Dịch nghĩa": "ấn chuột máy tính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마우스를 누르다",
+      "phrase_vi": "ấn chuột máy tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1430",
+      "ko": "마음가짐",
+      "ko_original": "마음가짐",
+      "vi": "lòng quyết tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 604,
+        "number": 1430,
+        "original_values": {
+          "STT": 1430,
+          "Từ vựng": "마음가짐",
+          "Nghĩa tiếng Việt": "lòng quyết tâm",
+          "Cụm từ": "마음가짐을 가지다",
+          "Dịch nghĩa": "có lòng quyết tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "마음가짐을 가지다",
+      "phrase_vi": "có lòng quyết tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

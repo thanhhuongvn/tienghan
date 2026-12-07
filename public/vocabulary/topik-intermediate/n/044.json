@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-044",
+  "items": [
+    {
+      "id": "topik-intermediate-1906",
+      "ko": "새",
+      "ko_original": "새01",
+      "vi": "giữa lúc, trong khi, trong vòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1080,
+        "number": 1906,
+        "original_values": {
+          "STT": 1906,
+          "Từ vựng": "새01",
+          "Nghĩa tiếng Việt": "giữa lúc, trong khi, trong vòng",
+          "Cụm từ": "하루 새",
+          "Dịch nghĩa": "một ngày mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "하루 새",
+      "phrase_vi": "một ngày mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1907",
+      "ko": "새끼",
+      "ko_original": "새끼02",
+      "vi": "thú con",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1081,
+        "number": 1907,
+        "original_values": {
+          "STT": 1907,
+          "Từ vựng": "새끼02",
+          "Nghĩa tiếng Việt": "thú con",
+          "Cụm từ": "새끼를 낳다",
+          "Dịch nghĩa": "nó sinh con"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "새끼를 낳다",
+      "phrase_vi": "nó sinh con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1908",
+      "ko": "새엄마",
+      "ko_original": "새엄마",
+      "vi": "mẹ ghẻ, mẹ kế, dì ghẻ, mẹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1082,
+        "number": 1908,
+        "original_values": {
+          "STT": 1908,
+          "Từ vựng": "새엄마",
+          "Nghĩa tiếng Việt": "mẹ ghẻ, mẹ kế, dì ghẻ, mẹ",
+          "Cụm từ": "새엄마를 맞이하다",
+          "Dịch nghĩa": "chào mừng đến với mẹ mới của anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "새엄마를 맞이하다",
+      "phrase_vi": "chào mừng đến với mẹ mới của anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1909",
+      "ko": "새우",
+      "ko_original": "새우02",
+      "vi": "con tôm, con tép",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1083,
+        "number": 1909,
+        "original_values": {
+          "STT": 1909,
+          "Từ vựng": "새우02",
+          "Nghĩa tiếng Việt": "con tôm, con tép",
+          "Cụm từ": "새우를 먹다",
+          "Dịch nghĩa": "ăn con tôm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "새우를 먹다",
+      "phrase_vi": "ăn con tôm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1910",
+      "ko": "새집",
+      "ko_original": "새집01",
+      "vi": "nhà mới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1084,
+        "number": 1910,
+        "original_values": {
+          "STT": 1910,
+          "Từ vựng": "새집01",
+          "Nghĩa tiếng Việt": "nhà mới",
+          "Cụm từ": "새집으로 이사하다",
+          "Dịch nghĩa": "chuyển đến một ngôi nhà mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "새집으로 이사하다",
+      "phrase_vi": "chuyển đến một ngôi nhà mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1911",
+      "ko": "샌들",
+      "ko_original": "샌들",
+      "vi": "dép xăng-đan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1085,
+        "number": 1911,
+        "original_values": {
+          "STT": 1911,
+          "Từ vựng": "샌들",
+          "Nghĩa tiếng Việt": "dép xăng-đan",
+          "Cụm từ": "샌들을 신다",
+          "Dịch nghĩa": "mang dép xăng-đan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "샌들을 신다",
+      "phrase_vi": "mang dép xăng-đan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1912",
+      "ko": "생기",
+      "ko_original": "생기01",
+      "vi": "sinh khí, sức sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1086,
+        "number": 1912,
+        "original_values": {
+          "STT": 1912,
+          "Từ vựng": "생기01",
+          "Nghĩa tiếng Việt": "sinh khí, sức sống",
+          "Cụm từ": "생기가 넘치다",
+          "Dịch nghĩa": "nó đầy sự sống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생기가 넘치다",
+      "phrase_vi": "nó đầy sự sống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1913",
+      "ko": "생김새",
+      "ko_original": "생김새",
+      "vi": "diện mạo, dáng vẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1087,
+        "number": 1913,
+        "original_values": {
+          "STT": 1913,
+          "Từ vựng": "생김새",
+          "Nghĩa tiếng Việt": "diện mạo, dáng vẻ",
+          "Cụm từ": "생김새가 예쁘다",
+          "Dịch nghĩa": "có vẻ ngoài ưa nhìn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생김새가 예쁘다",
+      "phrase_vi": "có vẻ ngoài ưa nhìn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1914",
+      "ko": "생년월일",
+      "ko_original": "생년월일",
+      "vi": "ngày tháng năm sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1088,
+        "number": 1914,
+        "original_values": {
+          "STT": 1914,
+          "Từ vựng": "생년월일",
+          "Nghĩa tiếng Việt": "ngày tháng năm sinh",
+          "Cụm từ": "생년월일을 기록하다",
+          "Dịch nghĩa": "ghi lại ngày tháng năm sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생년월일을 기록하다",
+      "phrase_vi": "ghi lại ngày tháng năm sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1915",
+      "ko": "생략",
+      "ko_original": "생략",
+      "vi": "lược bỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1089,
+        "number": 1915,
+        "original_values": {
+          "STT": 1915,
+          "Từ vựng": "생략",
+          "Nghĩa tiếng Việt": "lược bỏ",
+          "Cụm từ": "생략을 하다",
+          "Dịch nghĩa": "lược bỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생략을 하다",
+      "phrase_vi": "lược bỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1916",
+      "ko": "생머리",
+      "ko_original": "생머리02",
+      "vi": "tóc thẳng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1090,
+        "number": 1916,
+        "original_values": {
+          "STT": 1916,
+          "Từ vựng": "생머리02",
+          "Nghĩa tiếng Việt": "tóc thẳng",
+          "Cụm từ": "생머리를 빗다",
+          "Dịch nghĩa": "chải tóc thẳng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생머리를 빗다",
+      "phrase_vi": "chải tóc thẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1917",
+      "ko": "생명",
+      "ko_original": "생명",
+      "vi": "sinh mệnh, sinh mạng, mạng sống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1091,
+        "number": 1917,
+        "original_values": {
+          "STT": 1917,
+          "Từ vựng": "생명",
+          "Nghĩa tiếng Việt": "sinh mệnh, sinh mạng, mạng sống",
+          "Cụm từ": "생명을 건지다",
+          "Dịch nghĩa": "nó cứu mạng người"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생명을 건지다",
+      "phrase_vi": "nó cứu mạng người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1918",
+      "ko": "생방송",
+      "ko_original": "생방송",
+      "vi": "truyền hình trực tiếp, tường thuật trực tiếp, tiếp sóng trực tiếp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1092,
+        "number": 1918,
+        "original_values": {
+          "STT": 1918,
+          "Từ vựng": "생방송",
+          "Nghĩa tiếng Việt": "truyền hình trực tiếp, tường thuật trực tiếp, tiếp sóng trực tiếp",
+          "Cụm từ": "생방송으로 방영되다",
+          "Dịch nghĩa": "nó được phát trực tiếp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생방송으로 방영되다",
+      "phrase_vi": "nó được phát trực tiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1919",
+      "ko": "생산",
+      "ko_original": "생산",
+      "vi": "việc sản xuất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1093,
+        "number": 1919,
+        "original_values": {
+          "STT": 1919,
+          "Từ vựng": "생산",
+          "Nghĩa tiếng Việt": "việc sản xuất",
+          "Cụm từ": "대량 생산",
+          "Dịch nghĩa": "sản xuất hàng loạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대량 생산",
+      "phrase_vi": "sản xuất hàng loạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1920",
+      "ko": "생존",
+      "ko_original": "생존",
+      "vi": "sự sinh tồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1094,
+        "number": 1920,
+        "original_values": {
+          "STT": 1920,
+          "Từ vựng": "생존",
+          "Nghĩa tiếng Việt": "sự sinh tồn",
+          "Cụm từ": "생존을 위협하다",
+          "Dịch nghĩa": "chúng đe dọa sự sống còn của chúng ta"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생존을 위협하다",
+      "phrase_vi": "chúng đe dọa sự sống còn của chúng ta",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1921",
+      "ko": "생활비",
+      "ko_original": "생활비",
+      "vi": "phí sinh hoạt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1095,
+        "number": 1921,
+        "original_values": {
+          "STT": 1921,
+          "Từ vựng": "생활비",
+          "Nghĩa tiếng Việt": "phí sinh hoạt",
+          "Cụm từ": "생활비를 벌다",
+          "Dịch nghĩa": "kiếm sống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생활비를 벌다",
+      "phrase_vi": "kiếm sống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1922",
+      "ko": "생활용품",
+      "ko_original": "생활용품",
+      "vi": "đồ dùng trong sinh hoạt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1096,
+        "number": 1922,
+        "original_values": {
+          "STT": 1922,
+          "Từ vựng": "생활용품",
+          "Nghĩa tiếng Việt": "đồ dùng trong sinh hoạt",
+          "Cụm từ": "생활용품을 구입하다",
+          "Dịch nghĩa": "mua đồ dùng trong sinh hoạt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "생활용품을 구입하다",
+      "phrase_vi": "mua đồ dùng trong sinh hoạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1923",
+      "ko": "샴푸",
+      "ko_original": "샴푸",
+      "vi": "dầu gội đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1097,
+        "number": 1923,
+        "original_values": {
+          "STT": 1923,
+          "Từ vựng": "샴푸",
+          "Nghĩa tiếng Việt": "dầu gội đầu",
+          "Cụm từ": "샴푸로 머리를 감다",
+          "Dịch nghĩa": "bọc đầu bằng dầu gội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "샴푸로 머리를 감다",
+      "phrase_vi": "bọc đầu bằng dầu gội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1924",
+      "ko": "서",
+      "ko_original": "서06",
+      "vi": "hướng tây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1098,
+        "number": 1924,
+        "original_values": {
+          "STT": 1924,
+          "Từ vựng": "서06",
+          "Nghĩa tiếng Việt": "hướng tây",
+          "Cụm từ": "서로 이동하다",
+          "Dịch nghĩa": "di chuyển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서로 이동하다",
+      "phrase_vi": "di chuyển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1925",
+      "ko": "서명",
+      "ko_original": "서명03",
+      "vi": "việc ký tên, chữ ký",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1099,
+        "number": 1925,
+        "original_values": {
+          "STT": 1925,
+          "Từ vựng": "서명03",
+          "Nghĩa tiếng Việt": "việc ký tên, chữ ký",
+          "Cụm từ": "서명을 받다",
+          "Dịch nghĩa": "nhận được chữ ký của anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서명을 받다",
+      "phrase_vi": "nhận được chữ ký của anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1926",
+      "ko": "서부",
+      "ko_original": "서부01",
+      "vi": "miền Tây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1100,
+        "number": 1926,
+        "original_values": {
+          "STT": 1926,
+          "Từ vựng": "서부01",
+          "Nghĩa tiếng Việt": "miền Tây",
+          "Cụm từ": "서부 지역",
+          "Dịch nghĩa": "khu vực Tây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서부 지역",
+      "phrase_vi": "khu vực Tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1927",
+      "ko": "서양인",
+      "ko_original": "서양인",
+      "vi": "người phương Tây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1101,
+        "number": 1927,
+        "original_values": {
+          "STT": 1927,
+          "Từ vựng": "서양인",
+          "Nghĩa tiếng Việt": "người phương Tây",
+          "Cụm từ": "동양인과 서양인",
+          "Dịch nghĩa": "người phương Đông và người phương Tây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동양인과 서양인",
+      "phrase_vi": "người phương Đông và người phương Tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1928",
+      "ko": "서적",
+      "ko_original": "서적02",
+      "vi": "sách, ấn phẩm (nói chung)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1102,
+        "number": 1928,
+        "original_values": {
+          "STT": 1928,
+          "Từ vựng": "서적02",
+          "Nghĩa tiếng Việt": "sách, ấn phẩm (nói chung)",
+          "Cụm từ": "서적을 읽다",
+          "Dịch nghĩa": "đọc sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서적을 읽다",
+      "phrase_vi": "đọc sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1929",
+      "ko": "석유",
+      "ko_original": "석유01",
+      "vi": "dầu mỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1103,
+        "number": 1929,
+        "original_values": {
+          "STT": 1929,
+          "Từ vựng": "석유01",
+          "Nghĩa tiếng Việt": "dầu mỏ",
+          "Cụm từ": "석유 산업",
+          "Dịch nghĩa": "ngành dầu mỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "석유 산업",
+      "phrase_vi": "ngành dầu mỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1930",
+      "ko": "선",
+      "ko_original": "선14",
+      "vi": "đường, nét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1104,
+        "number": 1930,
+        "original_values": {
+          "STT": 1930,
+          "Từ vựng": "선14",
+          "Nghĩa tiếng Việt": "đường, nét",
+          "Cụm từ": "선을 긋다",
+          "Dịch nghĩa": "kẻ một đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "선을 긋다",
+      "phrase_vi": "kẻ một đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

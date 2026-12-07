@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-058",
+  "items": [
+    {
+      "id": "topik-intermediate-2257",
+      "ko": "액자",
+      "ko_original": "액자01",
+      "vi": "khung ảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1431,
+        "number": 2257,
+        "original_values": {
+          "STT": 2257,
+          "Từ vựng": "액자01",
+          "Nghĩa tiếng Việt": "khung ảnh",
+          "Cụm từ": "액자를 걸다",
+          "Dịch nghĩa": "treo khung ảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "액자를 걸다",
+      "phrase_vi": "treo khung ảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2258",
+      "ko": "야간",
+      "ko_original": "야간",
+      "vi": "ban đêm, đêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1432,
+        "number": 2258,
+        "original_values": {
+          "STT": 2258,
+          "Từ vựng": "야간",
+          "Nghĩa tiếng Việt": "ban đêm, đêm",
+          "Cụm từ": "야간 근무",
+          "Dịch nghĩa": "làm việc đêm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야간 근무",
+      "phrase_vi": "làm việc đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2259",
+      "ko": "야경",
+      "ko_original": "야경02",
+      "vi": "cảnh đêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1433,
+        "number": 2259,
+        "original_values": {
+          "STT": 2259,
+          "Từ vựng": "야경02",
+          "Nghĩa tiếng Việt": "cảnh đêm",
+          "Cụm từ": "야경을 감상하다",
+          "Dịch nghĩa": "ngưỡng mộ cảnh quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야경을 감상하다",
+      "phrase_vi": "ngưỡng mộ cảnh quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2260",
+      "ko": "야근",
+      "ko_original": "야근",
+      "vi": "làm đêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1434,
+        "number": 2260,
+        "original_values": {
+          "STT": 2260,
+          "Từ vựng": "야근",
+          "Nghĩa tiếng Việt": "làm đêm",
+          "Cụm từ": "야근을 하다",
+          "Dịch nghĩa": "làm đêm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야근을 하다",
+      "phrase_vi": "làm đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2261",
+      "ko": "야단",
+      "ko_original": "야단01",
+      "vi": "ồn ào, làm ầm lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1435,
+        "number": 2261,
+        "original_values": {
+          "STT": 2261,
+          "Từ vựng": "야단01",
+          "Nghĩa tiếng Việt": "ồn ào, làm ầm lên",
+          "Cụm từ": "야단을 떨다",
+          "Dịch nghĩa": "làm ầm ĩ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야단을 떨다",
+      "phrase_vi": "làm ầm ĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2262",
+      "ko": "야외",
+      "ko_original": "야외",
+      "vi": "vùng ven, vùng ngoại ô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1436,
+        "number": 2262,
+        "original_values": {
+          "STT": 2262,
+          "Từ vựng": "야외",
+          "Nghĩa tiếng Việt": "vùng ven, vùng ngoại ô",
+          "Cụm từ": "야외로 나가다",
+          "Dịch nghĩa": "ra ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야외로 나가다",
+      "phrase_vi": "ra ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2263",
+      "ko": "약도",
+      "ko_original": "약도",
+      "vi": "lược đồ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1437,
+        "number": 2263,
+        "original_values": {
+          "STT": 2263,
+          "Từ vựng": "약도",
+          "Nghĩa tiếng Việt": "lược đồ",
+          "Cụm từ": "약도를 그리다",
+          "Dịch nghĩa": "vẽ lược đồ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약도를 그리다",
+      "phrase_vi": "vẽ lược đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2264",
+      "ko": "약점",
+      "ko_original": "약점01",
+      "vi": "nhược điểm, điểm yếu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1438,
+        "number": 2264,
+        "original_values": {
+          "STT": 2264,
+          "Từ vựng": "약점01",
+          "Nghĩa tiếng Việt": "nhược điểm, điểm yếu",
+          "Cụm từ": "약점을 잡다",
+          "Dịch nghĩa": "bắt nhược điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약점을 잡다",
+      "phrase_vi": "bắt nhược điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2265",
+      "ko": "약품",
+      "ko_original": "약품",
+      "vi": "dược phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1439,
+        "number": 2265,
+        "original_values": {
+          "STT": 2265,
+          "Từ vựng": "약품",
+          "Nghĩa tiếng Việt": "dược phẩm",
+          "Cụm từ": "약품을 구입하다",
+          "Dịch nghĩa": "mua dược phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약품을 구입하다",
+      "phrase_vi": "mua dược phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2266",
+      "ko": "약혼",
+      "ko_original": "약혼",
+      "vi": "sự đính hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1440,
+        "number": 2266,
+        "original_values": {
+          "STT": 2266,
+          "Từ vựng": "약혼",
+          "Nghĩa tiếng Việt": "sự đính hôn",
+          "Cụm từ": "약혼을 발표하다",
+          "Dịch nghĩa": "báo sự đính hôn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약혼을 발표하다",
+      "phrase_vi": "báo sự đính hôn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2267",
+      "ko": "약혼녀",
+      "ko_original": "약혼녀",
+      "vi": "phụ nữ đã đính hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1441,
+        "number": 2267,
+        "original_values": {
+          "STT": 2267,
+          "Từ vựng": "약혼녀",
+          "Nghĩa tiếng Việt": "phụ nữ đã đính hôn",
+          "Cụm từ": "약혼녀와 헤어지다",
+          "Dịch nghĩa": "chia tay hôn thê của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약혼녀와 헤어지다",
+      "phrase_vi": "chia tay hôn thê của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2268",
+      "ko": "약혼자",
+      "ko_original": "약혼자01",
+      "vi": "người đã đính hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1442,
+        "number": 2268,
+        "original_values": {
+          "STT": 2268,
+          "Từ vựng": "약혼자01",
+          "Nghĩa tiếng Việt": "người đã đính hôn",
+          "Cụm từ": "약혼자를 소개하다",
+          "Dịch nghĩa": "giới thiệu hôn thê của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "약혼자를 소개하다",
+      "phrase_vi": "giới thiệu hôn thê của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2269",
+      "ko": "얌전",
+      "ko_original": "얌전",
+      "vi": "ngoan ngoãn, dịu dàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1443,
+        "number": 2269,
+        "original_values": {
+          "STT": 2269,
+          "Từ vựng": "얌전",
+          "Nghĩa tiếng Việt": "ngoan ngoãn, dịu dàng",
+          "Cụm từ": "얌전을 떨다",
+          "Dịch nghĩa": "làm ra vẻ ngoan ngoãn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "얌전을 떨다",
+      "phrase_vi": "làm ra vẻ ngoan ngoãn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2270",
+      "ko": "양",
+      "ko_original": "양05",
+      "vi": "cừu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1444,
+        "number": 2270,
+        "original_values": {
+          "STT": 2270,
+          "Từ vựng": "양05",
+          "Nghĩa tiếng Việt": "cừu",
+          "Cụm từ": "양 한 마리",
+          "Dịch nghĩa": "một con cừu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양 한 마리",
+      "phrase_vi": "một con cừu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2271",
+      "ko": "양",
+      "ko_original": "양20",
+      "vi": "lượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1445,
+        "number": 2271,
+        "original_values": {
+          "STT": 2271,
+          "Từ vựng": "양20",
+          "Nghĩa tiếng Việt": "lượng",
+          "Cụm từ": "양이 많다",
+          "Dịch nghĩa": "có nhiều lượng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양이 많다",
+      "phrase_vi": "có nhiều lượng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2272",
+      "ko": "양국",
+      "ko_original": "양국01",
+      "vi": "hai quốc gia, hai nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1446,
+        "number": 2272,
+        "original_values": {
+          "STT": 2272,
+          "Từ vựng": "양국01",
+          "Nghĩa tiếng Việt": "hai quốc gia, hai nước",
+          "Cụm từ": "양국이 교류하다",
+          "Dịch nghĩa": "hai nước giao dịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양국이 교류하다",
+      "phrase_vi": "hai nước giao dịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2273",
+      "ko": "양념",
+      "ko_original": "양념",
+      "vi": "gia vị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1447,
+        "number": 2273,
+        "original_values": {
+          "STT": 2273,
+          "Từ vựng": "양념",
+          "Nghĩa tiếng Việt": "gia vị",
+          "Cụm từ": "양념을 섞다",
+          "Dịch nghĩa": "trộn khoai tây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양념을 섞다",
+      "phrase_vi": "trộn khoai tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2274",
+      "ko": "양력",
+      "ko_original": "양력02",
+      "vi": "dương lịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1448,
+        "number": 2274,
+        "original_values": {
+          "STT": 2274,
+          "Từ vựng": "양력02",
+          "Nghĩa tiếng Việt": "dương lịch",
+          "Cụm từ": "양력과 음력",
+          "Dịch nghĩa": "sức mạnh và âm thanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양력과 음력",
+      "phrase_vi": "sức mạnh và âm thanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2275",
+      "ko": "양배추",
+      "ko_original": "양배추",
+      "vi": "bắp cải",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1449,
+        "number": 2275,
+        "original_values": {
+          "STT": 2275,
+          "Từ vựng": "양배추",
+          "Nghĩa tiếng Việt": "bắp cải",
+          "Cụm từ": "양배추를 먹다",
+          "Dịch nghĩa": "ăn bắp cải"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양배추를 먹다",
+      "phrase_vi": "ăn bắp cải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2276",
+      "ko": "양보",
+      "ko_original": "양보03",
+      "vi": "nhường, nhượng bộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1450,
+        "number": 2276,
+        "original_values": {
+          "STT": 2276,
+          "Từ vựng": "양보03",
+          "Nghĩa tiếng Việt": "nhường, nhượng bộ",
+          "Cụm từ": "자리 양보",
+          "Dịch nghĩa": "nhường chỗ ngồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자리 양보",
+      "phrase_vi": "nhường chỗ ngồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2277",
+      "ko": "양산",
+      "ko_original": "양산05",
+      "vi": "dù che nắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1451,
+        "number": 2277,
+        "original_values": {
+          "STT": 2277,
+          "Từ vựng": "양산05",
+          "Nghĩa tiếng Việt": "dù che nắng",
+          "Cụm từ": "양산을 쓰다",
+          "Dịch nghĩa": "che dù"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양산을 쓰다",
+      "phrase_vi": "che dù",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2278",
+      "ko": "양식",
+      "ko_original": "양식04",
+      "vi": "mẫu, biểu mẫu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1452,
+        "number": 2278,
+        "original_values": {
+          "STT": 2278,
+          "Từ vựng": "양식04",
+          "Nghĩa tiếng Việt": "mẫu, biểu mẫu",
+          "Cụm từ": "양식에 맞추다",
+          "Dịch nghĩa": "làm theo mẫu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양식에 맞추다",
+      "phrase_vi": "làm theo mẫu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2279",
+      "ko": "양심",
+      "ko_original": "양심02",
+      "vi": "lương tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1453,
+        "number": 2279,
+        "original_values": {
+          "STT": 2279,
+          "Từ vựng": "양심02",
+          "Nghĩa tiếng Việt": "lương tâm",
+          "Cụm từ": "양심에 찔리다",
+          "Dịch nghĩa": "bị đâm vào lương tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양심에 찔리다",
+      "phrase_vi": "bị đâm vào lương tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2280",
+      "ko": "양옆",
+      "ko_original": "양옆",
+      "vi": "hai bên lề, hai bên mép",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1454,
+        "number": 2280,
+        "original_values": {
+          "STT": 2280,
+          "Từ vựng": "양옆",
+          "Nghĩa tiếng Việt": "hai bên lề, hai bên mép",
+          "Cụm từ": "양옆에 앉다",
+          "Dịch nghĩa": "ngồi ở hai bên lề"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양옆에 앉다",
+      "phrase_vi": "ngồi ở hai bên lề",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2281",
+      "ko": "양쪽",
+      "ko_original": "양쪽",
+      "vi": "hai bên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1455,
+        "number": 2281,
+        "original_values": {
+          "STT": 2281,
+          "Từ vựng": "양쪽",
+          "Nghĩa tiếng Việt": "hai bên",
+          "Cụm từ": "양쪽 뺨",
+          "Dịch nghĩa": "cả hai bên của hàng rào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "양쪽 뺨",
+      "phrase_vi": "cả hai bên của hàng rào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

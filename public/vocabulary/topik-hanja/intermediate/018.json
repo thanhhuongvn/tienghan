@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-018",
+  "items": [
+    {
+      "id": "topik-hanja-580",
+      "ko": "보상",
+      "ko_original": "보상01",
+      "vi": "sự đền đáp, thưởng công",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 581,
+        "number": 580,
+        "original_values": {
+          "STT": 580,
+          "Từ vựng": "보상01",
+          "Chữ Hán": "報償",
+          "Âm Hán–Việt": "báo thường",
+          "Nghĩa tiếng Việt": "sự đền đáp, thưởng công",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1697
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "報償",
+      "han_viet": "báo thường",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-581",
+      "ko": "보석",
+      "ko_original": "보석04",
+      "vi": "đá quý",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 582,
+        "number": 581,
+        "original_values": {
+          "STT": 581,
+          "Từ vựng": "보석04",
+          "Chữ Hán": "寶石",
+          "Âm Hán–Việt": "bảo thạch",
+          "Nghĩa tiếng Việt": "đá quý",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1698
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "寶石",
+      "han_viet": "bảo thạch",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-582",
+      "ko": "보수",
+      "ko_original": "보수09",
+      "vi": "tiền công, vật trả công",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 583,
+        "number": 582,
+        "original_values": {
+          "STT": 582,
+          "Từ vựng": "보수09",
+          "Chữ Hán": "報酬",
+          "Âm Hán–Việt": "báo thù",
+          "Nghĩa tiếng Việt": "tiền công, vật trả công",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1699
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "報酬",
+      "han_viet": "báo thù",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-583",
+      "ko": "보안",
+      "ko_original": "보안01",
+      "vi": "bảo an",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 584,
+        "number": 583,
+        "original_values": {
+          "STT": 583,
+          "Từ vựng": "보안01",
+          "Chữ Hán": "保安",
+          "Âm Hán–Việt": "bảo an",
+          "Nghĩa tiếng Việt": "bảo an",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1700
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "保安",
+      "han_viet": "bảo an",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-584",
+      "ko": "보완",
+      "ko_original": "보완",
+      "vi": "sự hoàn thiện",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 585,
+        "number": 584,
+        "original_values": {
+          "STT": 584,
+          "Từ vựng": "보완",
+          "Chữ Hán": "補完",
+          "Âm Hán–Việt": "bổ hoàn",
+          "Nghĩa tiếng Việt": "sự hoàn thiện",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1701
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "補完",
+      "han_viet": "bổ hoàn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-585",
+      "ko": "보장",
+      "ko_original": "보장01",
+      "vi": "sự bảo đảm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 586,
+        "number": 585,
+        "original_values": {
+          "STT": 585,
+          "Từ vựng": "보장01",
+          "Chữ Hán": "保障",
+          "Âm Hán–Việt": "bảo chướng",
+          "Nghĩa tiếng Việt": "sự bảo đảm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1702
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "保障",
+      "han_viet": "bảo chướng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-586",
+      "ko": "보전",
+      "ko_original": "보전03",
+      "vi": "sự bảo tồn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 587,
+        "number": 586,
+        "original_values": {
+          "STT": 586,
+          "Từ vựng": "보전03",
+          "Chữ Hán": "保全",
+          "Âm Hán–Việt": "bảo toàn",
+          "Nghĩa tiếng Việt": "sự bảo tồn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1703
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "保全",
+      "han_viet": "bảo toàn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-587",
+      "ko": "보조",
+      "ko_original": "보조02",
+      "vi": "sự hỗ trợ, sự bổ trợ, sự giúp đỡ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 588,
+        "number": 587,
+        "original_values": {
+          "STT": 587,
+          "Từ vựng": "보조02",
+          "Chữ Hán": "補助",
+          "Âm Hán–Việt": "bổ trợ",
+          "Nghĩa tiếng Việt": "sự hỗ trợ, sự bổ trợ, sự giúp đỡ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1704
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "補助",
+      "han_viet": "bổ trợ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-588",
+      "ko": "보존",
+      "ko_original": "보존",
+      "vi": "bảo quản, bảo tồn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 589,
+        "number": 588,
+        "original_values": {
+          "STT": 588,
+          "Từ vựng": "보존",
+          "Chữ Hán": "保存",
+          "Âm Hán–Việt": "bảo tồn",
+          "Nghĩa tiếng Việt": "bảo quản, bảo tồn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1705
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "保存",
+      "han_viet": "bảo tồn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-589",
+      "ko": "보충",
+      "ko_original": "보충",
+      "vi": "sự bổ sung",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 590,
+        "number": 589,
+        "original_values": {
+          "STT": 589,
+          "Từ vựng": "보충",
+          "Chữ Hán": "補充",
+          "Âm Hán–Việt": "bổ sung",
+          "Nghĩa tiếng Việt": "sự bổ sung",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1706
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "補充",
+      "han_viet": "bổ sung",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-591",
+      "ko": "보험",
+      "ko_original": "보험",
+      "vi": "bảo hiểm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 592,
+        "number": 591,
+        "original_values": {
+          "STT": 591,
+          "Từ vựng": "보험",
+          "Chữ Hán": "保險",
+          "Âm Hán–Việt": "bảo hiểm",
+          "Nghĩa tiếng Việt": "bảo hiểm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1708
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "保險",
+      "han_viet": "bảo hiểm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-592",
+      "ko": "보호",
+      "ko_original": "보호01",
+      "vi": "bảo vệ, bảo hộ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 593,
+        "number": 592,
+        "original_values": {
+          "STT": 592,
+          "Từ vựng": "보호01",
+          "Chữ Hán": "保護",
+          "Âm Hán–Việt": "bảo hộ",
+          "Nghĩa tiếng Việt": "bảo vệ, bảo hộ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1709
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "保護",
+      "han_viet": "bảo hộ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-593",
+      "ko": "복도",
+      "ko_original": "복도04",
+      "vi": "hành lang",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 594,
+        "number": 593,
+        "original_values": {
+          "STT": 593,
+          "Từ vựng": "복도04",
+          "Chữ Hán": "複道",
+          "Âm Hán–Việt": "phức đạo",
+          "Nghĩa tiếng Việt": "hành lang",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1711
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "複道",
+      "han_viet": "phức đạo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-594",
+      "ko": "복사",
+      "ko_original": "복사09",
+      "vi": "sự copy",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 595,
+        "number": 594,
+        "original_values": {
+          "STT": 594,
+          "Từ vựng": "복사09",
+          "Chữ Hán": "複寫",
+          "Âm Hán–Việt": "phức tả",
+          "Nghĩa tiếng Việt": "sự copy",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1712
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "複寫",
+      "han_viet": "phức tả",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-595",
+      "ko": "복수",
+      "ko_original": "복수03",
+      "vi": "sự phục thù, sự trả thù, sự báo thù",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 596,
+        "number": 595,
+        "original_values": {
+          "STT": 595,
+          "Từ vựng": "복수03",
+          "Chữ Hán": "復讐",
+          "Âm Hán–Việt": "phục thù",
+          "Nghĩa tiếng Việt": "sự phục thù, sự trả thù, sự báo thù",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1714
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "復讐",
+      "han_viet": "phục thù",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-597",
+      "ko": "복용",
+      "ko_original": "복용01",
+      "vi": "dùng thuốc, uống thuốc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 598,
+        "number": 597,
+        "original_values": {
+          "STT": 597,
+          "Từ vựng": "복용01",
+          "Chữ Hán": "服用",
+          "Âm Hán–Việt": "phục dụng",
+          "Nghĩa tiếng Việt": "dùng thuốc, uống thuốc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1716
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "服用",
+      "han_viet": "phục dụng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-598",
+      "ko": "복통",
+      "ko_original": "복통",
+      "vi": "đau bụng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 599,
+        "number": 598,
+        "original_values": {
+          "STT": 598,
+          "Từ vựng": "복통",
+          "Chữ Hán": "腹痛",
+          "Âm Hán–Việt": "phúc thống",
+          "Nghĩa tiếng Việt": "đau bụng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1717
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "腹痛",
+      "han_viet": "phúc thống",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-599",
+      "ko": "본능",
+      "ko_original": "본능",
+      "vi": "bản năng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 600,
+        "number": 599,
+        "original_values": {
+          "STT": 599,
+          "Từ vựng": "본능",
+          "Chữ Hán": "本能",
+          "Âm Hán–Việt": "bản năng",
+          "Nghĩa tiếng Việt": "bản năng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1719
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "本能",
+      "han_viet": "bản năng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-600",
+      "ko": "본래",
+      "ko_original": "본래",
+      "vi": "vốn dĩ, từ đầu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 601,
+        "number": 600,
+        "original_values": {
+          "STT": 600,
+          "Từ vựng": "본래",
+          "Chữ Hán": "本來",
+          "Âm Hán–Việt": "bản lai",
+          "Nghĩa tiếng Việt": "vốn dĩ, từ đầu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1720
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "本來",
+      "han_viet": "bản lai",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-601",
+      "ko": "본부",
+      "ko_original": "본부03",
+      "vi": "trụ sở chính",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 602,
+        "number": 601,
+        "original_values": {
+          "STT": 601,
+          "Từ vựng": "본부03",
+          "Chữ Hán": "本部",
+          "Âm Hán–Việt": "bản bộ",
+          "Nghĩa tiếng Việt": "trụ sở chính",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1721
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "本部",
+      "han_viet": "bản bộ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-602",
+      "ko": "본인",
+      "ko_original": "본인",
+      "vi": "chính bản thân, đương sự",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 603,
+        "number": 602,
+        "original_values": {
+          "STT": 602,
+          "Từ vựng": "본인",
+          "Chữ Hán": "本人",
+          "Âm Hán–Việt": "bản nhân",
+          "Nghĩa tiếng Việt": "chính bản thân, đương sự",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1722
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "本人",
+      "han_viet": "bản nhân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-603",
+      "ko": "본질",
+      "ko_original": "본질02",
+      "vi": "bản chất",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 604,
+        "number": 603,
+        "original_values": {
+          "STT": 603,
+          "Từ vựng": "본질02",
+          "Chữ Hán": "本質",
+          "Âm Hán–Việt": "bản chất",
+          "Nghĩa tiếng Việt": "bản chất",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1723
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "本質",
+      "han_viet": "bản chất",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-604",
+      "ko": "봉사",
+      "ko_original": "봉사03",
+      "vi": "tình nguyện, phục vụ cộng đồng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 605,
+        "number": 604,
+        "original_values": {
+          "STT": 604,
+          "Từ vựng": "봉사03",
+          "Chữ Hán": "奉仕",
+          "Âm Hán–Việt": "phụng sĩ",
+          "Nghĩa tiếng Việt": "tình nguyện, phục vụ cộng đồng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1728
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "奉仕",
+      "han_viet": "phụng sĩ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-605",
+      "ko": "봉지",
+      "ko_original": "봉지06",
+      "vi": "bao, túi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 606,
+        "number": 605,
+        "original_values": {
+          "STT": 605,
+          "Từ vựng": "봉지06",
+          "Chữ Hán": "封紙",
+          "Âm Hán–Việt": "phong chỉ",
+          "Nghĩa tiếng Việt": "bao, túi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1729
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "封紙",
+      "han_viet": "phong chỉ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-607",
+      "ko": "부근",
+      "ko_original": "부근03",
+      "vi": "phụ cận",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 608,
+        "number": 607,
+        "original_values": {
+          "STT": 607,
+          "Từ vựng": "부근03",
+          "Chữ Hán": "附近",
+          "Âm Hán–Việt": "phụ cận",
+          "Nghĩa tiếng Việt": "phụ cận",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1732
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "附近",
+      "han_viet": "phụ cận",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

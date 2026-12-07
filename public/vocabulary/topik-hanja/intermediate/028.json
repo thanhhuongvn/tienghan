@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-028",
+  "items": [
+    {
+      "id": "topik-hanja-921",
+      "ko": "신부",
+      "ko_original": "신부04",
+      "vi": "linh mục",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 922,
+        "number": 921,
+        "original_values": {
+          "STT": 921,
+          "Từ vựng": "신부04",
+          "Chữ Hán": "神父",
+          "Âm Hán–Việt": "thần phụ",
+          "Nghĩa tiếng Việt": "linh mục",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2158
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "神父",
+      "han_viet": "thần phụ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-923",
+      "ko": "신분",
+      "ko_original": "신분02",
+      "vi": "thân phận",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 924,
+        "number": 923,
+        "original_values": {
+          "STT": 923,
+          "Từ vựng": "신분02",
+          "Chữ Hán": "身分",
+          "Âm Hán–Việt": "thân phận",
+          "Nghĩa tiếng Việt": "thân phận",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2159
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "身分",
+      "han_viet": "thân phận",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-924",
+      "ko": "신비",
+      "ko_original": "신비02",
+      "vi": "sự thần bí, việc thần bí",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 925,
+        "number": 924,
+        "original_values": {
+          "STT": 924,
+          "Từ vựng": "신비02",
+          "Chữ Hán": "神祕",
+          "Âm Hán–Việt": "thần bí",
+          "Nghĩa tiếng Việt": "sự thần bí, việc thần bí",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2160
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "神祕",
+      "han_viet": "thần bí",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-925",
+      "ko": "신사",
+      "ko_original": "신사16",
+      "vi": "ông",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 926,
+        "number": 925,
+        "original_values": {
+          "STT": 925,
+          "Từ vựng": "신사16",
+          "Chữ Hán": "紳士",
+          "Âm Hán–Việt": "thân sĩ",
+          "Nghĩa tiếng Việt": "ông",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2161
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "紳士",
+      "han_viet": "thân sĩ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-926",
+      "ko": "신세",
+      "ko_original": "신세02",
+      "vi": "số phận, hoàn cảnh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 927,
+        "number": 926,
+        "original_values": {
+          "STT": 926,
+          "Từ vựng": "신세02",
+          "Chữ Hán": "身世",
+          "Âm Hán–Việt": "thân thế",
+          "Nghĩa tiếng Việt": "số phận, hoàn cảnh",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2163
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "身世",
+      "han_viet": "thân thế",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-927",
+      "ko": "신앙",
+      "ko_original": "신앙",
+      "vi": "tín ngưỡng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 928,
+        "number": 927,
+        "original_values": {
+          "STT": 927,
+          "Từ vựng": "신앙",
+          "Chữ Hán": "信仰",
+          "Âm Hán–Việt": "tín ngưỡng",
+          "Nghĩa tiếng Việt": "tín ngưỡng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2165
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "信仰",
+      "han_viet": "tín ngưỡng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-928",
+      "ko": "신용",
+      "ko_original": "신용01",
+      "vi": "tín nhiệm, lòng tin, độ tín nhiệm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 929,
+        "number": 928,
+        "original_values": {
+          "STT": 928,
+          "Từ vựng": "신용01",
+          "Chữ Hán": "信用",
+          "Âm Hán–Việt": "tín dụng",
+          "Nghĩa tiếng Việt": "tín nhiệm, lòng tin, độ tín nhiệm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2166
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "信用",
+      "han_viet": "tín dụng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-929",
+      "ko": "신입",
+      "ko_original": "신입03",
+      "vi": "mới vào, mới gia nhập",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 930,
+        "number": 929,
+        "original_values": {
+          "STT": 929,
+          "Từ vựng": "신입03",
+          "Chữ Hán": "新入",
+          "Âm Hán–Việt": "tân nhập",
+          "Nghĩa tiếng Việt": "mới vào, mới gia nhập",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2167
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "新入",
+      "han_viet": "tân nhập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-930",
+      "ko": "신중",
+      "ko_original": "신중04",
+      "vi": "sự thận trọng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 931,
+        "number": 930,
+        "original_values": {
+          "STT": 930,
+          "Từ vựng": "신중04",
+          "Chữ Hán": "愼重",
+          "Âm Hán–Việt": "thận trọng",
+          "Nghĩa tiếng Việt": "sự thận trọng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2170
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "愼重",
+      "han_viet": "thận trọng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-932",
+      "ko": "신체",
+      "ko_original": "신체02",
+      "vi": "thân thể",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 933,
+        "number": 932,
+        "original_values": {
+          "STT": 932,
+          "Từ vựng": "신체02",
+          "Chữ Hán": "身體",
+          "Âm Hán–Việt": "thân thể",
+          "Nghĩa tiếng Việt": "thân thể",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2172
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "身體",
+      "han_viet": "thân thể",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-934",
+      "ko": "신혼",
+      "ko_original": "신혼04",
+      "vi": "tân hôn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 935,
+        "number": 934,
+        "original_values": {
+          "STT": 934,
+          "Từ vựng": "신혼04",
+          "Chữ Hán": "新婚",
+          "Âm Hán–Việt": "tân hôn",
+          "Nghĩa tiếng Việt": "tân hôn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2173
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "新婚",
+      "han_viet": "tân hôn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-935",
+      "ko": "신화",
+      "ko_original": "신화04",
+      "vi": "thần thoại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 936,
+        "number": 935,
+        "original_values": {
+          "STT": 935,
+          "Từ vựng": "신화04",
+          "Chữ Hán": "神話",
+          "Âm Hán–Việt": "thần thoại",
+          "Nghĩa tiếng Việt": "thần thoại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2175
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "神話",
+      "han_viet": "thần thoại",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-936",
+      "ko": "실감",
+      "ko_original": "실감",
+      "vi": "cảm nhận thực tế, cảm giác thật",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 937,
+        "number": 936,
+        "original_values": {
+          "STT": 936,
+          "Từ vựng": "실감",
+          "Chữ Hán": "實感",
+          "Âm Hán–Việt": "thực cảm",
+          "Nghĩa tiếng Việt": "cảm nhận thực tế, cảm giác thật",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2177
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實感",
+      "han_viet": "thực cảm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-937",
+      "ko": "실내",
+      "ko_original": "실내",
+      "vi": "trong phòng, trong nhà, có mái che",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 938,
+        "number": 937,
+        "original_values": {
+          "STT": 937,
+          "Từ vựng": "실내",
+          "Chữ Hán": "室內",
+          "Âm Hán–Việt": "thất nội",
+          "Nghĩa tiếng Việt": "trong phòng, trong nhà, có mái che",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2178
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "室內",
+      "han_viet": "thất nội",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-938",
+      "ko": "실력",
+      "ko_original": "실력02",
+      "vi": "năng lực, thực lực",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 939,
+        "number": 938,
+        "original_values": {
+          "STT": 938,
+          "Từ vựng": "실력02",
+          "Chữ Hán": "實力",
+          "Âm Hán–Việt": "thực lực",
+          "Nghĩa tiếng Việt": "năng lực, thực lực",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2179
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實力",
+      "han_viet": "thực lực",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-940",
+      "ko": "실례",
+      "ko_original": "실례02",
+      "vi": "ví dụ thực tế",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 941,
+        "number": 940,
+        "original_values": {
+          "STT": 940,
+          "Từ vựng": "실례02",
+          "Chữ Hán": "實例",
+          "Âm Hán–Việt": "thực lệ",
+          "Nghĩa tiếng Việt": "ví dụ thực tế",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2180
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實例",
+      "han_viet": "thực lệ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-941",
+      "ko": "실망",
+      "ko_original": "실망02",
+      "vi": "sự thất vọng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 942,
+        "number": 941,
+        "original_values": {
+          "STT": 941,
+          "Từ vựng": "실망02",
+          "Chữ Hán": "失望",
+          "Âm Hán–Việt": "thất vọng",
+          "Nghĩa tiếng Việt": "sự thất vọng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2181
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "失望",
+      "han_viet": "thất vọng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-943",
+      "ko": "실습",
+      "ko_original": "실습",
+      "vi": "sự thực tập",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 944,
+        "number": 943,
+        "original_values": {
+          "STT": 943,
+          "Từ vựng": "실습",
+          "Chữ Hán": "實習",
+          "Âm Hán–Việt": "thực tập",
+          "Nghĩa tiếng Việt": "sự thực tập",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2182
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實習",
+      "han_viet": "thực tập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-944",
+      "ko": "실시",
+      "ko_original": "실시03",
+      "vi": "tiến hành, thực hiện",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 945,
+        "number": 944,
+        "original_values": {
+          "STT": 944,
+          "Từ vựng": "실시03",
+          "Chữ Hán": "實施",
+          "Âm Hán–Việt": "thực thi",
+          "Nghĩa tiếng Việt": "tiến hành, thực hiện",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2183
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實施",
+      "han_viet": "thực thi",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-945",
+      "ko": "실업",
+      "ko_original": "실업01",
+      "vi": "sự thất nghiệp",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 946,
+        "number": 945,
+        "original_values": {
+          "STT": 945,
+          "Từ vựng": "실업01",
+          "Chữ Hán": "失業",
+          "Âm Hán–Việt": "thất nghiệp",
+          "Nghĩa tiếng Việt": "sự thất nghiệp",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2184
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "失業",
+      "han_viet": "thất nghiệp",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-946",
+      "ko": "실장",
+      "ko_original": "실장",
+      "vi": "trưởng phòng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 947,
+        "number": 946,
+        "original_values": {
+          "STT": 946,
+          "Từ vựng": "실장",
+          "Chữ Hán": "室長",
+          "Âm Hán–Việt": "thất trưởng",
+          "Nghĩa tiếng Việt": "trưởng phòng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2185
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "室長",
+      "han_viet": "thất trưởng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-947",
+      "ko": "실제",
+      "ko_original": "실제02",
+      "vi": "thực tế, thực sự",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 948,
+        "number": 947,
+        "original_values": {
+          "STT": 947,
+          "Từ vựng": "실제02",
+          "Chữ Hán": "實際",
+          "Âm Hán–Việt": "thực tế",
+          "Nghĩa tiếng Việt": "thực tế, thực sự",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 3546
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實際",
+      "han_viet": "thực tế",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-948",
+      "ko": "실종",
+      "ko_original": "실종",
+      "vi": "sự mất tích",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 949,
+        "number": 948,
+        "original_values": {
+          "STT": 948,
+          "Từ vựng": "실종",
+          "Chữ Hán": "失踪",
+          "Âm Hán–Việt": "thất tung",
+          "Nghĩa tiếng Việt": "sự mất tích",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2186
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "失踪",
+      "han_viet": "thất tung",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-949",
+      "ko": "실천",
+      "ko_original": "실천01",
+      "vi": "việc đưa vào thực tiễn, việc thực hiện",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 950,
+        "number": 949,
+        "original_values": {
+          "STT": 949,
+          "Từ vựng": "실천01",
+          "Chữ Hán": "實踐",
+          "Âm Hán–Việt": "thực tiễn",
+          "Nghĩa tiếng Việt": "việc đưa vào thực tiễn, việc thực hiện",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2187
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實踐",
+      "han_viet": "thực tiễn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-950",
+      "ko": "실체",
+      "ko_original": "실체02",
+      "vi": "thực chất, bản chất",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 951,
+        "number": 950,
+        "original_values": {
+          "STT": 950,
+          "Từ vựng": "실체02",
+          "Chữ Hán": "實體",
+          "Âm Hán–Việt": "thực thể",
+          "Nghĩa tiếng Việt": "thực chất, bản chất",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2188
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "實體",
+      "han_viet": "thực thể",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

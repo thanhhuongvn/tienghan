@@ -1,0 +1,761 @@
+{
+  "id": "topik-basic-etc-lesson-001",
+  "items": [
+    {
+      "id": "topik-basic-1685",
+      "ko": "가지",
+      "ko_original": "가지04",
+      "vi": "loại, thứ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 2,
+        "number": 1685,
+        "original_values": {
+          "STT": 1685,
+          "Từ vựng": "가지04",
+          "Nghĩa tiếng Việt": "loại, thứ",
+          "Cụm từ": "몇 가지",
+          "Dịch nghĩa": "mấy loại"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "몇 가지",
+      "phrase_vi": "mấy loại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1686",
+      "ko": "개",
+      "ko_original": "개10",
+      "vi": "cái, chiếc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 3,
+        "number": 1686,
+        "original_values": {
+          "STT": 1686,
+          "Từ vựng": "개10",
+          "Nghĩa tiếng Việt": "cái, chiếc",
+          "Cụm từ": "한 개",
+          "Dịch nghĩa": "một cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "한 개",
+      "phrase_vi": "một cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1687",
+      "ko": "개월",
+      "ko_original": "개월",
+      "vi": "tháng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 4,
+        "number": 1687,
+        "original_values": {
+          "STT": 1687,
+          "Từ vựng": "개월",
+          "Nghĩa tiếng Việt": "tháng",
+          "Cụm từ": "삼 개월",
+          "Dịch nghĩa": "ba tháng"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "삼 개월",
+      "phrase_vi": "ba tháng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1688",
+      "ko": "거",
+      "ko_original": "거01",
+      "vi": "cái, thứ (khẩu ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 5,
+        "number": 1688,
+        "original_values": {
+          "STT": 1688,
+          "Từ vựng": "거01",
+          "Nghĩa tiếng Việt": "cái, thứ (khẩu ngữ)",
+          "Cụm từ": "먹을 거",
+          "Dịch nghĩa": "đồ ăn"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "먹을 거",
+      "phrase_vi": "đồ ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1689",
+      "ko": "거기",
+      "ko_original": "거기01",
+      "vi": "chỗ đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 6,
+        "number": 1689,
+        "original_values": {
+          "STT": 1689,
+          "Từ vựng": "거기01",
+          "Nghĩa tiếng Việt": "chỗ đó",
+          "Cụm từ": "거기에 있다",
+          "Dịch nghĩa": "ở chỗ đó"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "거기에 있다",
+      "phrase_vi": "ở chỗ đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1690",
+      "ko": "것",
+      "ko_original": "것01",
+      "vi": "cái, thứ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 7,
+        "number": 1690,
+        "original_values": {
+          "STT": 1690,
+          "Từ vựng": "것01",
+          "Nghĩa tiếng Việt": "cái, thứ",
+          "Cụm từ": "먹을 것",
+          "Dịch nghĩa": "đồ ăn"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "먹을 것",
+      "phrase_vi": "đồ ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1691",
+      "ko": "구",
+      "ko_original": "구01",
+      "vi": "chín (Hán Hàn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 8,
+        "number": 1691,
+        "original_values": {
+          "STT": 1691,
+          "Từ vựng": "구01",
+          "Nghĩa tiếng Việt": "chín (Hán Hàn)",
+          "Cụm từ": "숫자 구",
+          "Dịch nghĩa": "số chín"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "숫자 구",
+      "phrase_vi": "số chín",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1692",
+      "ko": "구십",
+      "ko_original": "구십",
+      "vi": "chín mươi (Hán Hàn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 9,
+        "number": 1692,
+        "original_values": {
+          "STT": 1692,
+          "Từ vựng": "구십",
+          "Nghĩa tiếng Việt": "chín mươi (Hán Hàn)",
+          "Cụm từ": "구십 살",
+          "Dịch nghĩa": "chín mươi tuổi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "구십 살",
+      "phrase_vi": "chín mươi tuổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1693",
+      "ko": "권",
+      "ko_original": "권01",
+      "vi": "quyển, cuốn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 10,
+        "number": 1693,
+        "original_values": {
+          "STT": 1693,
+          "Từ vựng": "권01",
+          "Nghĩa tiếng Việt": "quyển, cuốn",
+          "Cụm từ": "책 한 권",
+          "Dịch nghĩa": "một quyển sách"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "책 한 권",
+      "phrase_vi": "một quyển sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1694",
+      "ko": "그",
+      "ko_original": "그01",
+      "vi": "đó, ấy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 11,
+        "number": 1694,
+        "original_values": {
+          "STT": 1694,
+          "Từ vựng": "그01",
+          "Nghĩa tiếng Việt": "đó, ấy",
+          "Cụm từ": "그 사람",
+          "Dịch nghĩa": "người đó"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그 사람",
+      "phrase_vi": "người đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1695",
+      "ko": "그거",
+      "ko_original": "그거",
+      "vi": "cái đó (khẩu ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 12,
+        "number": 1695,
+        "original_values": {
+          "STT": 1695,
+          "Từ vựng": "그거",
+          "Nghĩa tiếng Việt": "cái đó (khẩu ngữ)",
+          "Cụm từ": "그거 좋아해요",
+          "Dịch nghĩa": "thích cái đó"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그거 좋아해요",
+      "phrase_vi": "thích cái đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1696",
+      "ko": "그것",
+      "ko_original": "그것",
+      "vi": "cái đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 13,
+        "number": 1696,
+        "original_values": {
+          "STT": 1696,
+          "Từ vựng": "그것",
+          "Nghĩa tiếng Việt": "cái đó",
+          "Cụm từ": "그것을 고르다",
+          "Dịch nghĩa": "chọn cái đó"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그것을 고르다",
+      "phrase_vi": "chọn cái đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1697",
+      "ko": "그곳",
+      "ko_original": "그곳",
+      "vi": "nơi đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 14,
+        "number": 1697,
+        "original_values": {
+          "STT": 1697,
+          "Từ vựng": "그곳",
+          "Nghĩa tiếng Việt": "nơi đó",
+          "Cụm từ": "그곳에 가다",
+          "Dịch nghĩa": "đi đến nơi đó"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그곳에 가다",
+      "phrase_vi": "đi đến nơi đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1698",
+      "ko": "그래",
+      "ko_original": "그래01",
+      "vi": "ừ, phải rồi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 15,
+        "number": 1698,
+        "original_values": {
+          "STT": 1698,
+          "Từ vựng": "그래01",
+          "Nghĩa tiếng Việt": "ừ, phải rồi",
+          "Cụm từ": "그래, 알았어",
+          "Dịch nghĩa": "ừ, hiểu rồi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그래, 알았어",
+      "phrase_vi": "ừ, hiểu rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1699",
+      "ko": "그런",
+      "ko_original": "그런01",
+      "vi": "như thế, như vậy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 16,
+        "number": 1699,
+        "original_values": {
+          "STT": 1699,
+          "Từ vựng": "그런01",
+          "Nghĩa tiếng Việt": "như thế, như vậy",
+          "Cụm từ": "그런 사람",
+          "Dịch nghĩa": "người như thế"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그런 사람",
+      "phrase_vi": "người như thế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1700",
+      "ko": "그럼",
+      "ko_original": "그럼02",
+      "vi": "tất nhiên rồi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 17,
+        "number": 1700,
+        "original_values": {
+          "STT": 1700,
+          "Từ vựng": "그럼02",
+          "Nghĩa tiếng Việt": "tất nhiên rồi",
+          "Cụm từ": "그럼, 당연하지",
+          "Dịch nghĩa": "tất nhiên, đương nhiên rồi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그럼, 당연하지",
+      "phrase_vi": "tất nhiên, đương nhiên rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1701",
+      "ko": "그분",
+      "ko_original": "그분",
+      "vi": "vị ấy, người ấy (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 18,
+        "number": 1701,
+        "original_values": {
+          "STT": 1701,
+          "Từ vựng": "그분",
+          "Nghĩa tiếng Việt": "vị ấy, người ấy (kính ngữ)",
+          "Cụm từ": "그분을 만나다",
+          "Dịch nghĩa": "gặp vị ấy"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그분을 만나다",
+      "phrase_vi": "gặp vị ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1702",
+      "ko": "그쪽",
+      "ko_original": "그쪽",
+      "vi": "phía đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 19,
+        "number": 1702,
+        "original_values": {
+          "STT": 1702,
+          "Từ vựng": "그쪽",
+          "Nghĩa tiếng Việt": "phía đó",
+          "Cụm từ": "그쪽으로 가다",
+          "Dịch nghĩa": "đi về phía đó"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "그쪽으로 가다",
+      "phrase_vi": "đi về phía đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1703",
+      "ko": "글쎄",
+      "ko_original": "글쎄01",
+      "vi": "ừm, để xem",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 20,
+        "number": 1703,
+        "original_values": {
+          "STT": 1703,
+          "Từ vựng": "글쎄01",
+          "Nghĩa tiếng Việt": "ừm, để xem",
+          "Cụm từ": "글쎄, 잘 몰라요",
+          "Dịch nghĩa": "ừm, tôi không rõ"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "글쎄, 잘 몰라요",
+      "phrase_vi": "ừm, tôi không rõ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1704",
+      "ko": "글쎄요",
+      "ko_original": "글쎄요",
+      "vi": "ừm, tôi cũng chưa rõ (lịch sự)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 21,
+        "number": 1704,
+        "original_values": {
+          "STT": 1704,
+          "Từ vựng": "글쎄요",
+          "Nghĩa tiếng Việt": "ừm, tôi cũng chưa rõ (lịch sự)",
+          "Cụm từ": "글쎄요. 몰라요.",
+          "Dịch nghĩa": "ừm, tôi không biết"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "글쎄요. 몰라요.",
+      "phrase_vi": "ừm, tôi không biết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1705",
+      "ko": "나",
+      "ko_original": "나03",
+      "vi": "tôi, mình (thân mật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 22,
+        "number": 1705,
+        "original_values": {
+          "STT": 1705,
+          "Từ vựng": "나03",
+          "Nghĩa tiếng Việt": "tôi, mình (thân mật)",
+          "Cụm từ": "나와 너",
+          "Dịch nghĩa": "tôi và bạn"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "나와 너",
+      "phrase_vi": "tôi và bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1706",
+      "ko": "내",
+      "ko_original": "내04",
+      "vi": "tôi, mình (dạng kết hợp của 나)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 23,
+        "number": 1706,
+        "original_values": {
+          "STT": 1706,
+          "Từ vựng": "내04",
+          "Nghĩa tiếng Việt": "tôi, mình (dạng kết hợp của 나)",
+          "Cụm từ": "내가 할게",
+          "Dịch nghĩa": "tôi sẽ làm"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "내가 할게",
+      "phrase_vi": "tôi sẽ làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1707",
+      "ko": "너",
+      "ko_original": "너01",
+      "vi": "bạn, cậu (thân mật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 24,
+        "number": 1707,
+        "original_values": {
+          "STT": 1707,
+          "Từ vựng": "너01",
+          "Nghĩa tiếng Việt": "bạn, cậu (thân mật)",
+          "Cụm từ": "나와 너",
+          "Dịch nghĩa": "tôi và cậu"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "나와 너",
+      "phrase_vi": "tôi và cậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1708",
+      "ko": "너희",
+      "ko_original": "너희",
+      "vi": "các bạn, các cậu (thân mật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 25,
+        "number": 1708,
+        "original_values": {
+          "STT": 1708,
+          "Từ vựng": "너희",
+          "Nghĩa tiếng Việt": "các bạn, các cậu (thân mật)",
+          "Cụm từ": "너희 가족",
+          "Dịch nghĩa": "gia đình các cậu"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "너희 가족",
+      "phrase_vi": "gia đình các cậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1709",
+      "ko": "네",
+      "ko_original": "네01",
+      "vi": "cậu (dạng kết hợp của 너)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 26,
+        "number": 1709,
+        "original_values": {
+          "STT": 1709,
+          "Từ vựng": "네01",
+          "Nghĩa tiếng Việt": "cậu (dạng kết hợp của 너)",
+          "Cụm từ": "네가 해",
+          "Dịch nghĩa": "cậu làm đi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "네가 해",
+      "phrase_vi": "cậu làm đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1710",
+      "ko": "네",
+      "ko_original": "네02",
+      "vi": "bốn (thuần Hàn, trước danh từ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 27,
+        "number": 1710,
+        "original_values": {
+          "STT": 1710,
+          "Từ vựng": "네02",
+          "Nghĩa tiếng Việt": "bốn (thuần Hàn, trước danh từ)",
+          "Cụm từ": "네 사람",
+          "Dịch nghĩa": "bốn người"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "네 사람",
+      "phrase_vi": "bốn người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1711",
+      "ko": "네",
+      "ko_original": "네03",
+      "vi": "vâng, dạ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 28,
+        "number": 1711,
+        "original_values": {
+          "STT": 1711,
+          "Từ vựng": "네03",
+          "Nghĩa tiếng Việt": "vâng, dạ",
+          "Cụm từ": "네, 알겠습니다",
+          "Dịch nghĩa": "vâng, tôi hiểu rồi"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "네, 알겠습니다",
+      "phrase_vi": "vâng, tôi hiểu rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

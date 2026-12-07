@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-028",
+  "items": [
+    {
+      "id": "topik-basic-1124",
+      "ko": "엽서",
+      "ko_original": "엽서02",
+      "vi": "bưu thiếp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 695,
+        "number": 1124,
+        "original_values": {
+          "STT": 1124,
+          "Từ vựng": "엽서02",
+          "Nghĩa tiếng Việt": "bưu thiếp",
+          "Cụm từ": "엽서를 보내다",
+          "Dịch nghĩa": "gửi bưu thiếp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "엽서를 보내다",
+      "phrase_vi": "gửi bưu thiếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1125",
+      "ko": "영",
+      "ko_original": "영14",
+      "vi": "số không",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 696,
+        "number": 1125,
+        "original_values": {
+          "STT": 1125,
+          "Từ vựng": "영14",
+          "Nghĩa tiếng Việt": "số không",
+          "Cụm từ": "숫자 영",
+          "Dịch nghĩa": "số không"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "숫자 영",
+      "phrase_vi": "số không",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1126",
+      "ko": "영국",
+      "ko_original": "영국01",
+      "vi": "Vương quốc Anh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 697,
+        "number": 1126,
+        "original_values": {
+          "STT": 1126,
+          "Từ vựng": "영국01",
+          "Nghĩa tiếng Việt": "Vương quốc Anh",
+          "Cụm từ": "영국에 가다",
+          "Dịch nghĩa": "đi Anh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영국에 가다",
+      "phrase_vi": "đi Anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1127",
+      "ko": "영수증",
+      "ko_original": "영수증",
+      "vi": "hóa đơn, biên lai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 698,
+        "number": 1127,
+        "original_values": {
+          "STT": 1127,
+          "Từ vựng": "영수증",
+          "Nghĩa tiếng Việt": "hóa đơn, biên lai",
+          "Cụm từ": "영수증을 받다",
+          "Dịch nghĩa": "nhận biên lai"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영수증을 받다",
+      "phrase_vi": "nhận biên lai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1128",
+      "ko": "영어",
+      "ko_original": "영어02",
+      "vi": "tiếng Anh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 699,
+        "number": 1128,
+        "original_values": {
+          "STT": 1128,
+          "Từ vựng": "영어02",
+          "Nghĩa tiếng Việt": "tiếng Anh",
+          "Cụm từ": "영어를 배우다",
+          "Dịch nghĩa": "học tiếng Anh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영어를 배우다",
+      "phrase_vi": "học tiếng Anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1129",
+      "ko": "영하",
+      "ko_original": "영하",
+      "vi": "dưới không độ, âm độ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 700,
+        "number": 1129,
+        "original_values": {
+          "STT": 1129,
+          "Từ vựng": "영하",
+          "Nghĩa tiếng Việt": "dưới không độ, âm độ",
+          "Cụm từ": "영하로 떨어지다",
+          "Dịch nghĩa": "hạ xuống dưới không độ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영하로 떨어지다",
+      "phrase_vi": "hạ xuống dưới không độ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1130",
+      "ko": "영화",
+      "ko_original": "영화01",
+      "vi": "phim",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 701,
+        "number": 1130,
+        "original_values": {
+          "STT": 1130,
+          "Từ vựng": "영화01",
+          "Nghĩa tiếng Việt": "phim",
+          "Cụm từ": "영화를 보다",
+          "Dịch nghĩa": "xem phim"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영화를 보다",
+      "phrase_vi": "xem phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1131",
+      "ko": "영화관",
+      "ko_original": "영화관01",
+      "vi": "rạp chiếu phim",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 702,
+        "number": 1131,
+        "original_values": {
+          "STT": 1131,
+          "Từ vựng": "영화관01",
+          "Nghĩa tiếng Việt": "rạp chiếu phim",
+          "Cụm từ": "영화관에 가다",
+          "Dịch nghĩa": "đi rạp chiếu phim"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영화관에 가다",
+      "phrase_vi": "đi rạp chiếu phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1133",
+      "ko": "옆",
+      "ko_original": "옆",
+      "vi": "bên cạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 704,
+        "number": 1133,
+        "original_values": {
+          "STT": 1133,
+          "Từ vựng": "옆",
+          "Nghĩa tiếng Việt": "bên cạnh",
+          "Cụm từ": "바로 옆",
+          "Dịch nghĩa": "ngay bên cạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "바로 옆",
+      "phrase_vi": "ngay bên cạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1134",
+      "ko": "옆집",
+      "ko_original": "옆집",
+      "vi": "nhà bên cạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 705,
+        "number": 1134,
+        "original_values": {
+          "STT": 1134,
+          "Từ vựng": "옆집",
+          "Nghĩa tiếng Việt": "nhà bên cạnh",
+          "Cụm từ": "옆집에 살다",
+          "Dịch nghĩa": "sống ở nhà bên cạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "옆집에 살다",
+      "phrase_vi": "sống ở nhà bên cạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1135",
+      "ko": "예매",
+      "ko_original": "예매01",
+      "vi": "việc đặt mua trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 706,
+        "number": 1135,
+        "original_values": {
+          "STT": 1135,
+          "Từ vựng": "예매01",
+          "Nghĩa tiếng Việt": "việc đặt mua trước",
+          "Cụm từ": "영화표 예매",
+          "Dịch nghĩa": "đặt vé xem phim trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영화표 예매",
+      "phrase_vi": "đặt vé xem phim trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1136",
+      "ko": "예술",
+      "ko_original": "예술",
+      "vi": "nghệ thuật",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 707,
+        "number": 1136,
+        "original_values": {
+          "STT": 1136,
+          "Từ vựng": "예술",
+          "Nghĩa tiếng Việt": "nghệ thuật",
+          "Cụm từ": "예술 작품",
+          "Dịch nghĩa": "tác phẩm nghệ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "예술 작품",
+      "phrase_vi": "tác phẩm nghệ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1137",
+      "ko": "예습",
+      "ko_original": "예습",
+      "vi": "việc chuẩn bị bài trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 708,
+        "number": 1137,
+        "original_values": {
+          "STT": 1137,
+          "Từ vựng": "예습",
+          "Nghĩa tiếng Việt": "việc chuẩn bị bài trước",
+          "Cụm từ": "예습과 복습",
+          "Dịch nghĩa": "chuẩn bị bài và ôn bài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "예습과 복습",
+      "phrase_vi": "chuẩn bị bài và ôn bài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1138",
+      "ko": "예약",
+      "ko_original": "예약",
+      "vi": "việc đặt trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 709,
+        "number": 1138,
+        "original_values": {
+          "STT": 1138,
+          "Từ vựng": "예약",
+          "Nghĩa tiếng Việt": "việc đặt trước",
+          "Cụm từ": "호텔 예약",
+          "Dịch nghĩa": "đặt phòng khách sạn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "호텔 예약",
+      "phrase_vi": "đặt phòng khách sạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1139",
+      "ko": "옛날",
+      "ko_original": "옛날",
+      "vi": "ngày xưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 710,
+        "number": 1139,
+        "original_values": {
+          "STT": 1139,
+          "Từ vựng": "옛날",
+          "Nghĩa tiếng Việt": "ngày xưa",
+          "Cụm từ": "먼 옛날",
+          "Dịch nghĩa": "ngày xửa ngày xưa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "먼 옛날",
+      "phrase_vi": "ngày xửa ngày xưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1141",
+      "ko": "오랜만",
+      "ko_original": "오랜만",
+      "vi": "lâu rồi mới, sau một thời gian dài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 712,
+        "number": 1141,
+        "original_values": {
+          "STT": 1141,
+          "Từ vựng": "오랜만",
+          "Nghĩa tiếng Việt": "lâu rồi mới, sau một thời gian dài",
+          "Cụm từ": "오랜만에 만나다",
+          "Dịch nghĩa": "lâu rồi mới gặp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오랜만에 만나다",
+      "phrase_vi": "lâu rồi mới gặp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1143",
+      "ko": "오렌지",
+      "ko_original": "오렌지",
+      "vi": "cam",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 714,
+        "number": 1143,
+        "original_values": {
+          "STT": 1143,
+          "Từ vựng": "오렌지",
+          "Nghĩa tiếng Việt": "cam",
+          "Cụm từ": "오렌지를 먹다",
+          "Dịch nghĩa": "ăn cam"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오렌지를 먹다",
+      "phrase_vi": "ăn cam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1144",
+      "ko": "오른손",
+      "ko_original": "오른손",
+      "vi": "tay phải",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 715,
+        "number": 1144,
+        "original_values": {
+          "STT": 1144,
+          "Từ vựng": "오른손",
+          "Nghĩa tiếng Việt": "tay phải",
+          "Cụm từ": "오른손과 왼손",
+          "Dịch nghĩa": "tay phải và tay trái"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오른손과 왼손",
+      "phrase_vi": "tay phải và tay trái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1145",
+      "ko": "오른쪽",
+      "ko_original": "오른쪽",
+      "vi": "bên phải",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 716,
+        "number": 1145,
+        "original_values": {
+          "STT": 1145,
+          "Từ vựng": "오른쪽",
+          "Nghĩa tiếng Việt": "bên phải",
+          "Cụm từ": "오른쪽과 왼쪽",
+          "Dịch nghĩa": "bên phải và bên trái"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오른쪽과 왼쪽",
+      "phrase_vi": "bên phải và bên trái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1146",
+      "ko": "오빠",
+      "ko_original": "오빠",
+      "vi": "anh trai (nữ gọi)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 717,
+        "number": 1146,
+        "original_values": {
+          "STT": 1146,
+          "Từ vựng": "오빠",
+          "Nghĩa tiếng Việt": "anh trai (nữ gọi)",
+          "Cụm từ": "친오빠",
+          "Dịch nghĩa": "anh ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "친오빠",
+      "phrase_vi": "anh ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1147",
+      "ko": "오월",
+      "ko_original": "오월01",
+      "vi": "tháng năm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 718,
+        "number": 1147,
+        "original_values": {
+          "STT": 1147,
+          "Từ vựng": "오월01",
+          "Nghĩa tiếng Việt": "tháng năm",
+          "Cụm từ": "오월 날씨",
+          "Dịch nghĩa": "thời tiết tháng năm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오월 날씨",
+      "phrase_vi": "thời tiết tháng năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1148",
+      "ko": "오이",
+      "ko_original": "오이01",
+      "vi": "dưa chuột, dưa leo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 719,
+        "number": 1148,
+        "original_values": {
+          "STT": 1148,
+          "Từ vựng": "오이01",
+          "Nghĩa tiếng Việt": "dưa chuột, dưa leo",
+          "Cụm từ": "오이를 썰다",
+          "Dịch nghĩa": "thái dưa chuột"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오이를 썰다",
+      "phrase_vi": "thái dưa chuột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1149",
+      "ko": "오전",
+      "ko_original": "오전02",
+      "vi": "buổi sáng, trước buổi trưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 720,
+        "number": 1149,
+        "original_values": {
+          "STT": 1149,
+          "Từ vựng": "오전02",
+          "Nghĩa tiếng Việt": "buổi sáng, trước buổi trưa",
+          "Cụm từ": "오전과 오후",
+          "Dịch nghĩa": "buổi sáng và buổi chiều"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오전과 오후",
+      "phrase_vi": "buổi sáng và buổi chiều",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1150",
+      "ko": "오후",
+      "ko_original": "오후02",
+      "vi": "buổi chiều, sau buổi trưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 721,
+        "number": 1150,
+        "original_values": {
+          "STT": 1150,
+          "Từ vựng": "오후02",
+          "Nghĩa tiếng Việt": "buổi chiều, sau buổi trưa",
+          "Cụm từ": "오전과 오후",
+          "Dịch nghĩa": "buổi sáng và buổi chiều"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오전과 오후",
+      "phrase_vi": "buổi sáng và buổi chiều",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1151",
+      "ko": "온도",
+      "ko_original": "온도",
+      "vi": "nhiệt độ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 722,
+        "number": 1151,
+        "original_values": {
+          "STT": 1151,
+          "Từ vựng": "온도",
+          "Nghĩa tiếng Việt": "nhiệt độ",
+          "Cụm từ": "온도가 높다",
+          "Dịch nghĩa": "nhiệt độ cao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "온도가 높다",
+      "phrase_vi": "nhiệt độ cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

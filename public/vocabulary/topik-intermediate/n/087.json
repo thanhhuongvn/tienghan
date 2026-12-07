@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-087",
+  "items": [
+    {
+      "id": "topik-intermediate-2984",
+      "ko": "차도",
+      "ko_original": "차도01",
+      "vi": "lòng đường, đường dành cho xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2158,
+        "number": 2984,
+        "original_values": {
+          "STT": 2984,
+          "Từ vựng": "차도01",
+          "Nghĩa tiếng Việt": "lòng đường, đường dành cho xe",
+          "Cụm từ": "차도로 다니다",
+          "Dịch nghĩa": "đi ở lòng đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차도로 다니다",
+      "phrase_vi": "đi ở lòng đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2985",
+      "ko": "차량",
+      "ko_original": "차량01",
+      "vi": "lượng xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2159,
+        "number": 2985,
+        "original_values": {
+          "STT": 2985,
+          "Từ vựng": "차량01",
+          "Nghĩa tiếng Việt": "lượng xe",
+          "Cụm từ": "차량을 통제하다",
+          "Dịch nghĩa": "kiểm soát xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차량을 통제하다",
+      "phrase_vi": "kiểm soát xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2986",
+      "ko": "차로",
+      "ko_original": "차로02",
+      "vi": "đường xe chạy, phần đường dành cho ô tô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2160,
+        "number": 2986,
+        "original_values": {
+          "STT": 2986,
+          "Từ vựng": "차로02",
+          "Nghĩa tiếng Việt": "đường xe chạy, phần đường dành cho ô tô",
+          "Cụm từ": "차로를 건너다",
+          "Dịch nghĩa": "đi qua đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차로를 건너다",
+      "phrase_vi": "đi qua đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2987",
+      "ko": "차림표",
+      "ko_original": "차림표",
+      "vi": "bảng giá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2161,
+        "number": 2987,
+        "original_values": {
+          "STT": 2987,
+          "Từ vựng": "차림표",
+          "Nghĩa tiếng Việt": "bảng giá",
+          "Cụm từ": "차림표를 주다",
+          "Dịch nghĩa": "cho anh một dấu hiệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차림표를 주다",
+      "phrase_vi": "cho anh một dấu hiệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2988",
+      "ko": "차별",
+      "ko_original": "차별",
+      "vi": "sự phân biệt, sự kì thị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2162,
+        "number": 2988,
+        "original_values": {
+          "STT": 2988,
+          "Từ vựng": "차별",
+          "Nghĩa tiếng Việt": "sự phân biệt, sự kì thị",
+          "Cụm từ": "남녀 차별",
+          "Dịch nghĩa": "phân biệt giới tính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남녀 차별",
+      "phrase_vi": "phân biệt giới tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2989",
+      "ko": "차비",
+      "ko_original": "차비02",
+      "vi": "tiền xe, tiền vé xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2163,
+        "number": 2989,
+        "original_values": {
+          "STT": 2989,
+          "Từ vựng": "차비02",
+          "Nghĩa tiếng Việt": "tiền xe, tiền vé xe",
+          "Cụm từ": "차비를 내다",
+          "Dịch nghĩa": "trả tiền xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차비를 내다",
+      "phrase_vi": "trả tiền xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2990",
+      "ko": "차선",
+      "ko_original": "차선03",
+      "vi": "làn xe, đường xe chạy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2164,
+        "number": 2990,
+        "original_values": {
+          "STT": 2990,
+          "Từ vựng": "차선03",
+          "Nghĩa tiếng Việt": "làn xe, đường xe chạy",
+          "Cụm từ": "차선을 변경하다",
+          "Dịch nghĩa": "thay đổi đường xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차선을 변경하다",
+      "phrase_vi": "thay đổi đường xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2991",
+      "ko": "차원",
+      "ko_original": "차원01",
+      "vi": "cấp độ, tầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2165,
+        "number": 2991,
+        "original_values": {
+          "STT": 2991,
+          "Từ vựng": "차원01",
+          "Nghĩa tiếng Việt": "cấp độ, tầm",
+          "Cụm từ": "차원이 다르다",
+          "Dịch nghĩa": "cấp độ khác hẳn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차원이 다르다",
+      "phrase_vi": "cấp độ khác hẳn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2992",
+      "ko": "차이",
+      "ko_original": "차이",
+      "vi": "sự khác biệt, độ chênh lệch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2166,
+        "number": 2992,
+        "original_values": {
+          "STT": 2992,
+          "Từ vựng": "차이",
+          "Nghĩa tiếng Việt": "sự khác biệt, độ chênh lệch",
+          "Cụm từ": "나이 차이",
+          "Dịch nghĩa": "chênh lệch tuổi tác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나이 차이",
+      "phrase_vi": "chênh lệch tuổi tác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2993",
+      "ko": "차이점",
+      "ko_original": "차이점",
+      "vi": "điểm khác biệt, điểm khác nhau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2167,
+        "number": 2993,
+        "original_values": {
+          "STT": 2993,
+          "Từ vựng": "차이점",
+          "Nghĩa tiếng Việt": "điểm khác biệt, điểm khác nhau",
+          "Cụm từ": "차이점이 없다",
+          "Dịch nghĩa": "không có điểm khác biệt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차이점이 없다",
+      "phrase_vi": "không có điểm khác biệt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2994",
+      "ko": "차창",
+      "ko_original": "차창",
+      "vi": "kính xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2168,
+        "number": 2994,
+        "original_values": {
+          "STT": 2994,
+          "Từ vựng": "차창",
+          "Nghĩa tiếng Việt": "kính xe",
+          "Cụm từ": "차창을 닦다",
+          "Dịch nghĩa": "lau kính xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "차창을 닦다",
+      "phrase_vi": "lau kính xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2995",
+      "ko": "착각",
+      "ko_original": "착각03",
+      "vi": "sự nhầm lẫn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2169,
+        "number": 2995,
+        "original_values": {
+          "STT": 2995,
+          "Từ vựng": "착각03",
+          "Nghĩa tiếng Việt": "sự nhầm lẫn",
+          "Cụm từ": "착각에 빠지다",
+          "Dịch nghĩa": "anh sai rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "착각에 빠지다",
+      "phrase_vi": "anh sai rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2996",
+      "ko": "찬성",
+      "ko_original": "찬성01",
+      "vi": "sự tán thành, sự đồng tình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2170,
+        "number": 2996,
+        "original_values": {
+          "STT": 2996,
+          "Từ vựng": "찬성01",
+          "Nghĩa tiếng Việt": "sự tán thành, sự đồng tình",
+          "Cụm từ": "찬성과 반대",
+          "Dịch nghĩa": "đối với và chống lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "찬성과 반대",
+      "phrase_vi": "đối với và chống lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2997",
+      "ko": "참가",
+      "ko_original": "참가01",
+      "vi": "sự tham gia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2171,
+        "number": 2997,
+        "original_values": {
+          "STT": 2997,
+          "Từ vựng": "참가01",
+          "Nghĩa tiếng Việt": "sự tham gia",
+          "Cụm từ": "참가 신청서",
+          "Dịch nghĩa": "đơn xin tham gia"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "참가 신청서",
+      "phrase_vi": "đơn xin tham gia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2998",
+      "ko": "참고",
+      "ko_original": "참고01",
+      "vi": "sự tham khảo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2172,
+        "number": 2998,
+        "original_values": {
+          "STT": 2998,
+          "Từ vựng": "참고01",
+          "Nghĩa tiếng Việt": "sự tham khảo",
+          "Cụm từ": "참고 자료",
+          "Dịch nghĩa": "thông tin tham khảo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "참고 자료",
+      "phrase_vi": "thông tin tham khảo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2999",
+      "ko": "참기름",
+      "ko_original": "참기름",
+      "vi": "dầu mè, dầu vừng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2173,
+        "number": 2999,
+        "original_values": {
+          "STT": 2999,
+          "Từ vựng": "참기름",
+          "Nghĩa tiếng Việt": "dầu mè, dầu vừng",
+          "Cụm từ": "참기름을 바르다",
+          "Dịch nghĩa": "phết dầu mè"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "참기름을 바르다",
+      "phrase_vi": "phết dầu mè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3000",
+      "ko": "참석",
+      "ko_original": "참석",
+      "vi": "sự tham dự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2174,
+        "number": 3000,
+        "original_values": {
+          "STT": 3000,
+          "Từ vựng": "참석",
+          "Nghĩa tiếng Việt": "sự tham dự",
+          "Cụm từ": "회의 참석",
+          "Dịch nghĩa": "tham dự cuộc họp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "회의 참석",
+      "phrase_vi": "tham dự cuộc họp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3001",
+      "ko": "참석자",
+      "ko_original": "참석자",
+      "vi": "người tham dự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2175,
+        "number": 3001,
+        "original_values": {
+          "STT": 3001,
+          "Từ vựng": "참석자",
+          "Nghĩa tiếng Việt": "người tham dự",
+          "Cụm từ": "참석자 명단",
+          "Dịch nghĩa": "danh sách người tham dự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "참석자 명단",
+      "phrase_vi": "danh sách người tham dự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3002",
+      "ko": "참여",
+      "ko_original": "참여",
+      "vi": "sự tham dự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2176,
+        "number": 3002,
+        "original_values": {
+          "STT": 3002,
+          "Từ vựng": "참여",
+          "Nghĩa tiếng Việt": "sự tham dự",
+          "Cụm từ": "참여가 많다",
+          "Dịch nghĩa": "có nhiều tham dự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "참여가 많다",
+      "phrase_vi": "có nhiều tham dự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3003",
+      "ko": "참조",
+      "ko_original": "참조02",
+      "vi": "sự tham chiếu, sự tham khảo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2177,
+        "number": 3003,
+        "original_values": {
+          "STT": 3003,
+          "Từ vựng": "참조02",
+          "Nghĩa tiếng Việt": "sự tham chiếu, sự tham khảo",
+          "Cụm từ": "사진 참조",
+          "Dịch nghĩa": "xem hình ảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사진 참조",
+      "phrase_vi": "xem hình ảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3004",
+      "ko": "창",
+      "ko_original": "창09",
+      "vi": "cửa sổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2178,
+        "number": 3004,
+        "original_values": {
+          "STT": 3004,
+          "Từ vựng": "창09",
+          "Nghĩa tiếng Việt": "cửa sổ",
+          "Cụm từ": "창을 열다",
+          "Dịch nghĩa": "mở cửa sổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "창을 열다",
+      "phrase_vi": "mở cửa sổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3005",
+      "ko": "창가",
+      "ko_original": "창가01",
+      "vi": "cạnh cửa sổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2179,
+        "number": 3005,
+        "original_values": {
+          "STT": 3005,
+          "Từ vựng": "창가01",
+          "Nghĩa tiếng Việt": "cạnh cửa sổ",
+          "Cụm từ": "창가에 앉다",
+          "Dịch nghĩa": "ngồi ở cạnh cửa sổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "창가에 앉다",
+      "phrase_vi": "ngồi ở cạnh cửa sổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3006",
+      "ko": "창고",
+      "ko_original": "창고01",
+      "vi": "kho, nhà kho",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2180,
+        "number": 3006,
+        "original_values": {
+          "STT": 3006,
+          "Từ vựng": "창고01",
+          "Nghĩa tiếng Việt": "kho, nhà kho",
+          "Cụm từ": "창고에 보관하다",
+          "Dịch nghĩa": "giữ nó trong kho"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "창고에 보관하다",
+      "phrase_vi": "giữ nó trong kho",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3007",
+      "ko": "창구",
+      "ko_original": "창구01",
+      "vi": "quầy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2181,
+        "number": 3007,
+        "original_values": {
+          "STT": 3007,
+          "Từ vựng": "창구01",
+          "Nghĩa tiếng Việt": "quầy",
+          "Cụm từ": "예매 창구",
+          "Dịch nghĩa": "quầy bán vé trước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예매 창구",
+      "phrase_vi": "quầy bán vé trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3008",
+      "ko": "창밖",
+      "ko_original": "창밖",
+      "vi": "ngoài cửa sổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2182,
+        "number": 3008,
+        "original_values": {
+          "STT": 3008,
+          "Từ vựng": "창밖",
+          "Nghĩa tiếng Việt": "ngoài cửa sổ",
+          "Cụm từ": "창밖을 보다",
+          "Dịch nghĩa": "nó giống như một cửa sổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "창밖을 보다",
+      "phrase_vi": "nó giống như một cửa sổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

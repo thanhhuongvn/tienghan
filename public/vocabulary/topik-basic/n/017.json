@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-017",
+  "items": [
+    {
+      "id": "topik-basic-838",
+      "ko": "봉투",
+      "ko_original": "봉투02",
+      "vi": "phong bì",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 409,
+        "number": 838,
+        "original_values": {
+          "STT": 838,
+          "Từ vựng": "봉투02",
+          "Nghĩa tiếng Việt": "phong bì",
+          "Cụm từ": "봉투를 열다",
+          "Dịch nghĩa": "mở phong bì"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "봉투를 열다",
+      "phrase_vi": "mở phong bì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-839",
+      "ko": "부모님",
+      "ko_original": "부모님",
+      "vi": "bố mẹ (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 410,
+        "number": 839,
+        "original_values": {
+          "STT": 839,
+          "Từ vựng": "부모님",
+          "Nghĩa tiếng Việt": "bố mẹ (kính ngữ)",
+          "Cụm từ": "부모님께 효도하다",
+          "Dịch nghĩa": "hiếu thảo với bố mẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부모님께 효도하다",
+      "phrase_vi": "hiếu thảo với bố mẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-840",
+      "ko": "부부",
+      "ko_original": "부부03",
+      "vi": "vợ chồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 411,
+        "number": 840,
+        "original_values": {
+          "STT": 840,
+          "Từ vựng": "부부03",
+          "Nghĩa tiếng Việt": "vợ chồng",
+          "Cụm từ": "부부 싸움",
+          "Dịch nghĩa": "vợ chồng cãi nhau"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부부 싸움",
+      "phrase_vi": "vợ chồng cãi nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-841",
+      "ko": "부분",
+      "ko_original": "부분01",
+      "vi": "phần, bộ phận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 412,
+        "number": 841,
+        "original_values": {
+          "STT": 841,
+          "Từ vựng": "부분01",
+          "Nghĩa tiếng Việt": "phần, bộ phận",
+          "Cụm từ": "부분으로 나누다",
+          "Dịch nghĩa": "chia thành các phần"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부분으로 나누다",
+      "phrase_vi": "chia thành các phần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-842",
+      "ko": "부산",
+      "ko_original": "부산02",
+      "vi": "Busan",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 413,
+        "number": 842,
+        "original_values": {
+          "STT": 842,
+          "Từ vựng": "부산02",
+          "Nghĩa tiếng Việt": "Busan",
+          "Cụm từ": "부산에 가다",
+          "Dịch nghĩa": "đi Busan"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부산에 가다",
+      "phrase_vi": "đi Busan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-843",
+      "ko": "부엌",
+      "ko_original": "부엌",
+      "vi": "bếp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 414,
+        "number": 843,
+        "original_values": {
+          "STT": 843,
+          "Từ vựng": "부엌",
+          "Nghĩa tiếng Việt": "bếp",
+          "Cụm từ": "부엌에서 요리하다",
+          "Dịch nghĩa": "nấu ăn trong bếp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부엌에서 요리하다",
+      "phrase_vi": "nấu ăn trong bếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-844",
+      "ko": "부인",
+      "ko_original": "부인01",
+      "vi": "vợ, phu nhân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 415,
+        "number": 844,
+        "original_values": {
+          "STT": 844,
+          "Từ vựng": "부인01",
+          "Nghĩa tiếng Việt": "vợ, phu nhân",
+          "Cụm từ": "그분의 부인",
+          "Dịch nghĩa": "vợ của ông ấy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그분의 부인",
+      "phrase_vi": "vợ của ông ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-845",
+      "ko": "부자",
+      "ko_original": "부자07",
+      "vi": "người giàu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 416,
+        "number": 845,
+        "original_values": {
+          "STT": 845,
+          "Từ vựng": "부자07",
+          "Nghĩa tiếng Việt": "người giàu",
+          "Cụm từ": "부자가 되다",
+          "Dịch nghĩa": "trở thành người giàu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부자가 되다",
+      "phrase_vi": "trở thành người giàu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-846",
+      "ko": "부장",
+      "ko_original": "부장07",
+      "vi": "trưởng phòng, trưởng bộ phận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 417,
+        "number": 846,
+        "original_values": {
+          "STT": 846,
+          "Từ vựng": "부장07",
+          "Nghĩa tiếng Việt": "trưởng phòng, trưởng bộ phận",
+          "Cụm từ": "부장으로 승진하다",
+          "Dịch nghĩa": "được thăng chức trưởng phòng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부장으로 승진하다",
+      "phrase_vi": "được thăng chức trưởng phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-847",
+      "ko": "부족",
+      "ko_original": "부족01",
+      "vi": "sự thiếu hụt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 418,
+        "number": 847,
+        "original_values": {
+          "STT": 847,
+          "Từ vựng": "부족01",
+          "Nghĩa tiếng Việt": "sự thiếu hụt",
+          "Cụm từ": "산소 부족",
+          "Dịch nghĩa": "thiếu ôxy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "산소 부족",
+      "phrase_vi": "thiếu ôxy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-848",
+      "ko": "부탁",
+      "ko_original": "부탁",
+      "vi": "việc nhờ vả, lời nhờ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 419,
+        "number": 848,
+        "original_values": {
+          "STT": 848,
+          "Từ vựng": "부탁",
+          "Nghĩa tiếng Việt": "việc nhờ vả, lời nhờ",
+          "Cụm từ": "부탁을 받다",
+          "Dịch nghĩa": "được nhờ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "부탁을 받다",
+      "phrase_vi": "được nhờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-849",
+      "ko": "북쪽",
+      "ko_original": "북쪽",
+      "vi": "phía bắc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 420,
+        "number": 849,
+        "original_values": {
+          "STT": 849,
+          "Từ vựng": "북쪽",
+          "Nghĩa tiếng Việt": "phía bắc",
+          "Cụm từ": "북쪽으로 가다",
+          "Dịch nghĩa": "đi về phía bắc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "북쪽으로 가다",
+      "phrase_vi": "đi về phía bắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-850",
+      "ko": "분식",
+      "ko_original": "분식04",
+      "vi": "món ăn nhẹ kiểu Hàn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 421,
+        "number": 850,
+        "original_values": {
+          "STT": 850,
+          "Từ vựng": "분식04",
+          "Nghĩa tiếng Việt": "món ăn nhẹ kiểu Hàn",
+          "Cụm từ": "분식을 먹다",
+          "Dịch nghĩa": "ăn món ăn nhẹ kiểu Hàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "분식을 먹다",
+      "phrase_vi": "ăn món ăn nhẹ kiểu Hàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-851",
+      "ko": "분위기",
+      "ko_original": "분위기",
+      "vi": "bầu không khí",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 422,
+        "number": 851,
+        "original_values": {
+          "STT": 851,
+          "Từ vựng": "분위기",
+          "Nghĩa tiếng Việt": "bầu không khí",
+          "Cụm từ": "어색한 분위기",
+          "Dịch nghĩa": "bầu không khí gượng gạo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어색한 분위기",
+      "phrase_vi": "bầu không khí gượng gạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-852",
+      "ko": "분홍색",
+      "ko_original": "분홍색",
+      "vi": "màu hồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 423,
+        "number": 852,
+        "original_values": {
+          "STT": 852,
+          "Từ vựng": "분홍색",
+          "Nghĩa tiếng Việt": "màu hồng",
+          "Cụm từ": "분홍색 옷",
+          "Dịch nghĩa": "áo màu hồng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "분홍색 옷",
+      "phrase_vi": "áo màu hồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-853",
+      "ko": "불",
+      "ko_original": "불01",
+      "vi": "lửa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 424,
+        "number": 853,
+        "original_values": {
+          "STT": 853,
+          "Từ vựng": "불01",
+          "Nghĩa tiếng Việt": "lửa",
+          "Cụm từ": "불을 피우다",
+          "Dịch nghĩa": "nhóm lửa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "불을 피우다",
+      "phrase_vi": "nhóm lửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-854",
+      "ko": "불고기",
+      "ko_original": "불고기",
+      "vi": "thịt bò ướp nướng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 425,
+        "number": 854,
+        "original_values": {
+          "STT": 854,
+          "Từ vựng": "불고기",
+          "Nghĩa tiếng Việt": "thịt bò ướp nướng",
+          "Cụm từ": "불고기를 먹다",
+          "Dịch nghĩa": "ăn thịt bò nướng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "불고기를 먹다",
+      "phrase_vi": "ăn thịt bò nướng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-855",
+      "ko": "불안",
+      "ko_original": "불안01",
+      "vi": "sự bất an",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 426,
+        "number": 855,
+        "original_values": {
+          "STT": 855,
+          "Từ vựng": "불안01",
+          "Nghĩa tiếng Việt": "sự bất an",
+          "Cụm từ": "불안이 커지다",
+          "Dịch nghĩa": "nỗi bất an tăng lên"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "불안이 커지다",
+      "phrase_vi": "nỗi bất an tăng lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-856",
+      "ko": "불편",
+      "ko_original": "불편01",
+      "vi": "sự bất tiện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 427,
+        "number": 856,
+        "original_values": {
+          "STT": 856,
+          "Từ vựng": "불편01",
+          "Nghĩa tiếng Việt": "sự bất tiện",
+          "Cụm từ": "불편이 따르다",
+          "Dịch nghĩa": "kéo theo bất tiện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "불편이 따르다",
+      "phrase_vi": "kéo theo bất tiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-857",
+      "ko": "블라우스",
+      "ko_original": "블라우스",
+      "vi": "áo kiểu nữ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 428,
+        "number": 857,
+        "original_values": {
+          "STT": 857,
+          "Từ vựng": "블라우스",
+          "Nghĩa tiếng Việt": "áo kiểu nữ",
+          "Cụm từ": "블라우스를 입다",
+          "Dịch nghĩa": "mặc áo kiểu nữ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "블라우스를 입다",
+      "phrase_vi": "mặc áo kiểu nữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-858",
+      "ko": "비",
+      "ko_original": "비01",
+      "vi": "mưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 429,
+        "number": 858,
+        "original_values": {
+          "STT": 858,
+          "Từ vựng": "비01",
+          "Nghĩa tiếng Việt": "mưa",
+          "Cụm từ": "비가 그치다",
+          "Dịch nghĩa": "mưa tạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "비가 그치다",
+      "phrase_vi": "mưa tạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-859",
+      "ko": "비교",
+      "ko_original": "비교01",
+      "vi": "sự so sánh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 430,
+        "number": 859,
+        "original_values": {
+          "STT": 859,
+          "Từ vựng": "비교01",
+          "Nghĩa tiếng Việt": "sự so sánh",
+          "Cụm từ": "비교 대상",
+          "Dịch nghĩa": "đối tượng so sánh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "비교 대상",
+      "phrase_vi": "đối tượng so sánh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-860",
+      "ko": "비누",
+      "ko_original": "비누",
+      "vi": "xà phòng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 431,
+        "number": 860,
+        "original_values": {
+          "STT": 860,
+          "Từ vựng": "비누",
+          "Nghĩa tiếng Việt": "xà phòng",
+          "Cụm từ": "비누로 씻다",
+          "Dịch nghĩa": "rửa bằng xà phòng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "비누로 씻다",
+      "phrase_vi": "rửa bằng xà phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-861",
+      "ko": "비디오",
+      "ko_original": "비디오",
+      "vi": "video, băng ghi hình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 432,
+        "number": 861,
+        "original_values": {
+          "STT": 861,
+          "Từ vựng": "비디오",
+          "Nghĩa tiếng Việt": "video, băng ghi hình",
+          "Cụm từ": "비디오 두 편",
+          "Dịch nghĩa": "hai video"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "비디오 두 편",
+      "phrase_vi": "hai video",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-862",
+      "ko": "비밀",
+      "ko_original": "비밀",
+      "vi": "bí mật",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 433,
+        "number": 862,
+        "original_values": {
+          "STT": 862,
+          "Từ vựng": "비밀",
+          "Nghĩa tiếng Việt": "bí mật",
+          "Cụm từ": "비밀을 지키다",
+          "Dịch nghĩa": "giữ bí mật"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "비밀을 지키다",
+      "phrase_vi": "giữ bí mật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

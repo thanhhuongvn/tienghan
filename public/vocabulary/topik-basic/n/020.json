@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-020",
+  "items": [
+    {
+      "id": "topik-basic-913",
+      "ko": "샤워",
+      "ko_original": "샤워",
+      "vi": "việc tắm vòi sen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 484,
+        "number": 913,
+        "original_values": {
+          "STT": 913,
+          "Từ vựng": "샤워",
+          "Nghĩa tiếng Việt": "việc tắm vòi sen",
+          "Cụm từ": "샤워를 하다",
+          "Dịch nghĩa": "tắm vòi sen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "샤워를 하다",
+      "phrase_vi": "tắm vòi sen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-914",
+      "ko": "서랍",
+      "ko_original": "서랍",
+      "vi": "ngăn kéo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 485,
+        "number": 914,
+        "original_values": {
+          "STT": 914,
+          "Từ vựng": "서랍",
+          "Nghĩa tiếng Việt": "ngăn kéo",
+          "Cụm từ": "서랍을 닫다",
+          "Dịch nghĩa": "đóng ngăn kéo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서랍을 닫다",
+      "phrase_vi": "đóng ngăn kéo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-915",
+      "ko": "서류",
+      "ko_original": "서류02",
+      "vi": "giấy tờ, hồ sơ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 486,
+        "number": 915,
+        "original_values": {
+          "STT": 915,
+          "Từ vựng": "서류02",
+          "Nghĩa tiếng Việt": "giấy tờ, hồ sơ",
+          "Cụm từ": "서류를 제출하다",
+          "Dịch nghĩa": "nộp hồ sơ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서류를 제출하다",
+      "phrase_vi": "nộp hồ sơ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-916",
+      "ko": "서비스",
+      "ko_original": "서비스",
+      "vi": "dịch vụ, phục vụ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 487,
+        "number": 916,
+        "original_values": {
+          "STT": 916,
+          "Từ vựng": "서비스",
+          "Nghĩa tiếng Việt": "dịch vụ, phục vụ",
+          "Cụm từ": "서비스 정신",
+          "Dịch nghĩa": "tinh thần phục vụ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서비스 정신",
+      "phrase_vi": "tinh thần phục vụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-917",
+      "ko": "서양",
+      "ko_original": "서양",
+      "vi": "phương Tây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 488,
+        "number": 917,
+        "original_values": {
+          "STT": 917,
+          "Từ vựng": "서양",
+          "Nghĩa tiếng Việt": "phương Tây",
+          "Cụm từ": "동양과 서양",
+          "Dịch nghĩa": "phương Đông và phương Tây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "동양과 서양",
+      "phrase_vi": "phương Đông và phương Tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-918",
+      "ko": "서울",
+      "ko_original": "서울01",
+      "vi": "Seoul",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 489,
+        "number": 918,
+        "original_values": {
+          "STT": 918,
+          "Từ vựng": "서울01",
+          "Nghĩa tiếng Việt": "Seoul",
+          "Cụm từ": "서울특별시",
+          "Dịch nghĩa": "thành phố Seoul"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서울특별시",
+      "phrase_vi": "thành phố Seoul",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-919",
+      "ko": "서점",
+      "ko_original": "서점03",
+      "vi": "hiệu sách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 490,
+        "number": 919,
+        "original_values": {
+          "STT": 919,
+          "Từ vựng": "서점03",
+          "Nghĩa tiếng Việt": "hiệu sách",
+          "Cụm từ": "서점에 가다",
+          "Dịch nghĩa": "đi hiệu sách"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서점에 가다",
+      "phrase_vi": "đi hiệu sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-920",
+      "ko": "서쪽",
+      "ko_original": "서쪽",
+      "vi": "phía tây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 491,
+        "number": 920,
+        "original_values": {
+          "STT": 920,
+          "Từ vựng": "서쪽",
+          "Nghĩa tiếng Việt": "phía tây",
+          "Cụm từ": "서쪽으로 가다",
+          "Dịch nghĩa": "đi về phía tây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서쪽으로 가다",
+      "phrase_vi": "đi về phía tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-921",
+      "ko": "선물",
+      "ko_original": "선물03",
+      "vi": "quà",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 492,
+        "number": 921,
+        "original_values": {
+          "STT": 921,
+          "Từ vựng": "선물03",
+          "Nghĩa tiếng Việt": "quà",
+          "Cụm từ": "선물을 받다",
+          "Dịch nghĩa": "nhận quà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "선물을 받다",
+      "phrase_vi": "nhận quà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-922",
+      "ko": "선배",
+      "ko_original": "선배",
+      "vi": "tiền bối, người đi trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 493,
+        "number": 922,
+        "original_values": {
+          "STT": 922,
+          "Từ vựng": "선배",
+          "Nghĩa tiếng Việt": "tiền bối, người đi trước",
+          "Cụm từ": "선배와 후배",
+          "Dịch nghĩa": "tiền bối và hậu bối"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "선배와 후배",
+      "phrase_vi": "tiền bối và hậu bối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-923",
+      "ko": "선생님",
+      "ko_original": "선생님",
+      "vi": "thầy, cô giáo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 494,
+        "number": 923,
+        "original_values": {
+          "STT": 923,
+          "Từ vựng": "선생님",
+          "Nghĩa tiếng Việt": "thầy, cô giáo",
+          "Cụm từ": "국어 선생님",
+          "Dịch nghĩa": "giáo viên ngữ văn Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국어 선생님",
+      "phrase_vi": "giáo viên ngữ văn Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-924",
+      "ko": "선수",
+      "ko_original": "선수05",
+      "vi": "vận động viên, cầu thủ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 495,
+        "number": 924,
+        "original_values": {
+          "STT": 924,
+          "Từ vựng": "선수05",
+          "Nghĩa tiếng Việt": "vận động viên, cầu thủ",
+          "Cụm từ": "축구 선수",
+          "Dịch nghĩa": "cầu thủ bóng đá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "축구 선수",
+      "phrase_vi": "cầu thủ bóng đá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-925",
+      "ko": "선택",
+      "ko_original": "선택",
+      "vi": "sự lựa chọn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 496,
+        "number": 925,
+        "original_values": {
+          "STT": 925,
+          "Từ vựng": "선택",
+          "Nghĩa tiếng Việt": "sự lựa chọn",
+          "Cụm từ": "선택을 하다",
+          "Dịch nghĩa": "lựa chọn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "선택을 하다",
+      "phrase_vi": "lựa chọn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-926",
+      "ko": "선풍기",
+      "ko_original": "선풍기",
+      "vi": "quạt điện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 497,
+        "number": 926,
+        "original_values": {
+          "STT": 926,
+          "Từ vựng": "선풍기",
+          "Nghĩa tiếng Việt": "quạt điện",
+          "Cụm từ": "선풍기를 켜다",
+          "Dịch nghĩa": "bật quạt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "선풍기를 켜다",
+      "phrase_vi": "bật quạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-927",
+      "ko": "설거지",
+      "ko_original": "설거지",
+      "vi": "việc rửa bát",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 498,
+        "number": 927,
+        "original_values": {
+          "STT": 927,
+          "Từ vựng": "설거지",
+          "Nghĩa tiếng Việt": "việc rửa bát",
+          "Cụm từ": "설거지를 하다",
+          "Dịch nghĩa": "rửa bát"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "설거지를 하다",
+      "phrase_vi": "rửa bát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-928",
+      "ko": "설날",
+      "ko_original": "설날",
+      "vi": "Tết Nguyên đán",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 499,
+        "number": 928,
+        "original_values": {
+          "STT": 928,
+          "Từ vựng": "설날",
+          "Nghĩa tiếng Việt": "Tết Nguyên đán",
+          "Cụm từ": "설날을 맞다",
+          "Dịch nghĩa": "đón Tết Nguyên đán"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "설날을 맞다",
+      "phrase_vi": "đón Tết Nguyên đán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-929",
+      "ko": "설렁탕",
+      "ko_original": "설렁탕",
+      "vi": "canh xương bò",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 500,
+        "number": 929,
+        "original_values": {
+          "STT": 929,
+          "Từ vựng": "설렁탕",
+          "Nghĩa tiếng Việt": "canh xương bò",
+          "Cụm từ": "설렁탕을 먹다",
+          "Dịch nghĩa": "ăn canh xương bò"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "설렁탕을 먹다",
+      "phrase_vi": "ăn canh xương bò",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-930",
+      "ko": "설명",
+      "ko_original": "설명",
+      "vi": "lời giải thích",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 501,
+        "number": 930,
+        "original_values": {
+          "STT": 930,
+          "Từ vựng": "설명",
+          "Nghĩa tiếng Việt": "lời giải thích",
+          "Cụm từ": "설명을 듣다",
+          "Dịch nghĩa": "nghe giải thích"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "설명을 듣다",
+      "phrase_vi": "nghe giải thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-931",
+      "ko": "설탕",
+      "ko_original": "설탕",
+      "vi": "đường",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 502,
+        "number": 931,
+        "original_values": {
+          "STT": 931,
+          "Từ vựng": "설탕",
+          "Nghĩa tiếng Việt": "đường",
+          "Cụm từ": "설탕을 넣다",
+          "Dịch nghĩa": "cho đường vào"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "설탕을 넣다",
+      "phrase_vi": "cho đường vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-932",
+      "ko": "섬",
+      "ko_original": "섬03",
+      "vi": "đảo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 503,
+        "number": 932,
+        "original_values": {
+          "STT": 932,
+          "Từ vựng": "섬03",
+          "Nghĩa tiếng Việt": "đảo",
+          "Cụm từ": "제주도는 섬이다",
+          "Dịch nghĩa": "đảo Jeju là một hòn đảo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "제주도는 섬이다",
+      "phrase_vi": "đảo Jeju là một hòn đảo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-933",
+      "ko": "성",
+      "ko_original": "성06",
+      "vi": "họ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 504,
+        "number": 933,
+        "original_values": {
+          "STT": 933,
+          "Từ vựng": "성06",
+          "Nghĩa tiếng Việt": "họ",
+          "Cụm từ": "김 씨는 성이 김이다",
+          "Dịch nghĩa": "họ Kim"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "김 씨는 성이 김이다",
+      "phrase_vi": "họ Kim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-934",
+      "ko": "성격",
+      "ko_original": "성격02",
+      "vi": "tính cách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 505,
+        "number": 934,
+        "original_values": {
+          "STT": 934,
+          "Từ vựng": "성격02",
+          "Nghĩa tiếng Việt": "tính cách",
+          "Cụm từ": "성격이 좋다",
+          "Dịch nghĩa": "tính tình tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "성격이 좋다",
+      "phrase_vi": "tính tình tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-935",
+      "ko": "성공",
+      "ko_original": "성공01",
+      "vi": "thành công",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 506,
+        "number": 935,
+        "original_values": {
+          "STT": 935,
+          "Từ vựng": "성공01",
+          "Nghĩa tiếng Việt": "thành công",
+          "Cụm từ": "성공과 실패",
+          "Dịch nghĩa": "thành công và thất bại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "성공과 실패",
+      "phrase_vi": "thành công và thất bại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-936",
+      "ko": "성적",
+      "ko_original": "성적04",
+      "vi": "thành tích, kết quả học tập",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 507,
+        "number": 936,
+        "original_values": {
+          "STT": 936,
+          "Từ vựng": "성적04",
+          "Nghĩa tiếng Việt": "thành tích, kết quả học tập",
+          "Cụm từ": "성적을 거두다",
+          "Dịch nghĩa": "đạt thành tích"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "성적을 거두다",
+      "phrase_vi": "đạt thành tích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-937",
+      "ko": "성함",
+      "ko_original": "성함",
+      "vi": "họ tên (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 508,
+        "number": 937,
+        "original_values": {
+          "STT": 937,
+          "Từ vựng": "성함",
+          "Nghĩa tiếng Việt": "họ tên (kính ngữ)",
+          "Cụm từ": "성함을 묻다",
+          "Dịch nghĩa": "hỏi họ tên"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "성함을 묻다",
+      "phrase_vi": "hỏi họ tên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

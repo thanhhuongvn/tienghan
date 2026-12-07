@@ -1,0 +1,733 @@
+{
+  "id": "topik-basic-n-lesson-005",
+  "items": [
+    {
+      "id": "topik-basic-535",
+      "ko": "국",
+      "ko_original": "국01",
+      "vi": "canh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 106,
+        "number": 535,
+        "original_values": {
+          "STT": 535,
+          "Từ vựng": "국01",
+          "Nghĩa tiếng Việt": "canh",
+          "Cụm từ": "국을 끓이다",
+          "Dịch nghĩa": "nấu canh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국을 끓이다",
+      "phrase_vi": "nấu canh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-536",
+      "ko": "국내",
+      "ko_original": "국내02",
+      "vi": "trong nước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 107,
+        "number": 536,
+        "original_values": {
+          "STT": 536,
+          "Từ vựng": "국내02",
+          "Nghĩa tiếng Việt": "trong nước",
+          "Cụm từ": "국내 여행",
+          "Dịch nghĩa": "du lịch trong nước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국내 여행",
+      "phrase_vi": "du lịch trong nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-537",
+      "ko": "국수",
+      "ko_original": "국수01",
+      "vi": "mì sợi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 108,
+        "number": 537,
+        "original_values": {
+          "STT": 537,
+          "Từ vựng": "국수01",
+          "Nghĩa tiếng Việt": "mì sợi",
+          "Cụm từ": "국수를 먹다",
+          "Dịch nghĩa": "ăn mì"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국수를 먹다",
+      "phrase_vi": "ăn mì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-538",
+      "ko": "국적",
+      "ko_original": "국적02",
+      "vi": "quốc tịch",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 109,
+        "number": 538,
+        "original_values": {
+          "STT": 538,
+          "Từ vựng": "국적02",
+          "Nghĩa tiếng Việt": "quốc tịch",
+          "Cụm từ": "대한민국 국적",
+          "Dịch nghĩa": "quốc tịch Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "대한민국 국적",
+      "phrase_vi": "quốc tịch Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-539",
+      "ko": "국제",
+      "ko_original": "국제02",
+      "vi": "quốc tế",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 110,
+        "number": 539,
+        "original_values": {
+          "STT": 539,
+          "Từ vựng": "국제02",
+          "Nghĩa tiếng Việt": "quốc tế",
+          "Cụm từ": "국제 관계",
+          "Dịch nghĩa": "quan hệ quốc tế"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국제 관계",
+      "phrase_vi": "quan hệ quốc tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-540",
+      "ko": "군인",
+      "ko_original": "군인",
+      "vi": "quân nhân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 111,
+        "number": 540,
+        "original_values": {
+          "STT": 540,
+          "Từ vựng": "군인",
+          "Nghĩa tiếng Việt": "quân nhân",
+          "Cụm từ": "군인으로 일하다",
+          "Dịch nghĩa": "làm quân nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "군인으로 일하다",
+      "phrase_vi": "làm quân nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-541",
+      "ko": "귀",
+      "ko_original": "귀01",
+      "vi": "tai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 112,
+        "number": 541,
+        "original_values": {
+          "STT": 541,
+          "Từ vựng": "귀01",
+          "Nghĩa tiếng Việt": "tai",
+          "Cụm từ": "귀를 기울여 듣다",
+          "Dịch nghĩa": "lắng tai nghe"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "귀를 기울여 듣다",
+      "phrase_vi": "lắng tai nghe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-542",
+      "ko": "귀걸이",
+      "ko_original": "귀걸이",
+      "vi": "khuyên tai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 113,
+        "number": 542,
+        "original_values": {
+          "STT": 542,
+          "Từ vựng": "귀걸이",
+          "Nghĩa tiếng Việt": "khuyên tai",
+          "Cụm từ": "귀걸이를 달다",
+          "Dịch nghĩa": "đeo khuyên tai"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "귀걸이를 달다",
+      "phrase_vi": "đeo khuyên tai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-543",
+      "ko": "규칙",
+      "ko_original": "규칙02",
+      "vi": "quy tắc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 114,
+        "number": 543,
+        "original_values": {
+          "STT": 543,
+          "Từ vựng": "규칙02",
+          "Nghĩa tiếng Việt": "quy tắc",
+          "Cụm từ": "규칙을 어기다",
+          "Dịch nghĩa": "vi phạm quy tắc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "규칙을 어기다",
+      "phrase_vi": "vi phạm quy tắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-544",
+      "ko": "귤",
+      "ko_original": "귤",
+      "vi": "quýt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 115,
+        "number": 544,
+        "original_values": {
+          "STT": 544,
+          "Từ vựng": "귤",
+          "Nghĩa tiếng Việt": "quýt",
+          "Cụm từ": "귤을 까다",
+          "Dịch nghĩa": "bóc quýt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "귤을 까다",
+      "phrase_vi": "bóc quýt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-545",
+      "ko": "그날",
+      "ko_original": "그날",
+      "vi": "ngày hôm đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 116,
+        "number": 545,
+        "original_values": {
+          "STT": 545,
+          "Từ vựng": "그날",
+          "Nghĩa tiếng Việt": "ngày hôm đó",
+          "Cụm từ": "그날 일",
+          "Dịch nghĩa": "chuyện ngày hôm đó"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그날 일",
+      "phrase_vi": "chuyện ngày hôm đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-546",
+      "ko": "그동안",
+      "ko_original": "그동안",
+      "vi": "trong thời gian qua",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 117,
+        "number": 546,
+        "original_values": {
+          "STT": 546,
+          "Từ vựng": "그동안",
+          "Nghĩa tiếng Việt": "trong thời gian qua",
+          "Cụm từ": "그동안 잘 지내다",
+          "Dịch nghĩa": "thời gian qua vẫn sống tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그동안 잘 지내다",
+      "phrase_vi": "thời gian qua vẫn sống tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-547",
+      "ko": "그때",
+      "ko_original": "그때",
+      "vi": "lúc đó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 118,
+        "number": 547,
+        "original_values": {
+          "STT": 547,
+          "Từ vựng": "그때",
+          "Nghĩa tiếng Việt": "lúc đó",
+          "Cụm từ": "그때 그 시절",
+          "Dịch nghĩa": "thời ấy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그때 그 시절",
+      "phrase_vi": "thời ấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-548",
+      "ko": "그릇",
+      "ko_original": "그릇01",
+      "vi": "bát, đĩa, đồ đựng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 119,
+        "number": 548,
+        "original_values": {
+          "STT": 548,
+          "Từ vựng": "그릇01",
+          "Nghĩa tiếng Việt": "bát, đĩa, đồ đựng",
+          "Cụm từ": "그릇에 담다",
+          "Dịch nghĩa": "cho vào bát"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그릇에 담다",
+      "phrase_vi": "cho vào bát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-549",
+      "ko": "그림",
+      "ko_original": "그림01",
+      "vi": "bức tranh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 120,
+        "number": 549,
+        "original_values": {
+          "STT": 549,
+          "Từ vựng": "그림01",
+          "Nghĩa tiếng Việt": "bức tranh",
+          "Cụm từ": "그림을 그리다",
+          "Dịch nghĩa": "vẽ tranh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그림을 그리다",
+      "phrase_vi": "vẽ tranh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-550",
+      "ko": "그저께",
+      "ko_original": "그저께",
+      "vi": "hôm kia",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 121,
+        "number": 550,
+        "original_values": {
+          "STT": 550,
+          "Từ vựng": "그저께",
+          "Nghĩa tiếng Việt": "hôm kia",
+          "Cụm từ": "그저께 밤",
+          "Dịch nghĩa": "đêm hôm kia"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "그저께 밤",
+      "phrase_vi": "đêm hôm kia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-551",
+      "ko": "극장",
+      "ko_original": "극장",
+      "vi": "nhà hát, rạp chiếu phim",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 122,
+        "number": 551,
+        "original_values": {
+          "STT": 551,
+          "Từ vựng": "극장",
+          "Nghĩa tiếng Việt": "nhà hát, rạp chiếu phim",
+          "Cụm từ": "극장에서 영화를 상영하다",
+          "Dịch nghĩa": "chiếu phim ở rạp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "극장에서 영화를 상영하다",
+      "phrase_vi": "chiếu phim ở rạp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-552",
+      "ko": "근처",
+      "ko_original": "근처",
+      "vi": "gần, khu vực lân cận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 123,
+        "number": 552,
+        "original_values": {
+          "STT": 552,
+          "Từ vựng": "근처",
+          "Nghĩa tiếng Việt": "gần, khu vực lân cận",
+          "Cụm từ": "집 근처",
+          "Dịch nghĩa": "gần nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "집 근처",
+      "phrase_vi": "gần nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-553",
+      "ko": "글",
+      "ko_original": "글",
+      "vi": "bài viết, văn bản",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 124,
+        "number": 553,
+        "original_values": {
+          "STT": 553,
+          "Từ vựng": "글",
+          "Nghĩa tiếng Việt": "bài viết, văn bản",
+          "Cụm từ": "글을 쓰다",
+          "Dịch nghĩa": "viết bài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "글을 쓰다",
+      "phrase_vi": "viết bài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-554",
+      "ko": "글씨",
+      "ko_original": "글씨",
+      "vi": "chữ viết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 125,
+        "number": 554,
+        "original_values": {
+          "STT": 554,
+          "Từ vựng": "글씨",
+          "Nghĩa tiếng Việt": "chữ viết",
+          "Cụm từ": "글씨를 쓰다",
+          "Dịch nghĩa": "viết chữ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "글씨를 쓰다",
+      "phrase_vi": "viết chữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-555",
+      "ko": "글자",
+      "ko_original": "글자",
+      "vi": "chữ, ký tự",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 126,
+        "number": 555,
+        "original_values": {
+          "STT": 555,
+          "Từ vựng": "글자",
+          "Nghĩa tiếng Việt": "chữ, ký tự",
+          "Cụm từ": "글자를 쓰다",
+          "Dịch nghĩa": "viết ký tự"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "글자를 쓰다",
+      "phrase_vi": "viết ký tự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-556",
+      "ko": "금요일",
+      "ko_original": "금요일",
+      "vi": "thứ Sáu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 127,
+        "number": 556,
+        "original_values": {
+          "STT": 556,
+          "Từ vựng": "금요일",
+          "Nghĩa tiếng Việt": "thứ Sáu",
+          "Cụm từ": "금요일에 만나다",
+          "Dịch nghĩa": "gặp vào thứ Sáu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "금요일에 만나다",
+      "phrase_vi": "gặp vào thứ Sáu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-557",
+      "ko": "금지",
+      "ko_original": "금지04",
+      "vi": "sự cấm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 128,
+        "number": 557,
+        "original_values": {
+          "STT": 557,
+          "Từ vựng": "금지04",
+          "Nghĩa tiếng Việt": "sự cấm",
+          "Cụm từ": "통행 금지",
+          "Dịch nghĩa": "cấm qua lại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "통행 금지",
+      "phrase_vi": "cấm qua lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-558",
+      "ko": "기간",
+      "ko_original": "기간07",
+      "vi": "khoảng thời gian, thời hạn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 129,
+        "number": 558,
+        "original_values": {
+          "STT": 558,
+          "Từ vựng": "기간07",
+          "Nghĩa tiếng Việt": "khoảng thời gian, thời hạn",
+          "Cụm từ": "기간이 지나다",
+          "Dịch nghĩa": "thời hạn trôi qua"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기간이 지나다",
+      "phrase_vi": "thời hạn trôi qua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-559",
+      "ko": "기름",
+      "ko_original": "기름01",
+      "vi": "dầu, mỡ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 130,
+        "number": 559,
+        "original_values": {
+          "STT": 559,
+          "Từ vựng": "기름01",
+          "Nghĩa tiếng Việt": "dầu, mỡ",
+          "Cụm từ": "기름에 튀기다",
+          "Dịch nghĩa": "chiên trong dầu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기름에 튀기다",
+      "phrase_vi": "chiên trong dầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-560",
+      "ko": "기말시험",
+      "ko_original": "기말시험",
+      "vi": "kỳ thi cuối kỳ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 131,
+        "number": 560,
+        "original_values": {
+          "STT": 560,
+          "Từ vựng": "기말시험",
+          "Nghĩa tiếng Việt": "kỳ thi cuối kỳ",
+          "Cụm từ": "기말시험을 보다",
+          "Dịch nghĩa": "thi cuối kỳ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "기말시험을 보다",
+      "phrase_vi": "thi cuối kỳ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

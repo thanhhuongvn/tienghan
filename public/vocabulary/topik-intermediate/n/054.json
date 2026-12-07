@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-054",
+  "items": [
+    {
+      "id": "topik-intermediate-2157",
+      "ko": "신문지",
+      "ko_original": "신문지",
+      "vi": "giấy báo, tờ báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1331,
+        "number": 2157,
+        "original_values": {
+          "STT": 2157,
+          "Từ vựng": "신문지",
+          "Nghĩa tiếng Việt": "giấy báo, tờ báo",
+          "Cụm từ": "신문지에 싸다",
+          "Dịch nghĩa": "nó có trong báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신문지에 싸다",
+      "phrase_vi": "nó có trong báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2158",
+      "ko": "신부",
+      "ko_original": "신부04",
+      "vi": "linh mục",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1332,
+        "number": 2158,
+        "original_values": {
+          "STT": 2158,
+          "Từ vựng": "신부04",
+          "Nghĩa tiếng Việt": "linh mục",
+          "Cụm từ": "가톨릭 신부",
+          "Dịch nghĩa": "linh mục Công giáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가톨릭 신부",
+      "phrase_vi": "linh mục Công giáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2159",
+      "ko": "신분",
+      "ko_original": "신분02",
+      "vi": "thân phận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1333,
+        "number": 2159,
+        "original_values": {
+          "STT": 2159,
+          "Từ vựng": "신분02",
+          "Nghĩa tiếng Việt": "thân phận",
+          "Cụm từ": "신분에 맞다",
+          "Dịch nghĩa": "đúng rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신분에 맞다",
+      "phrase_vi": "đúng rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2160",
+      "ko": "신비",
+      "ko_original": "신비02",
+      "vi": "sự thần bí, việc thần bí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1334,
+        "number": 2160,
+        "original_values": {
+          "STT": 2160,
+          "Từ vựng": "신비02",
+          "Nghĩa tiếng Việt": "sự thần bí, việc thần bí",
+          "Cụm từ": "우주의 신비",
+          "Dịch nghĩa": "bí ẩn của vũ trụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "우주의 신비",
+      "phrase_vi": "bí ẩn của vũ trụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2161",
+      "ko": "신사",
+      "ko_original": "신사16",
+      "vi": "ông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1335,
+        "number": 2161,
+        "original_values": {
+          "STT": 2161,
+          "Từ vựng": "신사16",
+          "Nghĩa tiếng Việt": "ông",
+          "Cụm từ": "신사와 숙녀",
+          "Dịch nghĩa": "ông và bà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신사와 숙녀",
+      "phrase_vi": "ông và bà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2162",
+      "ko": "신상품",
+      "ko_original": "신상품",
+      "vi": "sản phẩm mới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1336,
+        "number": 2162,
+        "original_values": {
+          "STT": 2162,
+          "Từ vựng": "신상품",
+          "Nghĩa tiếng Việt": "sản phẩm mới",
+          "Cụm từ": "신상품을 내놓다",
+          "Dịch nghĩa": "tung ra sản phẩm mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신상품을 내놓다",
+      "phrase_vi": "tung ra sản phẩm mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2163",
+      "ko": "신세",
+      "ko_original": "신세02",
+      "vi": "số phận, hoàn cảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1337,
+        "number": 2163,
+        "original_values": {
+          "STT": 2163,
+          "Từ vựng": "신세02",
+          "Nghĩa tiếng Việt": "số phận, hoàn cảnh",
+          "Cụm từ": "신세를 망치다",
+          "Dịch nghĩa": "hắn đang làm hỏng năm mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신세를 망치다",
+      "phrase_vi": "hắn đang làm hỏng năm mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2164",
+      "ko": "신세대",
+      "ko_original": "신세대",
+      "vi": "thế hệ trẻ, thế hệ mới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1338,
+        "number": 2164,
+        "original_values": {
+          "STT": 2164,
+          "Từ vựng": "신세대",
+          "Nghĩa tiếng Việt": "thế hệ trẻ, thế hệ mới",
+          "Cụm từ": "신세대 문화",
+          "Dịch nghĩa": "văn hóa thế hệ mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신세대 문화",
+      "phrase_vi": "văn hóa thế hệ mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2165",
+      "ko": "신앙",
+      "ko_original": "신앙",
+      "vi": "tín ngưỡng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1339,
+        "number": 2165,
+        "original_values": {
+          "STT": 2165,
+          "Từ vựng": "신앙",
+          "Nghĩa tiếng Việt": "tín ngưỡng",
+          "Cụm từ": "신앙이 깊다",
+          "Dịch nghĩa": "Đức tin rất sâu sắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신앙이 깊다",
+      "phrase_vi": "Đức tin rất sâu sắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2166",
+      "ko": "신용",
+      "ko_original": "신용01",
+      "vi": "tín nhiệm, lòng tin, độ tín nhiệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1340,
+        "number": 2166,
+        "original_values": {
+          "STT": 2166,
+          "Từ vựng": "신용01",
+          "Nghĩa tiếng Việt": "tín nhiệm, lòng tin, độ tín nhiệm",
+          "Cụm từ": "신용을 잃다",
+          "Dịch nghĩa": "mất tín nhiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신용을 잃다",
+      "phrase_vi": "mất tín nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2167",
+      "ko": "신입",
+      "ko_original": "신입03",
+      "vi": "mới vào, mới gia nhập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1341,
+        "number": 2167,
+        "original_values": {
+          "STT": 2167,
+          "Từ vựng": "신입03",
+          "Nghĩa tiếng Việt": "mới vào, mới gia nhập",
+          "Cụm từ": "신입 사원",
+          "Dịch nghĩa": "nhân viên mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신입 사원",
+      "phrase_vi": "nhân viên mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2168",
+      "ko": "신입생",
+      "ko_original": "신입생",
+      "vi": "sinh viên mới, học sinh mới, học viên mới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1342,
+        "number": 2168,
+        "original_values": {
+          "STT": 2168,
+          "Từ vựng": "신입생",
+          "Nghĩa tiếng Việt": "sinh viên mới, học sinh mới, học viên mới",
+          "Cụm từ": "신입생을 모집하다",
+          "Dịch nghĩa": "tuyển sinh viên mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신입생을 모집하다",
+      "phrase_vi": "tuyển sinh viên mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2169",
+      "ko": "신제품",
+      "ko_original": "신제품",
+      "vi": "sản phẩm mới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1343,
+        "number": 2169,
+        "original_values": {
+          "STT": 2169,
+          "Từ vựng": "신제품",
+          "Nghĩa tiếng Việt": "sản phẩm mới",
+          "Cụm từ": "신제품이 나오다",
+          "Dịch nghĩa": "có một sản phẩm mới đang xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신제품이 나오다",
+      "phrase_vi": "có một sản phẩm mới đang xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2170",
+      "ko": "신중",
+      "ko_original": "신중04",
+      "vi": "sự thận trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1344,
+        "number": 2170,
+        "original_values": {
+          "STT": 2170,
+          "Từ vựng": "신중04",
+          "Nghĩa tiếng Việt": "sự thận trọng",
+          "Cụm từ": "신중을 기하다",
+          "Dịch nghĩa": "hãy cẩn thận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신중을 기하다",
+      "phrase_vi": "hãy cẩn thận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2171",
+      "ko": "신청서",
+      "ko_original": "신청서",
+      "vi": "đơn đăng ký",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1345,
+        "number": 2171,
+        "original_values": {
+          "STT": 2171,
+          "Từ vựng": "신청서",
+          "Nghĩa tiếng Việt": "đơn đăng ký",
+          "Cụm từ": "신청서를 접수하다",
+          "Dịch nghĩa": "tiếp nhận đơn đăng ký"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신청서를 접수하다",
+      "phrase_vi": "tiếp nhận đơn đăng ký",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2172",
+      "ko": "신체",
+      "ko_original": "신체02",
+      "vi": "thân thể",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1346,
+        "number": 2172,
+        "original_values": {
+          "STT": 2172,
+          "Từ vựng": "신체02",
+          "Nghĩa tiếng Việt": "thân thể",
+          "Cụm từ": "신체가 튼튼하다",
+          "Dịch nghĩa": "anh ta có cơ thể mạnh mẽ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신체가 튼튼하다",
+      "phrase_vi": "anh ta có cơ thể mạnh mẽ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2173",
+      "ko": "신혼",
+      "ko_original": "신혼04",
+      "vi": "tân hôn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1347,
+        "number": 2173,
+        "original_values": {
+          "STT": 2173,
+          "Từ vựng": "신혼04",
+          "Nghĩa tiếng Việt": "tân hôn",
+          "Cụm từ": "신혼 생활",
+          "Dịch nghĩa": "cuộc sống mới cưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신혼 생활",
+      "phrase_vi": "cuộc sống mới cưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2174",
+      "ko": "신혼부부",
+      "ko_original": "신혼부부",
+      "vi": "vợ chồng mới cưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1348,
+        "number": 2174,
+        "original_values": {
+          "STT": 2174,
+          "Từ vựng": "신혼부부",
+          "Nghĩa tiếng Việt": "vợ chồng mới cưới",
+          "Cụm từ": "예비 신혼부부",
+          "Dịch nghĩa": "cặp đôi sắp cưới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예비 신혼부부",
+      "phrase_vi": "cặp đôi sắp cưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2175",
+      "ko": "신화",
+      "ko_original": "신화04",
+      "vi": "thần thoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1349,
+        "number": 2175,
+        "original_values": {
+          "STT": 2175,
+          "Từ vựng": "신화04",
+          "Nghĩa tiếng Việt": "thần thoại",
+          "Cụm từ": "단군 신화",
+          "Dịch nghĩa": "một câu chuyện thần thoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "단군 신화",
+      "phrase_vi": "một câu chuyện thần thoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2176",
+      "ko": "실",
+      "ko_original": "실01",
+      "vi": "sợi chỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1350,
+        "number": 2176,
+        "original_values": {
+          "STT": 2176,
+          "Từ vựng": "실01",
+          "Nghĩa tiếng Việt": "sợi chỉ",
+          "Cụm từ": "실로 묶다",
+          "Dịch nghĩa": "buộc bằng chỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실로 묶다",
+      "phrase_vi": "buộc bằng chỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2177",
+      "ko": "실감",
+      "ko_original": "실감",
+      "vi": "cảm nhận thực tế, cảm giác thật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1351,
+        "number": 2177,
+        "original_values": {
+          "STT": 2177,
+          "Từ vựng": "실감",
+          "Nghĩa tiếng Việt": "cảm nhận thực tế, cảm giác thật",
+          "Cụm từ": "실감이 나다",
+          "Dịch nghĩa": "cảm thấy tốt hơn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실감이 나다",
+      "phrase_vi": "cảm thấy tốt hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2178",
+      "ko": "실내",
+      "ko_original": "실내",
+      "vi": "trong phòng, trong nhà, có mái che",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1352,
+        "number": 2178,
+        "original_values": {
+          "STT": 2178,
+          "Từ vựng": "실내",
+          "Nghĩa tiếng Việt": "trong phòng, trong nhà, có mái che",
+          "Cụm từ": "실내로 들어가다",
+          "Dịch nghĩa": "vào trong phòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실내로 들어가다",
+      "phrase_vi": "vào trong phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2179",
+      "ko": "실력",
+      "ko_original": "실력02",
+      "vi": "năng lực, thực lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1353,
+        "number": 2179,
+        "original_values": {
+          "STT": 2179,
+          "Từ vựng": "실력02",
+          "Nghĩa tiếng Việt": "năng lực, thực lực",
+          "Cụm từ": "실력이 뛰어나다",
+          "Dịch nghĩa": "có năng lực vượt trội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실력이 뛰어나다",
+      "phrase_vi": "có năng lực vượt trội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2180",
+      "ko": "실례",
+      "ko_original": "실례02",
+      "vi": "ví dụ thực tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1354,
+        "number": 2180,
+        "original_values": {
+          "STT": 2180,
+          "Từ vựng": "실례02",
+          "Nghĩa tiếng Việt": "ví dụ thực tế",
+          "Cụm từ": "실례를 들다",
+          "Dịch nghĩa": "cho bạn một ví dụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실례를 들다",
+      "phrase_vi": "cho bạn một ví dụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2181",
+      "ko": "실망",
+      "ko_original": "실망02",
+      "vi": "sự thất vọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1355,
+        "number": 2181,
+        "original_values": {
+          "STT": 2181,
+          "Từ vựng": "실망02",
+          "Nghĩa tiếng Việt": "sự thất vọng",
+          "Cụm từ": "실망이 크다",
+          "Dịch nghĩa": "rất thất vọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "실망이 크다",
+      "phrase_vi": "rất thất vọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

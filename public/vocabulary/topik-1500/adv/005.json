@@ -1,0 +1,655 @@
+{
+  "id": "topik-1500-adv-lesson-005",
+  "items": [
+    {
+      "id": "topik-1500-1451",
+      "ko": "우연히",
+      "ko_original": "우연히",
+      "vi": "tình cờ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 102,
+        "number": 1451,
+        "original_values": {
+          "STT": 1451,
+          "Từ tiếng Hàn": "우연히",
+          "Nghĩa tiếng Việt": "tình cờ"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1452",
+      "ko": "워낙",
+      "ko_original": "워낙",
+      "vi": "vốn dĩ, quá",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 103,
+        "number": 1452,
+        "original_values": {
+          "STT": 1452,
+          "Từ tiếng Hàn": "워낙",
+          "Nghĩa tiếng Việt": "vốn dĩ, quá"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1453",
+      "ko": "원래",
+      "ko_original": "원래",
+      "vi": "vốn dĩ",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 104,
+        "number": 1453,
+        "original_values": {
+          "STT": 1453,
+          "Từ tiếng Hàn": "원래",
+          "Nghĩa tiếng Việt": "vốn dĩ"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1454",
+      "ko": "의외로",
+      "ko_original": "의외로",
+      "vi": "ngoài dự đoán",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 105,
+        "number": 1454,
+        "original_values": {
+          "STT": 1454,
+          "Từ tiếng Hàn": "의외로",
+          "Nghĩa tiếng Việt": "ngoài dự đoán"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1455",
+      "ko": "이따",
+      "ko_original": "이따",
+      "vi": "lát nữa",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 106,
+        "number": 1455,
+        "original_values": {
+          "STT": 1455,
+          "Từ tiếng Hàn": "이따",
+          "Nghĩa tiếng Việt": "lát nữa"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1456",
+      "ko": "이따금",
+      "ko_original": "이따금",
+      "vi": "đôi khi",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 107,
+        "number": 1456,
+        "original_values": {
+          "STT": 1456,
+          "Từ tiếng Hàn": "이따금",
+          "Nghĩa tiếng Việt": "đôi khi"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1457",
+      "ko": "이리",
+      "ko_original": "이리",
+      "vi": "về phía này",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 108,
+        "number": 1457,
+        "original_values": {
+          "STT": 1457,
+          "Từ tiếng Hàn": "이리",
+          "Nghĩa tiếng Việt": "về phía này"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1458",
+      "ko": "이리저리",
+      "ko_original": "이리저리",
+      "vi": "đây đó",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 109,
+        "number": 1458,
+        "original_values": {
+          "STT": 1458,
+          "Từ tiếng Hàn": "이리저리",
+          "Nghĩa tiếng Việt": "đây đó"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1459",
+      "ko": "이만",
+      "ko_original": "이만",
+      "vi": "đến mức này",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 110,
+        "number": 1459,
+        "original_values": {
+          "STT": 1459,
+          "Từ tiếng Hàn": "이만",
+          "Nghĩa tiếng Việt": "đến mức này"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1460",
+      "ko": "이만큼",
+      "ko_original": "이만큼",
+      "vi": "chừng này",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 111,
+        "number": 1460,
+        "original_values": {
+          "STT": 1460,
+          "Từ tiếng Hàn": "이만큼",
+          "Nghĩa tiếng Việt": "chừng này"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1461",
+      "ko": "이미",
+      "ko_original": "이미",
+      "vi": "đã",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 112,
+        "number": 1461,
+        "original_values": {
+          "STT": 1461,
+          "Từ tiếng Hàn": "이미",
+          "Nghĩa tiếng Việt": "đã"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1462",
+      "ko": "일부러",
+      "ko_original": "일부러",
+      "vi": "cố ý",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 113,
+        "number": 1462,
+        "original_values": {
+          "STT": 1462,
+          "Từ tiếng Hàn": "일부러",
+          "Nghĩa tiếng Việt": "cố ý"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1463",
+      "ko": "자세히",
+      "ko_original": "자세히",
+      "vi": "chi tiết",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 114,
+        "number": 1463,
+        "original_values": {
+          "STT": 1463,
+          "Từ tiếng Hàn": "자세히",
+          "Nghĩa tiếng Việt": "chi tiết"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1464",
+      "ko": "잔뜩",
+      "ko_original": "잔뜩",
+      "vi": "đầy ắp",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 115,
+        "number": 1464,
+        "original_values": {
+          "STT": 1464,
+          "Từ tiếng Hàn": "잔뜩",
+          "Nghĩa tiếng Việt": "đầy ắp"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1465",
+      "ko": "잘못",
+      "ko_original": "잘못",
+      "vi": "sai",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 116,
+        "number": 1465,
+        "original_values": {
+          "STT": 1465,
+          "Từ tiếng Hàn": "잘못",
+          "Nghĩa tiếng Việt": "sai"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1466",
+      "ko": "잠시",
+      "ko_original": "잠시",
+      "vi": "chốc lát",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 117,
+        "number": 1466,
+        "original_values": {
+          "STT": 1466,
+          "Từ tiếng Hàn": "잠시",
+          "Nghĩa tiếng Việt": "chốc lát"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1467",
+      "ko": "저절로",
+      "ko_original": "저절로",
+      "vi": "tự nhiên",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 118,
+        "number": 1467,
+        "original_values": {
+          "STT": 1467,
+          "Từ tiếng Hàn": "저절로",
+          "Nghĩa tiếng Việt": "tự nhiên"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1468",
+      "ko": "적어도",
+      "ko_original": "적어도",
+      "vi": "ít nhất",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 119,
+        "number": 1468,
+        "original_values": {
+          "STT": 1468,
+          "Từ tiếng Hàn": "적어도",
+          "Nghĩa tiếng Việt": "ít nhất"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1469",
+      "ko": "절대로",
+      "ko_original": "절대로",
+      "vi": "tuyệt đối",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 120,
+        "number": 1469,
+        "original_values": {
+          "STT": 1469,
+          "Từ tiếng Hàn": "절대로",
+          "Nghĩa tiếng Việt": "tuyệt đối"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1470",
+      "ko": "점점",
+      "ko_original": "점점",
+      "vi": "dần dần",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 121,
+        "number": 1470,
+        "original_values": {
+          "STT": 1470,
+          "Từ tiếng Hàn": "점점",
+          "Nghĩa tiếng Việt": "dần dần"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1471",
+      "ko": "정말로",
+      "ko_original": "정말로",
+      "vi": "thật sự",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 122,
+        "number": 1471,
+        "original_values": {
+          "STT": 1471,
+          "Từ tiếng Hàn": "정말로",
+          "Nghĩa tiếng Việt": "thật sự"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1472",
+      "ko": "정성껏",
+      "ko_original": "정성껏",
+      "vi": "bằng cả tấm lòng",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 123,
+        "number": 1472,
+        "original_values": {
+          "STT": 1472,
+          "Từ tiếng Hàn": "정성껏",
+          "Nghĩa tiếng Việt": "bằng cả tấm lòng"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1473",
+      "ko": "정확히",
+      "ko_original": "정확히",
+      "vi": "chính xác",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 124,
+        "number": 1473,
+        "original_values": {
+          "STT": 1473,
+          "Từ tiếng Hàn": "정확히",
+          "Nghĩa tiếng Việt": "chính xác"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1474",
+      "ko": "제대로",
+      "ko_original": "제대로",
+      "vi": "đúng cách",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 125,
+        "number": 1474,
+        "original_values": {
+          "STT": 1474,
+          "Từ tiếng Hàn": "제대로",
+          "Nghĩa tiếng Việt": "đúng cách"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-1500-1475",
+      "ko": "제발",
+      "ko_original": "제발",
+      "vi": "làm ơn",
+      "source": {
+        "file": "TOPIK_1500_Han_Viet(1).xlsx",
+        "sheet": "ADV - Phó từ",
+        "row": 126,
+        "number": 1475,
+        "original_values": {
+          "STT": 1475,
+          "Từ tiếng Hàn": "제발",
+          "Nghĩa tiếng Việt": "làm ơn"
+        }
+      },
+      "pos": "ADV",
+      "level": null,
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

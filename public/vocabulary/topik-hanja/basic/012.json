@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-basic-lesson-012",
+  "items": [
+    {
+      "id": "topik-hanja-1059",
+      "ko": "연휴",
+      "ko_original": "연휴02",
+      "vi": "kỳ nghỉ nhiều ngày liên tiếp",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1060,
+        "number": 1059,
+        "original_values": {
+          "STT": 1059,
+          "Từ vựng": "연휴02",
+          "Chữ Hán": "連休",
+          "Âm Hán–Việt": "liên hưu",
+          "Nghĩa tiếng Việt": "kỳ nghỉ nhiều ngày liên tiếp",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1119
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "連休",
+      "han_viet": "liên hưu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1063",
+      "ko": "열차",
+      "ko_original": "열차02",
+      "vi": "tàu hỏa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1064,
+        "number": 1063,
+        "original_values": {
+          "STT": 1063,
+          "Từ vựng": "열차02",
+          "Chữ Hán": "列車",
+          "Âm Hán–Việt": "liệt xa",
+          "Nghĩa tiếng Việt": "tàu hỏa",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1122
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "列車",
+      "han_viet": "liệt xa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1065",
+      "ko": "엽서",
+      "ko_original": "엽서02",
+      "vi": "bưu thiếp",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1066,
+        "number": 1065,
+        "original_values": {
+          "STT": 1065,
+          "Từ vựng": "엽서02",
+          "Chữ Hán": "葉書",
+          "Âm Hán–Việt": "diệp thư",
+          "Nghĩa tiếng Việt": "bưu thiếp",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1124
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "葉書",
+      "han_viet": "diệp thư",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1066",
+      "ko": "영국",
+      "ko_original": "영국01",
+      "vi": "Vương quốc Anh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1067,
+        "number": 1066,
+        "original_values": {
+          "STT": 1066,
+          "Từ vựng": "영국01",
+          "Chữ Hán": "英國",
+          "Âm Hán–Việt": "anh quốc",
+          "Nghĩa tiếng Việt": "Vương quốc Anh",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1126
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "英國",
+      "han_viet": "anh quốc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1070",
+      "ko": "영어",
+      "ko_original": "영어02",
+      "vi": "tiếng Anh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1071,
+        "number": 1070,
+        "original_values": {
+          "STT": 1070,
+          "Từ vựng": "영어02",
+          "Chữ Hán": "英語",
+          "Âm Hán–Việt": "anh ngữ",
+          "Nghĩa tiếng Việt": "tiếng Anh",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1128
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "英語",
+      "han_viet": "anh ngữ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1075",
+      "ko": "영하",
+      "ko_original": "영하",
+      "vi": "dưới không độ, âm độ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1076,
+        "number": 1075,
+        "original_values": {
+          "STT": 1075,
+          "Từ vựng": "영하",
+          "Chữ Hán": "零下",
+          "Âm Hán–Việt": "linh hạ",
+          "Nghĩa tiếng Việt": "dưới không độ, âm độ",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1129
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "零下",
+      "han_viet": "linh hạ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1078",
+      "ko": "영화",
+      "ko_original": "영화01",
+      "vi": "phim",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1079,
+        "number": 1078,
+        "original_values": {
+          "STT": 1078,
+          "Từ vựng": "영화01",
+          "Chữ Hán": "映畫",
+          "Âm Hán–Việt": "ánh họa",
+          "Nghĩa tiếng Việt": "phim",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1130
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "映畫",
+      "han_viet": "ánh họa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1082",
+      "ko": "예매",
+      "ko_original": "예매01",
+      "vi": "việc đặt mua trước",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1083,
+        "number": 1082,
+        "original_values": {
+          "STT": 1082,
+          "Từ vựng": "예매01",
+          "Chữ Hán": "豫買",
+          "Âm Hán–Việt": "dự mãi",
+          "Nghĩa tiếng Việt": "việc đặt mua trước",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1135
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "豫買",
+      "han_viet": "dự mãi",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1089",
+      "ko": "예술",
+      "ko_original": "예술",
+      "vi": "nghệ thuật",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1090,
+        "number": 1089,
+        "original_values": {
+          "STT": 1089,
+          "Từ vựng": "예술",
+          "Chữ Hán": "藝術",
+          "Âm Hán–Việt": "nghệ thuật",
+          "Nghĩa tiếng Việt": "nghệ thuật",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1136
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "藝術",
+      "han_viet": "nghệ thuật",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1090",
+      "ko": "예습",
+      "ko_original": "예습",
+      "vi": "việc chuẩn bị bài trước",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1091,
+        "number": 1090,
+        "original_values": {
+          "STT": 1090,
+          "Từ vựng": "예습",
+          "Chữ Hán": "豫習",
+          "Âm Hán–Việt": "dự tập",
+          "Nghĩa tiếng Việt": "việc chuẩn bị bài trước",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1137
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "豫習",
+      "han_viet": "dự tập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1091",
+      "ko": "예약",
+      "ko_original": "예약",
+      "vi": "việc đặt trước",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1092,
+        "number": 1091,
+        "original_values": {
+          "STT": 1091,
+          "Từ vựng": "예약",
+          "Chữ Hán": "豫約",
+          "Âm Hán–Việt": "dự ước",
+          "Nghĩa tiếng Việt": "việc đặt trước",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1138
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "豫約",
+      "han_viet": "dự ước",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1098",
+      "ko": "오십",
+      "ko_original": "오십",
+      "vi": "năm mươi (Hán Hàn)",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1099,
+        "number": 1098,
+        "original_values": {
+          "STT": 1098,
+          "Từ vựng": "오십",
+          "Chữ Hán": "五十",
+          "Âm Hán–Việt": "ngũ thập",
+          "Nghĩa tiếng Việt": "năm mươi (Hán Hàn)",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1790
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "五十",
+      "han_viet": "ngũ thập",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1100",
+      "ko": "오월",
+      "ko_original": "오월01",
+      "vi": "tháng năm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1101,
+        "number": 1100,
+        "original_values": {
+          "STT": 1100,
+          "Từ vựng": "오월01",
+          "Chữ Hán": "五月",
+          "Âm Hán–Việt": "ngũ nguyệt",
+          "Nghĩa tiếng Việt": "tháng năm",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1147
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "五月",
+      "han_viet": "ngũ nguyệt",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1101",
+      "ko": "오전",
+      "ko_original": "오전02",
+      "vi": "buổi sáng, trước buổi trưa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1102,
+        "number": 1101,
+        "original_values": {
+          "STT": 1101,
+          "Từ vựng": "오전02",
+          "Chữ Hán": "午前",
+          "Âm Hán–Việt": "ngọ tiền",
+          "Nghĩa tiếng Việt": "buổi sáng, trước buổi trưa",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1149
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "午前",
+      "han_viet": "ngọ tiền",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1103",
+      "ko": "오후",
+      "ko_original": "오후02",
+      "vi": "buổi chiều, sau buổi trưa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1104,
+        "number": 1103,
+        "original_values": {
+          "STT": 1103,
+          "Từ vựng": "오후02",
+          "Chữ Hán": "午後",
+          "Âm Hán–Việt": "ngọ hậu",
+          "Nghĩa tiếng Việt": "buổi chiều, sau buổi trưa",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1150
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "午後",
+      "han_viet": "ngọ hậu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1104",
+      "ko": "온도",
+      "ko_original": "온도",
+      "vi": "nhiệt độ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1105,
+        "number": 1104,
+        "original_values": {
+          "STT": 1104,
+          "Từ vựng": "온도",
+          "Chữ Hán": "溫度",
+          "Âm Hán–Việt": "ôn độ",
+          "Nghĩa tiếng Việt": "nhiệt độ",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1151
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "溫度",
+      "han_viet": "ôn độ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1113",
+      "ko": "외국",
+      "ko_original": "외국02",
+      "vi": "nước ngoài",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1114,
+        "number": 1113,
+        "original_values": {
+          "STT": 1113,
+          "Từ vựng": "외국02",
+          "Chữ Hán": "外國",
+          "Âm Hán–Việt": "ngoại quốc",
+          "Nghĩa tiếng Việt": "nước ngoài",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1160
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外國",
+      "han_viet": "ngoại quốc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1119",
+      "ko": "외출",
+      "ko_original": "외출",
+      "vi": "việc ra ngoài",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1120,
+        "number": 1119,
+        "original_values": {
+          "STT": 1119,
+          "Từ vựng": "외출",
+          "Chữ Hán": "外出",
+          "Âm Hán–Việt": "ngoại xuất",
+          "Nghĩa tiếng Việt": "việc ra ngoài",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1163
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外出",
+      "han_viet": "ngoại xuất",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1122",
+      "ko": "요금",
+      "ko_original": "요금01",
+      "vi": "cước phí",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1123,
+        "number": 1122,
+        "original_values": {
+          "STT": 1122,
+          "Từ vựng": "요금01",
+          "Chữ Hán": "料金",
+          "Âm Hán–Việt": "liệu kim",
+          "Nghĩa tiếng Việt": "cước phí",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1166
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "料金",
+      "han_viet": "liệu kim",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1123",
+      "ko": "요리",
+      "ko_original": "요리05",
+      "vi": "món ăn, việc nấu ăn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1124,
+        "number": 1123,
+        "original_values": {
+          "STT": 1123,
+          "Từ vựng": "요리05",
+          "Chữ Hán": "料理",
+          "Âm Hán–Việt": "liệu lý",
+          "Nghĩa tiếng Việt": "món ăn, việc nấu ăn",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1167
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "料理",
+      "han_viet": "liệu lý",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1127",
+      "ko": "요일",
+      "ko_original": "요일",
+      "vi": "thứ, ngày trong tuần",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1128,
+        "number": 1127,
+        "original_values": {
+          "STT": 1127,
+          "Từ vựng": "요일",
+          "Chữ Hán": "曜日",
+          "Âm Hán–Việt": "diệu nhật",
+          "Nghĩa tiếng Việt": "thứ, ngày trong tuần",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1169
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "曜日",
+      "han_viet": "diệu nhật",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1139",
+      "ko": "우산",
+      "ko_original": "우산01",
+      "vi": "ô, dù",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1140,
+        "number": 1139,
+        "original_values": {
+          "STT": 1139,
+          "Từ vựng": "우산01",
+          "Chữ Hán": "雨傘",
+          "Âm Hán–Việt": "vũ tán",
+          "Nghĩa tiếng Việt": "ô, dù",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1173
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "雨傘",
+      "han_viet": "vũ tán",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1140",
+      "ko": "우선",
+      "ko_original": "우선02",
+      "vi": "trước hết, trước tiên",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1141,
+        "number": 1140,
+        "original_values": {
+          "STT": 1140,
+          "Từ vựng": "우선02",
+          "Chữ Hán": "于先",
+          "Âm Hán–Việt": "vu tiên",
+          "Nghĩa tiếng Việt": "trước hết, trước tiên",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1648
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "于先",
+      "han_viet": "vu tiên",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1146",
+      "ko": "우유",
+      "ko_original": "우유02",
+      "vi": "sữa bò",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1147,
+        "number": 1146,
+        "original_values": {
+          "STT": 1146,
+          "Từ vựng": "우유02",
+          "Chữ Hán": "牛乳",
+          "Âm Hán–Việt": "ngưu nhũ",
+          "Nghĩa tiếng Việt": "sữa bò",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1174
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "牛乳",
+      "han_viet": "ngưu nhũ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1151",
+      "ko": "우표",
+      "ko_original": "우표",
+      "vi": "tem",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1152,
+        "number": 1151,
+        "original_values": {
+          "STT": 1151,
+          "Từ vựng": "우표",
+          "Chữ Hán": "郵票",
+          "Âm Hán–Việt": "bưu phiếu",
+          "Nghĩa tiếng Việt": "tem",
+          "Cấp độ": "Sơ cấp",
+          "STT file gốc": 1176
+        }
+      },
+      "pos": null,
+      "level": "Sơ cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "郵票",
+      "han_viet": "bưu phiếu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

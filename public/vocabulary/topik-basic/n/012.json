@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-012",
+  "items": [
+    {
+      "id": "topik-basic-712",
+      "ko": "라디오",
+      "ko_original": "라디오",
+      "vi": "đài, radio",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 283,
+        "number": 712,
+        "original_values": {
+          "STT": 712,
+          "Từ vựng": "라디오",
+          "Nghĩa tiếng Việt": "đài, radio",
+          "Cụm từ": "라디오를 켜다",
+          "Dịch nghĩa": "bật đài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "라디오를 켜다",
+      "phrase_vi": "bật đài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-713",
+      "ko": "라면",
+      "ko_original": "라면01",
+      "vi": "mì ăn liền",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 284,
+        "number": 713,
+        "original_values": {
+          "STT": 713,
+          "Từ vựng": "라면01",
+          "Nghĩa tiếng Việt": "mì ăn liền",
+          "Cụm từ": "라면을 끓이다",
+          "Dịch nghĩa": "nấu mì ăn liền"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "라면을 끓이다",
+      "phrase_vi": "nấu mì ăn liền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-714",
+      "ko": "러시아",
+      "ko_original": "러시아",
+      "vi": "Nga",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 285,
+        "number": 714,
+        "original_values": {
+          "STT": 714,
+          "Từ vựng": "러시아",
+          "Nghĩa tiếng Việt": "Nga",
+          "Cụm từ": "러시아에 가다",
+          "Dịch nghĩa": "đến Nga"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "러시아에 가다",
+      "phrase_vi": "đến Nga",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-715",
+      "ko": "레스토랑",
+      "ko_original": "레스토랑",
+      "vi": "nhà hàng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 286,
+        "number": 715,
+        "original_values": {
+          "STT": 715,
+          "Từ vựng": "레스토랑",
+          "Nghĩa tiếng Việt": "nhà hàng",
+          "Cụm từ": "레스토랑에서 먹다",
+          "Dịch nghĩa": "ăn ở nhà hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "레스토랑에서 먹다",
+      "phrase_vi": "ăn ở nhà hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-716",
+      "ko": "마당",
+      "ko_original": "마당",
+      "vi": "sân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 287,
+        "number": 716,
+        "original_values": {
+          "STT": 716,
+          "Từ vựng": "마당",
+          "Nghĩa tiếng Việt": "sân",
+          "Cụm từ": "마당이 넓다",
+          "Dịch nghĩa": "sân rộng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마당이 넓다",
+      "phrase_vi": "sân rộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-717",
+      "ko": "마을",
+      "ko_original": "마을01",
+      "vi": "làng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 288,
+        "number": 717,
+        "original_values": {
+          "STT": 717,
+          "Từ vựng": "마을01",
+          "Nghĩa tiếng Việt": "làng",
+          "Cụm từ": "마을에 살다",
+          "Dịch nghĩa": "sống trong làng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마을에 살다",
+      "phrase_vi": "sống trong làng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-718",
+      "ko": "마음",
+      "ko_original": "마음01",
+      "vi": "lòng, tấm lòng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 289,
+        "number": 718,
+        "original_values": {
+          "STT": 718,
+          "Từ vựng": "마음01",
+          "Nghĩa tiếng Việt": "lòng, tấm lòng",
+          "Cụm từ": "마음이 따뜻하다",
+          "Dịch nghĩa": "tấm lòng ấm áp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마음이 따뜻하다",
+      "phrase_vi": "tấm lòng ấm áp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-719",
+      "ko": "마중",
+      "ko_original": "마중01",
+      "vi": "việc ra đón",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 290,
+        "number": 719,
+        "original_values": {
+          "STT": 719,
+          "Từ vựng": "마중01",
+          "Nghĩa tiếng Việt": "việc ra đón",
+          "Cụm từ": "마중을 가다",
+          "Dịch nghĩa": "đi đón"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마중을 가다",
+      "phrase_vi": "đi đón",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-720",
+      "ko": "마지막",
+      "ko_original": "마지막",
+      "vi": "cuối cùng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 291,
+        "number": 720,
+        "original_values": {
+          "STT": 720,
+          "Từ vựng": "마지막",
+          "Nghĩa tiếng Việt": "cuối cùng",
+          "Cụm từ": "마지막 경기",
+          "Dịch nghĩa": "trận đấu cuối cùng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마지막 경기",
+      "phrase_vi": "trận đấu cuối cùng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-721",
+      "ko": "마트",
+      "ko_original": "마트",
+      "vi": "siêu thị, cửa hàng lớn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 292,
+        "number": 721,
+        "original_values": {
+          "STT": 721,
+          "Từ vựng": "마트",
+          "Nghĩa tiếng Việt": "siêu thị, cửa hàng lớn",
+          "Cụm từ": "마트에서 사다",
+          "Dịch nghĩa": "mua ở siêu thị"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "마트에서 사다",
+      "phrase_vi": "mua ở siêu thị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-722",
+      "ko": "막걸리",
+      "ko_original": "막걸리",
+      "vi": "rượu gạo makgeolli",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 293,
+        "number": 722,
+        "original_values": {
+          "STT": 722,
+          "Từ vựng": "막걸리",
+          "Nghĩa tiếng Việt": "rượu gạo makgeolli",
+          "Cụm từ": "막걸리를 마시다",
+          "Dịch nghĩa": "uống rượu makgeolli"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "막걸리를 마시다",
+      "phrase_vi": "uống rượu makgeolli",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-723",
+      "ko": "만두",
+      "ko_original": "만두01",
+      "vi": "bánh xếp, há cảo Hàn Quốc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 294,
+        "number": 723,
+        "original_values": {
+          "STT": 723,
+          "Từ vựng": "만두01",
+          "Nghĩa tiếng Việt": "bánh xếp, há cảo Hàn Quốc",
+          "Cụm từ": "만두를 먹다",
+          "Dịch nghĩa": "ăn bánh xếp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "만두를 먹다",
+      "phrase_vi": "ăn bánh xếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-724",
+      "ko": "만약",
+      "ko_original": "만약",
+      "vi": "trường hợp giả định, nếu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 295,
+        "number": 724,
+        "original_values": {
+          "STT": 724,
+          "Từ vựng": "만약",
+          "Nghĩa tiếng Việt": "trường hợp giả định, nếu",
+          "Cụm từ": "만약의 경우",
+          "Dịch nghĩa": "trường hợp có chuyện bất ngờ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "만약의 경우",
+      "phrase_vi": "trường hợp có chuyện bất ngờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-725",
+      "ko": "만일",
+      "ko_original": "만일01",
+      "vi": "trường hợp bất trắc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 296,
+        "number": 725,
+        "original_values": {
+          "STT": 725,
+          "Từ vựng": "만일01",
+          "Nghĩa tiếng Việt": "trường hợp bất trắc",
+          "Cụm từ": "만일에 대비하다",
+          "Dịch nghĩa": "đề phòng bất trắc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "만일에 대비하다",
+      "phrase_vi": "đề phòng bất trắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-726",
+      "ko": "만화",
+      "ko_original": "만화10",
+      "vi": "truyện tranh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 297,
+        "number": 726,
+        "original_values": {
+          "STT": 726,
+          "Từ vựng": "만화10",
+          "Nghĩa tiếng Việt": "truyện tranh",
+          "Cụm từ": "만화를 그리다",
+          "Dịch nghĩa": "vẽ truyện tranh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "만화를 그리다",
+      "phrase_vi": "vẽ truyện tranh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-727",
+      "ko": "말",
+      "ko_original": "말01",
+      "vi": "lời nói",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 298,
+        "number": 727,
+        "original_values": {
+          "STT": 727,
+          "Từ vựng": "말01",
+          "Nghĩa tiếng Việt": "lời nói",
+          "Cụm từ": "말을 하다",
+          "Dịch nghĩa": "nói"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "말을 하다",
+      "phrase_vi": "nói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-728",
+      "ko": "말",
+      "ko_original": "말04",
+      "vi": "ngựa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 299,
+        "number": 728,
+        "original_values": {
+          "STT": 728,
+          "Từ vựng": "말04",
+          "Nghĩa tiếng Việt": "ngựa",
+          "Cụm từ": "말을 타다",
+          "Dịch nghĩa": "cưỡi ngựa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "말을 타다",
+      "phrase_vi": "cưỡi ngựa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-730",
+      "ko": "말씀",
+      "ko_original": "말씀",
+      "vi": "lời nói (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 301,
+        "number": 730,
+        "original_values": {
+          "STT": 730,
+          "Từ vựng": "말씀",
+          "Nghĩa tiếng Việt": "lời nói (kính ngữ)",
+          "Cụm từ": "말씀이 없다",
+          "Dịch nghĩa": "im lặng, không nói gì"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "말씀이 없다",
+      "phrase_vi": "im lặng, không nói gì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-731",
+      "ko": "맛",
+      "ko_original": "맛01",
+      "vi": "vị",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 302,
+        "number": 731,
+        "original_values": {
+          "STT": 731,
+          "Từ vựng": "맛01",
+          "Nghĩa tiếng Việt": "vị",
+          "Cụm từ": "맛이 달다",
+          "Dịch nghĩa": "vị ngọt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "맛이 달다",
+      "phrase_vi": "vị ngọt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-732",
+      "ko": "매표소",
+      "ko_original": "매표소",
+      "vi": "quầy bán vé",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 303,
+        "number": 732,
+        "original_values": {
+          "STT": 732,
+          "Từ vựng": "매표소",
+          "Nghĩa tiếng Việt": "quầy bán vé",
+          "Cụm từ": "극장 매표소",
+          "Dịch nghĩa": "quầy bán vé rạp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "극장 매표소",
+      "phrase_vi": "quầy bán vé rạp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-733",
+      "ko": "맥주",
+      "ko_original": "맥주",
+      "vi": "bia",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 304,
+        "number": 733,
+        "original_values": {
+          "STT": 733,
+          "Từ vựng": "맥주",
+          "Nghĩa tiếng Việt": "bia",
+          "Cụm từ": "맥주를 마시다",
+          "Dịch nghĩa": "uống bia"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "맥주를 마시다",
+      "phrase_vi": "uống bia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-734",
+      "ko": "머리",
+      "ko_original": "머리01",
+      "vi": "đầu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 305,
+        "number": 734,
+        "original_values": {
+          "STT": 734,
+          "Từ vựng": "머리01",
+          "Nghĩa tiếng Việt": "đầu",
+          "Cụm từ": "머리가 크다",
+          "Dịch nghĩa": "đầu to"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "머리가 크다",
+      "phrase_vi": "đầu to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-735",
+      "ko": "머리카락",
+      "ko_original": "머리카락",
+      "vi": "tóc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 306,
+        "number": 735,
+        "original_values": {
+          "STT": 735,
+          "Từ vựng": "머리카락",
+          "Nghĩa tiếng Việt": "tóc",
+          "Cụm từ": "머리카락을 자르다",
+          "Dịch nghĩa": "cắt tóc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "머리카락을 자르다",
+      "phrase_vi": "cắt tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-736",
+      "ko": "멋",
+      "ko_original": "멋01",
+      "vi": "vẻ đẹp, phong cách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 307,
+        "number": 736,
+        "original_values": {
+          "STT": 736,
+          "Từ vựng": "멋01",
+          "Nghĩa tiếng Việt": "vẻ đẹp, phong cách",
+          "Cụm từ": "멋을 내다",
+          "Dịch nghĩa": "ăn diện, làm dáng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "멋을 내다",
+      "phrase_vi": "ăn diện, làm dáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-737",
+      "ko": "메뉴",
+      "ko_original": "메뉴",
+      "vi": "thực đơn, món trên thực đơn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 308,
+        "number": 737,
+        "original_values": {
+          "STT": 737,
+          "Từ vựng": "메뉴",
+          "Nghĩa tiếng Việt": "thực đơn, món trên thực đơn",
+          "Cụm từ": "메뉴를 고르다",
+          "Dịch nghĩa": "chọn món"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "메뉴를 고르다",
+      "phrase_vi": "chọn món",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,733 @@
+{
+  "id": "topik-basic-n-lesson-004",
+  "items": [
+    {
+      "id": "topik-basic-509",
+      "ko": "공항",
+      "ko_original": "공항02",
+      "vi": "sân bay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 80,
+        "number": 509,
+        "original_values": {
+          "STT": 509,
+          "Từ vựng": "공항02",
+          "Nghĩa tiếng Việt": "sân bay",
+          "Cụm từ": "공항 터미널",
+          "Dịch nghĩa": "nhà ga sân bay"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공항 터미널",
+      "phrase_vi": "nhà ga sân bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-510",
+      "ko": "공휴일",
+      "ko_original": "공휴일",
+      "vi": "ngày nghỉ lễ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 81,
+        "number": 510,
+        "original_values": {
+          "STT": 510,
+          "Từ vựng": "공휴일",
+          "Nghĩa tiếng Việt": "ngày nghỉ lễ",
+          "Cụm từ": "공휴일로 정하다",
+          "Dịch nghĩa": "ấn định làm ngày nghỉ lễ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "공휴일로 정하다",
+      "phrase_vi": "ấn định làm ngày nghỉ lễ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-511",
+      "ko": "과거",
+      "ko_original": "과거03",
+      "vi": "quá khứ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 82,
+        "number": 511,
+        "original_values": {
+          "STT": 511,
+          "Từ vựng": "과거03",
+          "Nghĩa tiếng Việt": "quá khứ",
+          "Cụm từ": "과거를 잊다",
+          "Dịch nghĩa": "quên quá khứ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "과거를 잊다",
+      "phrase_vi": "quên quá khứ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-512",
+      "ko": "과일",
+      "ko_original": "과일01",
+      "vi": "trái cây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 83,
+        "number": 512,
+        "original_values": {
+          "STT": 512,
+          "Từ vựng": "과일01",
+          "Nghĩa tiếng Việt": "trái cây",
+          "Cụm từ": "과일을 깎다",
+          "Dịch nghĩa": "gọt trái cây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "과일을 깎다",
+      "phrase_vi": "gọt trái cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-513",
+      "ko": "과자",
+      "ko_original": "과자02",
+      "vi": "bánh kẹo, đồ ăn vặt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 84,
+        "number": 513,
+        "original_values": {
+          "STT": 513,
+          "Từ vựng": "과자02",
+          "Nghĩa tiếng Việt": "bánh kẹo, đồ ăn vặt",
+          "Cụm từ": "과자를 먹다",
+          "Dịch nghĩa": "ăn bánh kẹo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "과자를 먹다",
+      "phrase_vi": "ăn bánh kẹo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-514",
+      "ko": "관계",
+      "ko_original": "관계05",
+      "vi": "quan hệ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 85,
+        "number": 514,
+        "original_values": {
+          "STT": 514,
+          "Từ vựng": "관계05",
+          "Nghĩa tiếng Việt": "quan hệ",
+          "Cụm từ": "관계를 맺다",
+          "Dịch nghĩa": "thiết lập quan hệ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "관계를 맺다",
+      "phrase_vi": "thiết lập quan hệ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-515",
+      "ko": "관광",
+      "ko_original": "관광02",
+      "vi": "việc du lịch",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 86,
+        "number": 515,
+        "original_values": {
+          "STT": 515,
+          "Từ vựng": "관광02",
+          "Nghĩa tiếng Việt": "việc du lịch",
+          "Cụm từ": "국내 관광",
+          "Dịch nghĩa": "du lịch trong nước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국내 관광",
+      "phrase_vi": "du lịch trong nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-516",
+      "ko": "관광객",
+      "ko_original": "관광객",
+      "vi": "du khách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 87,
+        "number": 516,
+        "original_values": {
+          "STT": 516,
+          "Từ vựng": "관광객",
+          "Nghĩa tiếng Việt": "du khách",
+          "Cụm từ": "외국인 관광객",
+          "Dịch nghĩa": "du khách nước ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "외국인 관광객",
+      "phrase_vi": "du khách nước ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-517",
+      "ko": "관광지",
+      "ko_original": "관광지",
+      "vi": "điểm du lịch",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 88,
+        "number": 517,
+        "original_values": {
+          "STT": 517,
+          "Từ vựng": "관광지",
+          "Nghĩa tiếng Việt": "điểm du lịch",
+          "Cụm từ": "국내 관광지",
+          "Dịch nghĩa": "điểm du lịch trong nước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "국내 관광지",
+      "phrase_vi": "điểm du lịch trong nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-518",
+      "ko": "관심",
+      "ko_original": "관심01",
+      "vi": "sự quan tâm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 89,
+        "number": 518,
+        "original_values": {
+          "STT": 518,
+          "Từ vựng": "관심01",
+          "Nghĩa tiếng Việt": "sự quan tâm",
+          "Cụm từ": "관심을 가지다",
+          "Dịch nghĩa": "quan tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "관심을 가지다",
+      "phrase_vi": "quan tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-519",
+      "ko": "광고",
+      "ko_original": "광고02",
+      "vi": "quảng cáo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 90,
+        "number": 519,
+        "original_values": {
+          "STT": 519,
+          "Từ vựng": "광고02",
+          "Nghĩa tiếng Việt": "quảng cáo",
+          "Cụm từ": "신문 광고",
+          "Dịch nghĩa": "quảng cáo trên báo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "신문 광고",
+      "phrase_vi": "quảng cáo trên báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-520",
+      "ko": "광주",
+      "ko_original": "광주01",
+      "vi": "Gwangju",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 91,
+        "number": 520,
+        "original_values": {
+          "STT": 520,
+          "Từ vựng": "광주01",
+          "Nghĩa tiếng Việt": "Gwangju",
+          "Cụm từ": "광주광역시",
+          "Dịch nghĩa": "thành phố Gwangju"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "광주광역시",
+      "phrase_vi": "thành phố Gwangju",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-521",
+      "ko": "교과서",
+      "ko_original": "교과서",
+      "vi": "sách giáo khoa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 92,
+        "number": 521,
+        "original_values": {
+          "STT": 521,
+          "Từ vựng": "교과서",
+          "Nghĩa tiếng Việt": "sách giáo khoa",
+          "Cụm từ": "교과서에서 배우다",
+          "Dịch nghĩa": "học từ sách giáo khoa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교과서에서 배우다",
+      "phrase_vi": "học từ sách giáo khoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-522",
+      "ko": "교사",
+      "ko_original": "교사09",
+      "vi": "giáo viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 93,
+        "number": 522,
+        "original_values": {
+          "STT": 522,
+          "Từ vựng": "교사09",
+          "Nghĩa tiếng Việt": "giáo viên",
+          "Cụm từ": "수학 교사",
+          "Dịch nghĩa": "giáo viên toán"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "수학 교사",
+      "phrase_vi": "giáo viên toán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-523",
+      "ko": "교수",
+      "ko_original": "교수06",
+      "vi": "giáo sư, giảng viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 94,
+        "number": 523,
+        "original_values": {
+          "STT": 523,
+          "Từ vựng": "교수06",
+          "Nghĩa tiếng Việt": "giáo sư, giảng viên",
+          "Cụm từ": "대학 교수",
+          "Dịch nghĩa": "giáo sư đại học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "대학 교수",
+      "phrase_vi": "giáo sư đại học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-524",
+      "ko": "교실",
+      "ko_original": "교실",
+      "vi": "phòng học",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 95,
+        "number": 524,
+        "original_values": {
+          "STT": 524,
+          "Từ vựng": "교실",
+          "Nghĩa tiếng Việt": "phòng học",
+          "Cụm từ": "교실에 들어가다",
+          "Dịch nghĩa": "vào phòng học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교실에 들어가다",
+      "phrase_vi": "vào phòng học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-525",
+      "ko": "교육",
+      "ko_original": "교육",
+      "vi": "sự giáo dục, đào tạo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 96,
+        "number": 525,
+        "original_values": {
+          "STT": 525,
+          "Từ vựng": "교육",
+          "Nghĩa tiếng Việt": "sự giáo dục, đào tạo",
+          "Cụm từ": "교육을 받다",
+          "Dịch nghĩa": "được đào tạo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교육을 받다",
+      "phrase_vi": "được đào tạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-526",
+      "ko": "교통",
+      "ko_original": "교통01",
+      "vi": "giao thông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 97,
+        "number": 526,
+        "original_values": {
+          "STT": 526,
+          "Từ vựng": "교통01",
+          "Nghĩa tiếng Việt": "giao thông",
+          "Cụm từ": "교통수단",
+          "Dịch nghĩa": "phương tiện giao thông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교통수단",
+      "phrase_vi": "phương tiện giao thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-527",
+      "ko": "교통비",
+      "ko_original": "교통비",
+      "vi": "chi phí đi lại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 98,
+        "number": 527,
+        "original_values": {
+          "STT": 527,
+          "Từ vựng": "교통비",
+          "Nghĩa tiếng Việt": "chi phí đi lại",
+          "Cụm từ": "교통비가 들다",
+          "Dịch nghĩa": "tốn chi phí đi lại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교통비가 들다",
+      "phrase_vi": "tốn chi phí đi lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-528",
+      "ko": "교통사고",
+      "ko_original": "교통사고",
+      "vi": "tai nạn giao thông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 99,
+        "number": 528,
+        "original_values": {
+          "STT": 528,
+          "Từ vựng": "교통사고",
+          "Nghĩa tiếng Việt": "tai nạn giao thông",
+          "Cụm từ": "교통사고가 나다",
+          "Dịch nghĩa": "xảy ra tai nạn giao thông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교통사고가 나다",
+      "phrase_vi": "xảy ra tai nạn giao thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-529",
+      "ko": "교환",
+      "ko_original": "교환01",
+      "vi": "sự trao đổi, đổi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 100,
+        "number": 529,
+        "original_values": {
+          "STT": 529,
+          "Từ vựng": "교환01",
+          "Nghĩa tiếng Việt": "sự trao đổi, đổi",
+          "Cụm từ": "교환을 하다",
+          "Dịch nghĩa": "trao đổi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교환을 하다",
+      "phrase_vi": "trao đổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-530",
+      "ko": "교회",
+      "ko_original": "교회02",
+      "vi": "nhà thờ Tin Lành",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 101,
+        "number": 530,
+        "original_values": {
+          "STT": 530,
+          "Từ vựng": "교회02",
+          "Nghĩa tiếng Việt": "nhà thờ Tin Lành",
+          "Cụm từ": "교회에 가다",
+          "Dịch nghĩa": "đi nhà thờ Tin Lành"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "교회에 가다",
+      "phrase_vi": "đi nhà thờ Tin Lành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-531",
+      "ko": "구경",
+      "ko_original": "구경01",
+      "vi": "việc xem, tham quan",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 102,
+        "number": 531,
+        "original_values": {
+          "STT": 531,
+          "Từ vựng": "구경01",
+          "Nghĩa tiếng Việt": "việc xem, tham quan",
+          "Cụm từ": "구경을 다니다",
+          "Dịch nghĩa": "đi đây đó tham quan"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "구경을 다니다",
+      "phrase_vi": "đi đây đó tham quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-532",
+      "ko": "구두",
+      "ko_original": "구두01",
+      "vi": "giày tây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 103,
+        "number": 532,
+        "original_values": {
+          "STT": 532,
+          "Từ vựng": "구두01",
+          "Nghĩa tiếng Việt": "giày tây",
+          "Cụm từ": "구두를 신다",
+          "Dịch nghĩa": "đi giày tây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "구두를 신다",
+      "phrase_vi": "đi giày tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-533",
+      "ko": "구름",
+      "ko_original": "구름01",
+      "vi": "mây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 104,
+        "number": 533,
+        "original_values": {
+          "STT": 533,
+          "Từ vựng": "구름01",
+          "Nghĩa tiếng Việt": "mây",
+          "Cụm từ": "구름이 끼다",
+          "Dịch nghĩa": "trời có mây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "구름이 끼다",
+      "phrase_vi": "trời có mây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-534",
+      "ko": "구월",
+      "ko_original": "구월02",
+      "vi": "tháng chín",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 105,
+        "number": 534,
+        "original_values": {
+          "STT": 534,
+          "Từ vựng": "구월02",
+          "Nghĩa tiếng Việt": "tháng chín",
+          "Cụm từ": "구월 날씨",
+          "Dịch nghĩa": "thời tiết tháng chín"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "구월 날씨",
+      "phrase_vi": "thời tiết tháng chín",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

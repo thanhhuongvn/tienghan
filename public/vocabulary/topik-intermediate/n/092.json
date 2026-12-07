@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-092",
+  "items": [
+    {
+      "id": "topik-intermediate-3109",
+      "ko": "친어머니",
+      "ko_original": "친어머니",
+      "vi": "mẹ ruột, mẹ đẻ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2283,
+        "number": 3109,
+        "original_values": {
+          "STT": 3109,
+          "Từ vựng": "친어머니",
+          "Nghĩa tiếng Việt": "mẹ ruột, mẹ đẻ",
+          "Cụm từ": "친어머니처럼 대하다",
+          "Dịch nghĩa": "đối xử như mẹ ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친어머니처럼 대하다",
+      "phrase_vi": "đối xử như mẹ ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3110",
+      "ko": "친언니",
+      "ko_original": "친언니",
+      "vi": "chị ruột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2284,
+        "number": 3110,
+        "original_values": {
+          "STT": 3110,
+          "Từ vựng": "친언니",
+          "Nghĩa tiếng Việt": "chị ruột",
+          "Cụm từ": "친언니처럼 대하다",
+          "Dịch nghĩa": "đối xử như chị ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친언니처럼 대하다",
+      "phrase_vi": "đối xử như chị ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3111",
+      "ko": "친오빠",
+      "ko_original": "친오빠",
+      "vi": "anh ruột (theo cách nói của em gái)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2285,
+        "number": 3111,
+        "original_values": {
+          "STT": 3111,
+          "Từ vựng": "친오빠",
+          "Nghĩa tiếng Việt": "anh ruột (theo cách nói của em gái)",
+          "Cụm từ": "친오빠처럼 대하다",
+          "Dịch nghĩa": "hãy đối xử với anh ta như một người anh em"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친오빠처럼 대하다",
+      "phrase_vi": "hãy đối xử với anh ta như một người anh em",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3112",
+      "ko": "친정",
+      "ko_original": "친정04",
+      "vi": "nhà cha mẹ ruột",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2286,
+        "number": 3112,
+        "original_values": {
+          "STT": 3112,
+          "Từ vựng": "친정04",
+          "Nghĩa tiếng Việt": "nhà cha mẹ ruột",
+          "Cụm từ": "친정에 가다",
+          "Dịch nghĩa": "đi đến nhà cha mẹ ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "친정에 가다",
+      "phrase_vi": "đi đến nhà cha mẹ ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3113",
+      "ko": "침",
+      "ko_original": "침01",
+      "vi": "nước bọt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2287,
+        "number": 3113,
+        "original_values": {
+          "STT": 3113,
+          "Từ vựng": "침01",
+          "Nghĩa tiếng Việt": "nước bọt",
+          "Cụm từ": "침을 뱉다",
+          "Dịch nghĩa": "thổi nước bọt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "침을 뱉다",
+      "phrase_vi": "thổi nước bọt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3114",
+      "ko": "침묵",
+      "ko_original": "침묵",
+      "vi": "sự trầm mặc, sự lặng thinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2288,
+        "number": 3114,
+        "original_values": {
+          "STT": 3114,
+          "Từ vựng": "침묵",
+          "Nghĩa tiếng Việt": "sự trầm mặc, sự lặng thinh",
+          "Cụm từ": "침묵을 깨다",
+          "Dịch nghĩa": "phá vỡ sự im lặng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "침묵을 깨다",
+      "phrase_vi": "phá vỡ sự im lặng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3115",
+      "ko": "칸",
+      "ko_original": "칸01",
+      "vi": "ô, ngăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2289,
+        "number": 3115,
+        "original_values": {
+          "STT": 3115,
+          "Từ vựng": "칸01",
+          "Nghĩa tiếng Việt": "ô, ngăn",
+          "Cụm từ": "칸을 나누다",
+          "Dịch nghĩa": "chia thành các ô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "칸을 나누다",
+      "phrase_vi": "chia thành các ô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3116",
+      "ko": "캠페인",
+      "ko_original": "캠페인",
+      "vi": "chiến dịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2290,
+        "number": 3116,
+        "original_values": {
+          "STT": 3116,
+          "Từ vựng": "캠페인",
+          "Nghĩa tiếng Việt": "chiến dịch",
+          "Cụm từ": "캠페인을 벌이다",
+          "Dịch nghĩa": "điều hành chiến dịch"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "캠페인을 벌이다",
+      "phrase_vi": "điều hành chiến dịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3117",
+      "ko": "커트",
+      "ko_original": "커트",
+      "vi": "cắt (tóc)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2291,
+        "number": 3117,
+        "original_values": {
+          "STT": 3117,
+          "Từ vựng": "커트",
+          "Nghĩa tiếng Việt": "cắt (tóc)",
+          "Cụm từ": "커트를 하다",
+          "Dịch nghĩa": "cắt tóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "커트를 하다",
+      "phrase_vi": "cắt tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3118",
+      "ko": "커튼",
+      "ko_original": "커튼",
+      "vi": "rèm cửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2292,
+        "number": 3118,
+        "original_values": {
+          "STT": 3118,
+          "Từ vựng": "커튼",
+          "Nghĩa tiếng Việt": "rèm cửa",
+          "Cụm từ": "커튼을 매달다",
+          "Dịch nghĩa": "treo rèm cửa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "커튼을 매달다",
+      "phrase_vi": "treo rèm cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3119",
+      "ko": "코너",
+      "ko_original": "코너",
+      "vi": "góc, khúc quẹo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2293,
+        "number": 3119,
+        "original_values": {
+          "STT": 3119,
+          "Từ vựng": "코너",
+          "Nghĩa tiếng Việt": "góc, khúc quẹo",
+          "Cụm từ": "코너를 돌다",
+          "Dịch nghĩa": "quay lại góc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "코너를 돌다",
+      "phrase_vi": "quay lại góc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3120",
+      "ko": "코미디",
+      "ko_original": "코미디",
+      "vi": "hài kịch, phim hài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2294,
+        "number": 3120,
+        "original_values": {
+          "STT": 3120,
+          "Từ vựng": "코미디",
+          "Nghĩa tiếng Việt": "hài kịch, phim hài",
+          "Cụm từ": "코미디 영화",
+          "Dịch nghĩa": "một bộ phim hài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "코미디 영화",
+      "phrase_vi": "một bộ phim hài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3121",
+      "ko": "코스",
+      "ko_original": "코스",
+      "vi": "lộ trình, tuyến đường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2295,
+        "number": 3121,
+        "original_values": {
+          "STT": 3121,
+          "Từ vựng": "코스",
+          "Nghĩa tiếng Việt": "lộ trình, tuyến đường",
+          "Cụm từ": "드라이브 코스",
+          "Dịch nghĩa": "cung đường lái xe dạo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "드라이브 코스",
+      "phrase_vi": "cung đường lái xe dạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3122",
+      "ko": "코트",
+      "ko_original": "코트01",
+      "vi": "áo khoác, áo choàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2296,
+        "number": 3122,
+        "original_values": {
+          "STT": 3122,
+          "Từ vựng": "코트01",
+          "Nghĩa tiếng Việt": "áo khoác, áo choàng",
+          "Cụm từ": "코트를 입다",
+          "Dịch nghĩa": "mặc áo khoác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "코트를 입다",
+      "phrase_vi": "mặc áo khoác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3123",
+      "ko": "코트",
+      "ko_original": "코트03",
+      "vi": "sân thi đấu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2297,
+        "number": 3123,
+        "original_values": {
+          "STT": 3123,
+          "Từ vựng": "코트03",
+          "Nghĩa tiếng Việt": "sân thi đấu",
+          "Cụm từ": "농구 코트",
+          "Dịch nghĩa": "áo giày bóng rổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "농구 코트",
+      "phrase_vi": "áo giày bóng rổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3124",
+      "ko": "코피",
+      "ko_original": "코피01",
+      "vi": "máu mũi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2298,
+        "number": 3124,
+        "original_values": {
+          "STT": 3124,
+          "Từ vựng": "코피01",
+          "Nghĩa tiếng Việt": "máu mũi",
+          "Cụm từ": "코피를 흘리다",
+          "Dịch nghĩa": "chảy máu mũi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "코피를 흘리다",
+      "phrase_vi": "chảy máu mũi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3125",
+      "ko": "콘도",
+      "ko_original": "콘도",
+      "vi": "(condo) khách sạn dạng căn hộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2299,
+        "number": 3125,
+        "original_values": {
+          "STT": 3125,
+          "Từ vựng": "콘도",
+          "Nghĩa tiếng Việt": "(condo) khách sạn dạng căn hộ",
+          "Cụm từ": "콘도에서 묵다",
+          "Dịch nghĩa": "ở trong căn hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "콘도에서 묵다",
+      "phrase_vi": "ở trong căn hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3126",
+      "ko": "콧노래",
+      "ko_original": "콧노래",
+      "vi": "ngâm nga",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2300,
+        "number": 3126,
+        "original_values": {
+          "STT": 3126,
+          "Từ vựng": "콧노래",
+          "Nghĩa tiếng Việt": "ngâm nga",
+          "Cụm từ": "콧노래를 부르다",
+          "Dịch nghĩa": "ngâm nga một giai điệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "콧노래를 부르다",
+      "phrase_vi": "ngâm nga một giai điệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3127",
+      "ko": "콩나물",
+      "ko_original": "콩나물",
+      "vi": "giá đỗ tương",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2301,
+        "number": 3127,
+        "original_values": {
+          "STT": 3127,
+          "Từ vựng": "콩나물",
+          "Nghĩa tiếng Việt": "giá đỗ tương",
+          "Cụm từ": "콩나물을 무치다",
+          "Dịch nghĩa": "trộn giá đỗ tương với gia vị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "콩나물을 무치다",
+      "phrase_vi": "trộn giá đỗ tương với gia vị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3128",
+      "ko": "쿠폰",
+      "ko_original": "쿠폰",
+      "vi": "phiếu khuyến mãi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2302,
+        "number": 3128,
+        "original_values": {
+          "STT": 3128,
+          "Từ vựng": "쿠폰",
+          "Nghĩa tiếng Việt": "phiếu khuyến mãi",
+          "Cụm từ": "쿠폰을 모으다",
+          "Dịch nghĩa": "thu gom phiếu khuyến mãi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "쿠폰을 모으다",
+      "phrase_vi": "thu gom phiếu khuyến mãi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3129",
+      "ko": "크림",
+      "ko_original": "크림",
+      "vi": "kem",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2303,
+        "number": 3129,
+        "original_values": {
+          "STT": 3129,
+          "Từ vựng": "크림",
+          "Nghĩa tiếng Việt": "kem",
+          "Cụm từ": "크림을 넣다(음식)",
+          "Dịch nghĩa": "đưa kem vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "크림을 넣다(음식)",
+      "phrase_vi": "đưa kem vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3130",
+      "ko": "큰길",
+      "ko_original": "큰길",
+      "vi": "đường to, đường lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2304,
+        "number": 3130,
+        "original_values": {
+          "STT": 3130,
+          "Từ vựng": "큰길",
+          "Nghĩa tiếng Việt": "đường to, đường lớn",
+          "Cụm từ": "큰길으로 다니다",
+          "Dịch nghĩa": "nó ở trên đường cao tốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰길으로 다니다",
+      "phrase_vi": "nó ở trên đường cao tốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3131",
+      "ko": "큰돈",
+      "ko_original": "큰돈",
+      "vi": "khoản tiền lớn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2305,
+        "number": 3131,
+        "original_values": {
+          "STT": 3131,
+          "Từ vựng": "큰돈",
+          "Nghĩa tiếng Việt": "khoản tiền lớn",
+          "Cụm từ": "큰돈을 모으다",
+          "Dịch nghĩa": "tích cóp một khoản tiền lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰돈을 모으다",
+      "phrase_vi": "tích cóp một khoản tiền lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3132",
+      "ko": "큰딸",
+      "ko_original": "큰딸",
+      "vi": "con gái cả, con gái trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2306,
+        "number": 3132,
+        "original_values": {
+          "STT": 3132,
+          "Từ vựng": "큰딸",
+          "Nghĩa tiếng Việt": "con gái cả, con gái trưởng",
+          "Cụm từ": "큰딸을 만나다",
+          "Dịch nghĩa": "gặp con gái cả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰딸을 만나다",
+      "phrase_vi": "gặp con gái cả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3133",
+      "ko": "큰아들",
+      "ko_original": "큰아들",
+      "vi": "con trai cả, con trai trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2307,
+        "number": 3133,
+        "original_values": {
+          "STT": 3133,
+          "Từ vựng": "큰아들",
+          "Nghĩa tiếng Việt": "con trai cả, con trai trưởng",
+          "Cụm từ": "큰아들을 만나다",
+          "Dịch nghĩa": "gặp con trai cả"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "큰아들을 만나다",
+      "phrase_vi": "gặp con trai cả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

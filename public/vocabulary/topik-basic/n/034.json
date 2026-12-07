@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-034",
+  "items": [
+    {
+      "id": "topik-basic-1283",
+      "ko": "장소",
+      "ko_original": "장소05",
+      "vi": "địa điểm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 854,
+        "number": 1283,
+        "original_values": {
+          "STT": 1283,
+          "Từ vựng": "장소05",
+          "Nghĩa tiếng Việt": "địa điểm",
+          "Cụm từ": "장소를 정하다",
+          "Dịch nghĩa": "chọn địa điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "장소를 정하다",
+      "phrase_vi": "chọn địa điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1284",
+      "ko": "재료",
+      "ko_original": "재료01",
+      "vi": "nguyên liệu, vật liệu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 855,
+        "number": 1284,
+        "original_values": {
+          "STT": 1284,
+          "Từ vựng": "재료01",
+          "Nghĩa tiếng Việt": "nguyên liệu, vật liệu",
+          "Cụm từ": "재료를 준비하다",
+          "Dịch nghĩa": "chuẩn bị nguyên liệu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "재료를 준비하다",
+      "phrase_vi": "chuẩn bị nguyên liệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1285",
+      "ko": "재미",
+      "ko_original": "재미01",
+      "vi": "sự thú vị, niềm vui",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 856,
+        "number": 1285,
+        "original_values": {
+          "STT": 1285,
+          "Từ vựng": "재미01",
+          "Nghĩa tiếng Việt": "sự thú vị, niềm vui",
+          "Cụm từ": "재미가 있다",
+          "Dịch nghĩa": "thú vị"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "재미가 있다",
+      "phrase_vi": "thú vị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1286",
+      "ko": "재채기",
+      "ko_original": "재채기",
+      "vi": "cơn hắt hơi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 857,
+        "number": 1286,
+        "original_values": {
+          "STT": 1286,
+          "Từ vựng": "재채기",
+          "Nghĩa tiếng Việt": "cơn hắt hơi",
+          "Cụm từ": "재채기가 나오다",
+          "Dịch nghĩa": "hắt hơi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "재채기가 나오다",
+      "phrase_vi": "hắt hơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1287",
+      "ko": "저금",
+      "ko_original": "저금",
+      "vi": "tiết kiệm, gửi tiền tiết kiệm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 858,
+        "number": 1287,
+        "original_values": {
+          "STT": 1287,
+          "Từ vựng": "저금",
+          "Nghĩa tiếng Việt": "tiết kiệm, gửi tiền tiết kiệm",
+          "Cụm từ": "저금을 하다",
+          "Dịch nghĩa": "gửi tiền tiết kiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "저금을 하다",
+      "phrase_vi": "gửi tiền tiết kiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1288",
+      "ko": "저녁",
+      "ko_original": "저녁",
+      "vi": "buổi tối",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 859,
+        "number": 1288,
+        "original_values": {
+          "STT": 1288,
+          "Từ vựng": "저녁",
+          "Nghĩa tiếng Việt": "buổi tối",
+          "Cụm từ": "저녁이 되다",
+          "Dịch nghĩa": "đến tối"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "저녁이 되다",
+      "phrase_vi": "đến tối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1289",
+      "ko": "저번",
+      "ko_original": "저번02",
+      "vi": "lần trước, kỳ trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 860,
+        "number": 1289,
+        "original_values": {
+          "STT": 1289,
+          "Từ vựng": "저번02",
+          "Nghĩa tiếng Việt": "lần trước, kỳ trước",
+          "Cụm từ": "저번 주",
+          "Dịch nghĩa": "tuần trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "저번 주",
+      "phrase_vi": "tuần trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1290",
+      "ko": "전",
+      "ko_original": "전08",
+      "vi": "trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 861,
+        "number": 1290,
+        "original_values": {
+          "STT": 1290,
+          "Từ vựng": "전08",
+          "Nghĩa tiếng Việt": "trước",
+          "Cụm từ": "오래전",
+          "Dịch nghĩa": "lâu về trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오래전",
+      "phrase_vi": "lâu về trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1291",
+      "ko": "전공",
+      "ko_original": "전공05",
+      "vi": "chuyên ngành",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 862,
+        "number": 1291,
+        "original_values": {
+          "STT": 1291,
+          "Từ vựng": "전공05",
+          "Nghĩa tiếng Việt": "chuyên ngành",
+          "Cụm từ": "전공을 결정하다",
+          "Dịch nghĩa": "quyết định chọn chuyên ngành"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전공을 결정하다",
+      "phrase_vi": "quyết định chọn chuyên ngành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1292",
+      "ko": "전기",
+      "ko_original": "전기15",
+      "vi": "điện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 863,
+        "number": 1292,
+        "original_values": {
+          "STT": 1292,
+          "Từ vựng": "전기15",
+          "Nghĩa tiếng Việt": "điện",
+          "Cụm từ": "전기가 끊기다",
+          "Dịch nghĩa": "bị cắt điện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전기가 끊기다",
+      "phrase_vi": "bị cắt điện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1293",
+      "ko": "전부",
+      "ko_original": "전부05",
+      "vi": "toàn bộ, tất cả",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 864,
+        "number": 1293,
+        "original_values": {
+          "STT": 1293,
+          "Từ vựng": "전부05",
+          "Nghĩa tiếng Việt": "toàn bộ, tất cả",
+          "Cụm từ": "전부 모이다",
+          "Dịch nghĩa": "tất cả tập trung lại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전부 모이다",
+      "phrase_vi": "tất cả tập trung lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1294",
+      "ko": "전철",
+      "ko_original": "전철04",
+      "vi": "tàu điện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 865,
+        "number": 1294,
+        "original_values": {
+          "STT": 1294,
+          "Từ vựng": "전철04",
+          "Nghĩa tiếng Việt": "tàu điện",
+          "Cụm từ": "전철을 타다",
+          "Dịch nghĩa": "đi tàu điện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전철을 타다",
+      "phrase_vi": "đi tàu điện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1295",
+      "ko": "전체",
+      "ko_original": "전체01",
+      "vi": "toàn thể, toàn bộ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 866,
+        "number": 1295,
+        "original_values": {
+          "STT": 1295,
+          "Từ vựng": "전체01",
+          "Nghĩa tiếng Việt": "toàn thể, toàn bộ",
+          "Cụm từ": "전체 국민",
+          "Dịch nghĩa": "toàn thể người dân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전체 국민",
+      "phrase_vi": "toàn thể người dân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1296",
+      "ko": "전화",
+      "ko_original": "전화07",
+      "vi": "điện thoại, cuộc gọi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 867,
+        "number": 1296,
+        "original_values": {
+          "STT": 1296,
+          "Từ vựng": "전화07",
+          "Nghĩa tiếng Việt": "điện thoại, cuộc gọi",
+          "Cụm từ": "전화를 걸다",
+          "Dịch nghĩa": "gọi điện thoại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전화를 걸다",
+      "phrase_vi": "gọi điện thoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1297",
+      "ko": "전화기",
+      "ko_original": "전화기",
+      "vi": "máy điện thoại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 868,
+        "number": 1297,
+        "original_values": {
+          "STT": 1297,
+          "Từ vựng": "전화기",
+          "Nghĩa tiếng Việt": "máy điện thoại",
+          "Cụm từ": "전화기가 울리다",
+          "Dịch nghĩa": "điện thoại reo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "전화기가 울리다",
+      "phrase_vi": "điện thoại reo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1299",
+      "ko": "점수",
+      "ko_original": "점수06",
+      "vi": "điểm số",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 870,
+        "number": 1299,
+        "original_values": {
+          "STT": 1299,
+          "Từ vựng": "점수06",
+          "Nghĩa tiếng Việt": "điểm số",
+          "Cụm từ": "점수가 높다",
+          "Dịch nghĩa": "điểm cao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "점수가 높다",
+      "phrase_vi": "điểm cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1300",
+      "ko": "점심",
+      "ko_original": "점심",
+      "vi": "buổi trưa, bữa trưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 871,
+        "number": 1300,
+        "original_values": {
+          "STT": 1300,
+          "Từ vựng": "점심",
+          "Nghĩa tiếng Việt": "buổi trưa, bữa trưa",
+          "Cụm từ": "점심에 만나다",
+          "Dịch nghĩa": "gặp vào buổi trưa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "점심에 만나다",
+      "phrase_vi": "gặp vào buổi trưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1301",
+      "ko": "점심때",
+      "ko_original": "점심때",
+      "vi": "lúc ăn trưa, giữa trưa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 872,
+        "number": 1301,
+        "original_values": {
+          "STT": 1301,
+          "Từ vựng": "점심때",
+          "Nghĩa tiếng Việt": "lúc ăn trưa, giữa trưa",
+          "Cụm từ": "점심때가 되다",
+          "Dịch nghĩa": "đến giờ ăn trưa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "점심때가 되다",
+      "phrase_vi": "đến giờ ăn trưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1303",
+      "ko": "접시",
+      "ko_original": "접시",
+      "vi": "đĩa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 874,
+        "number": 1303,
+        "original_values": {
+          "STT": 1303,
+          "Từ vựng": "접시",
+          "Nghĩa tiếng Việt": "đĩa",
+          "Cụm từ": "접시에 담다",
+          "Dịch nghĩa": "bày lên đĩa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "접시에 담다",
+      "phrase_vi": "bày lên đĩa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1304",
+      "ko": "젓가락",
+      "ko_original": "젓가락",
+      "vi": "đũa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 875,
+        "number": 1304,
+        "original_values": {
+          "STT": 1304,
+          "Từ vựng": "젓가락",
+          "Nghĩa tiếng Việt": "đũa",
+          "Cụm từ": "젓가락을 쓰다",
+          "Dịch nghĩa": "dùng đũa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "젓가락을 쓰다",
+      "phrase_vi": "dùng đũa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1305",
+      "ko": "정거장",
+      "ko_original": "정거장",
+      "vi": "trạm, bến",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 876,
+        "number": 1305,
+        "original_values": {
+          "STT": 1305,
+          "Từ vựng": "정거장",
+          "Nghĩa tiếng Việt": "trạm, bến",
+          "Cụm từ": "버스 정거장",
+          "Dịch nghĩa": "trạm xe buýt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "버스 정거장",
+      "phrase_vi": "trạm xe buýt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1306",
+      "ko": "정도",
+      "ko_original": "정도11",
+      "vi": "mức độ, khoảng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 877,
+        "number": 1306,
+        "original_values": {
+          "STT": 1306,
+          "Từ vựng": "정도11",
+          "Nghĩa tiếng Việt": "mức độ, khoảng",
+          "Cụm từ": "어느 정도",
+          "Dịch nghĩa": "một mức nào đó"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "어느 정도",
+      "phrase_vi": "một mức nào đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1307",
+      "ko": "정류장",
+      "ko_original": "정류장",
+      "vi": "điểm dừng, trạm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 878,
+        "number": 1307,
+        "original_values": {
+          "STT": 1307,
+          "Từ vựng": "정류장",
+          "Nghĩa tiếng Việt": "điểm dừng, trạm",
+          "Cụm từ": "버스 정류장",
+          "Dịch nghĩa": "điểm dừng xe buýt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "버스 정류장",
+      "phrase_vi": "điểm dừng xe buýt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1308",
+      "ko": "정리",
+      "ko_original": "정리09",
+      "vi": "việc sắp xếp, dọn dẹp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 879,
+        "number": 1308,
+        "original_values": {
+          "STT": 1308,
+          "Từ vựng": "정리09",
+          "Nghĩa tiếng Việt": "việc sắp xếp, dọn dẹp",
+          "Cụm từ": "책상 정리",
+          "Dịch nghĩa": "dọn bàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "책상 정리",
+      "phrase_vi": "dọn bàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1309",
+      "ko": "정문",
+      "ko_original": "정문03",
+      "vi": "cổng chính",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 880,
+        "number": 1309,
+        "original_values": {
+          "STT": 1309,
+          "Từ vựng": "정문03",
+          "Nghĩa tiếng Việt": "cổng chính",
+          "Cụm từ": "정문으로 다니다",
+          "Dịch nghĩa": "đi lại qua cổng chính"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "정문으로 다니다",
+      "phrase_vi": "đi lại qua cổng chính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

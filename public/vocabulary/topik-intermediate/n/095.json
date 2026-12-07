@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-095",
+  "items": [
+    {
+      "id": "topik-intermediate-3184",
+      "ko": "판단",
+      "ko_original": "판단",
+      "vi": "sự phán đoán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2358,
+        "number": 3184,
+        "original_values": {
+          "STT": 3184,
+          "Từ vựng": "판단",
+          "Nghĩa tiếng Việt": "sự phán đoán",
+          "Cụm từ": "상황 판단",
+          "Dịch nghĩa": "đánh giá tình hình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "상황 판단",
+      "phrase_vi": "đánh giá tình hình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3185",
+      "ko": "판매",
+      "ko_original": "판매",
+      "vi": "sự bán hàng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2359,
+        "number": 3185,
+        "original_values": {
+          "STT": 3185,
+          "Từ vựng": "판매",
+          "Nghĩa tiếng Việt": "sự bán hàng",
+          "Cụm từ": "판매 가격",
+          "Dịch nghĩa": "giá bán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "판매 가격",
+      "phrase_vi": "giá bán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3186",
+      "ko": "판매자",
+      "ko_original": "판매자",
+      "vi": "người bán, bên bán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2360,
+        "number": 3186,
+        "original_values": {
+          "STT": 3186,
+          "Từ vựng": "판매자",
+          "Nghĩa tiếng Việt": "người bán, bên bán",
+          "Cụm từ": "판매자와 구매자",
+          "Dịch nghĩa": "người bán và người mua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "판매자와 구매자",
+      "phrase_vi": "người bán và người mua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3187",
+      "ko": "판사",
+      "ko_original": "판사01",
+      "vi": "thẩm phán, quan tòa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2361,
+        "number": 3187,
+        "original_values": {
+          "STT": 3187,
+          "Từ vựng": "판사01",
+          "Nghĩa tiếng Việt": "thẩm phán, quan tòa",
+          "Cụm từ": "판사로 일하다",
+          "Dịch nghĩa": "làm thẩm phán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "판사로 일하다",
+      "phrase_vi": "làm thẩm phán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3188",
+      "ko": "팔꿈치",
+      "ko_original": "팔꿈치",
+      "vi": "khuỷu tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2362,
+        "number": 3188,
+        "original_values": {
+          "STT": 3188,
+          "Từ vựng": "팔꿈치",
+          "Nghĩa tiếng Việt": "khuỷu tay",
+          "Cụm từ": "팔꿈치를 펴다",
+          "Dịch nghĩa": "anh ta đang kéo khuỷu tay ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "팔꿈치를 펴다",
+      "phrase_vi": "anh ta đang kéo khuỷu tay ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3189",
+      "ko": "패션",
+      "ko_original": "패션01",
+      "vi": "mốt, thời trang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2363,
+        "number": 3189,
+        "original_values": {
+          "STT": 3189,
+          "Từ vựng": "패션01",
+          "Nghĩa tiếng Việt": "mốt, thời trang",
+          "Cụm từ": "패션 잡지",
+          "Dịch nghĩa": "một tạp chí thời trang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "패션 잡지",
+      "phrase_vi": "một tạp chí thời trang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3190",
+      "ko": "패스트푸드",
+      "ko_original": "패스트푸드",
+      "vi": "đồ ăn nhanh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2364,
+        "number": 3190,
+        "original_values": {
+          "STT": 3190,
+          "Từ vựng": "패스트푸드",
+          "Nghĩa tiếng Việt": "đồ ăn nhanh",
+          "Cụm từ": "패스트푸드를 먹다",
+          "Dịch nghĩa": "ăn đồ ăn nhanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "패스트푸드를 먹다",
+      "phrase_vi": "ăn đồ ăn nhanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3191",
+      "ko": "팬",
+      "ko_original": "팬01",
+      "vi": "fan hâm mộ, người hâm mộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2365,
+        "number": 3191,
+        "original_values": {
+          "STT": 3191,
+          "Từ vựng": "팬01",
+          "Nghĩa tiếng Việt": "fan hâm mộ, người hâm mộ",
+          "Cụm từ": "영화 팬",
+          "Dịch nghĩa": "người hâm mộ phim"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "영화 팬",
+      "phrase_vi": "người hâm mộ phim",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3192",
+      "ko": "팬티",
+      "ko_original": "팬티",
+      "vi": "quần lót, quần si líp (nữ), quần sịp (nam)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2366,
+        "number": 3192,
+        "original_values": {
+          "STT": 3192,
+          "Từ vựng": "팬티",
+          "Nghĩa tiếng Việt": "quần lót, quần si líp (nữ), quần sịp (nam)",
+          "Cụm từ": "팬티를 입다",
+          "Dịch nghĩa": "mặc quần lót"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "팬티를 입다",
+      "phrase_vi": "mặc quần lót",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3193",
+      "ko": "페이지",
+      "ko_original": "페이지",
+      "vi": "trang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2367,
+        "number": 3193,
+        "original_values": {
+          "STT": 3193,
+          "Từ vựng": "페이지",
+          "Nghĩa tiếng Việt": "trang",
+          "Cụm từ": "페이지를 넘기다",
+          "Dịch nghĩa": "nó trên trang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "페이지를 넘기다",
+      "phrase_vi": "nó trên trang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3194",
+      "ko": "편견",
+      "ko_original": "편견",
+      "vi": "thiên kiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2368,
+        "number": 3194,
+        "original_values": {
+          "STT": 3194,
+          "Từ vựng": "편견",
+          "Nghĩa tiếng Việt": "thiên kiến",
+          "Cụm từ": "편견을 가지다",
+          "Dịch nghĩa": "có thiên kiến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "편견을 가지다",
+      "phrase_vi": "có thiên kiến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3195",
+      "ko": "편식",
+      "ko_original": "편식",
+      "vi": "sự kén ăn, sự ăn kén chọn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2369,
+        "number": 3195,
+        "original_values": {
+          "STT": 3195,
+          "Từ vựng": "편식",
+          "Nghĩa tiếng Việt": "sự kén ăn, sự ăn kén chọn",
+          "Cụm từ": "편식이 심하다",
+          "Dịch nghĩa": "kén ăn nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "편식이 심하다",
+      "phrase_vi": "kén ăn nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3196",
+      "ko": "편의",
+      "ko_original": "편의02",
+      "vi": "tiện, thuận tiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2370,
+        "number": 3196,
+        "original_values": {
+          "STT": 3196,
+          "Từ vựng": "편의02",
+          "Nghĩa tiếng Việt": "tiện, thuận tiện",
+          "Cụm từ": "편의를 봐주다",
+          "Dịch nghĩa": "tạo điều kiện thuận lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "편의를 봐주다",
+      "phrase_vi": "tạo điều kiện thuận lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3197",
+      "ko": "평",
+      "ko_original": "평03",
+      "vi": "lời nhận xét, đánh giá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2371,
+        "number": 3197,
+        "original_values": {
+          "STT": 3197,
+          "Từ vựng": "평03",
+          "Nghĩa tiếng Việt": "lời nhận xét, đánh giá",
+          "Cụm từ": "평이 좋다",
+          "Dịch nghĩa": "được đánh giá tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평이 좋다",
+      "phrase_vi": "được đánh giá tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3198",
+      "ko": "평가",
+      "ko_original": "평가03",
+      "vi": "sự đánh giá, sự nhận xét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2372,
+        "number": 3198,
+        "original_values": {
+          "STT": 3198,
+          "Từ vựng": "평가03",
+          "Nghĩa tiếng Việt": "sự đánh giá, sự nhận xét",
+          "Cụm từ": "평가를 받다",
+          "Dịch nghĩa": "được đánh giá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평가를 받다",
+      "phrase_vi": "được đánh giá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3199",
+      "ko": "평균",
+      "ko_original": "평균",
+      "vi": "trung bình, bình quân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2373,
+        "number": 3199,
+        "original_values": {
+          "STT": 3199,
+          "Từ vựng": "평균",
+          "Nghĩa tiếng Việt": "trung bình, bình quân",
+          "Cụm từ": "평균을 구하다",
+          "Dịch nghĩa": "tính giá trị trung bình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평균을 구하다",
+      "phrase_vi": "tính giá trị trung bình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3200",
+      "ko": "평등",
+      "ko_original": "평등",
+      "vi": "sự bình đẳng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2374,
+        "number": 3200,
+        "original_values": {
+          "STT": 3200,
+          "Từ vựng": "평등",
+          "Nghĩa tiếng Việt": "sự bình đẳng",
+          "Cụm từ": "평등을 보장하다",
+          "Dịch nghĩa": "đảm bảo bình đẳng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평등을 보장하다",
+      "phrase_vi": "đảm bảo bình đẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3201",
+      "ko": "평상시",
+      "ko_original": "평상시",
+      "vi": "lúc bình thường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2375,
+        "number": 3201,
+        "original_values": {
+          "STT": 3201,
+          "Từ vựng": "평상시",
+          "Nghĩa tiếng Việt": "lúc bình thường",
+          "Cụm từ": "평상시와 같다",
+          "Dịch nghĩa": "giống như bình thường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평상시와 같다",
+      "phrase_vi": "giống như bình thường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3202",
+      "ko": "평생",
+      "ko_original": "평생",
+      "vi": "cuộc đời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2376,
+        "number": 3202,
+        "original_values": {
+          "STT": 3202,
+          "Từ vựng": "평생",
+          "Nghĩa tiếng Việt": "cuộc đời",
+          "Cụm từ": "평생을 보내다",
+          "Dịch nghĩa": "hãy dành phần còn lại của cuộc đời mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평생을 보내다",
+      "phrase_vi": "hãy dành phần còn lại của cuộc đời mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3203",
+      "ko": "평화",
+      "ko_original": "평화02",
+      "vi": "hòa bình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2377,
+        "number": 3203,
+        "original_values": {
+          "STT": 3203,
+          "Từ vựng": "평화02",
+          "Nghĩa tiếng Việt": "hòa bình",
+          "Cụm từ": "평화를 지키다",
+          "Dịch nghĩa": "giữ hòa bình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "평화를 지키다",
+      "phrase_vi": "giữ hòa bình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3204",
+      "ko": "폐지",
+      "ko_original": "폐지02",
+      "vi": "phế bỏ, bãi bỏ, xóa bỏ, hủy bỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2378,
+        "number": 3204,
+        "original_values": {
+          "STT": 3204,
+          "Từ vựng": "폐지02",
+          "Nghĩa tiếng Việt": "phế bỏ, bãi bỏ, xóa bỏ, hủy bỏ",
+          "Cụm từ": "제도의 폐지",
+          "Dịch nghĩa": "việc hủy bỏ hệ thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "제도의 폐지",
+      "phrase_vi": "việc hủy bỏ hệ thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3205",
+      "ko": "포기",
+      "ko_original": "포기02",
+      "vi": "sự từ bỏ, sự bỏ dở chừng, sự bỏ ngang chừng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2379,
+        "number": 3205,
+        "original_values": {
+          "STT": 3205,
+          "Từ vựng": "포기02",
+          "Nghĩa tiếng Việt": "sự từ bỏ, sự bỏ dở chừng, sự bỏ ngang chừng",
+          "Cụm từ": "중도 포기",
+          "Dịch nghĩa": "hãy từ bỏ nó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중도 포기",
+      "phrase_vi": "hãy từ bỏ nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3206",
+      "ko": "포도주",
+      "ko_original": "포도주",
+      "vi": "rượu nho",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2380,
+        "number": 3206,
+        "original_values": {
+          "STT": 3206,
+          "Từ vựng": "포도주",
+          "Nghĩa tiếng Việt": "rượu nho",
+          "Cụm từ": "포도주를 마시다",
+          "Dịch nghĩa": "hãy uống rượu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "포도주를 마시다",
+      "phrase_vi": "hãy uống rượu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3207",
+      "ko": "포장지",
+      "ko_original": "포장지",
+      "vi": "giấy gói đồ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2381,
+        "number": 3207,
+        "original_values": {
+          "STT": 3207,
+          "Từ vựng": "포장지",
+          "Nghĩa tiếng Việt": "giấy gói đồ",
+          "Cụm từ": "포장지로 싸다",
+          "Dịch nghĩa": "nó đã đóng gói rồi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "포장지로 싸다",
+      "phrase_vi": "nó đã đóng gói rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3208",
+      "ko": "포크",
+      "ko_original": "포크01",
+      "vi": "nĩa, dĩa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2382,
+        "number": 3208,
+        "original_values": {
+          "STT": 3208,
+          "Từ vựng": "포크01",
+          "Nghĩa tiếng Việt": "nĩa, dĩa",
+          "Cụm từ": "포크로 찍다",
+          "Dịch nghĩa": "xiên bằng nĩa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "포크로 찍다",
+      "phrase_vi": "xiên bằng nĩa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

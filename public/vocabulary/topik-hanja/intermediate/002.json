@@ -1,0 +1,785 @@
+{
+  "id": "topik-hanja-intermediate-lesson-002",
+  "items": [
+    {
+      "id": "topik-hanja-37",
+      "ko": "강도",
+      "ko_original": "강도06",
+      "vi": "tên cướp",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 38,
+        "number": 37,
+        "original_values": {
+          "STT": 37,
+          "Từ vựng": "강도06",
+          "Chữ Hán": "強盜",
+          "Âm Hán–Việt": "cường đạo",
+          "Nghĩa tiếng Việt": "tên cướp",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 873
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "強盜",
+      "han_viet": "cường đạo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-38",
+      "ko": "강사",
+      "ko_original": "강사04",
+      "vi": "giảng viên",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 39,
+        "number": 38,
+        "original_values": {
+          "STT": 38,
+          "Từ vựng": "강사04",
+          "Chữ Hán": "講師",
+          "Âm Hán–Việt": "giảng sư",
+          "Nghĩa tiếng Việt": "giảng viên",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 875
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "講師",
+      "han_viet": "giảng sư",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-39",
+      "ko": "강요",
+      "ko_original": "강요01",
+      "vi": "ép buộc, bắt buộc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 40,
+        "number": 39,
+        "original_values": {
+          "STT": 39,
+          "Từ vựng": "강요01",
+          "Chữ Hán": "強要",
+          "Âm Hán–Việt": "cường yếu",
+          "Nghĩa tiếng Việt": "ép buộc, bắt buộc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 877
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "強要",
+      "han_viet": "cường yếu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-40",
+      "ko": "강의",
+      "ko_original": "강의02",
+      "vi": "việc giảng dạy",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 41,
+        "number": 40,
+        "original_values": {
+          "STT": 40,
+          "Từ vựng": "강의02",
+          "Chữ Hán": "講義",
+          "Âm Hán–Việt": "giảng nghĩa",
+          "Nghĩa tiếng Việt": "việc giảng dạy",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 878
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "講義",
+      "han_viet": "giảng nghĩa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-41",
+      "ko": "강제",
+      "ko_original": "강제01",
+      "vi": "cưỡng ép, bằng vũ lực",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 42,
+        "number": 41,
+        "original_values": {
+          "STT": 41,
+          "Từ vựng": "강제01",
+          "Chữ Hán": "強制",
+          "Âm Hán–Việt": "cường chế",
+          "Nghĩa tiếng Việt": "cưỡng ép, bằng vũ lực",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 880
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "強制",
+      "han_viet": "cường chế",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-42",
+      "ko": "강조",
+      "ko_original": "강조02",
+      "vi": "sự khẳng định, sự nhấn mạnh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 43,
+        "number": 42,
+        "original_values": {
+          "STT": 42,
+          "Từ vựng": "강조02",
+          "Chữ Hán": "強調",
+          "Âm Hán–Việt": "cường điệu",
+          "Nghĩa tiếng Việt": "sự khẳng định, sự nhấn mạnh",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 881
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "強調",
+      "han_viet": "cường điệu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-43",
+      "ko": "개념",
+      "ko_original": "개념",
+      "vi": "khái niệm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 44,
+        "number": 43,
+        "original_values": {
+          "STT": 43,
+          "Từ vựng": "개념",
+          "Chữ Hán": "槪念",
+          "Âm Hán–Việt": "khái niệm",
+          "Nghĩa tiếng Việt": "khái niệm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 885
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "槪念",
+      "han_viet": "khái niệm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-44",
+      "ko": "개발",
+      "ko_original": "개발",
+      "vi": "sự mở mang, sự khai phá",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 45,
+        "number": 44,
+        "original_values": {
+          "STT": 44,
+          "Từ vựng": "개발",
+          "Chữ Hán": "開發",
+          "Âm Hán–Việt": "khai phát",
+          "Nghĩa tiếng Việt": "sự mở mang, sự khai phá",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 887
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "開發",
+      "han_viet": "khai phát",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-45",
+      "ko": "개방",
+      "ko_original": "개방04",
+      "vi": "sự mở ra",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 46,
+        "number": 45,
+        "original_values": {
+          "STT": 45,
+          "Từ vựng": "개방04",
+          "Chữ Hán": "開放",
+          "Âm Hán–Việt": "khai phóng",
+          "Nghĩa tiếng Việt": "sự mở ra",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 888
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "開放",
+      "han_viet": "khai phóng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-46",
+      "ko": "개별",
+      "ko_original": "개별",
+      "vi": "riêng biệt, riêng lẻ, riêng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 47,
+        "number": 46,
+        "original_values": {
+          "STT": 46,
+          "Từ vựng": "개별",
+          "Chữ Hán": "個別",
+          "Âm Hán–Việt": "cá biệt",
+          "Nghĩa tiếng Việt": "riêng biệt, riêng lẻ, riêng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 889
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "個別",
+      "han_viet": "cá biệt",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-47",
+      "ko": "개선",
+      "ko_original": "개선01",
+      "vi": "sự cải tiến, sự cải thiện",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 48,
+        "number": 47,
+        "original_values": {
+          "STT": 47,
+          "Từ vựng": "개선01",
+          "Chữ Hán": "改善",
+          "Âm Hán–Việt": "cải thiện",
+          "Nghĩa tiếng Việt": "sự cải tiến, sự cải thiện",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 890
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "改善",
+      "han_viet": "cải thiện",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-48",
+      "ko": "개성",
+      "ko_original": "개성03",
+      "vi": "cá tính",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 49,
+        "number": 48,
+        "original_values": {
+          "STT": 48,
+          "Từ vựng": "개성03",
+          "Chữ Hán": "個性",
+          "Âm Hán–Việt": "cá tính",
+          "Nghĩa tiếng Việt": "cá tính",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 891
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "個性",
+      "han_viet": "cá tính",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-50",
+      "ko": "개인",
+      "ko_original": "개인02",
+      "vi": "cá nhân",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 51,
+        "number": 50,
+        "original_values": {
+          "STT": 50,
+          "Từ vựng": "개인02",
+          "Chữ Hán": "個人",
+          "Âm Hán–Việt": "cá nhân",
+          "Nghĩa tiếng Việt": "cá nhân",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 892
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "個人",
+      "han_viet": "cá nhân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-51",
+      "ko": "개최",
+      "ko_original": "개최",
+      "vi": "việc tổ chức",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 52,
+        "number": 51,
+        "original_values": {
+          "STT": 51,
+          "Từ vựng": "개최",
+          "Chữ Hán": "開催",
+          "Âm Hán–Việt": "khai thôi",
+          "Nghĩa tiếng Việt": "việc tổ chức",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 893
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "開催",
+      "han_viet": "khai thôi",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-52",
+      "ko": "개혁",
+      "ko_original": "개혁",
+      "vi": "cải cách, đổi mới",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 53,
+        "number": 52,
+        "original_values": {
+          "STT": 52,
+          "Từ vựng": "개혁",
+          "Chữ Hán": "改革",
+          "Âm Hán–Việt": "cải cách",
+          "Nghĩa tiếng Việt": "cải cách, đổi mới",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 894
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "改革",
+      "han_viet": "cải cách",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-53",
+      "ko": "거대",
+      "ko_original": "거대",
+      "vi": "sự to lớn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 54,
+        "number": 53,
+        "original_values": {
+          "STT": 53,
+          "Từ vựng": "거대",
+          "Chữ Hán": "巨大",
+          "Âm Hán–Việt": "cự đại",
+          "Nghĩa tiếng Việt": "sự to lớn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 895
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "巨大",
+      "han_viet": "cự đại",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-54",
+      "ko": "거래",
+      "ko_original": "거래02",
+      "vi": "sự giao dịch",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 55,
+        "number": 54,
+        "original_values": {
+          "STT": 54,
+          "Từ vựng": "거래02",
+          "Chữ Hán": "去來",
+          "Âm Hán–Việt": "khứ lai",
+          "Nghĩa tiếng Việt": "sự giao dịch",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 896
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "去來",
+      "han_viet": "khứ lai",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-60",
+      "ko": "건설",
+      "ko_original": "건설",
+      "vi": "sự xây dựng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 61,
+        "number": 60,
+        "original_values": {
+          "STT": 60,
+          "Từ vựng": "건설",
+          "Chữ Hán": "建設",
+          "Âm Hán–Việt": "kiến thiết",
+          "Nghĩa tiếng Việt": "sự xây dựng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 906
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "建設",
+      "han_viet": "kiến thiết",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-61",
+      "ko": "건조",
+      "ko_original": "건조04",
+      "vi": "sự khô ráo",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 62,
+        "number": 61,
+        "original_values": {
+          "STT": 61,
+          "Từ vựng": "건조04",
+          "Chữ Hán": "乾燥",
+          "Âm Hán–Việt": "can táo",
+          "Nghĩa tiếng Việt": "sự khô ráo",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 908
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "乾燥",
+      "han_viet": "can táo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-62",
+      "ko": "건축",
+      "ko_original": "건축01",
+      "vi": "kiến trúc, xây dựng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 63,
+        "number": 62,
+        "original_values": {
+          "STT": 62,
+          "Từ vựng": "건축01",
+          "Chữ Hán": "建築",
+          "Âm Hán–Việt": "kiến trúc",
+          "Nghĩa tiếng Việt": "kiến trúc, xây dựng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 909
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "建築",
+      "han_viet": "kiến trúc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-63",
+      "ko": "검사",
+      "ko_original": "검사02",
+      "vi": "kiểm sát viên, công tố viên",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 64,
+        "number": 63,
+        "original_values": {
+          "STT": 63,
+          "Từ vựng": "검사02",
+          "Chữ Hán": "檢事",
+          "Âm Hán–Việt": "kiểm sự",
+          "Nghĩa tiếng Việt": "kiểm sát viên, công tố viên",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 911
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "檢事",
+      "han_viet": "kiểm sự",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-65",
+      "ko": "검색",
+      "ko_original": "검색",
+      "vi": "sự tìm kiếm, sự tra cứu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 66,
+        "number": 65,
+        "original_values": {
+          "STT": 65,
+          "Từ vựng": "검색",
+          "Chữ Hán": "檢索",
+          "Âm Hán–Việt": "kiểm tác",
+          "Nghĩa tiếng Việt": "sự tìm kiếm, sự tra cứu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 912
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "檢索",
+      "han_viet": "kiểm tác",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-66",
+      "ko": "검토",
+      "ko_original": "검토",
+      "vi": "xem xét, rà soát",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 67,
+        "number": 66,
+        "original_values": {
+          "STT": 66,
+          "Từ vựng": "검토",
+          "Chữ Hán": "檢討",
+          "Âm Hán–Việt": "kiểm thảo",
+          "Nghĩa tiếng Việt": "xem xét, rà soát",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 913
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "檢討",
+      "han_viet": "kiểm thảo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-67",
+      "ko": "게시",
+      "ko_original": "게시02",
+      "vi": "đăng, niêm yết",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 68,
+        "number": 67,
+        "original_values": {
+          "STT": 67,
+          "Từ vựng": "게시02",
+          "Chữ Hán": "揭示",
+          "Âm Hán–Việt": "yết thị",
+          "Nghĩa tiếng Việt": "đăng, niêm yết",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 918
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "揭示",
+      "han_viet": "yết thị",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-68",
+      "ko": "격려",
+      "ko_original": "격려",
+      "vi": "sự khích lệ, sự động viên, sự khuyến khích, sự cổ vũ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 69,
+        "number": 68,
+        "original_values": {
+          "STT": 68,
+          "Từ vựng": "격려",
+          "Chữ Hán": "激勵",
+          "Âm Hán–Việt": "kích lệ",
+          "Nghĩa tiếng Việt": "sự khích lệ, sự động viên, sự khuyến khích, sự cổ vũ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 921
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "激勵",
+      "han_viet": "kích lệ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-69",
+      "ko": "견학",
+      "ko_original": "견학",
+      "vi": "tham quan, đi thực tế",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 70,
+        "number": 69,
+        "original_values": {
+          "STT": 69,
+          "Từ vựng": "견학",
+          "Chữ Hán": "見學",
+          "Âm Hán–Việt": "kiến học",
+          "Nghĩa tiếng Việt": "tham quan, đi thực tế",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 922
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "見學",
+      "han_viet": "kiến học",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

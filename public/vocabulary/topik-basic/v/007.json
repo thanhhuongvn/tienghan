@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-v-lesson-007",
+  "items": [
+    {
+      "id": "topik-basic-162",
+      "ko": "생기다",
+      "ko_original": "생기다",
+      "vi": "xuất hiện, được tạo ra",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 163,
+        "number": 162,
+        "original_values": {
+          "STT": 162,
+          "Từ vựng": "생기다",
+          "Nghĩa tiếng Việt": "xuất hiện, được tạo ra",
+          "Cụm từ": "건물이 생기다",
+          "Dịch nghĩa": "có tòa nhà mới"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "건물이 생기다",
+      "phrase_vi": "có tòa nhà mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-163",
+      "ko": "서다",
+      "ko_original": "서다01",
+      "vi": "đứng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 164,
+        "number": 163,
+        "original_values": {
+          "STT": 163,
+          "Từ vựng": "서다01",
+          "Nghĩa tiếng Việt": "đứng",
+          "Cụm từ": "똑바로 서다",
+          "Dịch nghĩa": "đứng thẳng"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "똑바로 서다",
+      "phrase_vi": "đứng thẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-164",
+      "ko": "서두르다",
+      "ko_original": "서두르다",
+      "vi": "vội, gấp rút",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 165,
+        "number": 164,
+        "original_values": {
+          "STT": 164,
+          "Từ vựng": "서두르다",
+          "Nghĩa tiếng Việt": "vội, gấp rút",
+          "Cụm từ": "준비를 서두르다",
+          "Dịch nghĩa": "gấp rút chuẩn bị"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "준비를 서두르다",
+      "phrase_vi": "gấp rút chuẩn bị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-165",
+      "ko": "섞다",
+      "ko_original": "섞다",
+      "vi": "trộn, pha",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 166,
+        "number": 165,
+        "original_values": {
+          "STT": 165,
+          "Từ vựng": "섞다",
+          "Nghĩa tiếng Việt": "trộn, pha",
+          "Cụm từ": "물을 우유와 섞다",
+          "Dịch nghĩa": "pha nước với sữa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물을 우유와 섞다",
+      "phrase_vi": "pha nước với sữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-166",
+      "ko": "세우다",
+      "ko_original": "세우다01",
+      "vi": "dựng, cho đứng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 167,
+        "number": 166,
+        "original_values": {
+          "STT": 166,
+          "Từ vựng": "세우다01",
+          "Nghĩa tiếng Việt": "dựng, cho đứng",
+          "Cụm từ": "학생을 자리에서 세우다",
+          "Dịch nghĩa": "cho học sinh đứng dậy tại chỗ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "학생을 자리에서 세우다",
+      "phrase_vi": "cho học sinh đứng dậy tại chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-167",
+      "ko": "쉬다",
+      "ko_original": "쉬다03",
+      "vi": "nghỉ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 168,
+        "number": 167,
+        "original_values": {
+          "STT": 167,
+          "Từ vựng": "쉬다03",
+          "Nghĩa tiếng Việt": "nghỉ",
+          "Cụm từ": "그늘에서 쉬다",
+          "Dịch nghĩa": "nghỉ trong bóng râm"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "그늘에서 쉬다",
+      "phrase_vi": "nghỉ trong bóng râm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-168",
+      "ko": "쉬다",
+      "ko_original": "쉬다04",
+      "vi": "thở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 169,
+        "number": 168,
+        "original_values": {
+          "STT": 168,
+          "Từ vựng": "쉬다04",
+          "Nghĩa tiếng Việt": "thở",
+          "Cụm từ": "숨을 쉬다",
+          "Dịch nghĩa": "thở"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "숨을 쉬다",
+      "phrase_vi": "thở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-169",
+      "ko": "슬퍼하다",
+      "ko_original": "슬퍼하다",
+      "vi": "đau buồn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 170,
+        "number": 169,
+        "original_values": {
+          "STT": 169,
+          "Từ vựng": "슬퍼하다",
+          "Nghĩa tiếng Việt": "đau buồn",
+          "Cụm từ": "이별을 슬퍼하다",
+          "Dịch nghĩa": "đau buồn vì chia tay"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "이별을 슬퍼하다",
+      "phrase_vi": "đau buồn vì chia tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-170",
+      "ko": "시키다",
+      "ko_original": "시키다01",
+      "vi": "sai, bảo làm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 171,
+        "number": 170,
+        "original_values": {
+          "STT": 170,
+          "Từ vựng": "시키다01",
+          "Nghĩa tiếng Việt": "sai, bảo làm",
+          "Cụm từ": "일을 시키다",
+          "Dịch nghĩa": "giao việc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "일을 시키다",
+      "phrase_vi": "giao việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-171",
+      "ko": "식다",
+      "ko_original": "식다01",
+      "vi": "nguội",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 172,
+        "number": 171,
+        "original_values": {
+          "STT": 171,
+          "Từ vựng": "식다01",
+          "Nghĩa tiếng Việt": "nguội",
+          "Cụm từ": "국이 식다",
+          "Dịch nghĩa": "canh nguội"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "국이 식다",
+      "phrase_vi": "canh nguội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-172",
+      "ko": "신다",
+      "ko_original": "신다",
+      "vi": "đi, mang",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 173,
+        "number": 172,
+        "original_values": {
+          "STT": 172,
+          "Từ vựng": "신다",
+          "Nghĩa tiếng Việt": "đi, mang",
+          "Cụm từ": "양말을 신다",
+          "Dịch nghĩa": "đi tất"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "양말을 신다",
+      "phrase_vi": "đi tất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-173",
+      "ko": "싣다",
+      "ko_original": "싣다01",
+      "vi": "chất lên, xếp lên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 174,
+        "number": 173,
+        "original_values": {
+          "STT": 173,
+          "Từ vựng": "싣다01",
+          "Nghĩa tiếng Việt": "chất lên, xếp lên",
+          "Cụm từ": "짐을 싣다",
+          "Dịch nghĩa": "chất hành lý lên"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "짐을 싣다",
+      "phrase_vi": "chất hành lý lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-174",
+      "ko": "싫어하다",
+      "ko_original": "싫어하다",
+      "vi": "ghét, không thích",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 175,
+        "number": 174,
+        "original_values": {
+          "STT": 174,
+          "Từ vựng": "싫어하다",
+          "Nghĩa tiếng Việt": "ghét, không thích",
+          "Cụm từ": "몹시 싫어하다",
+          "Dịch nghĩa": "rất ghét"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "몹시 싫어하다",
+      "phrase_vi": "rất ghét",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-175",
+      "ko": "심다",
+      "ko_original": "심다01",
+      "vi": "trồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 176,
+        "number": 175,
+        "original_values": {
+          "STT": 175,
+          "Từ vựng": "심다01",
+          "Nghĩa tiếng Việt": "trồng",
+          "Cụm từ": "나무를 심다",
+          "Dịch nghĩa": "trồng cây"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "나무를 심다",
+      "phrase_vi": "trồng cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-176",
+      "ko": "싸다",
+      "ko_original": "싸다01",
+      "vi": "gói, thu xếp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 177,
+        "number": 176,
+        "original_values": {
+          "STT": 176,
+          "Từ vựng": "싸다01",
+          "Nghĩa tiếng Việt": "gói, thu xếp",
+          "Cụm từ": "짐을 싸다",
+          "Dịch nghĩa": "thu xếp hành lý"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "짐을 싸다",
+      "phrase_vi": "thu xếp hành lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-177",
+      "ko": "싸우다",
+      "ko_original": "싸우다",
+      "vi": "cãi nhau, đánh nhau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 178,
+        "number": 177,
+        "original_values": {
+          "STT": 177,
+          "Từ vựng": "싸우다",
+          "Nghĩa tiếng Việt": "cãi nhau, đánh nhau",
+          "Cụm từ": "친구와 싸우다",
+          "Dịch nghĩa": "cãi nhau với bạn"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구와 싸우다",
+      "phrase_vi": "cãi nhau với bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-178",
+      "ko": "쌓다",
+      "ko_original": "쌓다",
+      "vi": "xếp chồng, chất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 179,
+        "number": 178,
+        "original_values": {
+          "STT": 178,
+          "Từ vựng": "쌓다",
+          "Nghĩa tiếng Việt": "xếp chồng, chất",
+          "Cụm từ": "물건을 쌓다",
+          "Dịch nghĩa": "xếp chồng đồ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물건을 쌓다",
+      "phrase_vi": "xếp chồng đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-179",
+      "ko": "썰다",
+      "ko_original": "썰다01",
+      "vi": "thái, cắt lát",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 180,
+        "number": 179,
+        "original_values": {
+          "STT": 179,
+          "Từ vựng": "썰다01",
+          "Nghĩa tiếng Việt": "thái, cắt lát",
+          "Cụm từ": "오이를 썰다",
+          "Dịch nghĩa": "thái dưa chuột"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "오이를 썰다",
+      "phrase_vi": "thái dưa chuột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-180",
+      "ko": "쓰다",
+      "ko_original": "쓰다01",
+      "vi": "viết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 181,
+        "number": 180,
+        "original_values": {
+          "STT": 180,
+          "Từ vựng": "쓰다01",
+          "Nghĩa tiếng Việt": "viết",
+          "Cụm từ": "글자를 쓰다",
+          "Dịch nghĩa": "viết chữ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "글자를 쓰다",
+      "phrase_vi": "viết chữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-181",
+      "ko": "쓰다",
+      "ko_original": "쓰다02",
+      "vi": "đội, đeo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 182,
+        "number": 181,
+        "original_values": {
+          "STT": 181,
+          "Từ vựng": "쓰다02",
+          "Nghĩa tiếng Việt": "đội, đeo",
+          "Cụm từ": "모자를 쓰다",
+          "Dịch nghĩa": "đội mũ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "모자를 쓰다",
+      "phrase_vi": "đội mũ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-182",
+      "ko": "쓰다",
+      "ko_original": "쓰다03",
+      "vi": "dùng, sử dụng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 183,
+        "number": 182,
+        "original_values": {
+          "STT": 182,
+          "Từ vựng": "쓰다03",
+          "Nghĩa tiếng Việt": "dùng, sử dụng",
+          "Cụm từ": "컴퓨터를 쓰다",
+          "Dịch nghĩa": "dùng máy tính"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "컴퓨터를 쓰다",
+      "phrase_vi": "dùng máy tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-183",
+      "ko": "씹다",
+      "ko_original": "씹다01",
+      "vi": "nhai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 184,
+        "number": 183,
+        "original_values": {
+          "STT": 183,
+          "Từ vựng": "씹다01",
+          "Nghĩa tiếng Việt": "nhai",
+          "Cụm từ": "껌을 씹다",
+          "Dịch nghĩa": "nhai kẹo cao su"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "껌을 씹다",
+      "phrase_vi": "nhai kẹo cao su",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-184",
+      "ko": "씻다",
+      "ko_original": "씻다",
+      "vi": "rửa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 185,
+        "number": 184,
+        "original_values": {
+          "STT": 184,
+          "Từ vựng": "씻다",
+          "Nghĩa tiếng Việt": "rửa",
+          "Cụm từ": "손을 씻다",
+          "Dịch nghĩa": "rửa tay"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "손을 씻다",
+      "phrase_vi": "rửa tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-185",
+      "ko": "안다",
+      "ko_original": "안다01",
+      "vi": "ôm, bế",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 186,
+        "number": 185,
+        "original_values": {
+          "STT": 185,
+          "Từ vựng": "안다01",
+          "Nghĩa tiếng Việt": "ôm, bế",
+          "Cụm từ": "아기를 안다",
+          "Dịch nghĩa": "bế em bé"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "아기를 안다",
+      "phrase_vi": "bế em bé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-186",
+      "ko": "안되다",
+      "ko_original": "안되다01",
+      "vi": "không suôn sẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 187,
+        "number": 186,
+        "original_values": {
+          "STT": 186,
+          "Từ vựng": "안되다01",
+          "Nghĩa tiếng Việt": "không suôn sẻ",
+          "Cụm từ": "공부가 안되다",
+          "Dịch nghĩa": "học không vào"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "공부가 안되다",
+      "phrase_vi": "học không vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

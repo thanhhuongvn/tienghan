@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-090",
+  "items": [
+    {
+      "id": "topik-intermediate-3059",
+      "ko": "초저녁",
+      "ko_original": "초저녁",
+      "vi": "đầu hôm, chạng vạng tối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2233,
+        "number": 3059,
+        "original_values": {
+          "STT": 3059,
+          "Từ vựng": "초저녁",
+          "Nghĩa tiếng Việt": "đầu hôm, chạng vạng tối",
+          "Cụm từ": "초저녁이 지나다",
+          "Dịch nghĩa": "đi qua đầu hôm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초저녁이 지나다",
+      "phrase_vi": "đi qua đầu hôm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3060",
+      "ko": "초점",
+      "ko_original": "초점03",
+      "vi": "tâm điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2234,
+        "number": 3060,
+        "original_values": {
+          "STT": 3060,
+          "Từ vựng": "초점03",
+          "Nghĩa tiếng Việt": "tâm điểm",
+          "Cụm từ": "초점을 맞추다",
+          "Dịch nghĩa": "tập trung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초점을 맞추다",
+      "phrase_vi": "tập trung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3061",
+      "ko": "초조",
+      "ko_original": "초조03",
+      "vi": "sự thấp thỏm, sự nhấp nhổm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2235,
+        "number": 3061,
+        "original_values": {
+          "STT": 3061,
+          "Từ vựng": "초조03",
+          "Nghĩa tiếng Việt": "sự thấp thỏm, sự nhấp nhổm",
+          "Cụm từ": "불안과 초조",
+          "Dịch nghĩa": "lo lắng và quá mức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불안과 초조",
+      "phrase_vi": "lo lắng và quá mức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3062",
+      "ko": "초청",
+      "ko_original": "초청01",
+      "vi": "sự mời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2236,
+        "number": 3062,
+        "original_values": {
+          "STT": 3062,
+          "Từ vựng": "초청01",
+          "Nghĩa tiếng Việt": "sự mời",
+          "Cụm từ": "초청 강연",
+          "Dịch nghĩa": "bài thuyết trình mời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초청 강연",
+      "phrase_vi": "bài thuyết trình mời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3063",
+      "ko": "초청장",
+      "ko_original": "초청장",
+      "vi": "thư mời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2237,
+        "number": 3063,
+        "original_values": {
+          "STT": 3063,
+          "Từ vựng": "초청장",
+          "Nghĩa tiếng Việt": "thư mời",
+          "Cụm từ": "초청장을 보내다",
+          "Dịch nghĩa": "gửi thư mời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초청장을 보내다",
+      "phrase_vi": "gửi thư mời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3064",
+      "ko": "총",
+      "ko_original": "총03",
+      "vi": "súng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2238,
+        "number": 3064,
+        "original_values": {
+          "STT": 3064,
+          "Từ vựng": "총03",
+          "Nghĩa tiếng Việt": "súng",
+          "Cụm từ": "총을 쏘다",
+          "Dịch nghĩa": "bắn súng đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "총을 쏘다",
+      "phrase_vi": "bắn súng đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3065",
+      "ko": "총리",
+      "ko_original": "총리01",
+      "vi": "thủ tướng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2239,
+        "number": 3065,
+        "original_values": {
+          "STT": 3065,
+          "Từ vựng": "총리01",
+          "Nghĩa tiếng Việt": "thủ tướng",
+          "Cụm từ": "총리에 임명되다",
+          "Dịch nghĩa": "được bổ nhiệm làm Thủ tướng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "총리에 임명되다",
+      "phrase_vi": "được bổ nhiệm làm Thủ tướng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3066",
+      "ko": "촬영",
+      "ko_original": "촬영",
+      "vi": "sự quay phim, sự chụp ảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2240,
+        "number": 3066,
+        "original_values": {
+          "STT": 3066,
+          "Từ vựng": "촬영",
+          "Nghĩa tiếng Việt": "sự quay phim, sự chụp ảnh",
+          "Cụm từ": "촬영을 미루다",
+          "Dịch nghĩa": "trì hoãn việc quay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "촬영을 미루다",
+      "phrase_vi": "trì hoãn việc quay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3067",
+      "ko": "최고급",
+      "ko_original": "최고급",
+      "vi": "cao cấp nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2241,
+        "number": 3067,
+        "original_values": {
+          "STT": 3067,
+          "Từ vựng": "최고급",
+          "Nghĩa tiếng Việt": "cao cấp nhất",
+          "Cụm từ": "최고급 호텔",
+          "Dịch nghĩa": "khách sạn hạng nhất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최고급 호텔",
+      "phrase_vi": "khách sạn hạng nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3068",
+      "ko": "최대",
+      "ko_original": "최대",
+      "vi": "lớn nhất, to nhất, tối đa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2242,
+        "number": 3068,
+        "original_values": {
+          "STT": 3068,
+          "Từ vựng": "최대",
+          "Nghĩa tiếng Việt": "lớn nhất, to nhất, tối đa",
+          "Cụm từ": "최대로 늘리다",
+          "Dịch nghĩa": "tăng lớn nhất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최대로 늘리다",
+      "phrase_vi": "tăng lớn nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3069",
+      "ko": "최대한",
+      "ko_original": "최대한",
+      "vi": "mức cực đại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2243,
+        "number": 3069,
+        "original_values": {
+          "STT": 3069,
+          "Từ vựng": "최대한",
+          "Nghĩa tiếng Việt": "mức cực đại",
+          "Cụm từ": "최대한의 노력",
+          "Dịch nghĩa": "cố gắng hết sức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최대한의 노력",
+      "phrase_vi": "cố gắng hết sức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3070",
+      "ko": "최선",
+      "ko_original": "최선02",
+      "vi": "sự tuyệt nhất, sự tốt nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2244,
+        "number": 3070,
+        "original_values": {
+          "STT": 3070,
+          "Từ vựng": "최선02",
+          "Nghĩa tiếng Việt": "sự tuyệt nhất, sự tốt nhất",
+          "Cụm từ": "최선을 다하다",
+          "Dịch nghĩa": "cố gắng hết sức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최선을 다하다",
+      "phrase_vi": "cố gắng hết sức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3071",
+      "ko": "최소",
+      "ko_original": "최소01",
+      "vi": "tối thiểu, nhỏ nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2245,
+        "number": 3071,
+        "original_values": {
+          "STT": 3071,
+          "Từ vựng": "최소01",
+          "Nghĩa tiếng Việt": "tối thiểu, nhỏ nhất",
+          "Cụm từ": "최소와 최대",
+          "Dịch nghĩa": "tối thiểu và tối đa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최소와 최대",
+      "phrase_vi": "tối thiểu và tối đa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3072",
+      "ko": "최소한",
+      "ko_original": "최소한",
+      "vi": "hạn mức tối thiểu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2246,
+        "number": 3072,
+        "original_values": {
+          "STT": 3072,
+          "Từ vựng": "최소한",
+          "Nghĩa tiếng Việt": "hạn mức tối thiểu",
+          "Cụm từ": "최소한으로 유지하다",
+          "Dịch nghĩa": "duy trì hạn mức tối thiểu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최소한으로 유지하다",
+      "phrase_vi": "duy trì hạn mức tối thiểu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3073",
+      "ko": "최신",
+      "ko_original": "최신",
+      "vi": "tối tân, mới nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2247,
+        "number": 3073,
+        "original_values": {
+          "STT": 3073,
+          "Từ vựng": "최신",
+          "Nghĩa tiếng Việt": "tối tân, mới nhất",
+          "Cụm từ": "최신 기술",
+          "Dịch nghĩa": "công nghệ mới nhất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최신 기술",
+      "phrase_vi": "công nghệ mới nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3074",
+      "ko": "최저",
+      "ko_original": "최저01",
+      "vi": "thấp nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2248,
+        "number": 3074,
+        "original_values": {
+          "STT": 3074,
+          "Từ vựng": "최저01",
+          "Nghĩa tiếng Việt": "thấp nhất",
+          "Cụm từ": "최저 기온과 최고 기온",
+          "Dịch nghĩa": "nhiệt độ thấp nhất và cao nhất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최저 기온과 최고 기온",
+      "phrase_vi": "nhiệt độ thấp nhất và cao nhất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3075",
+      "ko": "최종",
+      "ko_original": "최종",
+      "vi": "cuối cùng, sau cùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2249,
+        "number": 3075,
+        "original_values": {
+          "STT": 3075,
+          "Từ vựng": "최종",
+          "Nghĩa tiếng Việt": "cuối cùng, sau cùng",
+          "Cụm từ": "최종 목표",
+          "Dịch nghĩa": "mục tiêu cuối cùng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최종 목표",
+      "phrase_vi": "mục tiêu cuối cùng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3076",
+      "ko": "최초",
+      "ko_original": "최초",
+      "vi": "sớm nhất, đầu tiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2250,
+        "number": 3076,
+        "original_values": {
+          "STT": 3076,
+          "Từ vựng": "최초",
+          "Nghĩa tiếng Việt": "sớm nhất, đầu tiên",
+          "Cụm từ": "최초로 발견하다",
+          "Dịch nghĩa": "đây là lần đầu tiên tôi tìm thấy nó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "최초로 발견하다",
+      "phrase_vi": "đây là lần đầu tiên tôi tìm thấy nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3077",
+      "ko": "추가",
+      "ko_original": "추가02",
+      "vi": "sự bổ sung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2251,
+        "number": 3077,
+        "original_values": {
+          "STT": 3077,
+          "Từ vựng": "추가02",
+          "Nghĩa tiếng Việt": "sự bổ sung",
+          "Cụm từ": "추가 모집",
+          "Dịch nghĩa": "việc tuyển dụng bổ sung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "추가 모집",
+      "phrase_vi": "việc tuyển dụng bổ sung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3078",
+      "ko": "추억",
+      "ko_original": "추억",
+      "vi": "kỷ niệm, hồi ức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2252,
+        "number": 3078,
+        "original_values": {
+          "STT": 3078,
+          "Từ vựng": "추억",
+          "Nghĩa tiếng Việt": "kỷ niệm, hồi ức",
+          "Cụm từ": "추억으로 남다",
+          "Dịch nghĩa": "lưu lại thành kỷ niệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "추억으로 남다",
+      "phrase_vi": "lưu lại thành kỷ niệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3079",
+      "ko": "추위",
+      "ko_original": "추위01",
+      "vi": "cái lạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2253,
+        "number": 3079,
+        "original_values": {
+          "STT": 3079,
+          "Từ vựng": "추위01",
+          "Nghĩa tiếng Việt": "cái lạnh",
+          "Cụm từ": "추위를 견디다",
+          "Dịch nghĩa": "nó có thể chịu được cái lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "추위를 견디다",
+      "phrase_vi": "nó có thể chịu được cái lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3080",
+      "ko": "추진",
+      "ko_original": "추진02",
+      "vi": "sự xúc tiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2254,
+        "number": 3080,
+        "original_values": {
+          "STT": 3080,
+          "Từ vựng": "추진02",
+          "Nghĩa tiếng Việt": "sự xúc tiến",
+          "Cụm từ": "사업 추진",
+          "Dịch nghĩa": "thúc đẩy kinh doanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사업 추진",
+      "phrase_vi": "thúc đẩy kinh doanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3081",
+      "ko": "추천",
+      "ko_original": "추천03",
+      "vi": "sự tiến cử, sự đề cử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2255,
+        "number": 3081,
+        "original_values": {
+          "STT": 3081,
+          "Từ vựng": "추천03",
+          "Nghĩa tiếng Việt": "sự tiến cử, sự đề cử",
+          "Cụm từ": "추천 도서",
+          "Dịch nghĩa": "những cuốn sách được đề nghị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "추천 도서",
+      "phrase_vi": "những cuốn sách được đề nghị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3082",
+      "ko": "추천서",
+      "ko_original": "추천서",
+      "vi": "thư giới thiệu, thư tiến cử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2256,
+        "number": 3082,
+        "original_values": {
+          "STT": 3082,
+          "Từ vựng": "추천서",
+          "Nghĩa tiếng Việt": "thư giới thiệu, thư tiến cử",
+          "Cụm từ": "추천서를 쓰다",
+          "Dịch nghĩa": "viết thư giới thiệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "추천서를 쓰다",
+      "phrase_vi": "viết thư giới thiệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3083",
+      "ko": "추측",
+      "ko_original": "추측",
+      "vi": "sự suy đoán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2257,
+        "number": 3083,
+        "original_values": {
+          "STT": 3083,
+          "Từ vựng": "추측",
+          "Nghĩa tiếng Việt": "sự suy đoán",
+          "Cụm từ": "추측이 맞다",
+          "Dịch nghĩa": "đoán đúng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "추측이 맞다",
+      "phrase_vi": "đoán đúng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

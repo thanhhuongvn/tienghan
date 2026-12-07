@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-020",
+  "items": [
+    {
+      "id": "topik-intermediate-1305",
+      "ko": "대상",
+      "ko_original": "대상11",
+      "vi": "đối tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 479,
+        "number": 1305,
+        "original_values": {
+          "STT": 1305,
+          "Từ vựng": "대상11",
+          "Nghĩa tiếng Việt": "đối tượng",
+          "Cụm từ": "연구 대상",
+          "Dịch nghĩa": "đối tượng nghiên cứu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구 대상",
+      "phrase_vi": "đối tượng nghiên cứu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1306",
+      "ko": "대상자",
+      "ko_original": "대상자03",
+      "vi": "đối tượng, ứng viên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 480,
+        "number": 1306,
+        "original_values": {
+          "STT": 1306,
+          "Từ vựng": "대상자03",
+          "Nghĩa tiếng Việt": "đối tượng, ứng viên",
+          "Cụm từ": "합격 대상자",
+          "Dịch nghĩa": "các đối tượng có trình độ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "합격 대상자",
+      "phrase_vi": "các đối tượng có trình độ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1307",
+      "ko": "대신",
+      "ko_original": "대신03",
+      "vi": "thay, thay cho",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 481,
+        "number": 1307,
+        "original_values": {
+          "STT": 1307,
+          "Từ vựng": "대신03",
+          "Nghĩa tiếng Việt": "thay, thay cho",
+          "Cụm từ": "나 대신 너",
+          "Dịch nghĩa": "bạn thay tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나 대신 너",
+      "phrase_vi": "bạn thay tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1308",
+      "ko": "대응",
+      "ko_original": "대응02",
+      "vi": "sự đối ứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 482,
+        "number": 1308,
+        "original_values": {
+          "STT": 1308,
+          "Từ vựng": "대응02",
+          "Nghĩa tiếng Việt": "sự đối ứng",
+          "Cụm từ": "법적 대응",
+          "Dịch nghĩa": "phản ứng pháp lý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "법적 대응",
+      "phrase_vi": "phản ứng pháp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1309",
+      "ko": "대접",
+      "ko_original": "대접05",
+      "vi": "tiếp đãi, đối đãi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 483,
+        "number": 1309,
+        "original_values": {
+          "STT": 1309,
+          "Từ vựng": "대접05",
+          "Nghĩa tiếng Việt": "tiếp đãi, đối đãi",
+          "Cụm từ": "손님 대접",
+          "Dịch nghĩa": "tiếp đãi khách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손님 대접",
+      "phrase_vi": "tiếp đãi khách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1310",
+      "ko": "대조",
+      "ko_original": "대조10",
+      "vi": "đối chiếu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 484,
+        "number": 1310,
+        "original_values": {
+          "STT": 1310,
+          "Từ vựng": "대조10",
+          "Nghĩa tiếng Việt": "đối chiếu",
+          "Cụm từ": "지문 대조",
+          "Dịch nghĩa": "đối chiếu dấu vân tay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "지문 대조",
+      "phrase_vi": "đối chiếu dấu vân tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1311",
+      "ko": "대중",
+      "ko_original": "대중02",
+      "vi": "đại chúng, quần chúng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 485,
+        "number": 1311,
+        "original_values": {
+          "STT": 1311,
+          "Từ vựng": "대중02",
+          "Nghĩa tiếng Việt": "đại chúng, quần chúng",
+          "Cụm từ": "대중과 소통하다",
+          "Dịch nghĩa": "truyền thông với công chúng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대중과 소통하다",
+      "phrase_vi": "truyền thông với công chúng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1312",
+      "ko": "대중가요",
+      "ko_original": "대중가요",
+      "vi": "ca khúc đại chúng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 486,
+        "number": 1312,
+        "original_values": {
+          "STT": 1312,
+          "Từ vựng": "대중가요",
+          "Nghĩa tiếng Việt": "ca khúc đại chúng",
+          "Cụm từ": "대중가요를 부르다",
+          "Dịch nghĩa": "anh ta hát những bài hát dân gian"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대중가요를 부르다",
+      "phrase_vi": "anh ta hát những bài hát dân gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1313",
+      "ko": "대중교통",
+      "ko_original": "대중교통",
+      "vi": "giao thông công cộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 487,
+        "number": 1313,
+        "original_values": {
+          "STT": 1313,
+          "Từ vựng": "대중교통",
+          "Nghĩa tiếng Việt": "giao thông công cộng",
+          "Cụm từ": "대중교통으로 가다",
+          "Dịch nghĩa": "đi bằng phương tiện giao thông công cộng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대중교통으로 가다",
+      "phrase_vi": "đi bằng phương tiện giao thông công cộng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1314",
+      "ko": "대중문화",
+      "ko_original": "대중문화",
+      "vi": "văn hóa đại chúng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 488,
+        "number": 1314,
+        "original_values": {
+          "STT": 1314,
+          "Từ vựng": "대중문화",
+          "Nghĩa tiếng Việt": "văn hóa đại chúng",
+          "Cụm từ": "대중문화가 발전하다",
+          "Dịch nghĩa": "văn hóa đại chúng phát triển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대중문화가 발전하다",
+      "phrase_vi": "văn hóa đại chúng phát triển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1315",
+      "ko": "대책",
+      "ko_original": "대책03",
+      "vi": "đối sách, biện pháp đối phó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 489,
+        "number": 1315,
+        "original_values": {
+          "STT": 1315,
+          "Từ vựng": "대책03",
+          "Nghĩa tiếng Việt": "đối sách, biện pháp đối phó",
+          "Cụm từ": "대책을 마련하다",
+          "Dịch nghĩa": "chuẩn bị đối sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대책을 마련하다",
+      "phrase_vi": "chuẩn bị đối sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1316",
+      "ko": "대처",
+      "ko_original": "대처04",
+      "vi": "sự ứng phó, sự đối phó",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 490,
+        "number": 1316,
+        "original_values": {
+          "STT": 1316,
+          "Từ vựng": "대처04",
+          "Nghĩa tiếng Việt": "sự ứng phó, sự đối phó",
+          "Cụm từ": "대처 방안",
+          "Dịch nghĩa": "làm thế nào để đối phó với nó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대처 방안",
+      "phrase_vi": "làm thế nào để đối phó với nó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1317",
+      "ko": "대청소",
+      "ko_original": "대청소",
+      "vi": "tổng vệ sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 491,
+        "number": 1317,
+        "original_values": {
+          "STT": 1317,
+          "Từ vựng": "대청소",
+          "Nghĩa tiếng Việt": "tổng vệ sinh",
+          "Cụm từ": "집 안 대청소",
+          "Dịch nghĩa": "tổng vệ sinh nhà cửa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "집 안 대청소",
+      "phrase_vi": "tổng vệ sinh nhà cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1318",
+      "ko": "대체",
+      "ko_original": "대체03",
+      "vi": "thay thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 492,
+        "number": 1318,
+        "original_values": {
+          "STT": 1318,
+          "Từ vựng": "대체03",
+          "Nghĩa tiếng Việt": "thay thế",
+          "Cụm từ": "대체 방안",
+          "Dịch nghĩa": "phương án thay thế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대체 방안",
+      "phrase_vi": "phương án thay thế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1319",
+      "ko": "대출",
+      "ko_original": "대출02",
+      "vi": "vay, mượn , cho vay, cho mượn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 493,
+        "number": 1319,
+        "original_values": {
+          "STT": 1319,
+          "Từ vựng": "대출02",
+          "Nghĩa tiếng Việt": "vay, mượn , cho vay, cho mượn",
+          "Cụm từ": "도서 대출",
+          "Dịch nghĩa": "thu vay sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "도서 대출",
+      "phrase_vi": "thu vay sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1320",
+      "ko": "대통령",
+      "ko_original": "대통령",
+      "vi": "tổng thống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 494,
+        "number": 1320,
+        "original_values": {
+          "STT": 1320,
+          "Từ vựng": "대통령",
+          "Nghĩa tiếng Việt": "tổng thống",
+          "Cụm từ": "대통령을 뽑다",
+          "Dịch nghĩa": "chọn tổng thống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대통령을 뽑다",
+      "phrase_vi": "chọn tổng thống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1321",
+      "ko": "대표",
+      "ko_original": "대표",
+      "vi": "đại diện, tiêu biểu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 495,
+        "number": 1321,
+        "original_values": {
+          "STT": 1321,
+          "Từ vựng": "대표",
+          "Nghĩa tiếng Việt": "đại diện, tiêu biểu",
+          "Cụm từ": "대표로 꼽히다",
+          "Dịch nghĩa": "được xem là đại diện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대표로 꼽히다",
+      "phrase_vi": "được xem là đại diện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1322",
+      "ko": "대한민국",
+      "ko_original": "대한민국",
+      "vi": "Hàn Quốc, Đại Hàn Dân Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 496,
+        "number": 1322,
+        "original_values": {
+          "STT": 1322,
+          "Từ vựng": "대한민국",
+          "Nghĩa tiếng Việt": "Hàn Quốc, Đại Hàn Dân Quốc",
+          "Cụm từ": "대한민국 국민",
+          "Dịch nghĩa": "người dân Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대한민국 국민",
+      "phrase_vi": "người dân Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1323",
+      "ko": "대형",
+      "ko_original": "대형04",
+      "vi": "loại đại, loại lớn, loại to",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 497,
+        "number": 1323,
+        "original_values": {
+          "STT": 1323,
+          "Từ vựng": "대형04",
+          "Nghĩa tiếng Việt": "loại đại, loại lớn, loại to",
+          "Cụm từ": "대형 냉장고",
+          "Dịch nghĩa": "một cái tủ lạnh lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대형 냉장고",
+      "phrase_vi": "một cái tủ lạnh lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1324",
+      "ko": "댐",
+      "ko_original": "댐02",
+      "vi": "con đê, cái đập",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 498,
+        "number": 1324,
+        "original_values": {
+          "STT": 1324,
+          "Từ vựng": "댐02",
+          "Nghĩa tiếng Việt": "con đê, cái đập",
+          "Cụm từ": "댐을 건설하다",
+          "Dịch nghĩa": "xây một đập"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "댐을 건설하다",
+      "phrase_vi": "xây một đập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1325",
+      "ko": "더위",
+      "ko_original": "더위",
+      "vi": "cái nóng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 499,
+        "number": 1325,
+        "original_values": {
+          "STT": 1325,
+          "Từ vựng": "더위",
+          "Nghĩa tiếng Việt": "cái nóng",
+          "Cụm từ": "더위를 피하다",
+          "Dịch nghĩa": "tránh cái nóng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "더위를 피하다",
+      "phrase_vi": "tránh cái nóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1326",
+      "ko": "덕",
+      "ko_original": "덕05",
+      "vi": "đức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 500,
+        "number": 1326,
+        "original_values": {
+          "STT": 1326,
+          "Từ vựng": "덕05",
+          "Nghĩa tiếng Việt": "đức",
+          "Cụm từ": "덕이 높다",
+          "Dịch nghĩa": "đức cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "덕이 높다",
+      "phrase_vi": "đức cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1327",
+      "ko": "덕택",
+      "ko_original": "덕택",
+      "vi": "nhờ vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 501,
+        "number": 1327,
+        "original_values": {
+          "STT": 1327,
+          "Từ vựng": "덕택",
+          "Nghĩa tiếng Việt": "nhờ vào",
+          "Cụm từ": "부모님 덕택",
+          "Dịch nghĩa": "cảm ơn bố mẹ anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "부모님 덕택",
+      "phrase_vi": "cảm ơn bố mẹ anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1328",
+      "ko": "덩어리",
+      "ko_original": "덩어리",
+      "vi": "khối, cục, đám",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 502,
+        "number": 1328,
+        "original_values": {
+          "STT": 1328,
+          "Từ vựng": "덩어리",
+          "Nghĩa tiếng Việt": "khối, cục, đám",
+          "Cụm từ": "덩어리가 생기다",
+          "Dịch nghĩa": "khối xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "덩어리가 생기다",
+      "phrase_vi": "khối xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1329",
+      "ko": "도",
+      "ko_original": "도11",
+      "vi": "tỉnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 503,
+        "number": 1329,
+        "original_values": {
+          "STT": 1329,
+          "Từ vựng": "도11",
+          "Nghĩa tiếng Việt": "tỉnh",
+          "Cụm từ": "강원도",
+          "Dịch nghĩa": "tỉnh Gangwon"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강원도",
+      "phrase_vi": "tỉnh Gangwon",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

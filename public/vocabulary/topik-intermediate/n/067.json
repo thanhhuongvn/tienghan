@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-067",
+  "items": [
+    {
+      "id": "topik-intermediate-2483",
+      "ko": "울음소리",
+      "ko_original": "울음소리",
+      "vi": "tiếng khóc, tiếng gầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1657,
+        "number": 2483,
+        "original_values": {
+          "STT": 2483,
+          "Từ vựng": "울음소리",
+          "Nghĩa tiếng Việt": "tiếng khóc, tiếng gầm",
+          "Cụm từ": "울음소리가 나다",
+          "Dịch nghĩa": "nghe tiếng khóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "울음소리가 나다",
+      "phrase_vi": "nghe tiếng khóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2484",
+      "ko": "움직임",
+      "ko_original": "움직임",
+      "vi": "chuyển động, cử động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1658,
+        "number": 2484,
+        "original_values": {
+          "STT": 2484,
+          "Từ vựng": "움직임",
+          "Nghĩa tiếng Việt": "chuyển động, cử động",
+          "Cụm từ": "움직임을 따라가다",
+          "Dịch nghĩa": "dõi theo chuyển động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "움직임을 따라가다",
+      "phrase_vi": "dõi theo chuyển động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2485",
+      "ko": "웃어른",
+      "ko_original": "웃어른",
+      "vi": "người lớn, bề trên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1659,
+        "number": 2485,
+        "original_values": {
+          "STT": 2485,
+          "Từ vựng": "웃어른",
+          "Nghĩa tiếng Việt": "người lớn, bề trên",
+          "Cụm từ": "웃어른을 공경하다",
+          "Dịch nghĩa": "hãy tôn trọng tiếng cười"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "웃어른을 공경하다",
+      "phrase_vi": "hãy tôn trọng tiếng cười",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2486",
+      "ko": "웃음소리",
+      "ko_original": "웃음소리",
+      "vi": "tiếng cười",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1660,
+        "number": 2486,
+        "original_values": {
+          "STT": 2486,
+          "Từ vựng": "웃음소리",
+          "Nghĩa tiếng Việt": "tiếng cười",
+          "Cụm từ": "웃음소리가 나다",
+          "Dịch nghĩa": "có một tiếng cười tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "웃음소리가 나다",
+      "phrase_vi": "có một tiếng cười tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2487",
+      "ko": "원",
+      "ko_original": "원12",
+      "vi": "hình tròn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1661,
+        "number": 2487,
+        "original_values": {
+          "STT": 2487,
+          "Từ vựng": "원12",
+          "Nghĩa tiếng Việt": "hình tròn",
+          "Cụm từ": "원을 그리다",
+          "Dịch nghĩa": "vẽ hình tròn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원을 그리다",
+      "phrase_vi": "vẽ hình tròn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2488",
+      "ko": "원래",
+      "ko_original": "원래01",
+      "vi": "vốn dĩ, từ đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1662,
+        "number": 2488,
+        "original_values": {
+          "STT": 2488,
+          "Từ vựng": "원래01",
+          "Nghĩa tiếng Việt": "vốn dĩ, từ đầu",
+          "Cụm từ": "원래 그렇다",
+          "Dịch nghĩa": "vốn dĩ là như vậy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원래 그렇다",
+      "phrase_vi": "vốn dĩ là như vậy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2489",
+      "ko": "원룸",
+      "ko_original": "원룸",
+      "vi": "nhà một phòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1663,
+        "number": 2489,
+        "original_values": {
+          "STT": 2489,
+          "Từ vựng": "원룸",
+          "Nghĩa tiếng Việt": "nhà một phòng",
+          "Cụm từ": "원룸에 살다",
+          "Dịch nghĩa": "anh ta sống trong phòng khách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원룸에 살다",
+      "phrase_vi": "anh ta sống trong phòng khách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2490",
+      "ko": "원리",
+      "ko_original": "원리02",
+      "vi": "nguyên lí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1664,
+        "number": 2490,
+        "original_values": {
+          "STT": 2490,
+          "Từ vựng": "원리02",
+          "Nghĩa tiếng Việt": "nguyên lí",
+          "Cụm từ": "원리를 발견하다",
+          "Dịch nghĩa": "tìm ra nguyên tắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원리를 발견하다",
+      "phrase_vi": "tìm ra nguyên tắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2491",
+      "ko": "원서",
+      "ko_original": "원서05",
+      "vi": "hồ sơ, đơn đăng ký",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1665,
+        "number": 2491,
+        "original_values": {
+          "STT": 2491,
+          "Từ vựng": "원서05",
+          "Nghĩa tiếng Việt": "hồ sơ, đơn đăng ký",
+          "Cụm từ": "원서를 내다",
+          "Dịch nghĩa": "nộp đơn đăng ký"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원서를 내다",
+      "phrase_vi": "nộp đơn đăng ký",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2492",
+      "ko": "원숭이",
+      "ko_original": "원숭이",
+      "vi": "con khỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1666,
+        "number": 2492,
+        "original_values": {
+          "STT": 2492,
+          "Từ vựng": "원숭이",
+          "Nghĩa tiếng Việt": "con khỉ",
+          "Cụm từ": "원숭이를 키우다",
+          "Dịch nghĩa": "chăn nuôi một con khỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원숭이를 키우다",
+      "phrase_vi": "chăn nuôi một con khỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2493",
+      "ko": "원인",
+      "ko_original": "원인02",
+      "vi": "nguyên nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1667,
+        "number": 2493,
+        "original_values": {
+          "STT": 2493,
+          "Từ vựng": "원인02",
+          "Nghĩa tiếng Việt": "nguyên nhân",
+          "Cụm từ": "원인을 밝히다",
+          "Dịch nghĩa": "tìm ra nguyên nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원인을 밝히다",
+      "phrase_vi": "tìm ra nguyên nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2494",
+      "ko": "원칙",
+      "ko_original": "원칙",
+      "vi": "nguyên tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1668,
+        "number": 2494,
+        "original_values": {
+          "STT": 2494,
+          "Từ vựng": "원칙",
+          "Nghĩa tiếng Việt": "nguyên tắc",
+          "Cụm từ": "원칙을 지키다",
+          "Dịch nghĩa": "cần giữ nguyên tắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "원칙을 지키다",
+      "phrase_vi": "cần giữ nguyên tắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2495",
+      "ko": "월",
+      "ko_original": "월03",
+      "vi": "thứ Hai (dạng viết tắt)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1669,
+        "number": 2495,
+        "original_values": {
+          "STT": 2495,
+          "Từ vựng": "월03",
+          "Nghĩa tiếng Việt": "thứ Hai (dạng viết tắt)",
+          "Cụm từ": "월요일",
+          "Dịch nghĩa": "thứ Hai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "월요일",
+      "phrase_vi": "thứ Hai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2496",
+      "ko": "월드컵",
+      "ko_original": "월드컵",
+      "vi": "world cup, cúp thế giới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1670,
+        "number": 2496,
+        "original_values": {
+          "STT": 2496,
+          "Từ vựng": "월드컵",
+          "Nghĩa tiếng Việt": "world cup, cúp thế giới",
+          "Cụm từ": "월드컵이 열리다",
+          "Dịch nghĩa": "world Cup sắp tới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "월드컵이 열리다",
+      "phrase_vi": "world Cup sắp tới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2497",
+      "ko": "월말",
+      "ko_original": "월말",
+      "vi": "cuối tháng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1671,
+        "number": 2497,
+        "original_values": {
+          "STT": 2497,
+          "Từ vựng": "월말",
+          "Nghĩa tiếng Việt": "cuối tháng",
+          "Cụm từ": "월말이 되다",
+          "Dịch nghĩa": "đến cuối tháng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "월말이 되다",
+      "phrase_vi": "đến cuối tháng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2498",
+      "ko": "월세",
+      "ko_original": "월세",
+      "vi": "việc thuê nhà, tiền thuê nhà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1672,
+        "number": 2498,
+        "original_values": {
+          "STT": 2498,
+          "Từ vựng": "월세",
+          "Nghĩa tiếng Việt": "việc thuê nhà, tiền thuê nhà",
+          "Cụm từ": "월세를 내다",
+          "Dịch nghĩa": "trả lương"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "월세를 내다",
+      "phrase_vi": "trả lương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2499",
+      "ko": "웬일",
+      "ko_original": "웬일",
+      "vi": "việc gì, vấn đề gì, chuyện gì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1673,
+        "number": 2499,
+        "original_values": {
+          "STT": 2499,
+          "Từ vựng": "웬일",
+          "Nghĩa tiếng Việt": "việc gì, vấn đề gì, chuyện gì",
+          "Cụm từ": "웬일로 일찍 오다",
+          "Dịch nghĩa": "về nhà sớm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "웬일로 일찍 오다",
+      "phrase_vi": "về nhà sớm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2500",
+      "ko": "위기",
+      "ko_original": "위기01",
+      "vi": "nguy cơ, khủng hoảng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1674,
+        "number": 2500,
+        "original_values": {
+          "STT": 2500,
+          "Từ vựng": "위기01",
+          "Nghĩa tiếng Việt": "nguy cơ, khủng hoảng",
+          "Cụm từ": "위기를 면하다",
+          "Dịch nghĩa": "phải đối mặt với một cuộc khủng hoảng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위기를 면하다",
+      "phrase_vi": "phải đối mặt với một cuộc khủng hoảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2501",
+      "ko": "위로",
+      "ko_original": "위로02",
+      "vi": "sự an ủi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1675,
+        "number": 2501,
+        "original_values": {
+          "STT": 2501,
+          "Từ vựng": "위로02",
+          "Nghĩa tiếng Việt": "sự an ủi",
+          "Cụm từ": "위로를 받다",
+          "Dịch nghĩa": "nhận an ủi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위로를 받다",
+      "phrase_vi": "nhận an ủi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2502",
+      "ko": "위반",
+      "ko_original": "위반03",
+      "vi": "sự vi phạm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1676,
+        "number": 2502,
+        "original_values": {
+          "STT": 2502,
+          "Từ vựng": "위반03",
+          "Nghĩa tiếng Việt": "sự vi phạm",
+          "Cụm từ": "신호 위반",
+          "Dịch nghĩa": "vi phạm tín hiệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신호 위반",
+      "phrase_vi": "vi phạm tín hiệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2503",
+      "ko": "위아래",
+      "ko_original": "위아래",
+      "vi": "trên dưới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1677,
+        "number": 2503,
+        "original_values": {
+          "STT": 2503,
+          "Từ vựng": "위아래",
+          "Nghĩa tiếng Việt": "trên dưới",
+          "Cụm từ": "위아래로 정렬하다",
+          "Dịch nghĩa": "nó lên và xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위아래로 정렬하다",
+      "phrase_vi": "nó lên và xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2504",
+      "ko": "위원회",
+      "ko_original": "위원회",
+      "vi": "hội đồng, ủy ban",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1678,
+        "number": 2504,
+        "original_values": {
+          "STT": 2504,
+          "Từ vựng": "위원회",
+          "Nghĩa tiếng Việt": "hội đồng, ủy ban",
+          "Cụm từ": "위원회가 열리다",
+          "Dịch nghĩa": "hội đồng được mở"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위원회가 열리다",
+      "phrase_vi": "hội đồng được mở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2505",
+      "ko": "위층",
+      "ko_original": "위층",
+      "vi": "tầng trên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1679,
+        "number": 2505,
+        "original_values": {
+          "STT": 2505,
+          "Từ vựng": "위층",
+          "Nghĩa tiếng Việt": "tầng trên",
+          "Cụm từ": "위층으로 올라가다",
+          "Dịch nghĩa": "lên tầng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위층으로 올라가다",
+      "phrase_vi": "lên tầng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2506",
+      "ko": "위험성",
+      "ko_original": "위험성",
+      "vi": "tính nguy hiểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1680,
+        "number": 2506,
+        "original_values": {
+          "STT": 2506,
+          "Từ vựng": "위험성",
+          "Nghĩa tiếng Việt": "tính nguy hiểm",
+          "Cụm từ": "위험성이 크다",
+          "Dịch nghĩa": "tính nguy hiểm lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위험성이 크다",
+      "phrase_vi": "tính nguy hiểm lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2507",
+      "ko": "위협",
+      "ko_original": "위협",
+      "vi": "sự uy hiếp, sự cảnh cáo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1681,
+        "number": 2507,
+        "original_values": {
+          "STT": 2507,
+          "Từ vựng": "위협",
+          "Nghĩa tiếng Việt": "sự uy hiếp, sự cảnh cáo",
+          "Cụm từ": "위협을 당하다",
+          "Dịch nghĩa": "bị đe dọa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "위협을 당하다",
+      "phrase_vi": "bị đe dọa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

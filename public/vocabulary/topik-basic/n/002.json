@@ -1,0 +1,733 @@
+{
+  "id": "topik-basic-n-lesson-002",
+  "items": [
+    {
+      "id": "topik-basic-457",
+      "ko": "거리",
+      "ko_original": "거리01",
+      "vi": "đường phố",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 28,
+        "number": 457,
+        "original_values": {
+          "STT": 457,
+          "Từ vựng": "거리01",
+          "Nghĩa tiếng Việt": "đường phố",
+          "Cụm từ": "거리로 나가다",
+          "Dịch nghĩa": "ra phố"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "거리로 나가다",
+      "phrase_vi": "ra phố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-458",
+      "ko": "거리",
+      "ko_original": "거리08",
+      "vi": "khoảng cách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 29,
+        "number": 458,
+        "original_values": {
+          "STT": 458,
+          "Từ vựng": "거리08",
+          "Nghĩa tiếng Việt": "khoảng cách",
+          "Cụm từ": "거리가 가깝다",
+          "Dịch nghĩa": "khoảng cách ngắn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "거리가 가깝다",
+      "phrase_vi": "khoảng cách ngắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-459",
+      "ko": "거실",
+      "ko_original": "거실02",
+      "vi": "phòng khách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 30,
+        "number": 459,
+        "original_values": {
+          "STT": 459,
+          "Từ vựng": "거실02",
+          "Nghĩa tiếng Việt": "phòng khách",
+          "Cụm từ": "집 거실",
+          "Dịch nghĩa": "phòng khách trong nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "집 거실",
+      "phrase_vi": "phòng khách trong nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-460",
+      "ko": "거울",
+      "ko_original": "거울01",
+      "vi": "gương",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 31,
+        "number": 460,
+        "original_values": {
+          "STT": 460,
+          "Từ vựng": "거울01",
+          "Nghĩa tiếng Việt": "gương",
+          "Cụm từ": "거울을 보다",
+          "Dịch nghĩa": "soi gương"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "거울을 보다",
+      "phrase_vi": "soi gương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-461",
+      "ko": "거절",
+      "ko_original": "거절01",
+      "vi": "sự từ chối",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 32,
+        "number": 461,
+        "original_values": {
+          "STT": 461,
+          "Từ vựng": "거절01",
+          "Nghĩa tiếng Việt": "sự từ chối",
+          "Cụm từ": "거절을 하다",
+          "Dịch nghĩa": "từ chối"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "거절을 하다",
+      "phrase_vi": "từ chối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-462",
+      "ko": "거짓말",
+      "ko_original": "거짓말",
+      "vi": "lời nói dối",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 33,
+        "number": 462,
+        "original_values": {
+          "STT": 462,
+          "Từ vựng": "거짓말",
+          "Nghĩa tiếng Việt": "lời nói dối",
+          "Cụm từ": "거짓말을 하다",
+          "Dịch nghĩa": "nói dối"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "거짓말을 하다",
+      "phrase_vi": "nói dối",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-463",
+      "ko": "걱정",
+      "ko_original": "걱정",
+      "vi": "nỗi lo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 34,
+        "number": 463,
+        "original_values": {
+          "STT": 463,
+          "Từ vựng": "걱정",
+          "Nghĩa tiếng Việt": "nỗi lo",
+          "Cụm từ": "걱정이 되다",
+          "Dịch nghĩa": "cảm thấy lo lắng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "걱정이 되다",
+      "phrase_vi": "cảm thấy lo lắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-464",
+      "ko": "건강",
+      "ko_original": "건강03",
+      "vi": "sức khỏe",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 35,
+        "number": 464,
+        "original_values": {
+          "STT": 464,
+          "Từ vựng": "건강03",
+          "Nghĩa tiếng Việt": "sức khỏe",
+          "Cụm từ": "건강이 나빠지다",
+          "Dịch nghĩa": "sức khỏe xấu đi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "건강이 나빠지다",
+      "phrase_vi": "sức khỏe xấu đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-465",
+      "ko": "건너편",
+      "ko_original": "건너편",
+      "vi": "phía đối diện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 36,
+        "number": 465,
+        "original_values": {
+          "STT": 465,
+          "Từ vựng": "건너편",
+          "Nghĩa tiếng Việt": "phía đối diện",
+          "Cụm từ": "건너편으로 가다",
+          "Dịch nghĩa": "đi sang phía đối diện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "건너편으로 가다",
+      "phrase_vi": "đi sang phía đối diện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-466",
+      "ko": "건물",
+      "ko_original": "건물03",
+      "vi": "tòa nhà",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 37,
+        "number": 466,
+        "original_values": {
+          "STT": 466,
+          "Từ vựng": "건물03",
+          "Nghĩa tiếng Việt": "tòa nhà",
+          "Cụm từ": "건물을 짓다",
+          "Dịch nghĩa": "xây tòa nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "건물을 짓다",
+      "phrase_vi": "xây tòa nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-467",
+      "ko": "걸음",
+      "ko_original": "걸음",
+      "vi": "bước chân, bước đi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 38,
+        "number": 467,
+        "original_values": {
+          "STT": 467,
+          "Từ vựng": "걸음",
+          "Nghĩa tiếng Việt": "bước chân, bước đi",
+          "Cụm từ": "걸음이 느리다",
+          "Dịch nghĩa": "bước đi chậm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "걸음이 느리다",
+      "phrase_vi": "bước đi chậm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-468",
+      "ko": "검사",
+      "ko_original": "검사03",
+      "vi": "sự kiểm tra",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 39,
+        "number": 468,
+        "original_values": {
+          "STT": 468,
+          "Từ vựng": "검사03",
+          "Nghĩa tiếng Việt": "sự kiểm tra",
+          "Cụm từ": "숙제 검사",
+          "Dịch nghĩa": "kiểm tra bài tập"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "숙제 검사",
+      "phrase_vi": "kiểm tra bài tập",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-469",
+      "ko": "검은색",
+      "ko_original": "검은색",
+      "vi": "màu đen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 40,
+        "number": 469,
+        "original_values": {
+          "STT": 469,
+          "Từ vựng": "검은색",
+          "Nghĩa tiếng Việt": "màu đen",
+          "Cụm từ": "검은색 옷",
+          "Dịch nghĩa": "áo màu đen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "검은색 옷",
+      "phrase_vi": "áo màu đen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-470",
+      "ko": "검정",
+      "ko_original": "검정01",
+      "vi": "màu đen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 41,
+        "number": 470,
+        "original_values": {
+          "STT": 470,
+          "Từ vựng": "검정01",
+          "Nghĩa tiếng Việt": "màu đen",
+          "Cụm từ": "검정 구두",
+          "Dịch nghĩa": "giày màu đen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "검정 구두",
+      "phrase_vi": "giày màu đen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-471",
+      "ko": "겉",
+      "ko_original": "겉01",
+      "vi": "bên ngoài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 42,
+        "number": 471,
+        "original_values": {
+          "STT": 471,
+          "Từ vựng": "겉01",
+          "Nghĩa tiếng Việt": "bên ngoài",
+          "Cụm từ": "안과 겉",
+          "Dịch nghĩa": "bên trong và bên ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안과 겉",
+      "phrase_vi": "bên trong và bên ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-472",
+      "ko": "게임",
+      "ko_original": "게임",
+      "vi": "trò chơi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 43,
+        "number": 472,
+        "original_values": {
+          "STT": 472,
+          "Từ vựng": "게임",
+          "Nghĩa tiếng Việt": "trò chơi",
+          "Cụm từ": "컴퓨터 게임",
+          "Dịch nghĩa": "trò chơi trên máy tính"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "컴퓨터 게임",
+      "phrase_vi": "trò chơi trên máy tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-473",
+      "ko": "겨울",
+      "ko_original": "겨울",
+      "vi": "mùa đông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 44,
+        "number": 473,
+        "original_values": {
+          "STT": 473,
+          "Từ vựng": "겨울",
+          "Nghĩa tiếng Việt": "mùa đông",
+          "Cụm từ": "겨울 날씨",
+          "Dịch nghĩa": "thời tiết mùa đông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "겨울 날씨",
+      "phrase_vi": "thời tiết mùa đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-474",
+      "ko": "결과",
+      "ko_original": "결과02",
+      "vi": "kết quả",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 45,
+        "number": 474,
+        "original_values": {
+          "STT": 474,
+          "Từ vựng": "결과02",
+          "Nghĩa tiếng Việt": "kết quả",
+          "Cụm từ": "결과가 나오다",
+          "Dịch nghĩa": "có kết quả"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "결과가 나오다",
+      "phrase_vi": "có kết quả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-475",
+      "ko": "결석",
+      "ko_original": "결석01",
+      "vi": "sự vắng mặt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 46,
+        "number": 475,
+        "original_values": {
+          "STT": 475,
+          "Từ vựng": "결석01",
+          "Nghĩa tiếng Việt": "sự vắng mặt",
+          "Cụm từ": "결석을 하다",
+          "Dịch nghĩa": "nghỉ học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "결석을 하다",
+      "phrase_vi": "nghỉ học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-476",
+      "ko": "결심",
+      "ko_original": "결심01",
+      "vi": "quyết tâm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 47,
+        "number": 476,
+        "original_values": {
+          "STT": 476,
+          "Từ vựng": "결심01",
+          "Nghĩa tiếng Việt": "quyết tâm",
+          "Cụm từ": "결심을 하다",
+          "Dịch nghĩa": "hạ quyết tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "결심을 하다",
+      "phrase_vi": "hạ quyết tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-477",
+      "ko": "결정",
+      "ko_original": "결정01",
+      "vi": "quyết định",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 48,
+        "number": 477,
+        "original_values": {
+          "STT": 477,
+          "Từ vựng": "결정01",
+          "Nghĩa tiếng Việt": "quyết định",
+          "Cụm từ": "결정을 내리다",
+          "Dịch nghĩa": "đưa ra quyết định"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "결정을 내리다",
+      "phrase_vi": "đưa ra quyết định",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-478",
+      "ko": "결혼",
+      "ko_original": "결혼",
+      "vi": "sự kết hôn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 49,
+        "number": 478,
+        "original_values": {
+          "STT": 478,
+          "Từ vựng": "결혼",
+          "Nghĩa tiếng Việt": "sự kết hôn",
+          "Cụm từ": "결혼을 하다",
+          "Dịch nghĩa": "kết hôn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "결혼을 하다",
+      "phrase_vi": "kết hôn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-479",
+      "ko": "결혼식",
+      "ko_original": "결혼식",
+      "vi": "lễ cưới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 50,
+        "number": 479,
+        "original_values": {
+          "STT": 479,
+          "Từ vựng": "결혼식",
+          "Nghĩa tiếng Việt": "lễ cưới",
+          "Cụm từ": "결혼식을 올리다",
+          "Dịch nghĩa": "tổ chức lễ cưới"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "결혼식을 올리다",
+      "phrase_vi": "tổ chức lễ cưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-480",
+      "ko": "경기",
+      "ko_original": "경기11",
+      "vi": "trận đấu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 51,
+        "number": 480,
+        "original_values": {
+          "STT": 480,
+          "Từ vựng": "경기11",
+          "Nghĩa tiếng Việt": "trận đấu",
+          "Cụm từ": "경기를 보다",
+          "Dịch nghĩa": "xem trận đấu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "경기를 보다",
+      "phrase_vi": "xem trận đấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-481",
+      "ko": "경찰",
+      "ko_original": "경찰04",
+      "vi": "cảnh sát (cơ quan)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 52,
+        "number": 481,
+        "original_values": {
+          "STT": 481,
+          "Từ vựng": "경찰04",
+          "Nghĩa tiếng Việt": "cảnh sát (cơ quan)",
+          "Cụm từ": "경찰 조사",
+          "Dịch nghĩa": "cuộc điều tra của cảnh sát"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "경찰 조사",
+      "phrase_vi": "cuộc điều tra của cảnh sát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-482",
+      "ko": "경찰서",
+      "ko_original": "경찰서",
+      "vi": "đồn cảnh sát",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 53,
+        "number": 482,
+        "original_values": {
+          "STT": 482,
+          "Từ vựng": "경찰서",
+          "Nghĩa tiếng Việt": "đồn cảnh sát",
+          "Cụm từ": "경찰서에 신고하다",
+          "Dịch nghĩa": "trình báo với đồn cảnh sát"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "경찰서에 신고하다",
+      "phrase_vi": "trình báo với đồn cảnh sát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

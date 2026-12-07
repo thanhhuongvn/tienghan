@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-033",
+  "items": [
+    {
+      "id": "topik-hanja-1094",
+      "ko": "예절",
+      "ko_original": "예절",
+      "vi": "lễ tiết, nghi thức giao tiếp, lễ nghi phép tắc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1095,
+        "number": 1094,
+        "original_values": {
+          "STT": 1094,
+          "Từ vựng": "예절",
+          "Chữ Hán": "禮節",
+          "Âm Hán–Việt": "lễ tiết",
+          "Nghĩa tiếng Việt": "lễ tiết, nghi thức giao tiếp, lễ nghi phép tắc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2385
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "禮節",
+      "han_viet": "lễ tiết",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1095",
+      "ko": "예정",
+      "ko_original": "예정02",
+      "vi": "dự định, lịch dự kiến",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1096,
+        "number": 1095,
+        "original_values": {
+          "STT": 1095,
+          "Từ vựng": "예정02",
+          "Chữ Hán": "豫定",
+          "Âm Hán–Việt": "dự định",
+          "Nghĩa tiếng Việt": "dự định, lịch dự kiến",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2386
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "豫定",
+      "han_viet": "dự định",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1096",
+      "ko": "예측",
+      "ko_original": "예측",
+      "vi": "sự dự đoán, sự đoán trước, sự tiên đoán",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1097,
+        "number": 1096,
+        "original_values": {
+          "STT": 1096,
+          "Từ vựng": "예측",
+          "Chữ Hán": "豫測",
+          "Âm Hán–Việt": "dự trắc",
+          "Nghĩa tiếng Việt": "sự dự đoán, sự đoán trước, sự tiên đoán",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2387
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "豫測",
+      "han_viet": "dự trắc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1097",
+      "ko": "오락",
+      "ko_original": "오락01",
+      "vi": "môn giải trí",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1098,
+        "number": 1097,
+        "original_values": {
+          "STT": 1097,
+          "Từ vựng": "오락01",
+          "Chữ Hán": "娛樂",
+          "Âm Hán–Việt": "ngu lạc",
+          "Nghĩa tiếng Việt": "môn giải trí",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2390
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "娛樂",
+      "han_viet": "ngu lạc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1099",
+      "ko": "오염",
+      "ko_original": "오염",
+      "vi": "sự ô nhiễm",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1100,
+        "number": 1099,
+        "original_values": {
+          "STT": 1099,
+          "Từ vựng": "오염",
+          "Chữ Hán": "汚染",
+          "Âm Hán–Việt": "ô nhiễm",
+          "Nghĩa tiếng Việt": "sự ô nhiễm",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2395
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "汚染",
+      "han_viet": "ô nhiễm",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1102",
+      "ko": "오해",
+      "ko_original": "오해02",
+      "vi": "sự hiểu lầm, sự hiểu sai",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1103,
+        "number": 1102,
+        "original_values": {
+          "STT": 1102,
+          "Từ vựng": "오해02",
+          "Chữ Hán": "誤解",
+          "Âm Hán–Việt": "ngộ giải",
+          "Nghĩa tiếng Việt": "sự hiểu lầm, sự hiểu sai",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2400
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "誤解",
+      "han_viet": "ngộ giải",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1105",
+      "ko": "온천",
+      "ko_original": "온천02",
+      "vi": "hệ thống suối nước nóng, suối nước nóng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1106,
+        "number": 1105,
+        "original_values": {
+          "STT": 1105,
+          "Từ vựng": "온천02",
+          "Chữ Hán": "溫泉",
+          "Âm Hán–Việt": "ôn tuyền",
+          "Nghĩa tiếng Việt": "hệ thống suối nước nóng, suối nước nóng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2405
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "溫泉",
+      "han_viet": "ôn tuyền",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1106",
+      "ko": "완벽",
+      "ko_original": "완벽01",
+      "vi": "sự hoàn thiện, sự hoàn mỹ, sự hoàn hảo",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1107,
+        "number": 1106,
+        "original_values": {
+          "STT": 1106,
+          "Từ vựng": "완벽01",
+          "Chữ Hán": "完璧",
+          "Âm Hán–Việt": "hoàn bích",
+          "Nghĩa tiếng Việt": "sự hoàn thiện, sự hoàn mỹ, sự hoàn hảo",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2411
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "完璧",
+      "han_viet": "hoàn bích",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1107",
+      "ko": "완성",
+      "ko_original": "완성01",
+      "vi": "sự hoàn thành",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1108,
+        "number": 1107,
+        "original_values": {
+          "STT": 1107,
+          "Từ vựng": "완성01",
+          "Chữ Hán": "完成",
+          "Âm Hán–Việt": "hoàn thành",
+          "Nghĩa tiếng Việt": "sự hoàn thành",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2412
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "完成",
+      "han_viet": "hoàn thành",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1108",
+      "ko": "완전",
+      "ko_original": "완전01",
+      "vi": "sự hoàn toàn, sự hoàn hảo, sự hoàn thiện",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1109,
+        "number": 1108,
+        "original_values": {
+          "STT": 1108,
+          "Từ vựng": "완전01",
+          "Chữ Hán": "完全",
+          "Âm Hán–Việt": "hoàn toàn",
+          "Nghĩa tiếng Việt": "sự hoàn toàn, sự hoàn hảo, sự hoàn thiện",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2413
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "完全",
+      "han_viet": "hoàn toàn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1109",
+      "ko": "왕복",
+      "ko_original": "왕복",
+      "vi": "khứ hồi, hai chiều",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1110,
+        "number": 1109,
+        "original_values": {
+          "STT": 1109,
+          "Từ vựng": "왕복",
+          "Chữ Hán": "往復",
+          "Âm Hán–Việt": "vãng phục",
+          "Nghĩa tiếng Việt": "khứ hồi, hai chiều",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2414
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "往復",
+      "han_viet": "vãng phục",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1110",
+      "ko": "외가",
+      "ko_original": "외가",
+      "vi": "nhà bên ngoại",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1111,
+        "number": 1110,
+        "original_values": {
+          "STT": 1110,
+          "Từ vựng": "외가",
+          "Chữ Hán": "外家",
+          "Âm Hán–Việt": "ngoại gia",
+          "Nghĩa tiếng Việt": "nhà bên ngoại",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2416
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外家",
+      "han_viet": "ngoại gia",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1111",
+      "ko": "외과",
+      "ko_original": "외과01",
+      "vi": "khoa ngoại, bệnh viện ngoại khoa",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1112,
+        "number": 1111,
+        "original_values": {
+          "STT": 1111,
+          "Từ vựng": "외과01",
+          "Chữ Hán": "外科",
+          "Âm Hán–Việt": "ngoại khoa",
+          "Nghĩa tiếng Việt": "khoa ngoại, bệnh viện ngoại khoa",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2418
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外科",
+      "han_viet": "ngoại khoa",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1112",
+      "ko": "외교",
+      "ko_original": "외교01",
+      "vi": "ngoại giao",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1113,
+        "number": 1112,
+        "original_values": {
+          "STT": 1112,
+          "Từ vựng": "외교01",
+          "Chữ Hán": "外交",
+          "Âm Hán–Việt": "ngoại giao",
+          "Nghĩa tiếng Việt": "ngoại giao",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2419
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外交",
+      "han_viet": "ngoại giao",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1114",
+      "ko": "외면",
+      "ko_original": "외면03",
+      "vi": "ngó lơ, làm ngơ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1115,
+        "number": 1114,
+        "original_values": {
+          "STT": 1114,
+          "Từ vựng": "외면03",
+          "Chữ Hán": "外面",
+          "Âm Hán–Việt": "ngoại diện",
+          "Nghĩa tiếng Việt": "ngó lơ, làm ngơ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2422
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外面",
+      "han_viet": "ngoại diện",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1115",
+      "ko": "외모",
+      "ko_original": "외모02",
+      "vi": "ngoại hình",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1116,
+        "number": 1115,
+        "original_values": {
+          "STT": 1115,
+          "Từ vựng": "외모02",
+          "Chữ Hán": "外貌",
+          "Âm Hán–Việt": "ngoại mạo",
+          "Nghĩa tiếng Việt": "ngoại hình",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2423
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外貌",
+      "han_viet": "ngoại mạo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1116",
+      "ko": "외박",
+      "ko_original": "외박01",
+      "vi": "ngủ qua đêm ở ngoài",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1117,
+        "number": 1116,
+        "original_values": {
+          "STT": 1116,
+          "Từ vựng": "외박01",
+          "Chữ Hán": "外泊",
+          "Âm Hán–Việt": "ngoại bạc",
+          "Nghĩa tiếng Việt": "ngủ qua đêm ở ngoài",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2424
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外泊",
+      "han_viet": "ngoại bạc",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1117",
+      "ko": "외부",
+      "ko_original": "외부02",
+      "vi": "ngoài, bên ngoài",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1118,
+        "number": 1117,
+        "original_values": {
+          "STT": 1117,
+          "Từ vựng": "외부02",
+          "Chữ Hán": "外部",
+          "Âm Hán–Việt": "ngoại bộ",
+          "Nghĩa tiếng Việt": "ngoài, bên ngoài",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2425
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外部",
+      "han_viet": "ngoại bộ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1118",
+      "ko": "외식",
+      "ko_original": "외식02",
+      "vi": "ăn ngoài, sự đi ăn nhà hàng, bữa ăn ở nhà hàng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1119,
+        "number": 1118,
+        "original_values": {
+          "STT": 1118,
+          "Từ vựng": "외식02",
+          "Chữ Hán": "外食",
+          "Âm Hán–Việt": "ngoại thực",
+          "Nghĩa tiếng Việt": "ăn ngoài, sự đi ăn nhà hàng, bữa ăn ở nhà hàng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2428
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外食",
+      "han_viet": "ngoại thực",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1120",
+      "ko": "외투",
+      "ko_original": "외투01",
+      "vi": "áo khoác ngoài",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1121,
+        "number": 1120,
+        "original_values": {
+          "STT": 1120,
+          "Từ vựng": "외투01",
+          "Chữ Hán": "外套",
+          "Âm Hán–Việt": "ngoại sáo",
+          "Nghĩa tiếng Việt": "áo khoác ngoài",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2431
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "外套",
+      "han_viet": "ngoại sáo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1121",
+      "ko": "요구",
+      "ko_original": "요구03",
+      "vi": "sự yêu cầu, sự đòi hỏi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1122,
+        "number": 1121,
+        "original_values": {
+          "STT": 1121,
+          "Từ vựng": "요구03",
+          "Chữ Hán": "要求",
+          "Âm Hán–Việt": "yếu cầu",
+          "Nghĩa tiếng Việt": "sự yêu cầu, sự đòi hỏi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2438
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "要求",
+      "han_viet": "yếu cầu",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1124",
+      "ko": "요소",
+      "ko_original": "요소04",
+      "vi": "yếu tố",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1125,
+        "number": 1124,
+        "original_values": {
+          "STT": 1124,
+          "Từ vựng": "요소04",
+          "Chữ Hán": "要素",
+          "Âm Hán–Việt": "yếu tố",
+          "Nghĩa tiếng Việt": "yếu tố",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2442
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "要素",
+      "han_viet": "yếu tố",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1125",
+      "ko": "요약",
+      "ko_original": "요약02",
+      "vi": "sự tóm tắt",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1126,
+        "number": 1125,
+        "original_values": {
+          "STT": 1125,
+          "Từ vựng": "요약02",
+          "Chữ Hán": "要約",
+          "Âm Hán–Việt": "yếu ước",
+          "Nghĩa tiếng Việt": "sự tóm tắt",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2443
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "要約",
+      "han_viet": "yếu ước",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1126",
+      "ko": "요인",
+      "ko_original": "요인03",
+      "vi": "nguyên nhân cơ bản, lý do chủ yếu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1127,
+        "number": 1126,
+        "original_values": {
+          "STT": 1126,
+          "Từ vựng": "요인03",
+          "Chữ Hán": "要因",
+          "Âm Hán–Việt": "yếu nhân",
+          "Nghĩa tiếng Việt": "nguyên nhân cơ bản, lý do chủ yếu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2444
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "要因",
+      "han_viet": "yếu nhân",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-1128",
+      "ko": "요청",
+      "ko_original": "요청",
+      "vi": "sự đề nghị, sự yêu cầu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 1129,
+        "number": 1128,
+        "original_values": {
+          "STT": 1128,
+          "Từ vựng": "요청",
+          "Chữ Hán": "要請",
+          "Âm Hán–Việt": "yếu thỉnh",
+          "Nghĩa tiếng Việt": "sự đề nghị, sự yêu cầu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 2446
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "要請",
+      "han_viet": "yếu thỉnh",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

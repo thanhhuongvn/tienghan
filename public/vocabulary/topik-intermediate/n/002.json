@@ -1,0 +1,733 @@
+{
+  "id": "topik-intermediate-n-lesson-002",
+  "items": [
+    {
+      "id": "topik-intermediate-854",
+      "ko": "각자",
+      "ko_original": "각자02",
+      "vi": "mỗi người, từng người",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 28,
+        "number": 854,
+        "original_values": {
+          "STT": 854,
+          "Từ vựng": "각자02",
+          "Nghĩa tiếng Việt": "mỗi người, từng người",
+          "Cụm từ": "각자가 맡다",
+          "Dịch nghĩa": "mỗi người đảm nhận một phần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "각자가 맡다",
+      "phrase_vi": "mỗi người đảm nhận một phần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-855",
+      "ko": "각종",
+      "ko_original": "각종",
+      "vi": "các loại, các thứ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 29,
+        "number": 855,
+        "original_values": {
+          "STT": 855,
+          "Từ vựng": "각종",
+          "Nghĩa tiếng Việt": "các loại, các thứ",
+          "Cụm từ": "각종 과일",
+          "Dịch nghĩa": "các loại trái cây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "각종 과일",
+      "phrase_vi": "các loại trái cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-856",
+      "ko": "간",
+      "ko_original": "간01",
+      "vi": "độ mặn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 30,
+        "number": 856,
+        "original_values": {
+          "STT": 856,
+          "Từ vựng": "간01",
+          "Nghĩa tiếng Việt": "độ mặn",
+          "Cụm từ": "간을 보다",
+          "Dịch nghĩa": "hơn cả gan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간을 보다",
+      "phrase_vi": "hơn cả gan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-857",
+      "ko": "간",
+      "ko_original": "간08",
+      "vi": "gan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 31,
+        "number": 857,
+        "original_values": {
+          "STT": 857,
+          "Từ vựng": "간08",
+          "Nghĩa tiếng Việt": "gan",
+          "Cụm từ": "간이 손상되다",
+          "Dịch nghĩa": "gan bị tổn thương"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간이 손상되다",
+      "phrase_vi": "gan bị tổn thương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-858",
+      "ko": "간격",
+      "ko_original": "간격02",
+      "vi": "khoảng cách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 32,
+        "number": 858,
+        "original_values": {
+          "STT": 858,
+          "Từ vựng": "간격02",
+          "Nghĩa tiếng Việt": "khoảng cách",
+          "Cụm từ": "간격을 넓히다",
+          "Dịch nghĩa": "nó mở rộng khoảng cách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간격을 넓히다",
+      "phrase_vi": "nó mở rộng khoảng cách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-859",
+      "ko": "간섭",
+      "ko_original": "간섭",
+      "vi": "sự can thiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 33,
+        "number": 859,
+        "original_values": {
+          "STT": 859,
+          "Từ vựng": "간섭",
+          "Nghĩa tiếng Việt": "sự can thiệp",
+          "Cụm từ": "간섭을 받다",
+          "Dịch nghĩa": "nhận can thiệp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간섭을 받다",
+      "phrase_vi": "nhận can thiệp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-860",
+      "ko": "간판",
+      "ko_original": "간판02",
+      "vi": "biển hiệu, bảng hiệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 34,
+        "number": 860,
+        "original_values": {
+          "STT": 860,
+          "Từ vựng": "간판02",
+          "Nghĩa tiếng Việt": "biển hiệu, bảng hiệu",
+          "Cụm từ": "간판을 걸다",
+          "Dịch nghĩa": "treo biển hiệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간판을 걸다",
+      "phrase_vi": "treo biển hiệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-861",
+      "ko": "간호",
+      "ko_original": "간호",
+      "vi": "sự điều dưỡng, sự chăm bệnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 35,
+        "number": 861,
+        "original_values": {
+          "STT": 861,
+          "Từ vựng": "간호",
+          "Nghĩa tiếng Việt": "sự điều dưỡng, sự chăm bệnh",
+          "Cụm từ": "간호를 받다",
+          "Dịch nghĩa": "nhận điều dưỡng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간호를 받다",
+      "phrase_vi": "nhận điều dưỡng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-862",
+      "ko": "갈등",
+      "ko_original": "갈등",
+      "vi": "sự bất đồng, sự căng thẳng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 36,
+        "number": 862,
+        "original_values": {
+          "STT": 862,
+          "Từ vựng": "갈등",
+          "Nghĩa tiếng Việt": "sự bất đồng, sự căng thẳng",
+          "Cụm từ": "갈등이 심하다",
+          "Dịch nghĩa": "bất đồng nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "갈등이 심하다",
+      "phrase_vi": "bất đồng nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-863",
+      "ko": "갈증",
+      "ko_original": "갈증",
+      "vi": "cơn khát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 37,
+        "number": 863,
+        "original_values": {
+          "STT": 863,
+          "Từ vựng": "갈증",
+          "Nghĩa tiếng Việt": "cơn khát",
+          "Cụm từ": "갈증이 나다",
+          "Dịch nghĩa": "cảm thấy khát nước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "갈증이 나다",
+      "phrase_vi": "cảm thấy khát nước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-864",
+      "ko": "감각",
+      "ko_original": "감각02",
+      "vi": "cảm giác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 38,
+        "number": 864,
+        "original_values": {
+          "STT": 864,
+          "Từ vựng": "감각02",
+          "Nghĩa tiếng Việt": "cảm giác",
+          "Cụm từ": "감각이 없다",
+          "Dịch nghĩa": "không có cảm giác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감각이 없다",
+      "phrase_vi": "không có cảm giác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-865",
+      "ko": "감독",
+      "ko_original": "감독",
+      "vi": "sự giám sát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 39,
+        "number": 865,
+        "original_values": {
+          "STT": 865,
+          "Từ vựng": "감독",
+          "Nghĩa tiếng Việt": "sự giám sát",
+          "Cụm từ": "감독을 강화하다",
+          "Dịch nghĩa": "tăng cường giám sát"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감독을 강화하다",
+      "phrase_vi": "tăng cường giám sát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-866",
+      "ko": "감동",
+      "ko_original": "감동02",
+      "vi": "xúc động, cảm động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 40,
+        "number": 866,
+        "original_values": {
+          "STT": 866,
+          "Từ vựng": "감동02",
+          "Nghĩa tiếng Việt": "xúc động, cảm động",
+          "Cụm từ": "감동을 받다",
+          "Dịch nghĩa": "cảm thấy xúc động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감동을 받다",
+      "phrase_vi": "cảm thấy xúc động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-867",
+      "ko": "감상",
+      "ko_original": "감상05",
+      "vi": "sự cảm thụ, sự thưởng ngoạn, sự thưởng thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 41,
+        "number": 867,
+        "original_values": {
+          "STT": 867,
+          "Từ vựng": "감상05",
+          "Nghĩa tiếng Việt": "sự cảm thụ, sự thưởng ngoạn, sự thưởng thức",
+          "Cụm từ": "음악 감상",
+          "Dịch nghĩa": "cảm giác âm nhạc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "음악 감상",
+      "phrase_vi": "cảm giác âm nhạc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-868",
+      "ko": "감상문",
+      "ko_original": "감상문",
+      "vi": "bài cảm nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 42,
+        "number": 868,
+        "original_values": {
+          "STT": 868,
+          "Từ vựng": "감상문",
+          "Nghĩa tiếng Việt": "bài cảm nhận",
+          "Cụm từ": "독서 감상문",
+          "Dịch nghĩa": "bài cảm nhận sau khi đọc sách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "독서 감상문",
+      "phrase_vi": "bài cảm nhận sau khi đọc sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-869",
+      "ko": "감소",
+      "ko_original": "감소01",
+      "vi": "sự giảm bớt, sự cắt giảm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 43,
+        "number": 869,
+        "original_values": {
+          "STT": 869,
+          "Từ vựng": "감소01",
+          "Nghĩa tiếng Việt": "sự giảm bớt, sự cắt giảm",
+          "Cụm từ": "인구 감소",
+          "Dịch nghĩa": "giảm dân số"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인구 감소",
+      "phrase_vi": "giảm dân số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-870",
+      "ko": "감시",
+      "ko_original": "감시02",
+      "vi": "sự giám sát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 44,
+        "number": 870,
+        "original_values": {
+          "STT": 870,
+          "Từ vựng": "감시02",
+          "Nghĩa tiếng Việt": "sự giám sát",
+          "Cụm từ": "감시를 당하다",
+          "Dịch nghĩa": "bị giám sát"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감시를 당하다",
+      "phrase_vi": "bị giám sát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-871",
+      "ko": "감옥",
+      "ko_original": "감옥02",
+      "vi": "nhà tù, nhà giam, nhà lao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 45,
+        "number": 871,
+        "original_values": {
+          "STT": 871,
+          "Từ vựng": "감옥02",
+          "Nghĩa tiếng Việt": "nhà tù, nhà giam, nhà lao",
+          "Cụm từ": "감옥에 가두다",
+          "Dịch nghĩa": "đi tù"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감옥에 가두다",
+      "phrase_vi": "đi tù",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-872",
+      "ko": "감정",
+      "ko_original": "감정06",
+      "vi": "tình cảm, cảm xúc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 46,
+        "number": 872,
+        "original_values": {
+          "STT": 872,
+          "Từ vựng": "감정06",
+          "Nghĩa tiếng Việt": "tình cảm, cảm xúc",
+          "Cụm từ": "감정이 풍부하다",
+          "Dịch nghĩa": "có rất nhiều cảm xúc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "감정이 풍부하다",
+      "phrase_vi": "có rất nhiều cảm xúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-873",
+      "ko": "강도",
+      "ko_original": "강도06",
+      "vi": "tên cướp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 47,
+        "number": 873,
+        "original_values": {
+          "STT": 873,
+          "Từ vựng": "강도06",
+          "Nghĩa tiếng Việt": "tên cướp",
+          "Cụm từ": "은행 강도",
+          "Dịch nghĩa": "trộm cắp ngân hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "은행 강도",
+      "phrase_vi": "trộm cắp ngân hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-874",
+      "ko": "강물",
+      "ko_original": "강물",
+      "vi": "nước sông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 48,
+        "number": 874,
+        "original_values": {
+          "STT": 874,
+          "Từ vựng": "강물",
+          "Nghĩa tiếng Việt": "nước sông",
+          "Cụm từ": "강물이 흐르다",
+          "Dịch nghĩa": "nước sông chảy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강물이 흐르다",
+      "phrase_vi": "nước sông chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-875",
+      "ko": "강사",
+      "ko_original": "강사04",
+      "vi": "giảng viên dạy theo giờ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 49,
+        "number": 875,
+        "original_values": {
+          "STT": 875,
+          "Từ vựng": "강사04",
+          "Nghĩa tiếng Việt": "giảng viên dạy theo giờ",
+          "Cụm từ": "시간 강사",
+          "Dịch nghĩa": "giảng viên dạy theo giờ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시간 강사",
+      "phrase_vi": "giảng viên dạy theo giờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-876",
+      "ko": "강수량",
+      "ko_original": "강수량",
+      "vi": "lượng mưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 50,
+        "number": 876,
+        "original_values": {
+          "STT": 876,
+          "Từ vựng": "강수량",
+          "Nghĩa tiếng Việt": "lượng mưa",
+          "Cụm từ": "강수량이 많다",
+          "Dịch nghĩa": "có nhiều lượng mưa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강수량이 많다",
+      "phrase_vi": "có nhiều lượng mưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-877",
+      "ko": "강요",
+      "ko_original": "강요01",
+      "vi": "ép buộc, bắt buộc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 51,
+        "number": 877,
+        "original_values": {
+          "STT": 877,
+          "Từ vựng": "강요01",
+          "Nghĩa tiếng Việt": "ép buộc, bắt buộc",
+          "Cụm từ": "부모의 강요",
+          "Dịch nghĩa": "sự ép buộc của cha mẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "부모의 강요",
+      "phrase_vi": "sự ép buộc của cha mẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-878",
+      "ko": "강의",
+      "ko_original": "강의02",
+      "vi": "việc giảng dạy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 52,
+        "number": 878,
+        "original_values": {
+          "STT": 878,
+          "Từ vựng": "강의02",
+          "Nghĩa tiếng Việt": "việc giảng dạy",
+          "Cụm từ": "강의를 듣다",
+          "Dịch nghĩa": "nghe giảng dạy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "강의를 듣다",
+      "phrase_vi": "nghe giảng dạy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-879",
+      "ko": "강의실",
+      "ko_original": "강의실",
+      "vi": "giảng đường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 53,
+        "number": 879,
+        "original_values": {
+          "STT": 879,
+          "Từ vựng": "강의실",
+          "Nghĩa tiếng Việt": "giảng đường",
+          "Cụm từ": "대형 강의실",
+          "Dịch nghĩa": "một lớp học lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대형 강의실",
+      "phrase_vi": "một lớp học lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

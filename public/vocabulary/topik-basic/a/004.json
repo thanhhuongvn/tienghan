@@ -1,0 +1,649 @@
+{
+  "id": "topik-basic-a-lesson-004",
+  "items": [
+    {
+      "id": "topik-basic-362",
+      "ko": "소중하다",
+      "ko_original": "소중하다",
+      "vi": "quý giá, đáng quý",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 74,
+        "number": 362,
+        "original_values": {
+          "STT": 362,
+          "Từ vựng": "소중하다",
+          "Nghĩa tiếng Việt": "quý giá, đáng quý",
+          "Cụm từ": "친구가 소중하다",
+          "Dịch nghĩa": "bạn bè rất đáng quý"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "친구가 소중하다",
+      "phrase_vi": "bạn bè rất đáng quý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-363",
+      "ko": "쉽다",
+      "ko_original": "쉽다",
+      "vi": "dễ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 75,
+        "number": 363,
+        "original_values": {
+          "STT": 363,
+          "Từ vựng": "쉽다",
+          "Nghĩa tiếng Việt": "dễ",
+          "Cụm từ": "문제가 쉽다",
+          "Dịch nghĩa": "bài tập dễ"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "문제가 쉽다",
+      "phrase_vi": "bài tập dễ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-364",
+      "ko": "슬프다",
+      "ko_original": "슬프다",
+      "vi": "buồn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 76,
+        "number": 364,
+        "original_values": {
+          "STT": 364,
+          "Từ vựng": "슬프다",
+          "Nghĩa tiếng Việt": "buồn",
+          "Cụm từ": "마음이 슬프다",
+          "Dịch nghĩa": "trong lòng buồn"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "마음이 슬프다",
+      "phrase_vi": "trong lòng buồn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-365",
+      "ko": "시끄럽다",
+      "ko_original": "시끄럽다",
+      "vi": "ồn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 77,
+        "number": 365,
+        "original_values": {
+          "STT": 365,
+          "Từ vựng": "시끄럽다",
+          "Nghĩa tiếng Việt": "ồn",
+          "Cụm từ": "소리가 시끄럽다",
+          "Dịch nghĩa": "âm thanh ồn ào"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "소리가 시끄럽다",
+      "phrase_vi": "âm thanh ồn ào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-366",
+      "ko": "시다",
+      "ko_original": "시다01",
+      "vi": "chua",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 78,
+        "number": 366,
+        "original_values": {
+          "STT": 366,
+          "Từ vựng": "시다01",
+          "Nghĩa tiếng Việt": "chua",
+          "Cụm từ": "맛이 시다",
+          "Dịch nghĩa": "có vị chua"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "맛이 시다",
+      "phrase_vi": "có vị chua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-367",
+      "ko": "시원하다",
+      "ko_original": "시원하다",
+      "vi": "mát mẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 79,
+        "number": 367,
+        "original_values": {
+          "STT": 367,
+          "Từ vựng": "시원하다",
+          "Nghĩa tiếng Việt": "mát mẻ",
+          "Cụm từ": "공기가 시원하다",
+          "Dịch nghĩa": "không khí mát mẻ"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "공기가 시원하다",
+      "phrase_vi": "không khí mát mẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-368",
+      "ko": "신선하다",
+      "ko_original": "신선하다03",
+      "vi": "tươi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 80,
+        "number": 368,
+        "original_values": {
+          "STT": 368,
+          "Từ vựng": "신선하다03",
+          "Nghĩa tiếng Việt": "tươi",
+          "Cụm từ": "과일이 신선하다",
+          "Dịch nghĩa": "trái cây tươi"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "과일이 신선하다",
+      "phrase_vi": "trái cây tươi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-369",
+      "ko": "싫다",
+      "ko_original": "싫다01",
+      "vi": "không thích, ghét",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 81,
+        "number": 369,
+        "original_values": {
+          "STT": 369,
+          "Từ vựng": "싫다01",
+          "Nghĩa tiếng Việt": "không thích, ghét",
+          "Cụm từ": "일이 싫다",
+          "Dịch nghĩa": "không thích việc đó"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "일이 싫다",
+      "phrase_vi": "không thích việc đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-370",
+      "ko": "심심하다",
+      "ko_original": "심심하다01",
+      "vi": "chán, buồn chán",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 82,
+        "number": 370,
+        "original_values": {
+          "STT": 370,
+          "Từ vựng": "심심하다01",
+          "Nghĩa tiếng Việt": "chán, buồn chán",
+          "Cụm từ": "지루하고 심심하다",
+          "Dịch nghĩa": "chán và tẻ nhạt"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "지루하고 심심하다",
+      "phrase_vi": "chán và tẻ nhạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-371",
+      "ko": "심하다",
+      "ko_original": "심하다",
+      "vi": "quá mức, nghiêm trọng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 83,
+        "number": 371,
+        "original_values": {
+          "STT": 371,
+          "Từ vựng": "심하다",
+          "Nghĩa tiếng Việt": "quá mức, nghiêm trọng",
+          "Cụm từ": "장난이 심하다",
+          "Dịch nghĩa": "đùa quá trớn"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "장난이 심하다",
+      "phrase_vi": "đùa quá trớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-372",
+      "ko": "싱겁다",
+      "ko_original": "싱겁다",
+      "vi": "nhạt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 84,
+        "number": 372,
+        "original_values": {
+          "STT": 372,
+          "Từ vựng": "싱겁다",
+          "Nghĩa tiếng Việt": "nhạt",
+          "Cụm từ": "맛이 싱겁다",
+          "Dịch nghĩa": "vị nhạt"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "맛이 싱겁다",
+      "phrase_vi": "vị nhạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-373",
+      "ko": "싸다",
+      "ko_original": "싸다05",
+      "vi": "rẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 85,
+        "number": 373,
+        "original_values": {
+          "STT": 373,
+          "Từ vựng": "싸다05",
+          "Nghĩa tiếng Việt": "rẻ",
+          "Cụm từ": "가격이 싸다",
+          "Dịch nghĩa": "giá rẻ"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "가격이 싸다",
+      "phrase_vi": "giá rẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-374",
+      "ko": "쌀쌀하다",
+      "ko_original": "쌀쌀하다",
+      "vi": "se lạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 86,
+        "number": 374,
+        "original_values": {
+          "STT": 374,
+          "Từ vựng": "쌀쌀하다",
+          "Nghĩa tiếng Việt": "se lạnh",
+          "Cụm từ": "날씨가 쌀쌀하다",
+          "Dịch nghĩa": "trời se lạnh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "날씨가 쌀쌀하다",
+      "phrase_vi": "trời se lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-375",
+      "ko": "쓰다",
+      "ko_original": "쓰다06",
+      "vi": "đắng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 87,
+        "number": 375,
+        "original_values": {
+          "STT": 375,
+          "Từ vựng": "쓰다06",
+          "Nghĩa tiếng Việt": "đắng",
+          "Cụm từ": "맛이 쓰다",
+          "Dịch nghĩa": "vị đắng"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "맛이 쓰다",
+      "phrase_vi": "vị đắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-376",
+      "ko": "아니다",
+      "ko_original": "아니다",
+      "vi": "không phải",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 88,
+        "number": 376,
+        "original_values": {
+          "STT": 376,
+          "Từ vựng": "아니다",
+          "Nghĩa tiếng Việt": "không phải",
+          "Cụm từ": "학생이 아니다",
+          "Dịch nghĩa": "không phải học sinh"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "학생이 아니다",
+      "phrase_vi": "không phải học sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-377",
+      "ko": "아름답다",
+      "ko_original": "아름답다",
+      "vi": "đẹp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 89,
+        "number": 377,
+        "original_values": {
+          "STT": 377,
+          "Từ vựng": "아름답다",
+          "Nghĩa tiếng Việt": "đẹp",
+          "Cụm từ": "모습이 아름답다",
+          "Dịch nghĩa": "dáng vẻ đẹp"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "모습이 아름답다",
+      "phrase_vi": "dáng vẻ đẹp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-378",
+      "ko": "아프다",
+      "ko_original": "아프다",
+      "vi": "đau, ốm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 90,
+        "number": 378,
+        "original_values": {
+          "STT": 378,
+          "Từ vựng": "아프다",
+          "Nghĩa tiếng Việt": "đau, ốm",
+          "Cụm từ": "다리가 아프다",
+          "Dịch nghĩa": "đau chân"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "다리가 아프다",
+      "phrase_vi": "đau chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-379",
+      "ko": "알맞다",
+      "ko_original": "알맞다",
+      "vi": "vừa, phù hợp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 91,
+        "number": 379,
+        "original_values": {
+          "STT": 379,
+          "Từ vựng": "알맞다",
+          "Nghĩa tiếng Việt": "vừa, phù hợp",
+          "Cụm từ": "크기가 알맞다",
+          "Dịch nghĩa": "kích cỡ vừa"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "크기가 알맞다",
+      "phrase_vi": "kích cỡ vừa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-380",
+      "ko": "약하다",
+      "ko_original": "약하다01",
+      "vi": "yếu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 92,
+        "number": 380,
+        "original_values": {
+          "STT": 380,
+          "Từ vựng": "약하다01",
+          "Nghĩa tiếng Việt": "yếu",
+          "Cụm từ": "힘이 약하다",
+          "Dịch nghĩa": "sức yếu"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "힘이 약하다",
+      "phrase_vi": "sức yếu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-381",
+      "ko": "얇다",
+      "ko_original": "얇다",
+      "vi": "mỏng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 93,
+        "number": 381,
+        "original_values": {
+          "STT": 381,
+          "Từ vựng": "얇다",
+          "Nghĩa tiếng Việt": "mỏng",
+          "Cụm từ": "두께가 얇다",
+          "Dịch nghĩa": "có độ dày nhỏ"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "두께가 얇다",
+      "phrase_vi": "có độ dày nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-382",
+      "ko": "어둡다",
+      "ko_original": "어둡다",
+      "vi": "tối",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 94,
+        "number": 382,
+        "original_values": {
+          "STT": 382,
+          "Từ vựng": "어둡다",
+          "Nghĩa tiếng Việt": "tối",
+          "Cụm từ": "조명이 어둡다",
+          "Dịch nghĩa": "ánh sáng yếu"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "조명이 어둡다",
+      "phrase_vi": "ánh sáng yếu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-383",
+      "ko": "어떠하다",
+      "ko_original": "어떠하다",
+      "vi": "như thế nào",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 95,
+        "number": 383,
+        "original_values": {
+          "STT": 383,
+          "Từ vựng": "어떠하다",
+          "Nghĩa tiếng Việt": "như thế nào",
+          "Cụm từ": "생각이 어떠합니까?",
+          "Dịch nghĩa": "ý kiến thế nào?"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "생각이 어떠합니까?",
+      "phrase_vi": "ý kiến thế nào?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-384",
+      "ko": "어떻다",
+      "ko_original": "어떻다",
+      "vi": "thế nào",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "A",
+        "row": 96,
+        "number": 384,
+        "original_values": {
+          "STT": 384,
+          "Từ vựng": "어떻다",
+          "Nghĩa tiếng Việt": "thế nào",
+          "Cụm từ": "마음이 어때요?",
+          "Dịch nghĩa": "tâm trạng thế nào?"
+        }
+      },
+      "pos": "A",
+      "level": "Sơ cấp",
+      "phrase_ko": "마음이 어때요?",
+      "phrase_vi": "tâm trạng thế nào?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

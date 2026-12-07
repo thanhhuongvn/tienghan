@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-018",
+  "items": [
+    {
+      "id": "topik-intermediate-434",
+      "ko": "스치다",
+      "ko_original": "스치다01",
+      "vi": "lướt qua, sượt qua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 435,
+        "number": 434,
+        "original_values": {
+          "STT": 434,
+          "Từ vựng": "스치다01",
+          "Nghĩa tiếng Việt": "lướt qua, sượt qua",
+          "Cụm từ": "옷깃이 스치다",
+          "Dịch nghĩa": "cổ áo khẽ sượt qua"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "옷깃이 스치다",
+      "phrase_vi": "cổ áo khẽ sượt qua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-435",
+      "ko": "시달리다",
+      "ko_original": "시달리다",
+      "vi": "đau khổ, khổ sở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 436,
+        "number": 435,
+        "original_values": {
+          "STT": 435,
+          "Từ vựng": "시달리다",
+          "Nghĩa tiếng Việt": "đau khổ, khổ sở",
+          "Cụm từ": "업무에 시달리다",
+          "Dịch nghĩa": "bận với công việc của mình"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "업무에 시달리다",
+      "phrase_vi": "bận với công việc của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-436",
+      "ko": "시들다",
+      "ko_original": "시들다",
+      "vi": "héo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 437,
+        "number": 436,
+        "original_values": {
+          "STT": 436,
+          "Từ vựng": "시들다",
+          "Nghĩa tiếng Việt": "héo",
+          "Cụm từ": "꽃이 시들다",
+          "Dịch nghĩa": "những bông hoa đang chết"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "꽃이 시들다",
+      "phrase_vi": "những bông hoa đang chết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-437",
+      "ko": "시집가다",
+      "ko_original": "시집가다",
+      "vi": "đi lấy chồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 438,
+        "number": 437,
+        "original_values": {
+          "STT": 437,
+          "Từ vựng": "시집가다",
+          "Nghĩa tiếng Việt": "đi lấy chồng",
+          "Cụm từ": "부잣집에 시집가다",
+          "Dịch nghĩa": "đến một ngôi nhà giàu có"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "부잣집에 시집가다",
+      "phrase_vi": "đến một ngôi nhà giàu có",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-438",
+      "ko": "식히다",
+      "ko_original": "식히다",
+      "vi": "làm nguội",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 439,
+        "number": 438,
+        "original_values": {
+          "STT": 438,
+          "Từ vựng": "식히다",
+          "Nghĩa tiếng Việt": "làm nguội",
+          "Cụm từ": "차를 식히다",
+          "Dịch nghĩa": "để trà nguội"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "차를 식히다",
+      "phrase_vi": "để trà nguội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-439",
+      "ko": "신나다",
+      "ko_original": "신나다",
+      "vi": "hào hứng, phấn khởi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 440,
+        "number": 439,
+        "original_values": {
+          "STT": 439,
+          "Từ vựng": "신나다",
+          "Nghĩa tiếng Việt": "hào hứng, phấn khởi",
+          "Cụm từ": "나들이에 신나다",
+          "Dịch nghĩa": "háo hức vì được đi chơi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나들이에 신나다",
+      "phrase_vi": "háo hức vì được đi chơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-440",
+      "ko": "실리다",
+      "ko_original": "실리다01",
+      "vi": "được chất, được xếp lên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 441,
+        "number": 440,
+        "original_values": {
+          "STT": 440,
+          "Từ vựng": "실리다01",
+          "Nghĩa tiếng Việt": "được chất, được xếp lên",
+          "Cụm từ": "배에 실리다",
+          "Dịch nghĩa": "được chất lên tàu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "배에 실리다",
+      "phrase_vi": "được chất lên tàu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-441",
+      "ko": "싸다",
+      "ko_original": "싸다02",
+      "vi": "ỉa, đái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 442,
+        "number": 441,
+        "original_values": {
+          "STT": 441,
+          "Từ vựng": "싸다02",
+          "Nghĩa tiếng Việt": "ỉa, đái",
+          "Cụm từ": "오줌을 싸다",
+          "Dịch nghĩa": "đi tiểu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "오줌을 싸다",
+      "phrase_vi": "đi tiểu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-442",
+      "ko": "싸이다",
+      "ko_original": "싸이다01",
+      "vi": "được gói, được bọc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 443,
+        "number": 442,
+        "original_values": {
+          "STT": 442,
+          "Từ vựng": "싸이다01",
+          "Nghĩa tiếng Việt": "được gói, được bọc",
+          "Cụm từ": "보자기에 싸이다",
+          "Dịch nghĩa": "được gói trong khăn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "보자기에 싸이다",
+      "phrase_vi": "được gói trong khăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-443",
+      "ko": "쌓이다",
+      "ko_original": "쌓이다",
+      "vi": "chất đống, chồng chất, bám dày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 444,
+        "number": 443,
+        "original_values": {
+          "STT": 443,
+          "Từ vựng": "쌓이다",
+          "Nghĩa tiếng Việt": "chất đống, chồng chất, bám dày",
+          "Cụm từ": "책들이 쌓이다",
+          "Dịch nghĩa": "có rất nhiều sách"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "책들이 쌓이다",
+      "phrase_vi": "có rất nhiều sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-444",
+      "ko": "썩다",
+      "ko_original": "썩다",
+      "vi": "thiu thối, mục rữa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 445,
+        "number": 444,
+        "original_values": {
+          "STT": 444,
+          "Từ vựng": "썩다",
+          "Nghĩa tiếng Việt": "thiu thối, mục rữa",
+          "Cụm từ": "고기가 썩다",
+          "Dịch nghĩa": "thịt đã hỏng rồi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "고기가 썩다",
+      "phrase_vi": "thịt đã hỏng rồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-445",
+      "ko": "쏘다",
+      "ko_original": "쏘다01",
+      "vi": "bắn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 446,
+        "number": 445,
+        "original_values": {
+          "STT": 445,
+          "Từ vựng": "쏘다01",
+          "Nghĩa tiếng Việt": "bắn",
+          "Cụm từ": "총을 쏘다",
+          "Dịch nghĩa": "bắn súng đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "총을 쏘다",
+      "phrase_vi": "bắn súng đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-446",
+      "ko": "쏟다",
+      "ko_original": "쏟다",
+      "vi": "đổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 447,
+        "number": 446,
+        "original_values": {
+          "STT": 446,
+          "Từ vựng": "쏟다",
+          "Nghĩa tiếng Việt": "đổ",
+          "Cụm từ": "기름을 쏟다",
+          "Dịch nghĩa": "đổ dầu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "기름을 쏟다",
+      "phrase_vi": "đổ dầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-447",
+      "ko": "쏟아지다",
+      "ko_original": "쏟아지다",
+      "vi": "sánh, bị trút, bị đổ ra ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 448,
+        "number": 447,
+        "original_values": {
+          "STT": 447,
+          "Từ vựng": "쏟아지다",
+          "Nghĩa tiếng Việt": "sánh, bị trút, bị đổ ra ngoài",
+          "Cụm từ": "물이 쏟아지다",
+          "Dịch nghĩa": "có nước chảy ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "물이 쏟아지다",
+      "phrase_vi": "có nước chảy ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-448",
+      "ko": "쐬다",
+      "ko_original": "쐬다01",
+      "vi": "hóng, hứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 449,
+        "number": 448,
+        "original_values": {
+          "STT": 448,
+          "Từ vựng": "쐬다01",
+          "Nghĩa tiếng Việt": "hóng, hứng",
+          "Cụm từ": "바람을 쐬다",
+          "Dịch nghĩa": "gió đang thổi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "바람을 쐬다",
+      "phrase_vi": "gió đang thổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-449",
+      "ko": "쑤시다",
+      "ko_original": "쑤시다01",
+      "vi": "đau nhức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 450,
+        "number": 449,
+        "original_values": {
+          "STT": 449,
+          "Từ vựng": "쑤시다01",
+          "Nghĩa tiếng Việt": "đau nhức",
+          "Cụm từ": "몸이 쑤시다",
+          "Dịch nghĩa": "người đau nhức"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "몸이 쑤시다",
+      "phrase_vi": "người đau nhức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-450",
+      "ko": "쓰다듬다",
+      "ko_original": "쓰다듬다",
+      "vi": "vuốt ve, xoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 451,
+        "number": 450,
+        "original_values": {
+          "STT": 450,
+          "Từ vựng": "쓰다듬다",
+          "Nghĩa tiếng Việt": "vuốt ve, xoa",
+          "Cụm từ": "머리를 쓰다듬다",
+          "Dịch nghĩa": "xoa đầu"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "머리를 쓰다듬다",
+      "phrase_vi": "xoa đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-451",
+      "ko": "쓰러지다",
+      "ko_original": "쓰러지다",
+      "vi": "đổ, ngã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 452,
+        "number": 451,
+        "original_values": {
+          "STT": 451,
+          "Từ vựng": "쓰러지다",
+          "Nghĩa tiếng Việt": "đổ, ngã",
+          "Cụm từ": "나무가 쓰러지다",
+          "Dịch nghĩa": "cây sẽ sụp đổ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "나무가 쓰러지다",
+      "phrase_vi": "cây sẽ sụp đổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-452",
+      "ko": "쓰이다",
+      "ko_original": "쓰이다01",
+      "vi": "được viết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 453,
+        "number": 452,
+        "original_values": {
+          "STT": 452,
+          "Từ vựng": "쓰이다01",
+          "Nghĩa tiếng Việt": "được viết",
+          "Cụm từ": "칠판에 쓰이다",
+          "Dịch nghĩa": "nó nằm trên bảng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "칠판에 쓰이다",
+      "phrase_vi": "nó nằm trên bảng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-453",
+      "ko": "쓰이다",
+      "ko_original": "쓰이다03",
+      "vi": "được dùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 454,
+        "number": 453,
+        "original_values": {
+          "STT": 453,
+          "Từ vựng": "쓰이다03",
+          "Nghĩa tiếng Việt": "được dùng",
+          "Cụm từ": "저울이 쓰이다",
+          "Dịch nghĩa": "sử dụng thước đo"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "저울이 쓰이다",
+      "phrase_vi": "sử dụng thước đo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-454",
+      "ko": "쓸다",
+      "ko_original": "쓸다02",
+      "vi": "quét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 455,
+        "number": 454,
+        "original_values": {
+          "STT": 454,
+          "Từ vựng": "쓸다02",
+          "Nghĩa tiếng Việt": "quét",
+          "Cụm từ": "낙엽을 쓸다",
+          "Dịch nghĩa": "quét lá rụng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "낙엽을 쓸다",
+      "phrase_vi": "quét lá rụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-455",
+      "ko": "씌우다",
+      "ko_original": "씌우다01",
+      "vi": "cho đội, đội",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 456,
+        "number": 455,
+        "original_values": {
+          "STT": 455,
+          "Từ vựng": "씌우다01",
+          "Nghĩa tiếng Việt": "cho đội, đội",
+          "Cụm từ": "모자를 씌우다",
+          "Dịch nghĩa": "đeo mũ đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "모자를 씌우다",
+      "phrase_vi": "đeo mũ đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-456",
+      "ko": "씻기다",
+      "ko_original": "씻기다01",
+      "vi": "được rửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 457,
+        "number": 456,
+        "original_values": {
+          "STT": 456,
+          "Từ vựng": "씻기다01",
+          "Nghĩa tiếng Việt": "được rửa",
+          "Cụm từ": "비에 씻기다",
+          "Dịch nghĩa": "giặt trong mưa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "비에 씻기다",
+      "phrase_vi": "giặt trong mưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-457",
+      "ko": "씻기다",
+      "ko_original": "씻기다02",
+      "vi": "tắm, rửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 458,
+        "number": 457,
+        "original_values": {
+          "STT": 457,
+          "Từ vựng": "씻기다02",
+          "Nghĩa tiếng Việt": "tắm, rửa",
+          "Cụm từ": "아이를 씻기다",
+          "Dịch nghĩa": "rửa cho bé"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아이를 씻기다",
+      "phrase_vi": "rửa cho bé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-458",
+      "ko": "아끼다",
+      "ko_original": "아끼다",
+      "vi": "tiết kiệm, quý trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 459,
+        "number": 458,
+        "original_values": {
+          "STT": 458,
+          "Từ vựng": "아끼다",
+          "Nghĩa tiếng Việt": "tiết kiệm, quý trọng",
+          "Cụm từ": "돈을 아끼다",
+          "Dịch nghĩa": "quan tâm đến tiền"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "돈을 아끼다",
+      "phrase_vi": "quan tâm đến tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

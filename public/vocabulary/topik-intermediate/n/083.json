@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-083",
+  "items": [
+    {
+      "id": "topik-intermediate-2884",
+      "ko": "주장",
+      "ko_original": "주장03",
+      "vi": "chủ trương",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2058,
+        "number": 2884,
+        "original_values": {
+          "STT": 2884,
+          "Từ vựng": "주장03",
+          "Nghĩa tiếng Việt": "chủ trương",
+          "Cụm từ": "주장을 내세우다",
+          "Dịch nghĩa": "đưa ra những tuyên bố"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주장을 내세우다",
+      "phrase_vi": "đưa ra những tuyên bố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2885",
+      "ko": "주전자",
+      "ko_original": "주전자",
+      "vi": "ấm đun nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2059,
+        "number": 2885,
+        "original_values": {
+          "STT": 2885,
+          "Từ vựng": "주전자",
+          "Nghĩa tiếng Việt": "ấm đun nước",
+          "Cụm từ": "주전자에 물을 끓이다",
+          "Dịch nghĩa": "đun nước trong ấm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주전자에 물을 끓이다",
+      "phrase_vi": "đun nước trong ấm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2886",
+      "ko": "주제",
+      "ko_original": "주제04",
+      "vi": "chủ đề",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2060,
+        "number": 2886,
+        "original_values": {
+          "STT": 2886,
+          "Từ vựng": "주제04",
+          "Nghĩa tiếng Việt": "chủ đề",
+          "Cụm từ": "대화 주제",
+          "Dịch nghĩa": "chủ đề của cuộc trò chuyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대화 주제",
+      "phrase_vi": "chủ đề của cuộc trò chuyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2887",
+      "ko": "주차권",
+      "ko_original": "주차권",
+      "vi": "vé gửi xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2061,
+        "number": 2887,
+        "original_values": {
+          "STT": 2887,
+          "Từ vựng": "주차권",
+          "Nghĩa tiếng Việt": "vé gửi xe",
+          "Cụm từ": "주차권을 사다",
+          "Dịch nghĩa": "mua vé gửi xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주차권을 사다",
+      "phrase_vi": "mua vé gửi xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2888",
+      "ko": "주차료",
+      "ko_original": "주차료",
+      "vi": "tiền gửi xe, phí gửi xe",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2062,
+        "number": 2888,
+        "original_values": {
+          "STT": 2888,
+          "Từ vựng": "주차료",
+          "Nghĩa tiếng Việt": "tiền gửi xe, phí gửi xe",
+          "Cụm từ": "주차료를 내다",
+          "Dịch nghĩa": "trả tiền đỗ xe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주차료를 내다",
+      "phrase_vi": "trả tiền đỗ xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2889",
+      "ko": "주택",
+      "ko_original": "주택",
+      "vi": "nhà ở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2063,
+        "number": 2889,
+        "original_values": {
+          "STT": 2889,
+          "Từ vựng": "주택",
+          "Nghĩa tiếng Việt": "nhà ở",
+          "Cụm từ": "주택을 짓다",
+          "Dịch nghĩa": "xây một ngôi nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주택을 짓다",
+      "phrase_vi": "xây một ngôi nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2890",
+      "ko": "죽",
+      "ko_original": "죽07",
+      "vi": "cháo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2064,
+        "number": 2890,
+        "original_values": {
+          "STT": 2890,
+          "Từ vựng": "죽07",
+          "Nghĩa tiếng Việt": "cháo",
+          "Cụm từ": "죽을 끓이다",
+          "Dịch nghĩa": "sôi đến chết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "죽을 끓이다",
+      "phrase_vi": "sôi đến chết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2891",
+      "ko": "죽음",
+      "ko_original": "죽음01",
+      "vi": "cái chết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2065,
+        "number": 2891,
+        "original_values": {
+          "STT": 2891,
+          "Từ vựng": "죽음01",
+          "Nghĩa tiếng Việt": "cái chết",
+          "Cụm từ": "죽음을 맞다",
+          "Dịch nghĩa": "anh ta sẽ chết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "죽음을 맞다",
+      "phrase_vi": "anh ta sẽ chết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2892",
+      "ko": "준비물",
+      "ko_original": "준비물",
+      "vi": "đồ cần chuẩn bị",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2066,
+        "number": 2892,
+        "original_values": {
+          "STT": 2892,
+          "Từ vựng": "준비물",
+          "Nghĩa tiếng Việt": "đồ cần chuẩn bị",
+          "Cụm từ": "준비물을 챙기다",
+          "Dịch nghĩa": "mang đủ đồ cần chuẩn bị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "준비물을 챙기다",
+      "phrase_vi": "mang đủ đồ cần chuẩn bị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2893",
+      "ko": "줄거리",
+      "ko_original": "줄거리01",
+      "vi": "cốt truyện, nội dung chính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2067,
+        "number": 2893,
+        "original_values": {
+          "STT": 2893,
+          "Từ vựng": "줄거리01",
+          "Nghĩa tiếng Việt": "cốt truyện, nội dung chính",
+          "Cụm từ": "줄거리를 얘기하다",
+          "Dịch nghĩa": "kể cốt truyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "줄거리를 얘기하다",
+      "phrase_vi": "kể cốt truyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2894",
+      "ko": "줄기",
+      "ko_original": "줄기01",
+      "vi": "thân cây, cọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2068,
+        "number": 2894,
+        "original_values": {
+          "STT": 2894,
+          "Từ vựng": "줄기01",
+          "Nghĩa tiếng Việt": "thân cây, cọng",
+          "Cụm từ": "식물 줄기",
+          "Dịch nghĩa": "thân cây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식물 줄기",
+      "phrase_vi": "thân cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2895",
+      "ko": "줄넘기",
+      "ko_original": "줄넘기",
+      "vi": "nhảy dây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2069,
+        "number": 2895,
+        "original_values": {
+          "STT": 2895,
+          "Từ vựng": "줄넘기",
+          "Nghĩa tiếng Việt": "nhảy dây",
+          "Cụm từ": "줄넘기를 하다",
+          "Dịch nghĩa": "nhảy dây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "줄넘기를 하다",
+      "phrase_vi": "nhảy dây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2896",
+      "ko": "줄무늬",
+      "ko_original": "줄무늬",
+      "vi": "kẻ sọc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2070,
+        "number": 2896,
+        "original_values": {
+          "STT": 2896,
+          "Từ vựng": "줄무늬",
+          "Nghĩa tiếng Việt": "kẻ sọc",
+          "Cụm từ": "줄무늬를 그리다",
+          "Dịch nghĩa": "vẽ kẻ sọc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "줄무늬를 그리다",
+      "phrase_vi": "vẽ kẻ sọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2897",
+      "ko": "중",
+      "ko_original": "중01",
+      "vi": "nhà sư",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2071,
+        "number": 2897,
+        "original_values": {
+          "STT": 2897,
+          "Từ vựng": "중01",
+          "Nghĩa tiếng Việt": "nhà sư",
+          "Cụm từ": "절에서 중을 만나다",
+          "Dịch nghĩa": "gặp một nhà sư ở chùa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "절에서 중을 만나다",
+      "phrase_vi": "gặp một nhà sư ở chùa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2898",
+      "ko": "중고",
+      "ko_original": "중고01",
+      "vi": "đã qua sử dụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2072,
+        "number": 2898,
+        "original_values": {
+          "STT": 2898,
+          "Từ vựng": "중고01",
+          "Nghĩa tiếng Việt": "đã qua sử dụng",
+          "Cụm từ": "중고 자동차",
+          "Dịch nghĩa": "ô tô đã qua sử dụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중고 자동차",
+      "phrase_vi": "ô tô đã qua sử dụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2899",
+      "ko": "중고차",
+      "ko_original": "중고차",
+      "vi": "xe ô tô đã qua sử dụng, xe ô tô cũ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2073,
+        "number": 2899,
+        "original_values": {
+          "STT": 2899,
+          "Từ vựng": "중고차",
+          "Nghĩa tiếng Việt": "xe ô tô đã qua sử dụng, xe ô tô cũ",
+          "Cụm từ": "중고차를 사다",
+          "Dịch nghĩa": "mua xe ô tô đã qua sử dụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중고차를 사다",
+      "phrase_vi": "mua xe ô tô đã qua sử dụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2900",
+      "ko": "중고품",
+      "ko_original": "중고품",
+      "vi": "hàng đã qua sử dụng, đồ cũ, hàng cũ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2074,
+        "number": 2900,
+        "original_values": {
+          "STT": 2900,
+          "Từ vựng": "중고품",
+          "Nghĩa tiếng Việt": "hàng đã qua sử dụng, đồ cũ, hàng cũ",
+          "Cụm từ": "중고품을 팔다",
+          "Dịch nghĩa": "bán hàng đã qua sử dụng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중고품을 팔다",
+      "phrase_vi": "bán hàng đã qua sử dụng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2901",
+      "ko": "중국어",
+      "ko_original": "중국어",
+      "vi": "tiếng Trung Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2075,
+        "number": 2901,
+        "original_values": {
+          "STT": 2901,
+          "Từ vựng": "중국어",
+          "Nghĩa tiếng Việt": "tiếng Trung Quốc",
+          "Cụm từ": "중국어로 말하다",
+          "Dịch nghĩa": "anh ta nói tiếng Trung Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중국어로 말하다",
+      "phrase_vi": "anh ta nói tiếng Trung Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2902",
+      "ko": "중국인",
+      "ko_original": "중국인",
+      "vi": "người Trung Quốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2076,
+        "number": 2902,
+        "original_values": {
+          "STT": 2902,
+          "Từ vựng": "중국인",
+          "Nghĩa tiếng Việt": "người Trung Quốc",
+          "Cụm từ": "중국인을 만나다",
+          "Dịch nghĩa": "gặp người Trung Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중국인을 만나다",
+      "phrase_vi": "gặp người Trung Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2903",
+      "ko": "중급",
+      "ko_original": "중급",
+      "vi": "trung cấp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2077,
+        "number": 2903,
+        "original_values": {
+          "STT": 2903,
+          "Từ vựng": "중급",
+          "Nghĩa tiếng Việt": "trung cấp",
+          "Cụm từ": "중급 수준",
+          "Dịch nghĩa": "tầng lớp trung lưu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중급 수준",
+      "phrase_vi": "tầng lớp trung lưu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2904",
+      "ko": "중단",
+      "ko_original": "중단04",
+      "vi": "đình chỉ, ngừng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2078,
+        "number": 2904,
+        "original_values": {
+          "STT": 2904,
+          "Từ vựng": "중단04",
+          "Nghĩa tiếng Việt": "đình chỉ, ngừng",
+          "Cụm từ": "운행 중단",
+          "Dịch nghĩa": "ngừng vận hành"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "운행 중단",
+      "phrase_vi": "ngừng vận hành",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2905",
+      "ko": "중독",
+      "ko_original": "중독01",
+      "vi": "sự ngộ độc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2079,
+        "number": 2905,
+        "original_values": {
+          "STT": 2905,
+          "Từ vựng": "중독01",
+          "Nghĩa tiếng Việt": "sự ngộ độc",
+          "Cụm từ": "중독을 일으키다",
+          "Dịch nghĩa": "nó làm cho bạn nghiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중독을 일으키다",
+      "phrase_vi": "nó làm cho bạn nghiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2906",
+      "ko": "중반",
+      "ko_original": "중반03",
+      "vi": "giữa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2080,
+        "number": 2906,
+        "original_values": {
+          "STT": 2906,
+          "Từ vựng": "중반03",
+          "Nghĩa tiếng Việt": "giữa",
+          "Cụm từ": "중반에 들어서다",
+          "Dịch nghĩa": "ở giữa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중반에 들어서다",
+      "phrase_vi": "ở giữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2907",
+      "ko": "중부",
+      "ko_original": "중부03",
+      "vi": "Trung bộ, miền Trung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2081,
+        "number": 2907,
+        "original_values": {
+          "STT": 2907,
+          "Từ vựng": "중부03",
+          "Nghĩa tiếng Việt": "Trung bộ, miền Trung",
+          "Cụm từ": "중부 지방",
+          "Dịch nghĩa": "tỉnh trung ương"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중부 지방",
+      "phrase_vi": "tỉnh trung ương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2908",
+      "ko": "중소기업",
+      "ko_original": "중소기업",
+      "vi": "doanh nghiệp vừa và nhỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2082,
+        "number": 2908,
+        "original_values": {
+          "STT": 2908,
+          "Từ vựng": "중소기업",
+          "Nghĩa tiếng Việt": "doanh nghiệp vừa và nhỏ",
+          "Cụm từ": "중소기업에 취직하다",
+          "Dịch nghĩa": "làm việc cho một doanh nghiệp vừa và nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중소기업에 취직하다",
+      "phrase_vi": "làm việc cho một doanh nghiệp vừa và nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

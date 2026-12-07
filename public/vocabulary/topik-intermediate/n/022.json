@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-022",
+  "items": [
+    {
+      "id": "topik-intermediate-1355",
+      "ko": "동기",
+      "ko_original": "동기06",
+      "vi": "động cơ, lý do",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 529,
+        "number": 1355,
+        "original_values": {
+          "STT": 1355,
+          "Từ vựng": "동기06",
+          "Nghĩa tiếng Việt": "động cơ, lý do",
+          "Cụm từ": "동기를 유발하다",
+          "Dịch nghĩa": "nó tạo ra động lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동기를 유발하다",
+      "phrase_vi": "nó tạo ra động lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1356",
+      "ko": "동남아",
+      "ko_original": "동남아",
+      "vi": "Đông Nam Á",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 530,
+        "number": 1356,
+        "original_values": {
+          "STT": 1356,
+          "Từ vựng": "동남아",
+          "Nghĩa tiếng Việt": "Đông Nam Á",
+          "Cụm từ": "동남아 지역",
+          "Dịch nghĩa": "Đông Nam Á"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동남아 지역",
+      "phrase_vi": "Đông Nam Á",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1357",
+      "ko": "동료",
+      "ko_original": "동료",
+      "vi": "đồng liêu, đồng nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 531,
+        "number": 1357,
+        "original_values": {
+          "STT": 1357,
+          "Từ vựng": "동료",
+          "Nghĩa tiếng Việt": "đồng liêu, đồng nghiệp",
+          "Cụm từ": "직장 동료",
+          "Dịch nghĩa": "đồng nghiệp của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "직장 동료",
+      "phrase_vi": "đồng nghiệp của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1358",
+      "ko": "동부",
+      "ko_original": "동부05",
+      "vi": "miền Đông, phía Đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 532,
+        "number": 1358,
+        "original_values": {
+          "STT": 1358,
+          "Từ vựng": "동부05",
+          "Nghĩa tiếng Việt": "miền Đông, phía Đông",
+          "Cụm từ": "동부 유럽",
+          "Dịch nghĩa": "Đông Âu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동부 유럽",
+      "phrase_vi": "Đông Âu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1359",
+      "ko": "동서남북",
+      "ko_original": "동서남북",
+      "vi": "Đông Tây Nam Bắc, mọi hướng, mọi nơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 533,
+        "number": 1359,
+        "original_values": {
+          "STT": 1359,
+          "Từ vựng": "동서남북",
+          "Nghĩa tiếng Việt": "Đông Tây Nam Bắc, mọi hướng, mọi nơi",
+          "Cụm từ": "동서남북으로 찾다",
+          "Dịch nghĩa": "tìm anh ở Đông Nam"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동서남북으로 찾다",
+      "phrase_vi": "tìm anh ở Đông Nam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1360",
+      "ko": "동아리",
+      "ko_original": "동아리02",
+      "vi": "hội, nhóm, câu lạc bộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 534,
+        "number": 1360,
+        "original_values": {
+          "STT": 1360,
+          "Từ vựng": "동아리02",
+          "Nghĩa tiếng Việt": "hội, nhóm, câu lạc bộ",
+          "Cụm từ": "동아리에 가입하다",
+          "Dịch nghĩa": "gia nhập hội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동아리에 가입하다",
+      "phrase_vi": "gia nhập hội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1361",
+      "ko": "동양",
+      "ko_original": "동양03",
+      "vi": "phương Đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 535,
+        "number": 1361,
+        "original_values": {
+          "STT": 1361,
+          "Từ vựng": "동양03",
+          "Nghĩa tiếng Việt": "phương Đông",
+          "Cụm từ": "동양 사상",
+          "Dịch nghĩa": "tư tưởng phương Đông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동양 사상",
+      "phrase_vi": "tư tưởng phương Đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1362",
+      "ko": "동양인",
+      "ko_original": "동양인",
+      "vi": "người phương Đông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 536,
+        "number": 1362,
+        "original_values": {
+          "STT": 1362,
+          "Từ vựng": "동양인",
+          "Nghĩa tiếng Việt": "người phương Đông",
+          "Cụm từ": "동양인을 만나다",
+          "Dịch nghĩa": "gặp người phương Đông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동양인을 만나다",
+      "phrase_vi": "gặp người phương Đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1363",
+      "ko": "동영상",
+      "ko_original": "동영상",
+      "vi": "video, đoạn phim",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 537,
+        "number": 1363,
+        "original_values": {
+          "STT": 1363,
+          "Từ vựng": "동영상",
+          "Nghĩa tiếng Việt": "video, đoạn phim",
+          "Cụm từ": "동영상을 보다",
+          "Dịch nghĩa": "xem video"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동영상을 보다",
+      "phrase_vi": "xem video",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1364",
+      "ko": "동요",
+      "ko_original": "동요02",
+      "vi": "đồng dao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 538,
+        "number": 1364,
+        "original_values": {
+          "STT": 1364,
+          "Từ vựng": "동요02",
+          "Nghĩa tiếng Việt": "đồng dao",
+          "Cụm từ": "동요를 부르다",
+          "Dịch nghĩa": "gọi cho phương Đông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동요를 부르다",
+      "phrase_vi": "gọi cho phương Đông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1365",
+      "ko": "동의",
+      "ko_original": "동의02",
+      "vi": "sự đồng ý, sự tán thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 539,
+        "number": 1365,
+        "original_values": {
+          "STT": 1365,
+          "Từ vựng": "동의02",
+          "Nghĩa tiếng Việt": "sự đồng ý, sự tán thành",
+          "Cụm từ": "동의를 구하다",
+          "Dịch nghĩa": "xin sự đồng ý của anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동의를 구하다",
+      "phrase_vi": "xin sự đồng ý của anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1366",
+      "ko": "동일",
+      "ko_original": "동일02",
+      "vi": "sự đồng nhất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 540,
+        "number": 1366,
+        "original_values": {
+          "STT": 1366,
+          "Từ vựng": "동일02",
+          "Nghĩa tiếng Việt": "sự đồng nhất",
+          "Cụm từ": "동일 조건",
+          "Dịch nghĩa": "điều kiện tương tự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동일 조건",
+      "phrase_vi": "điều kiện tương tự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1367",
+      "ko": "동작",
+      "ko_original": "동작03",
+      "vi": "động tác",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 541,
+        "number": 1367,
+        "original_values": {
+          "STT": 1367,
+          "Từ vựng": "동작03",
+          "Nghĩa tiếng Việt": "động tác",
+          "Cụm từ": "동작이 느리다",
+          "Dịch nghĩa": "hành động chậm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동작이 느리다",
+      "phrase_vi": "hành động chậm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1368",
+      "ko": "동창",
+      "ko_original": "동창01",
+      "vi": "bạn cùng khóa, bạn cùng trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 542,
+        "number": 1368,
+        "original_values": {
+          "STT": 1368,
+          "Từ vựng": "동창01",
+          "Nghĩa tiếng Việt": "bạn cùng khóa, bạn cùng trường",
+          "Cụm từ": "동창을 만나다",
+          "Dịch nghĩa": "gặp bạn cùng khóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동창을 만나다",
+      "phrase_vi": "gặp bạn cùng khóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1369",
+      "ko": "동창회",
+      "ko_original": "동창회",
+      "vi": "hội cựu học sinh, buổi họp mặt bạn học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 543,
+        "number": 1369,
+        "original_values": {
+          "STT": 1369,
+          "Từ vựng": "동창회",
+          "Nghĩa tiếng Việt": "hội cựu học sinh, buổi họp mặt bạn học",
+          "Cụm từ": "초등학교 동창회",
+          "Dịch nghĩa": "buổi họp mặt bạn học tiểu học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "초등학교 동창회",
+      "phrase_vi": "buổi họp mặt bạn học tiểu học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1370",
+      "ko": "동포",
+      "ko_original": "동포02",
+      "vi": "kiều bào, đồng bào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 544,
+        "number": 1370,
+        "original_values": {
+          "STT": 1370,
+          "Từ vựng": "동포02",
+          "Nghĩa tiếng Việt": "kiều bào, đồng bào",
+          "Cụm từ": "재미 동포",
+          "Dịch nghĩa": "kiều bào Hàn Quốc tại Mỹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "재미 동포",
+      "phrase_vi": "kiều bào Hàn Quốc tại Mỹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1371",
+      "ko": "동호회",
+      "ko_original": "동호회",
+      "vi": "hội người cùng sở thích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 545,
+        "number": 1371,
+        "original_values": {
+          "STT": 1371,
+          "Từ vựng": "동호회",
+          "Nghĩa tiếng Việt": "hội người cùng sở thích",
+          "Cụm từ": "동호회에 가입하다",
+          "Dịch nghĩa": "gia nhập hội người cùng sở thích"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동호회에 가입하다",
+      "phrase_vi": "gia nhập hội người cùng sở thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1372",
+      "ko": "동화",
+      "ko_original": "동화07",
+      "vi": "đồng thoại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 546,
+        "number": 1372,
+        "original_values": {
+          "STT": 1372,
+          "Từ vựng": "동화07",
+          "Nghĩa tiếng Việt": "đồng thoại",
+          "Cụm từ": "동화를 읽다",
+          "Dịch nghĩa": "đọc đồng thoại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동화를 읽다",
+      "phrase_vi": "đọc đồng thoại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1373",
+      "ko": "동화책",
+      "ko_original": "동화책",
+      "vi": "truyện thiếu nhi, truyện tranh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 547,
+        "number": 1373,
+        "original_values": {
+          "STT": 1373,
+          "Từ vựng": "동화책",
+          "Nghĩa tiếng Việt": "truyện thiếu nhi, truyện tranh",
+          "Cụm từ": "동화책을 읽다",
+          "Dịch nghĩa": "đọc truyện thiếu nhi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "동화책을 읽다",
+      "phrase_vi": "đọc truyện thiếu nhi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1374",
+      "ko": "되풀이",
+      "ko_original": "되풀이01",
+      "vi": "lặp lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 548,
+        "number": 1374,
+        "original_values": {
+          "STT": 1374,
+          "Từ vựng": "되풀이01",
+          "Nghĩa tiếng Việt": "lặp lại",
+          "Cụm từ": "되풀이가 되다",
+          "Dịch nghĩa": "lặp lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "되풀이가 되다",
+      "phrase_vi": "lặp lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1375",
+      "ko": "두께",
+      "ko_original": "두께01",
+      "vi": "bề dày, độ dày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 549,
+        "number": 1375,
+        "original_values": {
+          "STT": 1375,
+          "Từ vựng": "두께01",
+          "Nghĩa tiếng Việt": "bề dày, độ dày",
+          "Cụm từ": "두께가 얇다",
+          "Dịch nghĩa": "độ dày rất mỏng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "두께가 얇다",
+      "phrase_vi": "độ dày rất mỏng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1376",
+      "ko": "두뇌",
+      "ko_original": "두뇌",
+      "vi": "bộ não",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 550,
+        "number": 1376,
+        "original_values": {
+          "STT": 1376,
+          "Từ vựng": "두뇌",
+          "Nghĩa tiếng Việt": "bộ não",
+          "Cụm từ": "두뇌 발달",
+          "Dịch nghĩa": "phát triển não bộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "두뇌 발달",
+      "phrase_vi": "phát triển não bộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1377",
+      "ko": "두려움",
+      "ko_original": "두려움",
+      "vi": "sự sợ hãi, sự lo sợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 551,
+        "number": 1377,
+        "original_values": {
+          "STT": 1377,
+          "Từ vựng": "두려움",
+          "Nghĩa tiếng Việt": "sự sợ hãi, sự lo sợ",
+          "Cụm từ": "두려움을 극복하다",
+          "Dịch nghĩa": "hãy vượt qua nỗi sợ hãi của mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "두려움을 극복하다",
+      "phrase_vi": "hãy vượt qua nỗi sợ hãi của mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1378",
+      "ko": "두통약",
+      "ko_original": "두통약",
+      "vi": "thuốc đau đầu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 552,
+        "number": 1378,
+        "original_values": {
+          "STT": 1378,
+          "Từ vựng": "두통약",
+          "Nghĩa tiếng Việt": "thuốc đau đầu",
+          "Cụm từ": "두통약을 복용하다",
+          "Dịch nghĩa": "dùng thuốc đau đầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "두통약을 복용하다",
+      "phrase_vi": "dùng thuốc đau đầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1379",
+      "ko": "둘레",
+      "ko_original": "둘레",
+      "vi": "chu vi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 553,
+        "number": 1379,
+        "original_values": {
+          "STT": 1379,
+          "Từ vựng": "둘레",
+          "Nghĩa tiếng Việt": "chu vi",
+          "Cụm từ": "둘레를 재다",
+          "Dịch nghĩa": "đo chu vi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "둘레를 재다",
+      "phrase_vi": "đo chu vi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

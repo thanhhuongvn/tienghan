@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-039",
+  "items": [
+    {
+      "id": "topik-intermediate-1781",
+      "ko": "불법",
+      "ko_original": "불법01",
+      "vi": "sự phi pháp, sự phạm luật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 955,
+        "number": 1781,
+        "original_values": {
+          "STT": 1781,
+          "Từ vựng": "불법01",
+          "Nghĩa tiếng Việt": "sự phi pháp, sự phạm luật",
+          "Cụm từ": "불법 주차",
+          "Dịch nghĩa": "đỗ xe bất hợp pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불법 주차",
+      "phrase_vi": "đỗ xe bất hợp pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1782",
+      "ko": "불빛",
+      "ko_original": "불빛",
+      "vi": "ánh lửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 956,
+        "number": 1782,
+        "original_values": {
+          "STT": 1782,
+          "Từ vựng": "불빛",
+          "Nghĩa tiếng Việt": "ánh lửa",
+          "Cụm từ": "불빛이 비치다",
+          "Dịch nghĩa": "đèn đang bật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불빛이 비치다",
+      "phrase_vi": "đèn đang bật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1783",
+      "ko": "불어",
+      "ko_original": "불어03",
+      "vi": "tiếng Pháp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 957,
+        "number": 1783,
+        "original_values": {
+          "STT": 1783,
+          "Từ vựng": "불어03",
+          "Nghĩa tiếng Việt": "tiếng Pháp",
+          "Cụm từ": "불어로 말하다",
+          "Dịch nghĩa": "anh nói tiếng Pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불어로 말하다",
+      "phrase_vi": "anh nói tiếng Pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1784",
+      "ko": "불완전",
+      "ko_original": "불완전",
+      "vi": "sự chưa hoàn hảo, sự khiếm khuyết, sự thiếu sót",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 958,
+        "number": 1784,
+        "original_values": {
+          "STT": 1784,
+          "Từ vựng": "불완전",
+          "Nghĩa tiếng Việt": "sự chưa hoàn hảo, sự khiếm khuyết, sự thiếu sót",
+          "Cụm từ": "불완전 동사",
+          "Dịch nghĩa": "các động từ không hoàn hảo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불완전 동사",
+      "phrase_vi": "các động từ không hoàn hảo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1785",
+      "ko": "불이익",
+      "ko_original": "불이익",
+      "vi": "bất lợi, thiệt thòi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 959,
+        "number": 1785,
+        "original_values": {
+          "STT": 1785,
+          "Từ vựng": "불이익",
+          "Nghĩa tiếng Việt": "bất lợi, thiệt thòi",
+          "Cụm từ": "불이익을 당하다",
+          "Dịch nghĩa": "chịu thiệt thòi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불이익을 당하다",
+      "phrase_vi": "chịu thiệt thòi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1786",
+      "ko": "불충분",
+      "ko_original": "불충분",
+      "vi": "sự thiếu, sự chưa tới nơi tới chốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 960,
+        "number": 1786,
+        "original_values": {
+          "STT": 1786,
+          "Từ vựng": "불충분",
+          "Nghĩa tiếng Việt": "sự thiếu, sự chưa tới nơi tới chốn",
+          "Cụm từ": "서류 불충분",
+          "Dịch nghĩa": "không đủ giấy tờ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "서류 불충분",
+      "phrase_vi": "không đủ giấy tờ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1787",
+      "ko": "불친절",
+      "ko_original": "불친절",
+      "vi": "sự không thân thiện, sự lạnh lùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 961,
+        "number": 1787,
+        "original_values": {
+          "STT": 1787,
+          "Từ vựng": "불친절",
+          "Nghĩa tiếng Việt": "sự không thân thiện, sự lạnh lùng",
+          "Cụm từ": "불친절 사례",
+          "Dịch nghĩa": "các trường hợp không thân thiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불친절 사례",
+      "phrase_vi": "các trường hợp không thân thiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1788",
+      "ko": "불쾌",
+      "ko_original": "불쾌",
+      "vi": "sự bực mình, sự khó chịu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 962,
+        "number": 1788,
+        "original_values": {
+          "STT": 1788,
+          "Từ vựng": "불쾌",
+          "Nghĩa tiếng Việt": "sự bực mình, sự khó chịu",
+          "Cụm từ": "불쾌를 느끼다",
+          "Dịch nghĩa": "cảm thấy khó chịu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불쾌를 느끼다",
+      "phrase_vi": "cảm thấy khó chịu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1789",
+      "ko": "불평",
+      "ko_original": "불평01",
+      "vi": "lời phàn nàn, sự bất bình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 963,
+        "number": 1789,
+        "original_values": {
+          "STT": 1789,
+          "Từ vựng": "불평01",
+          "Nghĩa tiếng Việt": "lời phàn nàn, sự bất bình",
+          "Cụm từ": "불평을 늘어놓다",
+          "Dịch nghĩa": "phàn nàn một tràng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불평을 늘어놓다",
+      "phrase_vi": "phàn nàn một tràng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1790",
+      "ko": "불평등",
+      "ko_original": "불평등",
+      "vi": "sự bất bình đẳng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 964,
+        "number": 1790,
+        "original_values": {
+          "STT": 1790,
+          "Từ vựng": "불평등",
+          "Nghĩa tiếng Việt": "sự bất bình đẳng",
+          "Cụm từ": "불평등을 낳다",
+          "Dịch nghĩa": "nó tạo ra bất bình đẳng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불평등을 낳다",
+      "phrase_vi": "nó tạo ra bất bình đẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1791",
+      "ko": "불필요",
+      "ko_original": "불필요",
+      "vi": "sự không cần thiết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 965,
+        "number": 1791,
+        "original_values": {
+          "STT": 1791,
+          "Từ vựng": "불필요",
+          "Nghĩa tiếng Việt": "sự không cần thiết",
+          "Cụm từ": "검사 불필요",
+          "Dịch nghĩa": "không cần kiểm tra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "검사 불필요",
+      "phrase_vi": "không cần kiểm tra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1792",
+      "ko": "불행",
+      "ko_original": "불행",
+      "vi": "sự bất hạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 966,
+        "number": 1792,
+        "original_values": {
+          "STT": 1792,
+          "Từ vựng": "불행",
+          "Nghĩa tiếng Việt": "sự bất hạnh",
+          "Cụm từ": "불행을 느끼다",
+          "Dịch nghĩa": "cảm thấy bất hạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불행을 느끼다",
+      "phrase_vi": "cảm thấy bất hạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1793",
+      "ko": "불확실",
+      "ko_original": "불확실",
+      "vi": "sự không chắc chắn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 967,
+        "number": 1793,
+        "original_values": {
+          "STT": 1793,
+          "Từ vựng": "불확실",
+          "Nghĩa tiếng Việt": "sự không chắc chắn",
+          "Cụm từ": "불확실 상태",
+          "Dịch nghĩa": "không chắc chắn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불확실 상태",
+      "phrase_vi": "không chắc chắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1794",
+      "ko": "뷔페",
+      "ko_original": "뷔페",
+      "vi": "quán ăn tự chọn, nhà hàng tự chọn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 968,
+        "number": 1794,
+        "original_values": {
+          "STT": 1794,
+          "Từ vựng": "뷔페",
+          "Nghĩa tiếng Việt": "quán ăn tự chọn, nhà hàng tự chọn",
+          "Cụm từ": "뷔페에서 밥을 먹다",
+          "Dịch nghĩa": "ăn tại quán buffet"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뷔페에서 밥을 먹다",
+      "phrase_vi": "ăn tại quán buffet",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1795",
+      "ko": "비결",
+      "ko_original": "비결03",
+      "vi": "bí quyết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 969,
+        "number": 1795,
+        "original_values": {
+          "STT": 1795,
+          "Từ vựng": "비결03",
+          "Nghĩa tiếng Việt": "bí quyết",
+          "Cụm từ": "비결을 공개하다",
+          "Dịch nghĩa": "tiết lộ bí quyết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비결을 공개하다",
+      "phrase_vi": "tiết lộ bí quyết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1796",
+      "ko": "비극",
+      "ko_original": "비극",
+      "vi": "bi kịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 970,
+        "number": 1796,
+        "original_values": {
+          "STT": 1796,
+          "Từ vựng": "비극",
+          "Nghĩa tiếng Việt": "bi kịch",
+          "Cụm từ": "비극이 일어나다",
+          "Dịch nghĩa": "một thảm họa xảy ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비극이 일어나다",
+      "phrase_vi": "một thảm họa xảy ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1797",
+      "ko": "비난",
+      "ko_original": "비난",
+      "vi": "sự phê bình, sự chỉ trích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 971,
+        "number": 1797,
+        "original_values": {
+          "STT": 1797,
+          "Từ vựng": "비난",
+          "Nghĩa tiếng Việt": "sự phê bình, sự chỉ trích",
+          "Cụm từ": "비난을 받다",
+          "Dịch nghĩa": "nhận phê bình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비난을 받다",
+      "phrase_vi": "nhận phê bình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1798",
+      "ko": "비닐",
+      "ko_original": "비닐",
+      "vi": "vinyl",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 972,
+        "number": 1798,
+        "original_values": {
+          "STT": 1798,
+          "Từ vựng": "비닐",
+          "Nghĩa tiếng Việt": "vinyl",
+          "Cụm từ": "비닐로 싸다",
+          "Dịch nghĩa": "nó trong vinyl"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비닐로 싸다",
+      "phrase_vi": "nó trong vinyl",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1799",
+      "ko": "비만",
+      "ko_original": "비만01",
+      "vi": "béo phì",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 973,
+        "number": 1799,
+        "original_values": {
+          "STT": 1799,
+          "Từ vựng": "비만01",
+          "Nghĩa tiếng Việt": "béo phì",
+          "Cụm từ": "비만을 치료하다",
+          "Dịch nghĩa": "điều trị béo phì"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비만을 치료하다",
+      "phrase_vi": "điều trị béo phì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1800",
+      "ko": "비명",
+      "ko_original": "비명02",
+      "vi": "tiếng thét, tiếng la, tiếng hét",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 974,
+        "number": 1800,
+        "original_values": {
+          "STT": 1800,
+          "Từ vựng": "비명02",
+          "Nghĩa tiếng Việt": "tiếng thét, tiếng la, tiếng hét",
+          "Cụm từ": "비명을 지르다",
+          "Dịch nghĩa": "cứ hét lên đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비명을 지르다",
+      "phrase_vi": "cứ hét lên đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1801",
+      "ko": "비밀번호",
+      "ko_original": "비밀번호",
+      "vi": "mật mã",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 975,
+        "number": 1801,
+        "original_values": {
+          "STT": 1801,
+          "Từ vựng": "비밀번호",
+          "Nghĩa tiếng Việt": "mật mã",
+          "Cụm từ": "비밀번호를 누르다",
+          "Dịch nghĩa": "ấn mật mã"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비밀번호를 누르다",
+      "phrase_vi": "ấn mật mã",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1802",
+      "ko": "비바람",
+      "ko_original": "비바람",
+      "vi": "mưa gió, mưa bão",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 976,
+        "number": 1802,
+        "original_values": {
+          "STT": 1802,
+          "Từ vựng": "비바람",
+          "Nghĩa tiếng Việt": "mưa gió, mưa bão",
+          "Cụm từ": "비바람이 치다",
+          "Dịch nghĩa": "gió đang thổi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비바람이 치다",
+      "phrase_vi": "gió đang thổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1803",
+      "ko": "비법",
+      "ko_original": "비법02",
+      "vi": "bí kíp, phương pháp bí truyền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 977,
+        "number": 1803,
+        "original_values": {
+          "STT": 1803,
+          "Từ vựng": "비법02",
+          "Nghĩa tiếng Việt": "bí kíp, phương pháp bí truyền",
+          "Cụm từ": "비법을 알려 주다",
+          "Dịch nghĩa": "cho anh biết điều gì là bất hợp pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비법을 알려 주다",
+      "phrase_vi": "cho anh biết điều gì là bất hợp pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1804",
+      "ko": "비상",
+      "ko_original": "비상01",
+      "vi": "sự khẩn cấp, sự gấp rút, lệnh khẩn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 978,
+        "number": 1804,
+        "original_values": {
+          "STT": 1804,
+          "Từ vựng": "비상01",
+          "Nghĩa tiếng Việt": "sự khẩn cấp, sự gấp rút, lệnh khẩn",
+          "Cụm từ": "비상 대책",
+          "Dịch nghĩa": "trả lời khẩn cấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비상 대책",
+      "phrase_vi": "trả lời khẩn cấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1805",
+      "ko": "비상구",
+      "ko_original": "비상구",
+      "vi": "lối thoát hiểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 979,
+        "number": 1805,
+        "original_values": {
+          "STT": 1805,
+          "Từ vựng": "비상구",
+          "Nghĩa tiếng Việt": "lối thoát hiểm",
+          "Cụm từ": "비상구로 대피하다",
+          "Dịch nghĩa": "sơ tán qua lối thoát hiểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비상구로 대피하다",
+      "phrase_vi": "sơ tán qua lối thoát hiểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

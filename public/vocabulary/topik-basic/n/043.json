@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-043",
+  "items": [
+    {
+      "id": "topik-basic-1517",
+      "ko": "한잔",
+      "ko_original": "한잔",
+      "vi": "một ly, một chén",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1088,
+        "number": 1517,
+        "original_values": {
+          "STT": 1517,
+          "Từ vựng": "한잔",
+          "Nghĩa tiếng Việt": "một ly, một chén",
+          "Cụm từ": "한잔하다",
+          "Dịch nghĩa": "uống một ly"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한잔하다",
+      "phrase_vi": "uống một ly",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1518",
+      "ko": "한턱",
+      "ko_original": "한턱",
+      "vi": "chầu đãi, bữa khao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1089,
+        "number": 1518,
+        "original_values": {
+          "STT": 1518,
+          "Từ vựng": "한턱",
+          "Nghĩa tiếng Việt": "chầu đãi, bữa khao",
+          "Cụm từ": "한턱을 내다",
+          "Dịch nghĩa": "khao một bữa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "한턱을 내다",
+      "phrase_vi": "khao một bữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1519",
+      "ko": "할머니",
+      "ko_original": "할머니",
+      "vi": "bà",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1090,
+        "number": 1519,
+        "original_values": {
+          "STT": 1519,
+          "Từ vựng": "할머니",
+          "Nghĩa tiếng Việt": "bà",
+          "Cụm từ": "할머니를 찾아뵙다",
+          "Dịch nghĩa": "thăm bà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "할머니를 찾아뵙다",
+      "phrase_vi": "thăm bà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1520",
+      "ko": "할아버지",
+      "ko_original": "할아버지",
+      "vi": "ông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1091,
+        "number": 1520,
+        "original_values": {
+          "STT": 1520,
+          "Từ vựng": "할아버지",
+          "Nghĩa tiếng Việt": "ông",
+          "Cụm từ": "할아버지를 찾아뵙다",
+          "Dịch nghĩa": "thăm ông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "할아버지를 찾아뵙다",
+      "phrase_vi": "thăm ông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1521",
+      "ko": "할인",
+      "ko_original": "할인01",
+      "vi": "giảm giá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1092,
+        "number": 1521,
+        "original_values": {
+          "STT": 1521,
+          "Từ vựng": "할인01",
+          "Nghĩa tiếng Việt": "giảm giá",
+          "Cụm từ": "할인 가격",
+          "Dịch nghĩa": "giá giảm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "할인 가격",
+      "phrase_vi": "giá giảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1522",
+      "ko": "항공",
+      "ko_original": "항공",
+      "vi": "hàng không",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1093,
+        "number": 1522,
+        "original_values": {
+          "STT": 1522,
+          "Từ vựng": "항공",
+          "Nghĩa tiếng Việt": "hàng không",
+          "Cụm từ": "항공 운항",
+          "Dịch nghĩa": "hoạt động vận tải hàng không"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "항공 운항",
+      "phrase_vi": "hoạt động vận tải hàng không",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1523",
+      "ko": "항공권",
+      "ko_original": "항공권",
+      "vi": "vé máy bay",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1094,
+        "number": 1523,
+        "original_values": {
+          "STT": 1523,
+          "Từ vựng": "항공권",
+          "Nghĩa tiếng Việt": "vé máy bay",
+          "Cụm từ": "항공권을 예약하다",
+          "Dịch nghĩa": "đặt vé máy bay"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "항공권을 예약하다",
+      "phrase_vi": "đặt vé máy bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1524",
+      "ko": "해",
+      "ko_original": "해01",
+      "vi": "mặt trời",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1095,
+        "number": 1524,
+        "original_values": {
+          "STT": 1524,
+          "Từ vựng": "해01",
+          "Nghĩa tiếng Việt": "mặt trời",
+          "Cụm từ": "해가 뜨다",
+          "Dịch nghĩa": "mặt trời mọc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "해가 뜨다",
+      "phrase_vi": "mặt trời mọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1525",
+      "ko": "해외",
+      "ko_original": "해외",
+      "vi": "hải ngoại, nước ngoài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1096,
+        "number": 1525,
+        "original_values": {
+          "STT": 1525,
+          "Từ vựng": "해외",
+          "Nghĩa tiếng Việt": "hải ngoại, nước ngoài",
+          "Cụm từ": "해외에 수출하다",
+          "Dịch nghĩa": "xuất khẩu ra nước ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "해외에 수출하다",
+      "phrase_vi": "xuất khẩu ra nước ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1526",
+      "ko": "해외여행",
+      "ko_original": "해외여행",
+      "vi": "du lịch nước ngoài",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1097,
+        "number": 1526,
+        "original_values": {
+          "STT": 1526,
+          "Từ vựng": "해외여행",
+          "Nghĩa tiếng Việt": "du lịch nước ngoài",
+          "Cụm từ": "해외여행을 가다",
+          "Dịch nghĩa": "đi du lịch nước ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "해외여행을 가다",
+      "phrase_vi": "đi du lịch nước ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1527",
+      "ko": "햄버거",
+      "ko_original": "햄버거",
+      "vi": "hamburger",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1098,
+        "number": 1527,
+        "original_values": {
+          "STT": 1527,
+          "Từ vựng": "햄버거",
+          "Nghĩa tiếng Việt": "hamburger",
+          "Cụm từ": "햄버거를 먹다",
+          "Dịch nghĩa": "ăn hamburger"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "햄버거를 먹다",
+      "phrase_vi": "ăn hamburger",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1528",
+      "ko": "햇빛",
+      "ko_original": "햇빛",
+      "vi": "ánh nắng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1099,
+        "number": 1528,
+        "original_values": {
+          "STT": 1528,
+          "Từ vựng": "햇빛",
+          "Nghĩa tiếng Việt": "ánh nắng",
+          "Cụm từ": "햇빛이 비치다",
+          "Dịch nghĩa": "ánh nắng chiếu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "햇빛이 비치다",
+      "phrase_vi": "ánh nắng chiếu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1529",
+      "ko": "행동",
+      "ko_original": "행동",
+      "vi": "hành động",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1100,
+        "number": 1529,
+        "original_values": {
+          "STT": 1529,
+          "Từ vựng": "행동",
+          "Nghĩa tiếng Việt": "hành động",
+          "Cụm từ": "행동에 옮기다",
+          "Dịch nghĩa": "biến thành hành động"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "행동에 옮기다",
+      "phrase_vi": "biến thành hành động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1530",
+      "ko": "행복",
+      "ko_original": "행복02",
+      "vi": "hạnh phúc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1101,
+        "number": 1530,
+        "original_values": {
+          "STT": 1530,
+          "Từ vựng": "행복02",
+          "Nghĩa tiếng Việt": "hạnh phúc",
+          "Cụm từ": "행복을 빌다",
+          "Dịch nghĩa": "cầu chúc hạnh phúc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "행복을 빌다",
+      "phrase_vi": "cầu chúc hạnh phúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1531",
+      "ko": "행사",
+      "ko_original": "행사01",
+      "vi": "sự kiện",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1102,
+        "number": 1531,
+        "original_values": {
+          "STT": 1531,
+          "Từ vựng": "행사01",
+          "Nghĩa tiếng Việt": "sự kiện",
+          "Cụm từ": "행사에 참여하다",
+          "Dịch nghĩa": "tham gia sự kiện"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "행사에 참여하다",
+      "phrase_vi": "tham gia sự kiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1532",
+      "ko": "허리",
+      "ko_original": "허리01",
+      "vi": "eo, thắt lưng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1103,
+        "number": 1532,
+        "original_values": {
+          "STT": 1532,
+          "Từ vựng": "허리01",
+          "Nghĩa tiếng Việt": "eo, thắt lưng",
+          "Cụm từ": "허리가 아프다",
+          "Dịch nghĩa": "đau thắt lưng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "허리가 아프다",
+      "phrase_vi": "đau thắt lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1533",
+      "ko": "헬스클럽",
+      "ko_original": "헬스클럽",
+      "vi": "phòng tập thể hình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1104,
+        "number": 1533,
+        "original_values": {
+          "STT": 1533,
+          "Từ vựng": "헬스클럽",
+          "Nghĩa tiếng Việt": "phòng tập thể hình",
+          "Cụm từ": "헬스클럽에서 운동하다",
+          "Dịch nghĩa": "tập thể dục tại phòng tập thể hình"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "헬스클럽에서 운동하다",
+      "phrase_vi": "tập thể dục tại phòng tập thể hình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1534",
+      "ko": "혀",
+      "ko_original": "혀01",
+      "vi": "lưỡi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1105,
+        "number": 1534,
+        "original_values": {
+          "STT": 1534,
+          "Từ vựng": "혀01",
+          "Nghĩa tiếng Việt": "lưỡi",
+          "Cụm từ": "혀를 내밀다",
+          "Dịch nghĩa": "thè lưỡi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "혀를 내밀다",
+      "phrase_vi": "thè lưỡi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1535",
+      "ko": "현금",
+      "ko_original": "현금04",
+      "vi": "tiền mặt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1106,
+        "number": 1535,
+        "original_values": {
+          "STT": 1535,
+          "Từ vựng": "현금04",
+          "Nghĩa tiếng Việt": "tiền mặt",
+          "Cụm từ": "현금을 인출하다",
+          "Dịch nghĩa": "rút tiền mặt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "현금을 인출하다",
+      "phrase_vi": "rút tiền mặt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1536",
+      "ko": "형",
+      "ko_original": "형01",
+      "vi": "anh trai (nam gọi)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1107,
+        "number": 1536,
+        "original_values": {
+          "STT": 1536,
+          "Từ vựng": "형01",
+          "Nghĩa tiếng Việt": "anh trai (nam gọi)",
+          "Cụm từ": "친형",
+          "Dịch nghĩa": "anh ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "친형",
+      "phrase_vi": "anh ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1537",
+      "ko": "형제",
+      "ko_original": "형제01",
+      "vi": "anh em",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1108,
+        "number": 1537,
+        "original_values": {
+          "STT": 1537,
+          "Từ vựng": "형제01",
+          "Nghĩa tiếng Việt": "anh em",
+          "Cụm từ": "아들 삼 형제",
+          "Dịch nghĩa": "ba anh em trai"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아들 삼 형제",
+      "phrase_vi": "ba anh em trai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1538",
+      "ko": "호랑이",
+      "ko_original": "호랑이",
+      "vi": "hổ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1109,
+        "number": 1538,
+        "original_values": {
+          "STT": 1538,
+          "Từ vựng": "호랑이",
+          "Nghĩa tiếng Việt": "hổ",
+          "Cụm từ": "호랑이를 보다",
+          "Dịch nghĩa": "xem hổ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "호랑이를 보다",
+      "phrase_vi": "xem hổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1539",
+      "ko": "호수",
+      "ko_original": "호수07",
+      "vi": "hồ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1110,
+        "number": 1539,
+        "original_values": {
+          "STT": 1539,
+          "Từ vựng": "호수07",
+          "Nghĩa tiếng Việt": "hồ",
+          "Cụm từ": "호수가 맑다",
+          "Dịch nghĩa": "hồ nước trong"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "호수가 맑다",
+      "phrase_vi": "hồ nước trong",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1540",
+      "ko": "호텔",
+      "ko_original": "호텔",
+      "vi": "khách sạn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1111,
+        "number": 1540,
+        "original_values": {
+          "STT": 1540,
+          "Từ vựng": "호텔",
+          "Nghĩa tiếng Việt": "khách sạn",
+          "Cụm từ": "호텔에 묵다",
+          "Dịch nghĩa": "ở khách sạn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "호텔에 묵다",
+      "phrase_vi": "ở khách sạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1541",
+      "ko": "홍차",
+      "ko_original": "홍차",
+      "vi": "trà đen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1112,
+        "number": 1541,
+        "original_values": {
+          "STT": 1541,
+          "Từ vựng": "홍차",
+          "Nghĩa tiếng Việt": "trà đen",
+          "Cụm từ": "홍차를 마시다",
+          "Dịch nghĩa": "uống trà đen"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "홍차를 마시다",
+      "phrase_vi": "uống trà đen",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

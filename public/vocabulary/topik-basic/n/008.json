@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-008",
+  "items": [
+    {
+      "id": "topik-basic-612",
+      "ko": "내용",
+      "ko_original": "내용02",
+      "vi": "nội dung",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 183,
+        "number": 612,
+        "original_values": {
+          "STT": 612,
+          "Từ vựng": "내용02",
+          "Nghĩa tiếng Việt": "nội dung",
+          "Cụm từ": "수업 내용",
+          "Dịch nghĩa": "nội dung buổi học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "수업 내용",
+      "phrase_vi": "nội dung buổi học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-613",
+      "ko": "내일",
+      "ko_original": "내일",
+      "vi": "ngày mai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 184,
+        "number": 613,
+        "original_values": {
+          "STT": 613,
+          "Từ vựng": "내일",
+          "Nghĩa tiếng Việt": "ngày mai",
+          "Cụm từ": "내일로 미루다",
+          "Dịch nghĩa": "dời sang ngày mai"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "내일로 미루다",
+      "phrase_vi": "dời sang ngày mai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-614",
+      "ko": "냄비",
+      "ko_original": "냄비",
+      "vi": "nồi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 185,
+        "number": 614,
+        "original_values": {
+          "STT": 614,
+          "Từ vựng": "냄비",
+          "Nghĩa tiếng Việt": "nồi",
+          "Cụm từ": "냄비에 끓이다",
+          "Dịch nghĩa": "đun trong nồi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "냄비에 끓이다",
+      "phrase_vi": "đun trong nồi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-615",
+      "ko": "냄새",
+      "ko_original": "냄새",
+      "vi": "mùi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 186,
+        "number": 615,
+        "original_values": {
+          "STT": 615,
+          "Từ vựng": "냄새",
+          "Nghĩa tiếng Việt": "mùi",
+          "Cụm từ": "냄새를 맡다",
+          "Dịch nghĩa": "ngửi mùi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "냄새를 맡다",
+      "phrase_vi": "ngửi mùi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-616",
+      "ko": "냉면",
+      "ko_original": "냉면",
+      "vi": "mì lạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 187,
+        "number": 616,
+        "original_values": {
+          "STT": 616,
+          "Từ vựng": "냉면",
+          "Nghĩa tiếng Việt": "mì lạnh",
+          "Cụm từ": "냉면을 먹다",
+          "Dịch nghĩa": "ăn mì lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "냉면을 먹다",
+      "phrase_vi": "ăn mì lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-617",
+      "ko": "냉장고",
+      "ko_original": "냉장고",
+      "vi": "tủ lạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 188,
+        "number": 617,
+        "original_values": {
+          "STT": 617,
+          "Từ vựng": "냉장고",
+          "Nghĩa tiếng Việt": "tủ lạnh",
+          "Cụm từ": "냉장고에 넣다",
+          "Dịch nghĩa": "cho vào tủ lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "냉장고에 넣다",
+      "phrase_vi": "cho vào tủ lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-618",
+      "ko": "넥타이",
+      "ko_original": "넥타이",
+      "vi": "cà vạt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 189,
+        "number": 618,
+        "original_values": {
+          "STT": 618,
+          "Từ vựng": "넥타이",
+          "Nghĩa tiếng Việt": "cà vạt",
+          "Cụm từ": "넥타이를 매다",
+          "Dịch nghĩa": "thắt cà vạt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "넥타이를 매다",
+      "phrase_vi": "thắt cà vạt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-619",
+      "ko": "노란색",
+      "ko_original": "노란색",
+      "vi": "màu vàng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 190,
+        "number": 619,
+        "original_values": {
+          "STT": 619,
+          "Từ vựng": "노란색",
+          "Nghĩa tiếng Việt": "màu vàng",
+          "Cụm từ": "노란색 옷",
+          "Dịch nghĩa": "áo màu vàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "노란색 옷",
+      "phrase_vi": "áo màu vàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-620",
+      "ko": "노래",
+      "ko_original": "노래01",
+      "vi": "bài hát",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 191,
+        "number": 620,
+        "original_values": {
+          "STT": 620,
+          "Từ vựng": "노래01",
+          "Nghĩa tiếng Việt": "bài hát",
+          "Cụm từ": "노래를 부르다",
+          "Dịch nghĩa": "hát một bài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "노래를 부르다",
+      "phrase_vi": "hát một bài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-621",
+      "ko": "노래방",
+      "ko_original": "노래방",
+      "vi": "phòng karaoke",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 192,
+        "number": 621,
+        "original_values": {
+          "STT": 621,
+          "Từ vựng": "노래방",
+          "Nghĩa tiếng Việt": "phòng karaoke",
+          "Cụm từ": "노래방에 가다",
+          "Dịch nghĩa": "đi hát karaoke"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "노래방에 가다",
+      "phrase_vi": "đi hát karaoke",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-622",
+      "ko": "노력",
+      "ko_original": "노력01",
+      "vi": "sự nỗ lực",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 193,
+        "number": 622,
+        "original_values": {
+          "STT": 622,
+          "Từ vựng": "노력01",
+          "Nghĩa tiếng Việt": "sự nỗ lực",
+          "Cụm từ": "노력을 하다",
+          "Dịch nghĩa": "nỗ lực"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "노력을 하다",
+      "phrase_vi": "nỗ lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-623",
+      "ko": "노인",
+      "ko_original": "노인01",
+      "vi": "người cao tuổi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 194,
+        "number": 623,
+        "original_values": {
+          "STT": 623,
+          "Từ vựng": "노인01",
+          "Nghĩa tiếng Việt": "người cao tuổi",
+          "Cụm từ": "노인을 공경하다",
+          "Dịch nghĩa": "kính trọng người cao tuổi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "노인을 공경하다",
+      "phrase_vi": "kính trọng người cao tuổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-624",
+      "ko": "노트",
+      "ko_original": "노트02",
+      "vi": "vở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 195,
+        "number": 624,
+        "original_values": {
+          "STT": 624,
+          "Từ vựng": "노트02",
+          "Nghĩa tiếng Việt": "vở",
+          "Cụm từ": "노트에 쓰다",
+          "Dịch nghĩa": "viết vào vở"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "노트에 쓰다",
+      "phrase_vi": "viết vào vở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-625",
+      "ko": "녹색",
+      "ko_original": "녹색",
+      "vi": "màu xanh lá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 196,
+        "number": 625,
+        "original_values": {
+          "STT": 625,
+          "Từ vựng": "녹색",
+          "Nghĩa tiếng Việt": "màu xanh lá",
+          "Cụm từ": "녹색 가방",
+          "Dịch nghĩa": "túi màu xanh lá"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "녹색 가방",
+      "phrase_vi": "túi màu xanh lá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-626",
+      "ko": "녹차",
+      "ko_original": "녹차01",
+      "vi": "trà xanh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 197,
+        "number": 626,
+        "original_values": {
+          "STT": 626,
+          "Từ vựng": "녹차01",
+          "Nghĩa tiếng Việt": "trà xanh",
+          "Cụm từ": "녹차를 마시다",
+          "Dịch nghĩa": "uống trà xanh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "녹차를 마시다",
+      "phrase_vi": "uống trà xanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-627",
+      "ko": "놀이",
+      "ko_original": "놀이01",
+      "vi": "trò chơi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 198,
+        "number": 627,
+        "original_values": {
+          "STT": 627,
+          "Từ vựng": "놀이01",
+          "Nghĩa tiếng Việt": "trò chơi",
+          "Cụm từ": "인형 놀이",
+          "Dịch nghĩa": "chơi búp bê"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "인형 놀이",
+      "phrase_vi": "chơi búp bê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-628",
+      "ko": "농구",
+      "ko_original": "농구06",
+      "vi": "bóng rổ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 199,
+        "number": 628,
+        "original_values": {
+          "STT": 628,
+          "Từ vựng": "농구06",
+          "Nghĩa tiếng Việt": "bóng rổ",
+          "Cụm từ": "농구 경기",
+          "Dịch nghĩa": "trận bóng rổ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "농구 경기",
+      "phrase_vi": "trận bóng rổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-629",
+      "ko": "농담",
+      "ko_original": "농담01",
+      "vi": "lời nói đùa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 200,
+        "number": 629,
+        "original_values": {
+          "STT": 629,
+          "Từ vựng": "농담01",
+          "Nghĩa tiếng Việt": "lời nói đùa",
+          "Cụm từ": "농담을 주고받다",
+          "Dịch nghĩa": "đùa qua lại"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "농담을 주고받다",
+      "phrase_vi": "đùa qua lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-630",
+      "ko": "높이",
+      "ko_original": "높이01",
+      "vi": "chiều cao, độ cao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 201,
+        "number": 630,
+        "original_values": {
+          "STT": 630,
+          "Từ vựng": "높이01",
+          "Nghĩa tiếng Việt": "chiều cao, độ cao",
+          "Cụm từ": "건물의 높이를 재다",
+          "Dịch nghĩa": "đo chiều cao của tòa nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "건물의 높이를 재다",
+      "phrase_vi": "đo chiều cao của tòa nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-631",
+      "ko": "누나",
+      "ko_original": "누나01",
+      "vi": "chị (nam gọi)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 202,
+        "number": 631,
+        "original_values": {
+          "STT": 631,
+          "Từ vựng": "누나01",
+          "Nghĩa tiếng Việt": "chị (nam gọi)",
+          "Cụm từ": "사촌 누나",
+          "Dịch nghĩa": "chị họ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "사촌 누나",
+      "phrase_vi": "chị họ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-632",
+      "ko": "눈",
+      "ko_original": "눈01",
+      "vi": "mắt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 203,
+        "number": 632,
+        "original_values": {
+          "STT": 632,
+          "Từ vựng": "눈01",
+          "Nghĩa tiếng Việt": "mắt",
+          "Cụm từ": "눈이 작다",
+          "Dịch nghĩa": "mắt nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈이 작다",
+      "phrase_vi": "mắt nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-633",
+      "ko": "눈",
+      "ko_original": "눈04",
+      "vi": "tuyết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 204,
+        "number": 633,
+        "original_values": {
+          "STT": 633,
+          "Từ vựng": "눈04",
+          "Nghĩa tiếng Việt": "tuyết",
+          "Cụm từ": "눈이 오다",
+          "Dịch nghĩa": "tuyết rơi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈이 오다",
+      "phrase_vi": "tuyết rơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-634",
+      "ko": "눈물",
+      "ko_original": "눈물01",
+      "vi": "nước mắt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 205,
+        "number": 634,
+        "original_values": {
+          "STT": 634,
+          "Từ vựng": "눈물01",
+          "Nghĩa tiếng Việt": "nước mắt",
+          "Cụm từ": "눈물이 흐르다",
+          "Dịch nghĩa": "nước mắt chảy"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "눈물이 흐르다",
+      "phrase_vi": "nước mắt chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-635",
+      "ko": "뉴스",
+      "ko_original": "뉴스",
+      "vi": "bản tin, tin tức",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 206,
+        "number": 635,
+        "original_values": {
+          "STT": 635,
+          "Từ vựng": "뉴스",
+          "Nghĩa tiếng Việt": "bản tin, tin tức",
+          "Cụm từ": "뉴스를 보다",
+          "Dịch nghĩa": "xem tin tức"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "뉴스를 보다",
+      "phrase_vi": "xem tin tức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-636",
+      "ko": "느낌",
+      "ko_original": "느낌",
+      "vi": "cảm giác",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 207,
+        "number": 636,
+        "original_values": {
+          "STT": 636,
+          "Từ vựng": "느낌",
+          "Nghĩa tiếng Việt": "cảm giác",
+          "Cụm từ": "느낌이 좋다",
+          "Dịch nghĩa": "có cảm giác tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "느낌이 좋다",
+      "phrase_vi": "có cảm giác tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-v-lesson-008",
+  "items": [
+    {
+      "id": "topik-intermediate-180",
+      "ko": "더불다",
+      "ko_original": "더불다",
+      "vi": "làm chung",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 181,
+        "number": 180,
+        "original_values": {
+          "STT": 180,
+          "Từ vựng": "더불다",
+          "Nghĩa tiếng Việt": "làm chung",
+          "Cụm từ": "더불어 살다",
+          "Dịch nghĩa": "sống với anh ta"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "더불어 살다",
+      "phrase_vi": "sống với anh ta",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-181",
+      "ko": "덜다",
+      "ko_original": "덜다01",
+      "vi": "bớt ra, lấy ra một phần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 182,
+        "number": 181,
+        "original_values": {
+          "STT": 181,
+          "Từ vựng": "덜다01",
+          "Nghĩa tiếng Việt": "bớt ra, lấy ra một phần",
+          "Cụm từ": "밥을 덜다",
+          "Dịch nghĩa": "xới bớt cơm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "밥을 덜다",
+      "phrase_vi": "xới bớt cơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-182",
+      "ko": "덧붙이다",
+      "ko_original": "덧붙이다",
+      "vi": "dán thêm, đắp thêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 183,
+        "number": 182,
+        "original_values": {
+          "STT": 182,
+          "Từ vựng": "덧붙이다",
+          "Nghĩa tiếng Việt": "dán thêm, đắp thêm",
+          "Cụm từ": "벽지를 덧붙이다",
+          "Dịch nghĩa": "dán thêm giấy dán tường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "벽지를 덧붙이다",
+      "phrase_vi": "dán thêm giấy dán tường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-183",
+      "ko": "덮다",
+      "ko_original": "덮다",
+      "vi": "đắp, phủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 184,
+        "number": 183,
+        "original_values": {
+          "STT": 183,
+          "Từ vựng": "덮다",
+          "Nghĩa tiếng Việt": "đắp, phủ",
+          "Cụm từ": "이불을 덮다",
+          "Dịch nghĩa": "đắp chăn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "이불을 덮다",
+      "phrase_vi": "đắp chăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-184",
+      "ko": "덮이다",
+      "ko_original": "덮이다",
+      "vi": "được đậy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 185,
+        "number": 184,
+        "original_values": {
+          "STT": 184,
+          "Từ vựng": "덮이다",
+          "Nghĩa tiếng Việt": "được đậy",
+          "Cụm từ": "뚜껑이 덮이다",
+          "Dịch nghĩa": "nắp được đậy lại"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "뚜껑이 덮이다",
+      "phrase_vi": "nắp được đậy lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-185",
+      "ko": "데다",
+      "ko_original": "데다01",
+      "vi": "bị bỏng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 186,
+        "number": 185,
+        "original_values": {
+          "STT": 185,
+          "Từ vựng": "데다01",
+          "Nghĩa tiếng Việt": "bị bỏng",
+          "Cụm từ": "불에 데다",
+          "Dịch nghĩa": "bị bỏng lửa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "불에 데다",
+      "phrase_vi": "bị bỏng lửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-186",
+      "ko": "데리다",
+      "ko_original": "데리다",
+      "vi": "dẫn, dẫn theo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 187,
+        "number": 186,
+        "original_values": {
+          "STT": 186,
+          "Từ vựng": "데리다",
+          "Nghĩa tiếng Việt": "dẫn, dẫn theo",
+          "Cụm từ": "데리고 가다",
+          "Dịch nghĩa": "đưa anh ta đi"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "데리고 가다",
+      "phrase_vi": "đưa anh ta đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-187",
+      "ko": "데우다",
+      "ko_original": "데우다01",
+      "vi": "hâm nóng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 188,
+        "number": 187,
+        "original_values": {
+          "STT": 187,
+          "Từ vựng": "데우다01",
+          "Nghĩa tiếng Việt": "hâm nóng",
+          "Cụm từ": "찌개를 데우다",
+          "Dịch nghĩa": "hâm nóng món canh hầm"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "찌개를 데우다",
+      "phrase_vi": "hâm nóng món canh hầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-188",
+      "ko": "데치다",
+      "ko_original": "데치다",
+      "vi": "chần, trụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 189,
+        "number": 188,
+        "original_values": {
+          "STT": 188,
+          "Từ vựng": "데치다",
+          "Nghĩa tiếng Việt": "chần, trụng",
+          "Cụm từ": "채소를 데치다",
+          "Dịch nghĩa": "chần rau"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "채소를 데치다",
+      "phrase_vi": "chần rau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-189",
+      "ko": "도망가다",
+      "ko_original": "도망가다",
+      "vi": "đi trốn, chạy trốn, trốn chạy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 190,
+        "number": 189,
+        "original_values": {
+          "STT": 189,
+          "Từ vựng": "도망가다",
+          "Nghĩa tiếng Việt": "đi trốn, chạy trốn, trốn chạy",
+          "Cụm từ": "도둑이 도망가다",
+          "Dịch nghĩa": "một tên trộm chạy trốn"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "도둑이 도망가다",
+      "phrase_vi": "một tên trộm chạy trốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-190",
+      "ko": "도망치다",
+      "ko_original": "도망치다",
+      "vi": "bỏ chạy, chạy trốn, đào thoát, tẩu thoát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 191,
+        "number": 190,
+        "original_values": {
+          "STT": 190,
+          "Từ vựng": "도망치다",
+          "Nghĩa tiếng Việt": "bỏ chạy, chạy trốn, đào thoát, tẩu thoát",
+          "Cụm từ": "감옥에서 도망치다",
+          "Dịch nghĩa": "hắn chạy trốn khỏi nhà tù"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "감옥에서 도망치다",
+      "phrase_vi": "hắn chạy trốn khỏi nhà tù",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-191",
+      "ko": "돌려받다",
+      "ko_original": "돌려받다",
+      "vi": "được trả lại, được hoàn lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 192,
+        "number": 191,
+        "original_values": {
+          "STT": 191,
+          "Từ vựng": "돌려받다",
+          "Nghĩa tiếng Việt": "được trả lại, được hoàn lại",
+          "Cụm từ": "책을 돌려받다",
+          "Dịch nghĩa": "lấy lại cuốn sách"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "책을 돌려받다",
+      "phrase_vi": "lấy lại cuốn sách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-192",
+      "ko": "돌려보내다",
+      "ko_original": "돌려보내다",
+      "vi": "gửi trả, gửi về",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 193,
+        "number": 192,
+        "original_values": {
+          "STT": 192,
+          "Từ vựng": "돌려보내다",
+          "Nghĩa tiếng Việt": "gửi trả, gửi về",
+          "Cụm từ": "물건을 돌려보내다",
+          "Dịch nghĩa": "gửi trả món đồ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "물건을 돌려보내다",
+      "phrase_vi": "gửi trả món đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-193",
+      "ko": "돌보다",
+      "ko_original": "돌보다",
+      "vi": "chăm sóc, săn sóc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 194,
+        "number": 193,
+        "original_values": {
+          "STT": 193,
+          "Từ vựng": "돌보다",
+          "Nghĩa tiếng Việt": "chăm sóc, săn sóc",
+          "Cụm từ": "아이를 돌보다",
+          "Dịch nghĩa": "hơn việc ném đá một đứa trẻ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "아이를 돌보다",
+      "phrase_vi": "hơn việc ném đá một đứa trẻ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-194",
+      "ko": "돌아다니다",
+      "ko_original": "돌아다니다",
+      "vi": "đi loanh quanh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 195,
+        "number": 194,
+        "original_values": {
+          "STT": 194,
+          "Từ vựng": "돌아다니다",
+          "Nghĩa tiếng Việt": "đi loanh quanh",
+          "Cụm từ": "거리를 돌아다니다",
+          "Dịch nghĩa": "đi quanh đường"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "거리를 돌아다니다",
+      "phrase_vi": "đi quanh đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-195",
+      "ko": "돌아보다",
+      "ko_original": "돌아보다",
+      "vi": "ngoái nhìn, nhìn lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 196,
+        "number": 195,
+        "original_values": {
+          "STT": 195,
+          "Từ vựng": "돌아보다",
+          "Nghĩa tiếng Việt": "ngoái nhìn, nhìn lại",
+          "Cụm từ": "뒤를 돌아보다",
+          "Dịch nghĩa": "ngoái lại phía sau"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "뒤를 돌아보다",
+      "phrase_vi": "ngoái lại phía sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-196",
+      "ko": "돌아서다",
+      "ko_original": "돌아서다",
+      "vi": "quay lưng, đổi ý",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 197,
+        "number": 196,
+        "original_values": {
+          "STT": 196,
+          "Từ vựng": "돌아서다",
+          "Nghĩa tiếng Việt": "quay lưng, đổi ý",
+          "Cụm từ": "마음이 돌아서다",
+          "Dịch nghĩa": "lòng thay đổi, quay lưng"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "마음이 돌아서다",
+      "phrase_vi": "lòng thay đổi, quay lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-197",
+      "ko": "되돌리다",
+      "ko_original": "되돌리다",
+      "vi": "quay ngược lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 198,
+        "number": 197,
+        "original_values": {
+          "STT": 197,
+          "Từ vựng": "되돌리다",
+          "Nghĩa tiếng Việt": "quay ngược lại",
+          "Cụm từ": "시간을 되돌리다",
+          "Dịch nghĩa": "quay lại thời gian"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "시간을 되돌리다",
+      "phrase_vi": "quay lại thời gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-198",
+      "ko": "되돌아가다",
+      "ko_original": "되돌아가다",
+      "vi": "quay lại, trở về",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 199,
+        "number": 198,
+        "original_values": {
+          "STT": 198,
+          "Từ vựng": "되돌아가다",
+          "Nghĩa tiếng Việt": "quay lại, trở về",
+          "Cụm từ": "집으로 되돌아가다",
+          "Dịch nghĩa": "về nhà"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "집으로 되돌아가다",
+      "phrase_vi": "về nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-199",
+      "ko": "되돌아오다",
+      "ko_original": "되돌아오다",
+      "vi": "quay về",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 200,
+        "number": 199,
+        "original_values": {
+          "STT": 199,
+          "Từ vựng": "되돌아오다",
+          "Nghĩa tiếng Việt": "quay về",
+          "Cụm từ": "편지가 되돌아오다",
+          "Dịch nghĩa": "bức thư sẽ quay lại"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "편지가 되돌아오다",
+      "phrase_vi": "bức thư sẽ quay lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-200",
+      "ko": "되살리다",
+      "ko_original": "되살리다",
+      "vi": "cứu sống, làm sống lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 201,
+        "number": 200,
+        "original_values": {
+          "STT": 200,
+          "Từ vựng": "되살리다",
+          "Nghĩa tiếng Việt": "cứu sống, làm sống lại",
+          "Cụm từ": "생명을 되살리다",
+          "Dịch nghĩa": "nó làm sống lại cuộc sống"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "생명을 되살리다",
+      "phrase_vi": "nó làm sống lại cuộc sống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-201",
+      "ko": "되살아나다",
+      "ko_original": "되살아나다",
+      "vi": "hồi phục, có lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 202,
+        "number": 201,
+        "original_values": {
+          "STT": 201,
+          "Từ vựng": "되살아나다",
+          "Nghĩa tiếng Việt": "hồi phục, có lại",
+          "Cụm từ": "입맛이 되살아나다",
+          "Dịch nghĩa": "cảm giác ngon miệng trở lại"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "입맛이 되살아나다",
+      "phrase_vi": "cảm giác ngon miệng trở lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-202",
+      "ko": "되찾다",
+      "ko_original": "되찾다",
+      "vi": "tìm lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 203,
+        "number": 202,
+        "original_values": {
+          "STT": 202,
+          "Từ vựng": "되찾다",
+          "Nghĩa tiếng Việt": "tìm lại",
+          "Cụm từ": "기억을 되찾다",
+          "Dịch nghĩa": "hồi phục trí nhớ"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "기억을 되찾다",
+      "phrase_vi": "hồi phục trí nhớ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-203",
+      "ko": "두드러지다",
+      "ko_original": "두드러지다",
+      "vi": "nhô lên, nổi rõ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 204,
+        "number": 203,
+        "original_values": {
+          "STT": 203,
+          "Từ vựng": "두드러지다",
+          "Nghĩa tiếng Việt": "nhô lên, nổi rõ",
+          "Cụm từ": "이마가 두드러지다",
+          "Dịch nghĩa": "trán nhô ra"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "이마가 두드러지다",
+      "phrase_vi": "trán nhô ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-204",
+      "ko": "두드리다",
+      "ko_original": "두드리다",
+      "vi": "gõ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 205,
+        "number": 204,
+        "original_values": {
+          "STT": 204,
+          "Từ vựng": "두드리다",
+          "Nghĩa tiếng Việt": "gõ",
+          "Cụm từ": "문을 두드리다",
+          "Dịch nghĩa": "gõ cửa"
+        }
+      },
+      "pos": "V",
+      "level": "Trung cấp",
+      "phrase_ko": "문을 두드리다",
+      "phrase_vi": "gõ cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

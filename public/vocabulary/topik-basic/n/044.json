@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-044",
+  "items": [
+    {
+      "id": "topik-basic-1542",
+      "ko": "화",
+      "ko_original": "화06",
+      "vi": "cơn giận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1113,
+        "number": 1542,
+        "original_values": {
+          "STT": 1542,
+          "Từ vựng": "화06",
+          "Nghĩa tiếng Việt": "cơn giận",
+          "Cụm từ": "화가 나다",
+          "Dịch nghĩa": "nổi giận"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "화가 나다",
+      "phrase_vi": "nổi giận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1543",
+      "ko": "화가",
+      "ko_original": "화가03",
+      "vi": "họa sĩ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1114,
+        "number": 1543,
+        "original_values": {
+          "STT": 1543,
+          "Từ vựng": "화가03",
+          "Nghĩa tiếng Việt": "họa sĩ",
+          "Cụm từ": "화가로 일하다",
+          "Dịch nghĩa": "làm họa sĩ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "화가로 일하다",
+      "phrase_vi": "làm họa sĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1544",
+      "ko": "화요일",
+      "ko_original": "화요일",
+      "vi": "thứ Ba",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1115,
+        "number": 1544,
+        "original_values": {
+          "STT": 1544,
+          "Từ vựng": "화요일",
+          "Nghĩa tiếng Việt": "thứ Ba",
+          "Cụm từ": "화요일에 만나다",
+          "Dịch nghĩa": "gặp vào thứ Ba"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "화요일에 만나다",
+      "phrase_vi": "gặp vào thứ Ba",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1545",
+      "ko": "화장실",
+      "ko_original": "화장실",
+      "vi": "nhà vệ sinh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1116,
+        "number": 1545,
+        "original_values": {
+          "STT": 1545,
+          "Từ vựng": "화장실",
+          "Nghĩa tiếng Việt": "nhà vệ sinh",
+          "Cụm từ": "화장실에 가다",
+          "Dịch nghĩa": "đi vệ sinh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "화장실에 가다",
+      "phrase_vi": "đi vệ sinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1546",
+      "ko": "화장품",
+      "ko_original": "화장품",
+      "vi": "mỹ phẩm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1117,
+        "number": 1546,
+        "original_values": {
+          "STT": 1546,
+          "Từ vựng": "화장품",
+          "Nghĩa tiếng Việt": "mỹ phẩm",
+          "Cụm từ": "화장품을 바르다",
+          "Dịch nghĩa": "thoa mỹ phẩm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "화장품을 바르다",
+      "phrase_vi": "thoa mỹ phẩm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1547",
+      "ko": "환영",
+      "ko_original": "환영02",
+      "vi": "sự chào đón",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1118,
+        "number": 1547,
+        "original_values": {
+          "STT": 1547,
+          "Từ vựng": "환영02",
+          "Nghĩa tiếng Việt": "sự chào đón",
+          "Cụm từ": "환영을 받다",
+          "Dịch nghĩa": "được chào đón"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "환영을 받다",
+      "phrase_vi": "được chào đón",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1548",
+      "ko": "환자",
+      "ko_original": "환자03",
+      "vi": "bệnh nhân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1119,
+        "number": 1548,
+        "original_values": {
+          "STT": 1548,
+          "Từ vựng": "환자03",
+          "Nghĩa tiếng Việt": "bệnh nhân",
+          "Cụm từ": "환자를 돌보다",
+          "Dịch nghĩa": "chăm sóc bệnh nhân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "환자를 돌보다",
+      "phrase_vi": "chăm sóc bệnh nhân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1549",
+      "ko": "환전",
+      "ko_original": "환전01",
+      "vi": "việc đổi tiền",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1120,
+        "number": 1549,
+        "original_values": {
+          "STT": 1549,
+          "Từ vựng": "환전01",
+          "Nghĩa tiếng Việt": "việc đổi tiền",
+          "Cụm từ": "달러 환전",
+          "Dịch nghĩa": "đổi đô la"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "달러 환전",
+      "phrase_vi": "đổi đô la",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1550",
+      "ko": "회사",
+      "ko_original": "회사04",
+      "vi": "công ty",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1121,
+        "number": 1550,
+        "original_values": {
+          "STT": 1550,
+          "Từ vựng": "회사04",
+          "Nghĩa tiếng Việt": "công ty",
+          "Cụm từ": "회사에 다니다",
+          "Dịch nghĩa": "đi làm ở công ty"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "회사에 다니다",
+      "phrase_vi": "đi làm ở công ty",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1551",
+      "ko": "회사원",
+      "ko_original": "회사원",
+      "vi": "nhân viên công ty",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1122,
+        "number": 1551,
+        "original_values": {
+          "STT": 1551,
+          "Từ vựng": "회사원",
+          "Nghĩa tiếng Việt": "nhân viên công ty",
+          "Cụm từ": "회사원으로 일하다",
+          "Dịch nghĩa": "làm nhân viên công ty"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "회사원으로 일하다",
+      "phrase_vi": "làm nhân viên công ty",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1552",
+      "ko": "회색",
+      "ko_original": "회색01",
+      "vi": "màu xám",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1123,
+        "number": 1552,
+        "original_values": {
+          "STT": 1552,
+          "Từ vựng": "회색01",
+          "Nghĩa tiếng Việt": "màu xám",
+          "Cụm từ": "회색 옷",
+          "Dịch nghĩa": "áo màu xám"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "회색 옷",
+      "phrase_vi": "áo màu xám",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1553",
+      "ko": "회원",
+      "ko_original": "회원",
+      "vi": "hội viên, thành viên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1124,
+        "number": 1553,
+        "original_values": {
+          "STT": 1553,
+          "Từ vựng": "회원",
+          "Nghĩa tiếng Việt": "hội viên, thành viên",
+          "Cụm từ": "회원을 모집하다",
+          "Dịch nghĩa": "tuyển hội viên"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "회원을 모집하다",
+      "phrase_vi": "tuyển hội viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1554",
+      "ko": "회의",
+      "ko_original": "회의04",
+      "vi": "cuộc họp",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1125,
+        "number": 1554,
+        "original_values": {
+          "STT": 1554,
+          "Từ vựng": "회의04",
+          "Nghĩa tiếng Việt": "cuộc họp",
+          "Cụm từ": "회의가 열리다",
+          "Dịch nghĩa": "cuộc họp được tổ chức"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "회의가 열리다",
+      "phrase_vi": "cuộc họp được tổ chức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1555",
+      "ko": "횡단보도",
+      "ko_original": "횡단보도",
+      "vi": "vạch sang đường",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1126,
+        "number": 1555,
+        "original_values": {
+          "STT": 1555,
+          "Từ vựng": "횡단보도",
+          "Nghĩa tiếng Việt": "vạch sang đường",
+          "Cụm từ": "횡단보도를 건너다",
+          "Dịch nghĩa": "qua đường tại vạch sang đường"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "횡단보도를 건너다",
+      "phrase_vi": "qua đường tại vạch sang đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1556",
+      "ko": "후",
+      "ko_original": "후08",
+      "vi": "sau",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1127,
+        "number": 1556,
+        "original_values": {
+          "STT": 1556,
+          "Từ vựng": "후08",
+          "Nghĩa tiếng Việt": "sau",
+          "Cụm từ": "오 분 후",
+          "Dịch nghĩa": "sau năm phút"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "오 분 후",
+      "phrase_vi": "sau năm phút",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1557",
+      "ko": "후배",
+      "ko_original": "후배06",
+      "vi": "hậu bối, đàn em",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1128,
+        "number": 1557,
+        "original_values": {
+          "STT": 1557,
+          "Từ vựng": "후배06",
+          "Nghĩa tiếng Việt": "hậu bối, đàn em",
+          "Cụm từ": "영화계 후배",
+          "Dịch nghĩa": "đàn em trong giới điện ảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "영화계 후배",
+      "phrase_vi": "đàn em trong giới điện ảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1558",
+      "ko": "휴가",
+      "ko_original": "휴가01",
+      "vi": "kỳ nghỉ, phép nghỉ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1129,
+        "number": 1558,
+        "original_values": {
+          "STT": 1558,
+          "Từ vựng": "휴가01",
+          "Nghĩa tiếng Việt": "kỳ nghỉ, phép nghỉ",
+          "Cụm từ": "휴가를 가다",
+          "Dịch nghĩa": "đi nghỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "휴가를 가다",
+      "phrase_vi": "đi nghỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1559",
+      "ko": "휴게실",
+      "ko_original": "휴게실",
+      "vi": "phòng nghỉ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1130,
+        "number": 1559,
+        "original_values": {
+          "STT": 1559,
+          "Từ vựng": "휴게실",
+          "Nghĩa tiếng Việt": "phòng nghỉ",
+          "Cụm từ": "휴게실에서 쉬다",
+          "Dịch nghĩa": "nghỉ ở phòng nghỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "휴게실에서 쉬다",
+      "phrase_vi": "nghỉ ở phòng nghỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1560",
+      "ko": "휴대폰",
+      "ko_original": "휴대폰",
+      "vi": "điện thoại di động",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1131,
+        "number": 1560,
+        "original_values": {
+          "STT": 1560,
+          "Từ vựng": "휴대폰",
+          "Nghĩa tiếng Việt": "điện thoại di động",
+          "Cụm từ": "휴대폰으로 전화하다",
+          "Dịch nghĩa": "gọi bằng điện thoại di động"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "휴대폰으로 전화하다",
+      "phrase_vi": "gọi bằng điện thoại di động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1561",
+      "ko": "휴일",
+      "ko_original": "휴일",
+      "vi": "ngày nghỉ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1132,
+        "number": 1561,
+        "original_values": {
+          "STT": 1561,
+          "Từ vựng": "휴일",
+          "Nghĩa tiếng Việt": "ngày nghỉ",
+          "Cụm từ": "휴일에 쉬다",
+          "Dịch nghĩa": "nghỉ vào ngày nghỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "휴일에 쉬다",
+      "phrase_vi": "nghỉ vào ngày nghỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1562",
+      "ko": "휴지",
+      "ko_original": "휴지02",
+      "vi": "giấy vụn, giấy bỏ đi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1133,
+        "number": 1562,
+        "original_values": {
+          "STT": 1562,
+          "Từ vựng": "휴지02",
+          "Nghĩa tiếng Việt": "giấy vụn, giấy bỏ đi",
+          "Cụm từ": "휴지를 줍다",
+          "Dịch nghĩa": "nhặt giấy vụn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "휴지를 줍다",
+      "phrase_vi": "nhặt giấy vụn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1563",
+      "ko": "휴지통",
+      "ko_original": "휴지통",
+      "vi": "thùng rác",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1134,
+        "number": 1563,
+        "original_values": {
+          "STT": 1563,
+          "Từ vựng": "휴지통",
+          "Nghĩa tiếng Việt": "thùng rác",
+          "Cụm từ": "휴지통에 버리다",
+          "Dịch nghĩa": "vứt vào thùng rác"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "휴지통에 버리다",
+      "phrase_vi": "vứt vào thùng rác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1564",
+      "ko": "희망",
+      "ko_original": "희망",
+      "vi": "hy vọng, mong muốn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1135,
+        "number": 1564,
+        "original_values": {
+          "STT": 1564,
+          "Từ vựng": "희망",
+          "Nghĩa tiếng Việt": "hy vọng, mong muốn",
+          "Cụm từ": "희망 사항",
+          "Dịch nghĩa": "điều mong muốn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "희망 사항",
+      "phrase_vi": "điều mong muốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1565",
+      "ko": "흰색",
+      "ko_original": "흰색",
+      "vi": "màu trắng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1136,
+        "number": 1565,
+        "original_values": {
+          "STT": 1565,
+          "Từ vựng": "흰색",
+          "Nghĩa tiếng Việt": "màu trắng",
+          "Cụm từ": "흰색 신발",
+          "Dịch nghĩa": "giày màu trắng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "흰색 신발",
+      "phrase_vi": "giày màu trắng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1566",
+      "ko": "힘",
+      "ko_original": "힘01",
+      "vi": "sức, sức lực",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1137,
+        "number": 1566,
+        "original_values": {
+          "STT": 1566,
+          "Từ vựng": "힘01",
+          "Nghĩa tiếng Việt": "sức, sức lực",
+          "Cụm từ": "힘이 세다",
+          "Dịch nghĩa": "khỏe, có sức mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "힘이 세다",
+      "phrase_vi": "khỏe, có sức mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

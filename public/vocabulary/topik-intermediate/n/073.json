@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-073",
+  "items": [
+    {
+      "id": "topik-intermediate-2634",
+      "ko": "일시불",
+      "ko_original": "일시불",
+      "vi": "thanh toán một lần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1808,
+        "number": 2634,
+        "original_values": {
+          "STT": 2634,
+          "Từ vựng": "일시불",
+          "Nghĩa tiếng Việt": "thanh toán một lần",
+          "Cụm từ": "일시불로 내다",
+          "Dịch nghĩa": "thanh toán toàn bộ một lần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일시불로 내다",
+      "phrase_vi": "thanh toán toàn bộ một lần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2635",
+      "ko": "일쑤",
+      "ko_original": "일쑤",
+      "vi": "chuyện thường xuyên, thường hay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1809,
+        "number": 2635,
+        "original_values": {
+          "STT": 2635,
+          "Từ vựng": "일쑤",
+          "Nghĩa tiếng Việt": "chuyện thường xuyên, thường hay",
+          "Cụm từ": "굶기가 일쑤이다",
+          "Dịch nghĩa": "thường xuyên phải nhịn đói"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "굶기가 일쑤이다",
+      "phrase_vi": "thường xuyên phải nhịn đói",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2636",
+      "ko": "일어",
+      "ko_original": "일어",
+      "vi": "tiếng Nhật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1810,
+        "number": 2636,
+        "original_values": {
+          "STT": 2636,
+          "Từ vựng": "일어",
+          "Nghĩa tiếng Việt": "tiếng Nhật",
+          "Cụm từ": "일어로 말하다",
+          "Dịch nghĩa": "hãy đứng dậy và nói chuyện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일어로 말하다",
+      "phrase_vi": "hãy đứng dậy và nói chuyện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2637",
+      "ko": "일자리",
+      "ko_original": "일자리",
+      "vi": "chỗ làm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1811,
+        "number": 2637,
+        "original_values": {
+          "STT": 2637,
+          "Từ vựng": "일자리",
+          "Nghĩa tiếng Việt": "chỗ làm",
+          "Cụm từ": "일자리를 구하다",
+          "Dịch nghĩa": "tìm việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일자리를 구하다",
+      "phrase_vi": "tìm việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2638",
+      "ko": "일정",
+      "ko_original": "일정01",
+      "vi": "nhất định",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1812,
+        "number": 2638,
+        "original_values": {
+          "STT": 2638,
+          "Từ vựng": "일정01",
+          "Nghĩa tiếng Việt": "nhất định",
+          "Cụm từ": "일정 기준",
+          "Dịch nghĩa": "tiêu chuẩn nhất định"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일정 기준",
+      "phrase_vi": "tiêu chuẩn nhất định",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2639",
+      "ko": "일정",
+      "ko_original": "일정03",
+      "vi": "lịch trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1813,
+        "number": 2639,
+        "original_values": {
+          "STT": 2639,
+          "Từ vựng": "일정03",
+          "Nghĩa tiếng Việt": "lịch trình",
+          "Cụm từ": "일정을 짜다",
+          "Dịch nghĩa": "theo lịch trình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일정을 짜다",
+      "phrase_vi": "theo lịch trình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2640",
+      "ko": "일정표",
+      "ko_original": "일정표",
+      "vi": "bảng lịch trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1814,
+        "number": 2640,
+        "original_values": {
+          "STT": 2640,
+          "Từ vựng": "일정표",
+          "Nghĩa tiếng Việt": "bảng lịch trình",
+          "Cụm từ": "일정표가 바뀌다",
+          "Dịch nghĩa": "chương trình thay đổi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일정표가 바뀌다",
+      "phrase_vi": "chương trình thay đổi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2641",
+      "ko": "일종",
+      "ko_original": "일종03",
+      "vi": "một kiểu, một dạng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1815,
+        "number": 2641,
+        "original_values": {
+          "STT": 2641,
+          "Từ vựng": "일종03",
+          "Nghĩa tiếng Việt": "một kiểu, một dạng",
+          "Cụm từ": "일종의 자유",
+          "Dịch nghĩa": "một loại tự do"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일종의 자유",
+      "phrase_vi": "một loại tự do",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2642",
+      "ko": "일체",
+      "ko_original": "일체01",
+      "vi": "toàn bộ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1816,
+        "number": 2642,
+        "original_values": {
+          "STT": 2642,
+          "Từ vựng": "일체01",
+          "Nghĩa tiếng Việt": "toàn bộ",
+          "Cụm từ": "일체 금지하다",
+          "Dịch nghĩa": "nó hoàn toàn bị cấm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일체 금지하다",
+      "phrase_vi": "nó hoàn toàn bị cấm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2643",
+      "ko": "일출",
+      "ko_original": "일출01",
+      "vi": "mặt trời mọc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1817,
+        "number": 2643,
+        "original_values": {
+          "STT": 2643,
+          "Từ vựng": "일출01",
+          "Nghĩa tiếng Việt": "mặt trời mọc",
+          "Cụm từ": "일출을 보다",
+          "Dịch nghĩa": "ngắm mặt trời mọc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일출을 보다",
+      "phrase_vi": "ngắm mặt trời mọc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2644",
+      "ko": "일치",
+      "ko_original": "일치01",
+      "vi": "nhất trí, trùng khớp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1818,
+        "number": 2644,
+        "original_values": {
+          "STT": 2644,
+          "Từ vựng": "일치01",
+          "Nghĩa tiếng Việt": "nhất trí, trùng khớp",
+          "Cụm từ": "의견 일치",
+          "Dịch nghĩa": "nhất trí về ý kiến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "의견 일치",
+      "phrase_vi": "nhất trí về ý kiến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2645",
+      "ko": "일행",
+      "ko_original": "일행01",
+      "vi": "đồng hành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1819,
+        "number": 2645,
+        "original_values": {
+          "STT": 2645,
+          "Từ vựng": "일행01",
+          "Nghĩa tiếng Việt": "đồng hành",
+          "Cụm từ": "일행과 헤어지다",
+          "Dịch nghĩa": "chia tay kinh doanh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일행과 헤어지다",
+      "phrase_vi": "chia tay kinh doanh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2646",
+      "ko": "일회용",
+      "ko_original": "일회용",
+      "vi": "dùng một lần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1820,
+        "number": 2646,
+        "original_values": {
+          "STT": 2646,
+          "Từ vựng": "일회용",
+          "Nghĩa tiếng Việt": "dùng một lần",
+          "Cụm từ": "일회용 젓가락",
+          "Dịch nghĩa": "đũa dùng một lần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일회용 젓가락",
+      "phrase_vi": "đũa dùng một lần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2647",
+      "ko": "일회용품",
+      "ko_original": "일회용품",
+      "vi": "đồ dùng một lần",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1821,
+        "number": 2647,
+        "original_values": {
+          "STT": 2647,
+          "Từ vựng": "일회용품",
+          "Nghĩa tiếng Việt": "đồ dùng một lần",
+          "Cụm từ": "일회용품을 사용하다",
+          "Dịch nghĩa": "sử dụng đồ dùng một lần"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "일회용품을 사용하다",
+      "phrase_vi": "sử dụng đồ dùng một lần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2648",
+      "ko": "읽기",
+      "ko_original": "읽기",
+      "vi": "sự đọc hiểu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1822,
+        "number": 2648,
+        "original_values": {
+          "STT": 2648,
+          "Từ vựng": "읽기",
+          "Nghĩa tiếng Việt": "sự đọc hiểu",
+          "Cụm từ": "읽기를 배우다",
+          "Dịch nghĩa": "học đọc hiểu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "읽기를 배우다",
+      "phrase_vi": "học đọc hiểu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2649",
+      "ko": "임금",
+      "ko_original": "임금03",
+      "vi": "lương, tiền công",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1823,
+        "number": 2649,
+        "original_values": {
+          "STT": 2649,
+          "Từ vựng": "임금03",
+          "Nghĩa tiếng Việt": "lương, tiền công",
+          "Cụm từ": "임금을 올리다",
+          "Dịch nghĩa": "tăng lương"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "임금을 올리다",
+      "phrase_vi": "tăng lương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2650",
+      "ko": "임무",
+      "ko_original": "임무01",
+      "vi": "nhiệm vụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1824,
+        "number": 2650,
+        "original_values": {
+          "STT": 2650,
+          "Từ vựng": "임무01",
+          "Nghĩa tiếng Việt": "nhiệm vụ",
+          "Cụm từ": "임무를 맡기다",
+          "Dịch nghĩa": "trên một nhiệm vụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "임무를 맡기다",
+      "phrase_vi": "trên một nhiệm vụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2651",
+      "ko": "임시",
+      "ko_original": "임시02",
+      "vi": "sự tạm thời",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1825,
+        "number": 2651,
+        "original_values": {
+          "STT": 2651,
+          "Từ vựng": "임시02",
+          "Nghĩa tiếng Việt": "sự tạm thời",
+          "Cụm từ": "임시로 맡다",
+          "Dịch nghĩa": "làm điều đó tạm thời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "임시로 맡다",
+      "phrase_vi": "làm điều đó tạm thời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2652",
+      "ko": "임신",
+      "ko_original": "임신02",
+      "vi": "có thai",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1826,
+        "number": 2652,
+        "original_values": {
+          "STT": 2652,
+          "Từ vựng": "임신02",
+          "Nghĩa tiếng Việt": "có thai",
+          "Cụm từ": "임신 초기",
+          "Dịch nghĩa": "trẻ mang thai sớm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "임신 초기",
+      "phrase_vi": "trẻ mang thai sớm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2653",
+      "ko": "입국",
+      "ko_original": "입국02",
+      "vi": "nhập cảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1827,
+        "number": 2653,
+        "original_values": {
+          "STT": 2653,
+          "Từ vựng": "입국02",
+          "Nghĩa tiếng Việt": "nhập cảnh",
+          "Cụm từ": "입국과 출국",
+          "Dịch nghĩa": "nhập cảnh và xuất cảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입국과 출국",
+      "phrase_vi": "nhập cảnh và xuất cảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2654",
+      "ko": "입금",
+      "ko_original": "입금",
+      "vi": "nộp tiền, gửi tiền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1828,
+        "number": 2654,
+        "original_values": {
+          "STT": 2654,
+          "Từ vựng": "입금",
+          "Nghĩa tiếng Việt": "nộp tiền, gửi tiền",
+          "Cụm từ": "입금 통장",
+          "Dịch nghĩa": "sổ dùng để gửi tiền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입금 통장",
+      "phrase_vi": "sổ dùng để gửi tiền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2655",
+      "ko": "입대",
+      "ko_original": "입대01",
+      "vi": "nhập ngũ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1829,
+        "number": 2655,
+        "original_values": {
+          "STT": 2655,
+          "Từ vựng": "입대01",
+          "Nghĩa tiếng Việt": "nhập ngũ",
+          "Cụm từ": "입대와 제대",
+          "Dịch nghĩa": "nhập ngũ và xuất ngũ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입대와 제대",
+      "phrase_vi": "nhập ngũ và xuất ngũ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2656",
+      "ko": "입력",
+      "ko_original": "입력",
+      "vi": "việc nhập dữ liệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1830,
+        "number": 2656,
+        "original_values": {
+          "STT": 2656,
+          "Từ vựng": "입력",
+          "Nghĩa tiếng Việt": "việc nhập dữ liệu",
+          "Cụm từ": "자료 입력",
+          "Dịch nghĩa": "nhập dữ liệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자료 입력",
+      "phrase_vi": "nhập dữ liệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2657",
+      "ko": "입맛",
+      "ko_original": "입맛",
+      "vi": "khẩu vị, sự thèm ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1831,
+        "number": 2657,
+        "original_values": {
+          "STT": 2657,
+          "Từ vựng": "입맛",
+          "Nghĩa tiếng Việt": "khẩu vị, sự thèm ăn",
+          "Cụm từ": "입맛이 좋다",
+          "Dịch nghĩa": "khẩu vị tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입맛이 좋다",
+      "phrase_vi": "khẩu vị tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2658",
+      "ko": "입사",
+      "ko_original": "입사03",
+      "vi": "việc vào làm (công ty)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1832,
+        "number": 2658,
+        "original_values": {
+          "STT": 2658,
+          "Từ vựng": "입사03",
+          "Nghĩa tiếng Việt": "việc vào làm (công ty)",
+          "Cụm từ": "입사 시험",
+          "Dịch nghĩa": "thử nghiệm nhập học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입사 시험",
+      "phrase_vi": "thử nghiệm nhập học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-048",
+  "items": [
+    {
+      "id": "topik-intermediate-2007",
+      "ko": "소재",
+      "ko_original": "소재05",
+      "vi": "chất liệu, đề tài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1181,
+        "number": 2007,
+        "original_values": {
+          "STT": 2007,
+          "Từ vựng": "소재05",
+          "Nghĩa tiếng Việt": "chất liệu, đề tài",
+          "Cụm từ": "소재로 삼다",
+          "Dịch nghĩa": "lấy làm đề tài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "소재로 삼다",
+      "phrase_vi": "lấy làm đề tài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2008",
+      "ko": "소지품",
+      "ko_original": "소지품",
+      "vi": "tư trang, đồ dùng cá nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1182,
+        "number": 2008,
+        "original_values": {
+          "STT": 2008,
+          "Từ vựng": "소지품",
+          "Nghĩa tiếng Việt": "tư trang, đồ dùng cá nhân",
+          "Cụm từ": "소지품을 보관하다",
+          "Dịch nghĩa": "cất giữ tư trang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "소지품을 보관하다",
+      "phrase_vi": "cất giữ tư trang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2009",
+      "ko": "소형",
+      "ko_original": "소형03",
+      "vi": "loại nhỏ, kiểu nhỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1183,
+        "number": 2009,
+        "original_values": {
+          "STT": 2009,
+          "Từ vựng": "소형03",
+          "Nghĩa tiếng Việt": "loại nhỏ, kiểu nhỏ",
+          "Cụm từ": "소형 자동차",
+          "Dịch nghĩa": "xe nhỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "소형 자동차",
+      "phrase_vi": "xe nhỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2010",
+      "ko": "소화",
+      "ko_original": "소화06",
+      "vi": "tiêu hóa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1184,
+        "number": 2010,
+        "original_values": {
+          "STT": 2010,
+          "Từ vựng": "소화06",
+          "Nghĩa tiếng Việt": "tiêu hóa",
+          "Cụm từ": "소화를 돕다",
+          "Dịch nghĩa": "hỗ trợ tiêu hóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "소화를 돕다",
+      "phrase_vi": "hỗ trợ tiêu hóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2011",
+      "ko": "속눈썹",
+      "ko_original": "속눈썹",
+      "vi": "lông mi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1185,
+        "number": 2011,
+        "original_values": {
+          "STT": 2011,
+          "Từ vựng": "속눈썹",
+          "Nghĩa tiếng Việt": "lông mi",
+          "Cụm từ": "속눈썹이 길다",
+          "Dịch nghĩa": "lông mi dài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "속눈썹이 길다",
+      "phrase_vi": "lông mi dài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2012",
+      "ko": "속담",
+      "ko_original": "속담",
+      "vi": "tục ngữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1186,
+        "number": 2012,
+        "original_values": {
+          "STT": 2012,
+          "Từ vựng": "속담",
+          "Nghĩa tiếng Việt": "tục ngữ",
+          "Cụm từ": "속담을 인용하다",
+          "Dịch nghĩa": "ông ta trích dẫn một câu ngạn ngữ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "속담을 인용하다",
+      "phrase_vi": "ông ta trích dẫn một câu ngạn ngữ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2013",
+      "ko": "속마음",
+      "ko_original": "속마음",
+      "vi": "nỗi lòng, tâm tư",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1187,
+        "number": 2013,
+        "original_values": {
+          "STT": 2013,
+          "Từ vựng": "속마음",
+          "Nghĩa tiếng Việt": "nỗi lòng, tâm tư",
+          "Cụm từ": "속마음을 털어놓다",
+          "Dịch nghĩa": "giãi bày nỗi lòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "속마음을 털어놓다",
+      "phrase_vi": "giãi bày nỗi lòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2014",
+      "ko": "손가방",
+      "ko_original": "손가방",
+      "vi": "túi xách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1188,
+        "number": 2014,
+        "original_values": {
+          "STT": 2014,
+          "Từ vựng": "손가방",
+          "Nghĩa tiếng Việt": "túi xách",
+          "Cụm từ": "손가방을 들다",
+          "Dịch nghĩa": "lấy túi xách của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손가방을 들다",
+      "phrase_vi": "lấy túi xách của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2015",
+      "ko": "손길",
+      "ko_original": "손길",
+      "vi": "bàn tay, sự giúp đỡ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1189,
+        "number": 2015,
+        "original_values": {
+          "STT": 2015,
+          "Từ vựng": "손길",
+          "Nghĩa tiếng Việt": "bàn tay, sự giúp đỡ",
+          "Cụm từ": "손길을 내밀다",
+          "Dịch nghĩa": "đưa tay ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손길을 내밀다",
+      "phrase_vi": "đưa tay ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2016",
+      "ko": "손끝",
+      "ko_original": "손끝",
+      "vi": "đầu ngón tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1190,
+        "number": 2016,
+        "original_values": {
+          "STT": 2016,
+          "Từ vựng": "손끝",
+          "Nghĩa tiếng Việt": "đầu ngón tay",
+          "Cụm từ": "손끝에 닿다",
+          "Dịch nghĩa": "nó chạm vào đầu tay của bạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손끝에 닿다",
+      "phrase_vi": "nó chạm vào đầu tay của bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2017",
+      "ko": "손등",
+      "ko_original": "손등01",
+      "vi": "mu bàn tay, lưng bàn tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1191,
+        "number": 2017,
+        "original_values": {
+          "STT": 2017,
+          "Từ vựng": "손등01",
+          "Nghĩa tiếng Việt": "mu bàn tay, lưng bàn tay",
+          "Cụm từ": "손등으로 닦다",
+          "Dịch nghĩa": "lau mu bàn tay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손등으로 닦다",
+      "phrase_vi": "lau mu bàn tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2018",
+      "ko": "손목",
+      "ko_original": "손목",
+      "vi": "cổ tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1192,
+        "number": 2018,
+        "original_values": {
+          "STT": 2018,
+          "Từ vựng": "손목",
+          "Nghĩa tiếng Việt": "cổ tay",
+          "Cụm từ": "손목에 시계를 차다",
+          "Dịch nghĩa": "đặt một chiếc đồng hồ trên cổ tay của bạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손목에 시계를 차다",
+      "phrase_vi": "đặt một chiếc đồng hồ trên cổ tay của bạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2019",
+      "ko": "손목시계",
+      "ko_original": "손목시계",
+      "vi": "đồng hồ đeo tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1193,
+        "number": 2019,
+        "original_values": {
+          "STT": 2019,
+          "Từ vựng": "손목시계",
+          "Nghĩa tiếng Việt": "đồng hồ đeo tay",
+          "Cụm từ": "손목시계를 차다",
+          "Dịch nghĩa": "đeo đồng hồ đeo tay đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손목시계를 차다",
+      "phrase_vi": "đeo đồng hồ đeo tay đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2020",
+      "ko": "손발",
+      "ko_original": "손발",
+      "vi": "tay chân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1194,
+        "number": 2020,
+        "original_values": {
+          "STT": 2020,
+          "Từ vựng": "손발",
+          "Nghĩa tiếng Việt": "tay chân",
+          "Cụm từ": "손발이 저리다",
+          "Dịch nghĩa": "tay chân tê bì"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손발이 저리다",
+      "phrase_vi": "tay chân tê bì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2021",
+      "ko": "손뼉",
+      "ko_original": "손뼉",
+      "vi": "lòng bàn tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1195,
+        "number": 2021,
+        "original_values": {
+          "STT": 2021,
+          "Từ vựng": "손뼉",
+          "Nghĩa tiếng Việt": "lòng bàn tay",
+          "Cụm từ": "손뼉을 치다",
+          "Dịch nghĩa": "vỗ tay anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손뼉을 치다",
+      "phrase_vi": "vỗ tay anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2022",
+      "ko": "손자",
+      "ko_original": "손자01",
+      "vi": "cháu (nội, ngoại) trai",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1196,
+        "number": 2022,
+        "original_values": {
+          "STT": 2022,
+          "Từ vựng": "손자01",
+          "Nghĩa tiếng Việt": "cháu (nội, ngoại) trai",
+          "Cụm từ": "손자를 돌보다",
+          "Dịch nghĩa": "hơn đá cho cháu trai tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손자를 돌보다",
+      "phrase_vi": "hơn đá cho cháu trai tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2023",
+      "ko": "손잡이",
+      "ko_original": "손잡이",
+      "vi": "cái tay cầm, cái quai, cái tay nắm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1197,
+        "number": 2023,
+        "original_values": {
+          "STT": 2023,
+          "Từ vựng": "손잡이",
+          "Nghĩa tiếng Việt": "cái tay cầm, cái quai, cái tay nắm",
+          "Cụm từ": "손잡이를 잡다",
+          "Dịch nghĩa": "bắt cái tay cầm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손잡이를 잡다",
+      "phrase_vi": "bắt cái tay cầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2024",
+      "ko": "손질",
+      "ko_original": "손질",
+      "vi": "chỉnh sửa, chăm chút",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1198,
+        "number": 2024,
+        "original_values": {
+          "STT": 2024,
+          "Từ vựng": "손질",
+          "Nghĩa tiếng Việt": "chỉnh sửa, chăm chút",
+          "Cụm từ": "머리 손질",
+          "Dịch nghĩa": "chăm sóc, chỉnh sửa tóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "머리 손질",
+      "phrase_vi": "chăm sóc, chỉnh sửa tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2025",
+      "ko": "손톱",
+      "ko_original": "손톱01",
+      "vi": "móng tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1199,
+        "number": 2025,
+        "original_values": {
+          "STT": 2025,
+          "Từ vựng": "손톱01",
+          "Nghĩa tiếng Việt": "móng tay",
+          "Cụm từ": "손톱을 깎다",
+          "Dịch nghĩa": "cắt móng tay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손톱을 깎다",
+      "phrase_vi": "cắt móng tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2026",
+      "ko": "손해",
+      "ko_original": "손해",
+      "vi": "tổn thất, thiệt hại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1200,
+        "number": 2026,
+        "original_values": {
+          "STT": 2026,
+          "Từ vựng": "손해",
+          "Nghĩa tiếng Việt": "tổn thất, thiệt hại",
+          "Cụm từ": "손해를 입히다",
+          "Dịch nghĩa": "gây thiệt hại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "손해를 입히다",
+      "phrase_vi": "gây thiệt hại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2027",
+      "ko": "솜씨",
+      "ko_original": "솜씨",
+      "vi": "tài nghệ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1201,
+        "number": 2027,
+        "original_values": {
+          "STT": 2027,
+          "Từ vựng": "솜씨",
+          "Nghĩa tiếng Việt": "tài nghệ",
+          "Cụm từ": "솜씨가 좋다",
+          "Dịch nghĩa": "tài nghệ tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "솜씨가 좋다",
+      "phrase_vi": "tài nghệ tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2028",
+      "ko": "송별회",
+      "ko_original": "송별회",
+      "vi": "tiệc tiễn biệt, tiệc chia tay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1202,
+        "number": 2028,
+        "original_values": {
+          "STT": 2028,
+          "Từ vựng": "송별회",
+          "Nghĩa tiếng Việt": "tiệc tiễn biệt, tiệc chia tay",
+          "Cụm từ": "송별회를 열다",
+          "Dịch nghĩa": "mở tiệc tiễn biệt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "송별회를 열다",
+      "phrase_vi": "mở tiệc tiễn biệt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2029",
+      "ko": "송아지",
+      "ko_original": "송아지",
+      "vi": "con bê",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1203,
+        "number": 2029,
+        "original_values": {
+          "STT": 2029,
+          "Từ vựng": "송아지",
+          "Nghĩa tiếng Việt": "con bê",
+          "Cụm từ": "송아지를 키우다",
+          "Dịch nghĩa": "nuôi con bê"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "송아지를 키우다",
+      "phrase_vi": "nuôi con bê",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2030",
+      "ko": "송이",
+      "ko_original": "송이01",
+      "vi": "chùm, bông",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1204,
+        "number": 2030,
+        "original_values": {
+          "STT": 2030,
+          "Từ vựng": "송이01",
+          "Nghĩa tiếng Việt": "chùm, bông",
+          "Cụm từ": "송이가 맺히다",
+          "Dịch nghĩa": "kết thành chùm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "송이가 맺히다",
+      "phrase_vi": "kết thành chùm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2031",
+      "ko": "쇠",
+      "ko_original": "쇠01",
+      "vi": "sắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1205,
+        "number": 2031,
+        "original_values": {
+          "STT": 2031,
+          "Từ vựng": "쇠01",
+          "Nghĩa tiếng Việt": "sắt",
+          "Cụm từ": "쇠가 녹슬다",
+          "Dịch nghĩa": "sắt đang tan chảy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "쇠가 녹슬다",
+      "phrase_vi": "sắt đang tan chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

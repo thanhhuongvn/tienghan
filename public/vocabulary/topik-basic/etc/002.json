@@ -1,0 +1,761 @@
+{
+  "id": "topik-basic-etc-lesson-002",
+  "items": [
+    {
+      "id": "topik-basic-1712",
+      "ko": "넷",
+      "ko_original": "넷01",
+      "vi": "bốn (thuần Hàn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 29,
+        "number": 1712,
+        "original_values": {
+          "STT": 1712,
+          "Từ vựng": "넷01",
+          "Nghĩa tiếng Việt": "bốn (thuần Hàn)",
+          "Cụm từ": "넷이 있다",
+          "Dịch nghĩa": "có bốn cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "넷이 있다",
+      "phrase_vi": "có bốn cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1713",
+      "ko": "넷째",
+      "ko_original": "넷째",
+      "vi": "thứ tư",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 30,
+        "number": 1713,
+        "original_values": {
+          "STT": 1713,
+          "Từ vựng": "넷째",
+          "Nghĩa tiếng Việt": "thứ tư",
+          "Cụm từ": "넷째 시간",
+          "Dịch nghĩa": "tiết thứ tư"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "넷째 시간",
+      "phrase_vi": "tiết thứ tư",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1714",
+      "ko": "년",
+      "ko_original": "년02",
+      "vi": "năm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 31,
+        "number": 1714,
+        "original_values": {
+          "STT": 1714,
+          "Từ vựng": "년02",
+          "Nghĩa tiếng Việt": "năm",
+          "Cụm từ": "2015년",
+          "Dịch nghĩa": "năm 2015"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "2015년",
+      "phrase_vi": "năm 2015",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1715",
+      "ko": "누구",
+      "ko_original": "누구",
+      "vi": "ai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 32,
+        "number": 1715,
+        "original_values": {
+          "STT": 1715,
+          "Từ vựng": "누구",
+          "Nghĩa tiếng Việt": "ai",
+          "Cụm từ": "거기 누구 계세요?",
+          "Dịch nghĩa": "Có ai ở đó không ạ?"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "거기 누구 계세요?",
+      "phrase_vi": "Có ai ở đó không ạ?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1716",
+      "ko": "다른",
+      "ko_original": "다른",
+      "vi": "khác",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 33,
+        "number": 1716,
+        "original_values": {
+          "STT": 1716,
+          "Từ vựng": "다른",
+          "Nghĩa tiếng Việt": "khác",
+          "Cụm từ": "다른 나라",
+          "Dịch nghĩa": "nước khác"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "다른 나라",
+      "phrase_vi": "nước khác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1717",
+      "ko": "다섯",
+      "ko_original": "다섯",
+      "vi": "năm (thuần Hàn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 34,
+        "number": 1717,
+        "original_values": {
+          "STT": 1717,
+          "Từ vựng": "다섯",
+          "Nghĩa tiếng Việt": "năm (thuần Hàn)",
+          "Cụm từ": "다섯 개",
+          "Dịch nghĩa": "năm cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "다섯 개",
+      "phrase_vi": "năm cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1718",
+      "ko": "다섯째",
+      "ko_original": "다섯째",
+      "vi": "thứ năm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 35,
+        "number": 1718,
+        "original_values": {
+          "STT": 1718,
+          "Từ vựng": "다섯째",
+          "Nghĩa tiếng Việt": "thứ năm",
+          "Cụm từ": "다섯째 사람",
+          "Dịch nghĩa": "người thứ năm"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "다섯째 사람",
+      "phrase_vi": "người thứ năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1719",
+      "ko": "대",
+      "ko_original": "대16",
+      "vi": "chiếc (đếm xe, máy)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 36,
+        "number": 1719,
+        "original_values": {
+          "STT": 1719,
+          "Từ vựng": "대16",
+          "Nghĩa tiếng Việt": "chiếc (đếm xe, máy)",
+          "Cụm từ": "차 한 대",
+          "Dịch nghĩa": "một chiếc xe"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "차 한 대",
+      "phrase_vi": "một chiếc xe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1720",
+      "ko": "도",
+      "ko_original": "도05",
+      "vi": "độ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 37,
+        "number": 1720,
+        "original_values": {
+          "STT": 1720,
+          "Từ vựng": "도05",
+          "Nghĩa tiếng Việt": "độ",
+          "Cụm từ": "영상 일 도",
+          "Dịch nghĩa": "một độ trên 0"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "영상 일 도",
+      "phrase_vi": "một độ trên 0",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1722",
+      "ko": "두",
+      "ko_original": "두01",
+      "vi": "hai (thuần Hàn, trước danh từ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 39,
+        "number": 1722,
+        "original_values": {
+          "STT": 1722,
+          "Từ vựng": "두01",
+          "Nghĩa tiếng Việt": "hai (thuần Hàn, trước danh từ)",
+          "Cụm từ": "두 사람",
+          "Dịch nghĩa": "hai người"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "두 사람",
+      "phrase_vi": "hai người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1723",
+      "ko": "두세",
+      "ko_original": "두세",
+      "vi": "hai ba",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 40,
+        "number": 1723,
+        "original_values": {
+          "STT": 1723,
+          "Từ vựng": "두세",
+          "Nghĩa tiếng Việt": "hai ba",
+          "Cụm từ": "두세 개",
+          "Dịch nghĩa": "hai ba cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "두세 개",
+      "phrase_vi": "hai ba cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1724",
+      "ko": "둘",
+      "ko_original": "둘01",
+      "vi": "hai (thuần Hàn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 41,
+        "number": 1724,
+        "original_values": {
+          "STT": 1724,
+          "Từ vựng": "둘01",
+          "Nghĩa tiếng Việt": "hai (thuần Hàn)",
+          "Cụm từ": "둘이 있다",
+          "Dịch nghĩa": "có hai cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "둘이 있다",
+      "phrase_vi": "có hai cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1725",
+      "ko": "둘째",
+      "ko_original": "둘째",
+      "vi": "thứ hai",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 42,
+        "number": 1725,
+        "original_values": {
+          "STT": 1725,
+          "Từ vựng": "둘째",
+          "Nghĩa tiếng Việt": "thứ hai",
+          "Cụm từ": "둘째 딸",
+          "Dịch nghĩa": "con gái thứ hai"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "둘째 딸",
+      "phrase_vi": "con gái thứ hai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1726",
+      "ko": "마리",
+      "ko_original": "마리01",
+      "vi": "con (đếm động vật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 43,
+        "number": 1726,
+        "original_values": {
+          "STT": 1726,
+          "Từ vựng": "마리01",
+          "Nghĩa tiếng Việt": "con (đếm động vật)",
+          "Cụm từ": "한 마리",
+          "Dịch nghĩa": "một con"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "한 마리",
+      "phrase_vi": "một con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1727",
+      "ko": "마흔",
+      "ko_original": "마흔",
+      "vi": "bốn mươi (thuần Hàn)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 44,
+        "number": 1727,
+        "original_values": {
+          "STT": 1727,
+          "Từ vựng": "마흔",
+          "Nghĩa tiếng Việt": "bốn mươi (thuần Hàn)",
+          "Cụm từ": "마흔 개",
+          "Dịch nghĩa": "bốn mươi cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "마흔 개",
+      "phrase_vi": "bốn mươi cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1728",
+      "ko": "만",
+      "ko_original": "만06",
+      "vi": "mười nghìn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 45,
+        "number": 1728,
+        "original_values": {
+          "STT": 1728,
+          "Từ vựng": "만06",
+          "Nghĩa tiếng Việt": "mười nghìn",
+          "Cụm từ": "만 원",
+          "Dịch nghĩa": "mười nghìn won"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "만 원",
+      "phrase_vi": "mười nghìn won",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1729",
+      "ko": "말",
+      "ko_original": "말11",
+      "vi": "cuối, cuối kỳ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 46,
+        "number": 1729,
+        "original_values": {
+          "STT": 1729,
+          "Từ vựng": "말11",
+          "Nghĩa tiếng Việt": "cuối, cuối kỳ",
+          "Cụm từ": "학기 말",
+          "Dịch nghĩa": "cuối học kỳ"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "학기 말",
+      "phrase_vi": "cuối học kỳ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1730",
+      "ko": "명",
+      "ko_original": "명03",
+      "vi": "người (đơn vị đếm)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 47,
+        "number": 1730,
+        "original_values": {
+          "STT": 1730,
+          "Từ vựng": "명03",
+          "Nghĩa tiếng Việt": "người (đơn vị đếm)",
+          "Cụm từ": "한 명",
+          "Dịch nghĩa": "một người"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "한 명",
+      "phrase_vi": "một người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1731",
+      "ko": "몇",
+      "ko_original": "몇",
+      "vi": "mấy, bao nhiêu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 48,
+        "number": 1731,
+        "original_values": {
+          "STT": 1731,
+          "Từ vựng": "몇",
+          "Nghĩa tiếng Việt": "mấy, bao nhiêu",
+          "Cụm từ": "몇 개",
+          "Dịch nghĩa": "mấy cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "몇 개",
+      "phrase_vi": "mấy cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1732",
+      "ko": "모든",
+      "ko_original": "모든",
+      "vi": "mọi, tất cả",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 49,
+        "number": 1732,
+        "original_values": {
+          "STT": 1732,
+          "Từ vựng": "모든",
+          "Nghĩa tiếng Việt": "mọi, tất cả",
+          "Cụm từ": "모든 사람",
+          "Dịch nghĩa": "mọi người"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "모든 사람",
+      "phrase_vi": "mọi người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1733",
+      "ko": "무슨",
+      "ko_original": "무슨",
+      "vi": "gì, nào",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 50,
+        "number": 1733,
+        "original_values": {
+          "STT": 1733,
+          "Từ vựng": "무슨",
+          "Nghĩa tiếng Việt": "gì, nào",
+          "Cụm từ": "무슨 요일",
+          "Dịch nghĩa": "thứ mấy"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "무슨 요일",
+      "phrase_vi": "thứ mấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1734",
+      "ko": "무엇",
+      "ko_original": "무엇",
+      "vi": "cái gì",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 51,
+        "number": 1734,
+        "original_values": {
+          "STT": 1734,
+          "Từ vựng": "무엇",
+          "Nghĩa tiếng Việt": "cái gì",
+          "Cụm từ": "무엇을 찾으세요?",
+          "Dịch nghĩa": "đang tìm gì?"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "무엇을 찾으세요?",
+      "phrase_vi": "đang tìm gì?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1735",
+      "ko": "뭐",
+      "ko_original": "뭐",
+      "vi": "gì, cái gì",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 52,
+        "number": 1735,
+        "original_values": {
+          "STT": 1735,
+          "Từ vựng": "뭐",
+          "Nghĩa tiếng Việt": "gì, cái gì",
+          "Cụm từ": "뭐라고 말하다",
+          "Dịch nghĩa": "nói gì"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "뭐라고 말하다",
+      "phrase_vi": "nói gì",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1736",
+      "ko": "미터",
+      "ko_original": "미터02",
+      "vi": "mét",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 53,
+        "number": 1736,
+        "original_values": {
+          "STT": 1736,
+          "Từ vựng": "미터02",
+          "Nghĩa tiếng Việt": "mét",
+          "Cụm từ": "백 미터",
+          "Dịch nghĩa": "một trăm mét"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "백 미터",
+      "phrase_vi": "một trăm mét",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1737",
+      "ko": "백",
+      "ko_original": "백05",
+      "vi": "một trăm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 54,
+        "number": 1737,
+        "original_values": {
+          "STT": 1737,
+          "Từ vựng": "백05",
+          "Nghĩa tiếng Việt": "một trăm",
+          "Cụm từ": "백 원",
+          "Dịch nghĩa": "một trăm won"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "백 원",
+      "phrase_vi": "một trăm won",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1738",
+      "ko": "백만",
+      "ko_original": "백만",
+      "vi": "một triệu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 55,
+        "number": 1738,
+        "original_values": {
+          "STT": 1738,
+          "Từ vựng": "백만",
+          "Nghĩa tiếng Việt": "một triệu",
+          "Cụm từ": "백만 개",
+          "Dịch nghĩa": "một triệu cái"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "백만 개",
+      "phrase_vi": "một triệu cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1739",
+      "ko": "번",
+      "ko_original": "번04",
+      "vi": "lần, lượt",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "ETC",
+        "row": 56,
+        "number": 1739,
+        "original_values": {
+          "STT": 1739,
+          "Từ vựng": "번04",
+          "Nghĩa tiếng Việt": "lần, lượt",
+          "Cụm từ": "세 번",
+          "Dịch nghĩa": "ba lần"
+        }
+      },
+      "pos": "ETC",
+      "level": "Sơ cấp",
+      "phrase_ko": "세 번",
+      "phrase_vi": "ba lần",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

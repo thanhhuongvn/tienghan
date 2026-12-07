@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-086",
+  "items": [
+    {
+      "id": "topik-intermediate-2959",
+      "ko": "진리",
+      "ko_original": "진리",
+      "vi": "chân lí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2133,
+        "number": 2959,
+        "original_values": {
+          "STT": 2959,
+          "Từ vựng": "진리",
+          "Nghĩa tiếng Việt": "chân lí",
+          "Cụm từ": "진리를 깨닫다",
+          "Dịch nghĩa": "nhận ra sự thật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진리를 깨닫다",
+      "phrase_vi": "nhận ra sự thật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2960",
+      "ko": "진술",
+      "ko_original": "진술02",
+      "vi": "sự trần thuật, sự trình bày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2134,
+        "number": 2960,
+        "original_values": {
+          "STT": 2960,
+          "Từ vựng": "진술02",
+          "Nghĩa tiếng Việt": "sự trần thuật, sự trình bày",
+          "Cụm từ": "진술을 듣다",
+          "Dịch nghĩa": "nghe trần thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진술을 듣다",
+      "phrase_vi": "nghe trần thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2961",
+      "ko": "진실",
+      "ko_original": "진실02",
+      "vi": "sự chân thật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2135,
+        "number": 2961,
+        "original_values": {
+          "STT": 2961,
+          "Từ vựng": "진실02",
+          "Nghĩa tiếng Việt": "sự chân thật",
+          "Cụm từ": "진실을 말하다",
+          "Dịch nghĩa": "nói sự thật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진실을 말하다",
+      "phrase_vi": "nói sự thật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2962",
+      "ko": "진심",
+      "ko_original": "진심01",
+      "vi": "chân tâm, lòng thành thật, thật lòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2136,
+        "number": 2962,
+        "original_values": {
+          "STT": 2962,
+          "Từ vựng": "진심01",
+          "Nghĩa tiếng Việt": "chân tâm, lòng thành thật, thật lòng",
+          "Cụm từ": "진심으로 축하하다",
+          "Dịch nghĩa": "chúc mừng từ tận đáy lòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진심으로 축하하다",
+      "phrase_vi": "chúc mừng từ tận đáy lòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2963",
+      "ko": "진찰",
+      "ko_original": "진찰02",
+      "vi": "sự chẩn xét, sự chẩn đoán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2137,
+        "number": 2963,
+        "original_values": {
+          "STT": 2963,
+          "Từ vựng": "진찰02",
+          "Nghĩa tiếng Việt": "sự chẩn xét, sự chẩn đoán",
+          "Cụm từ": "진찰을 받다",
+          "Dịch nghĩa": "nhận chẩn xét"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진찰을 받다",
+      "phrase_vi": "nhận chẩn xét",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2964",
+      "ko": "진출",
+      "ko_original": "진출02",
+      "vi": "sự thâm nhập, sự tiến vào, sự mở rộng, sự bắt đầu tham gia",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2138,
+        "number": 2964,
+        "original_values": {
+          "STT": 2964,
+          "Từ vựng": "진출02",
+          "Nghĩa tiếng Việt": "sự thâm nhập, sự tiến vào, sự mở rộng, sự bắt đầu tham gia",
+          "Cụm từ": "사회 진출",
+          "Dịch nghĩa": "sự xuất hiện của xã hội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사회 진출",
+      "phrase_vi": "sự xuất hiện của xã hội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2965",
+      "ko": "진통제",
+      "ko_original": "진통제",
+      "vi": "thuốc giảm đau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2139,
+        "number": 2965,
+        "original_values": {
+          "STT": 2965,
+          "Từ vựng": "진통제",
+          "Nghĩa tiếng Việt": "thuốc giảm đau",
+          "Cụm từ": "진통제를 먹다",
+          "Dịch nghĩa": "dùng thuốc giảm đau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진통제를 먹다",
+      "phrase_vi": "dùng thuốc giảm đau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2966",
+      "ko": "진학",
+      "ko_original": "진학",
+      "vi": "sự học lên cao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2140,
+        "number": 2966,
+        "original_values": {
+          "STT": 2966,
+          "Từ vựng": "진학",
+          "Nghĩa tiếng Việt": "sự học lên cao",
+          "Cụm từ": "진학 상담",
+          "Dịch nghĩa": "tư vấn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진학 상담",
+      "phrase_vi": "tư vấn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2967",
+      "ko": "진행",
+      "ko_original": "진행02",
+      "vi": "sự tiến hành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2141,
+        "number": 2967,
+        "original_values": {
+          "STT": 2967,
+          "Từ vựng": "진행02",
+          "Nghĩa tiếng Việt": "sự tiến hành",
+          "Cụm từ": "진행이 순조롭다",
+          "Dịch nghĩa": "sự tiến bộ rất trơn tru"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "진행이 순조롭다",
+      "phrase_vi": "sự tiến bộ rất trơn tru",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2968",
+      "ko": "진행자",
+      "ko_original": "진행자",
+      "vi": "người dẫn chương trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2142,
+        "number": 2968,
+        "original_values": {
+          "STT": 2968,
+          "Từ vựng": "진행자",
+          "Nghĩa tiếng Việt": "người dẫn chương trình",
+          "Cụm từ": "뉴스 진행자",
+          "Dịch nghĩa": "người dẫn chương trình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뉴스 진행자",
+      "phrase_vi": "người dẫn chương trình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2969",
+      "ko": "질",
+      "ko_original": "질08",
+      "vi": "chất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2143,
+        "number": 2969,
+        "original_values": {
+          "STT": 2969,
+          "Từ vựng": "질08",
+          "Nghĩa tiếng Việt": "chất",
+          "Cụm từ": "질이 좋다",
+          "Dịch nghĩa": "chất lượng rất tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "질이 좋다",
+      "phrase_vi": "chất lượng rất tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2970",
+      "ko": "질병",
+      "ko_original": "질병02",
+      "vi": "bệnh tật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2144,
+        "number": 2970,
+        "original_values": {
+          "STT": 2970,
+          "Từ vựng": "질병02",
+          "Nghĩa tiếng Việt": "bệnh tật",
+          "Cụm từ": "질병을 치료하다",
+          "Dịch nghĩa": "điều trị bệnh tật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "질병을 치료하다",
+      "phrase_vi": "điều trị bệnh tật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2971",
+      "ko": "질서",
+      "ko_original": "질서03",
+      "vi": "trật tự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2145,
+        "number": 2971,
+        "original_values": {
+          "STT": 2971,
+          "Từ vựng": "질서03",
+          "Nghĩa tiếng Việt": "trật tự",
+          "Cụm từ": "질서를 유지하다",
+          "Dịch nghĩa": "hãy giữ trật tự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "질서를 유지하다",
+      "phrase_vi": "hãy giữ trật tự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2972",
+      "ko": "질투",
+      "ko_original": "질투",
+      "vi": "sự ghen tuông, sự ghen",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2146,
+        "number": 2972,
+        "original_values": {
+          "STT": 2972,
+          "Từ vựng": "질투",
+          "Nghĩa tiếng Việt": "sự ghen tuông, sự ghen",
+          "Cụm từ": "질투가 나다",
+          "Dịch nghĩa": "sự ghen tuông tốt hơn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "질투가 나다",
+      "phrase_vi": "sự ghen tuông tốt hơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2973",
+      "ko": "짐승",
+      "ko_original": "짐승",
+      "vi": "thú vật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2147,
+        "number": 2973,
+        "original_values": {
+          "STT": 2973,
+          "Từ vựng": "짐승",
+          "Nghĩa tiếng Việt": "thú vật",
+          "Cụm từ": "짐승을 잡다",
+          "Dịch nghĩa": "bắt thú vật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "짐승을 잡다",
+      "phrase_vi": "bắt thú vật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2974",
+      "ko": "짐작",
+      "ko_original": "짐작",
+      "vi": "sự suy đoán, sự phỏng đoán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2148,
+        "number": 2974,
+        "original_values": {
+          "STT": 2974,
+          "Từ vựng": "짐작",
+          "Nghĩa tiếng Việt": "sự suy đoán, sự phỏng đoán",
+          "Cụm từ": "짐작도 못하다",
+          "Dịch nghĩa": "không biết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "짐작도 못하다",
+      "phrase_vi": "không biết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2975",
+      "ko": "집단",
+      "ko_original": "집단",
+      "vi": "tập đoàn, nhóm, bầy đàn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2149,
+        "number": 2975,
+        "original_values": {
+          "STT": 2975,
+          "Từ vựng": "집단",
+          "Nghĩa tiếng Việt": "tập đoàn, nhóm, bầy đàn",
+          "Cụm từ": "집단을 이루다",
+          "Dịch nghĩa": "là một nhóm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "집단을 이루다",
+      "phrase_vi": "là một nhóm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2976",
+      "ko": "집세",
+      "ko_original": "집세",
+      "vi": "tiền thuê nhà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2150,
+        "number": 2976,
+        "original_values": {
+          "STT": 2976,
+          "Từ vựng": "집세",
+          "Nghĩa tiếng Việt": "tiền thuê nhà",
+          "Cụm từ": "집세를 내다",
+          "Dịch nghĩa": "trả thuế nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "집세를 내다",
+      "phrase_vi": "trả thuế nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2977",
+      "ko": "집안",
+      "ko_original": "집안01",
+      "vi": "gia đình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2151,
+        "number": 2977,
+        "original_values": {
+          "STT": 2977,
+          "Từ vựng": "집안01",
+          "Nghĩa tiếng Việt": "gia đình",
+          "Cụm từ": "집안이 편안하다",
+          "Dịch nghĩa": "gia đình tôi thoải mái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "집안이 편안하다",
+      "phrase_vi": "gia đình tôi thoải mái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2978",
+      "ko": "집중",
+      "ko_original": "집중02",
+      "vi": "sự tập trung, sự chĩa vào tâm điểm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2152,
+        "number": 2978,
+        "original_values": {
+          "STT": 2978,
+          "Từ vựng": "집중02",
+          "Nghĩa tiếng Việt": "sự tập trung, sự chĩa vào tâm điểm",
+          "Cụm từ": "시선 집중",
+          "Dịch nghĩa": "hãy tập trung mắt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시선 집중",
+      "phrase_vi": "hãy tập trung mắt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2979",
+      "ko": "짓",
+      "ko_original": "짓01",
+      "vi": "hành vi, việc làm (thường mang nghĩa xấu)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2153,
+        "number": 2979,
+        "original_values": {
+          "STT": 2979,
+          "Từ vựng": "짓01",
+          "Nghĩa tiếng Việt": "hành vi, việc làm (thường mang nghĩa xấu)",
+          "Cụm từ": "나쁜 짓",
+          "Dịch nghĩa": "việc làm xấu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나쁜 짓",
+      "phrase_vi": "việc làm xấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2980",
+      "ko": "짝수",
+      "ko_original": "짝수",
+      "vi": "số chẵn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2154,
+        "number": 2980,
+        "original_values": {
+          "STT": 2980,
+          "Từ vựng": "짝수",
+          "Nghĩa tiếng Việt": "số chẵn",
+          "Cụm từ": "홀수와 짝수",
+          "Dịch nghĩa": "một số lẻ và một số đôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "홀수와 짝수",
+      "phrase_vi": "một số lẻ và một số đôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2981",
+      "ko": "짠맛",
+      "ko_original": "짠맛",
+      "vi": "vị mặn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2155,
+        "number": 2981,
+        "original_values": {
+          "STT": 2981,
+          "Từ vựng": "짠맛",
+          "Nghĩa tiếng Việt": "vị mặn",
+          "Cụm từ": "짠맛이 나다",
+          "Dịch nghĩa": "ưu vị rất ngon"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "짠맛이 나다",
+      "phrase_vi": "ưu vị rất ngon",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2982",
+      "ko": "쪽",
+      "ko_original": "쪽02",
+      "vi": "trang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2156,
+        "number": 2982,
+        "original_values": {
+          "STT": 2982,
+          "Từ vựng": "쪽02",
+          "Nghĩa tiếng Việt": "trang",
+          "Cụm từ": "쪽 번호",
+          "Dịch nghĩa": "số trang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "쪽 번호",
+      "phrase_vi": "số trang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2983",
+      "ko": "찜질",
+      "ko_original": "찜질",
+      "vi": "chườm, liệu pháp làm ấm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2157,
+        "number": 2983,
+        "original_values": {
+          "STT": 2983,
+          "Từ vựng": "찜질",
+          "Nghĩa tiếng Việt": "chườm, liệu pháp làm ấm",
+          "Cụm từ": "모래 찜질",
+          "Dịch nghĩa": "chườm bằng cát nóng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "모래 찜질",
+      "phrase_vi": "chườm bằng cát nóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

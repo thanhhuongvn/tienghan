@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-025",
+  "items": [
+    {
+      "id": "topik-basic-1043",
+      "ko": "아래",
+      "ko_original": "아래01",
+      "vi": "bên dưới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 614,
+        "number": 1043,
+        "original_values": {
+          "STT": 1043,
+          "Từ vựng": "아래01",
+          "Nghĩa tiếng Việt": "bên dưới",
+          "Cụm từ": "아래에 있다",
+          "Dịch nghĩa": "ở bên dưới"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아래에 있다",
+      "phrase_vi": "ở bên dưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1044",
+      "ko": "아래쪽",
+      "ko_original": "아래쪽",
+      "vi": "phía dưới",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 615,
+        "number": 1044,
+        "original_values": {
+          "STT": 1044,
+          "Từ vựng": "아래쪽",
+          "Nghĩa tiếng Việt": "phía dưới",
+          "Cụm từ": "아래쪽으로 내려가다",
+          "Dịch nghĩa": "đi xuống phía dưới"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아래쪽으로 내려가다",
+      "phrase_vi": "đi xuống phía dưới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1046",
+      "ko": "아무것",
+      "ko_original": "아무것",
+      "vi": "bất cứ thứ gì",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 617,
+        "number": 1046,
+        "original_values": {
+          "STT": 1046,
+          "Từ vựng": "아무것",
+          "Nghĩa tiếng Việt": "bất cứ thứ gì",
+          "Cụm từ": "아무것이나 괜찮다",
+          "Dịch nghĩa": "cái gì cũng được"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아무것이나 괜찮다",
+      "phrase_vi": "cái gì cũng được",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1047",
+      "ko": "아버님",
+      "ko_original": "아버님",
+      "vi": "cha, bố (kính ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 618,
+        "number": 1047,
+        "original_values": {
+          "STT": 1047,
+          "Từ vựng": "아버님",
+          "Nghĩa tiếng Việt": "cha, bố (kính ngữ)",
+          "Cụm từ": "아버님께 안부를 묻다",
+          "Dịch nghĩa": "hỏi thăm bố"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아버님께 안부를 묻다",
+      "phrase_vi": "hỏi thăm bố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1048",
+      "ko": "아버지",
+      "ko_original": "아버지",
+      "vi": "bố, cha",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 619,
+        "number": 1048,
+        "original_values": {
+          "STT": 1048,
+          "Từ vựng": "아버지",
+          "Nghĩa tiếng Việt": "bố, cha",
+          "Cụm từ": "아버지와 살다",
+          "Dịch nghĩa": "sống cùng bố"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아버지와 살다",
+      "phrase_vi": "sống cùng bố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1049",
+      "ko": "아빠",
+      "ko_original": "아빠",
+      "vi": "bố, ba (thân mật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 620,
+        "number": 1049,
+        "original_values": {
+          "STT": 1049,
+          "Từ vựng": "아빠",
+          "Nghĩa tiếng Việt": "bố, ba (thân mật)",
+          "Cụm từ": "아빠를 부르다",
+          "Dịch nghĩa": "gọi bố"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아빠를 부르다",
+      "phrase_vi": "gọi bố",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1050",
+      "ko": "아이",
+      "ko_original": "아이01",
+      "vi": "trẻ em, đứa trẻ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 621,
+        "number": 1050,
+        "original_values": {
+          "STT": 1050,
+          "Từ vựng": "아이01",
+          "Nghĩa tiếng Việt": "trẻ em, đứa trẻ",
+          "Cụm từ": "아이와 어른",
+          "Dịch nghĩa": "trẻ em và người lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아이와 어른",
+      "phrase_vi": "trẻ em và người lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1052",
+      "ko": "아저씨",
+      "ko_original": "아저씨",
+      "vi": "chú, bác (gọi đàn ông trung niên)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 623,
+        "number": 1052,
+        "original_values": {
+          "STT": 1052,
+          "Từ vựng": "아저씨",
+          "Nghĩa tiếng Việt": "chú, bác (gọi đàn ông trung niên)",
+          "Cụm từ": "아저씨를 부르다",
+          "Dịch nghĩa": "gọi một bác"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아저씨를 부르다",
+      "phrase_vi": "gọi một bác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1054",
+      "ko": "아줌마",
+      "ko_original": "아줌마",
+      "vi": "cô, bác (thân mật)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 625,
+        "number": 1054,
+        "original_values": {
+          "STT": 1054,
+          "Từ vựng": "아줌마",
+          "Nghĩa tiếng Việt": "cô, bác (thân mật)",
+          "Cụm từ": "아줌마를 부르다",
+          "Dịch nghĩa": "gọi một cô"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아줌마를 부르다",
+      "phrase_vi": "gọi một cô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1055",
+      "ko": "아침",
+      "ko_original": "아침",
+      "vi": "buổi sáng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 626,
+        "number": 1055,
+        "original_values": {
+          "STT": 1055,
+          "Từ vựng": "아침",
+          "Nghĩa tiếng Việt": "buổi sáng",
+          "Cụm từ": "아침이 되다",
+          "Dịch nghĩa": "đến sáng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아침이 되다",
+      "phrase_vi": "đến sáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1056",
+      "ko": "아파트",
+      "ko_original": "아파트",
+      "vi": "căn hộ chung cư",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 627,
+        "number": 1056,
+        "original_values": {
+          "STT": 1056,
+          "Từ vựng": "아파트",
+          "Nghĩa tiếng Việt": "căn hộ chung cư",
+          "Cụm từ": "아파트에 살다",
+          "Dịch nghĩa": "sống ở chung cư"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "아파트에 살다",
+      "phrase_vi": "sống ở chung cư",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1057",
+      "ko": "악기",
+      "ko_original": "악기05",
+      "vi": "nhạc cụ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 628,
+        "number": 1057,
+        "original_values": {
+          "STT": 1057,
+          "Từ vựng": "악기05",
+          "Nghĩa tiếng Việt": "nhạc cụ",
+          "Cụm từ": "악기를 연주하다",
+          "Dịch nghĩa": "chơi nhạc cụ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "악기를 연주하다",
+      "phrase_vi": "chơi nhạc cụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1058",
+      "ko": "안",
+      "ko_original": "안01",
+      "vi": "bên trong",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 629,
+        "number": 1058,
+        "original_values": {
+          "STT": 1058,
+          "Từ vựng": "안01",
+          "Nghĩa tiếng Việt": "bên trong",
+          "Cụm từ": "안과 밖",
+          "Dịch nghĩa": "bên trong và bên ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안과 밖",
+      "phrase_vi": "bên trong và bên ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1059",
+      "ko": "안개",
+      "ko_original": "안개",
+      "vi": "sương mù",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 630,
+        "number": 1059,
+        "original_values": {
+          "STT": 1059,
+          "Từ vựng": "안개",
+          "Nghĩa tiếng Việt": "sương mù",
+          "Cụm từ": "안개가 끼다",
+          "Dịch nghĩa": "có sương mù"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안개가 끼다",
+      "phrase_vi": "có sương mù",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1060",
+      "ko": "안경",
+      "ko_original": "안경03",
+      "vi": "kính",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 631,
+        "number": 1060,
+        "original_values": {
+          "STT": 1060,
+          "Từ vựng": "안경03",
+          "Nghĩa tiếng Việt": "kính",
+          "Cụm từ": "안경을 쓰다",
+          "Dịch nghĩa": "đeo kính"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안경을 쓰다",
+      "phrase_vi": "đeo kính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1061",
+      "ko": "안내",
+      "ko_original": "안내01",
+      "vi": "sự hướng dẫn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 632,
+        "number": 1061,
+        "original_values": {
+          "STT": 1061,
+          "Từ vựng": "안내01",
+          "Nghĩa tiếng Việt": "sự hướng dẫn",
+          "Cụm từ": "관광 안내",
+          "Dịch nghĩa": "hướng dẫn du lịch"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "관광 안내",
+      "phrase_vi": "hướng dẫn du lịch",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1062",
+      "ko": "안내문",
+      "ko_original": "안내문",
+      "vi": "thông báo, bản hướng dẫn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 633,
+        "number": 1062,
+        "original_values": {
+          "STT": 1062,
+          "Từ vựng": "안내문",
+          "Nghĩa tiếng Việt": "thông báo, bản hướng dẫn",
+          "Cụm từ": "안내문을 받다",
+          "Dịch nghĩa": "nhận thông báo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안내문을 받다",
+      "phrase_vi": "nhận thông báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1063",
+      "ko": "안전",
+      "ko_original": "안전03",
+      "vi": "sự an toàn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 634,
+        "number": 1063,
+        "original_values": {
+          "STT": 1063,
+          "Từ vựng": "안전03",
+          "Nghĩa tiếng Việt": "sự an toàn",
+          "Cụm từ": "안전을 지키다",
+          "Dịch nghĩa": "giữ an toàn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안전을 지키다",
+      "phrase_vi": "giữ an toàn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1064",
+      "ko": "안쪽",
+      "ko_original": "안쪽",
+      "vi": "phía trong",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 635,
+        "number": 1064,
+        "original_values": {
+          "STT": 1064,
+          "Từ vựng": "안쪽",
+          "Nghĩa tiếng Việt": "phía trong",
+          "Cụm từ": "안쪽과 바깥쪽",
+          "Dịch nghĩa": "phía trong và phía ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "안쪽과 바깥쪽",
+      "phrase_vi": "phía trong và phía ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1065",
+      "ko": "앞",
+      "ko_original": "앞",
+      "vi": "phía trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 636,
+        "number": 1065,
+        "original_values": {
+          "STT": 1065,
+          "Từ vựng": "앞",
+          "Nghĩa tiếng Việt": "phía trước",
+          "Cụm từ": "앞으로 나가다",
+          "Dịch nghĩa": "đi ra phía trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "앞으로 나가다",
+      "phrase_vi": "đi ra phía trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1066",
+      "ko": "앞쪽",
+      "ko_original": "앞쪽",
+      "vi": "phía trước",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 637,
+        "number": 1066,
+        "original_values": {
+          "STT": 1066,
+          "Từ vựng": "앞쪽",
+          "Nghĩa tiếng Việt": "phía trước",
+          "Cụm từ": "앞쪽으로 향하다",
+          "Dịch nghĩa": "hướng về phía trước"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "앞쪽으로 향하다",
+      "phrase_vi": "hướng về phía trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1067",
+      "ko": "애",
+      "ko_original": "애02",
+      "vi": "trẻ con (khẩu ngữ)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 638,
+        "number": 1067,
+        "original_values": {
+          "STT": 1067,
+          "Từ vựng": "애02",
+          "Nghĩa tiếng Việt": "trẻ con (khẩu ngữ)",
+          "Cụm từ": "애와 어른",
+          "Dịch nghĩa": "trẻ con và người lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "애와 어른",
+      "phrase_vi": "trẻ con và người lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1068",
+      "ko": "애인",
+      "ko_original": "애인02",
+      "vi": "người yêu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 639,
+        "number": 1068,
+        "original_values": {
+          "STT": 1068,
+          "Từ vựng": "애인02",
+          "Nghĩa tiếng Việt": "người yêu",
+          "Cụm từ": "애인을 만나다",
+          "Dịch nghĩa": "gặp người yêu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "애인을 만나다",
+      "phrase_vi": "gặp người yêu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1069",
+      "ko": "앨범",
+      "ko_original": "앨범",
+      "vi": "album",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 640,
+        "number": 1069,
+        "original_values": {
+          "STT": 1069,
+          "Từ vựng": "앨범",
+          "Nghĩa tiếng Việt": "album",
+          "Cụm từ": "사진 앨범",
+          "Dịch nghĩa": "album ảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "사진 앨범",
+      "phrase_vi": "album ảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1070",
+      "ko": "야구",
+      "ko_original": "야구02",
+      "vi": "bóng chày",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 641,
+        "number": 1070,
+        "original_values": {
+          "STT": 1070,
+          "Từ vựng": "야구02",
+          "Nghĩa tiếng Việt": "bóng chày",
+          "Cụm từ": "야구를 하다",
+          "Dịch nghĩa": "chơi bóng chày"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "야구를 하다",
+      "phrase_vi": "chơi bóng chày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

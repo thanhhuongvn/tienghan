@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-053",
+  "items": [
+    {
+      "id": "topik-intermediate-2132",
+      "ko": "시청률",
+      "ko_original": "시청률",
+      "vi": "tỉ lệ người xem",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1306,
+        "number": 2132,
+        "original_values": {
+          "STT": 2132,
+          "Từ vựng": "시청률",
+          "Nghĩa tiếng Việt": "tỉ lệ người xem",
+          "Cụm từ": "시청률이 높다",
+          "Dịch nghĩa": "tỉ lệ người xem cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시청률이 높다",
+      "phrase_vi": "tỉ lệ người xem cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2133",
+      "ko": "시청자",
+      "ko_original": "시청자",
+      "vi": "khán giả, bạn xem truyền hình, khán thính giả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1307,
+        "number": 2133,
+        "original_values": {
+          "STT": 2133,
+          "Từ vựng": "시청자",
+          "Nghĩa tiếng Việt": "khán giả, bạn xem truyền hình, khán thính giả",
+          "Cụm từ": "시청자에게 전달하다",
+          "Dịch nghĩa": "đưa cho người xem"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시청자에게 전달하다",
+      "phrase_vi": "đưa cho người xem",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2134",
+      "ko": "시합",
+      "ko_original": "시합01",
+      "vi": "việc thi đấu, việc so tài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1308,
+        "number": 2134,
+        "original_values": {
+          "STT": 2134,
+          "Từ vựng": "시합01",
+          "Nghĩa tiếng Việt": "việc thi đấu, việc so tài",
+          "Cụm từ": "시합에서 이기다",
+          "Dịch nghĩa": "anh thắng cuộc thi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시합에서 이기다",
+      "phrase_vi": "anh thắng cuộc thi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2135",
+      "ko": "시행",
+      "ko_original": "시행01",
+      "vi": "sự thi hành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1309,
+        "number": 2135,
+        "original_values": {
+          "STT": 2135,
+          "Từ vựng": "시행01",
+          "Nghĩa tiếng Việt": "sự thi hành",
+          "Cụm từ": "시행 예정",
+          "Dịch nghĩa": "được thực hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시행 예정",
+      "phrase_vi": "được thực hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2136",
+      "ko": "시험지",
+      "ko_original": "시험지",
+      "vi": "giấy thi, bài thi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1310,
+        "number": 2136,
+        "original_values": {
+          "STT": 2136,
+          "Từ vựng": "시험지",
+          "Nghĩa tiếng Việt": "giấy thi, bài thi",
+          "Cụm từ": "시험지를 채점하다",
+          "Dịch nghĩa": "chấm bài thi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시험지를 채점하다",
+      "phrase_vi": "chấm bài thi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2137",
+      "ko": "식기",
+      "ko_original": "식기01",
+      "vi": "chén bát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1311,
+        "number": 2137,
+        "original_values": {
+          "STT": 2137,
+          "Từ vựng": "식기01",
+          "Nghĩa tiếng Việt": "chén bát",
+          "Cụm từ": "식기를 씻다",
+          "Dịch nghĩa": "rửa đồ ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식기를 씻다",
+      "phrase_vi": "rửa đồ ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2138",
+      "ko": "식당가",
+      "ko_original": "식당가",
+      "vi": "phố ẩm thực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1312,
+        "number": 2138,
+        "original_values": {
+          "STT": 2138,
+          "Từ vựng": "식당가",
+          "Nghĩa tiếng Việt": "phố ẩm thực",
+          "Cụm từ": "식당가에서 먹다",
+          "Dịch nghĩa": "ăn ở nhà hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식당가에서 먹다",
+      "phrase_vi": "ăn ở nhà hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2139",
+      "ko": "식량",
+      "ko_original": "식량03",
+      "vi": "lương thực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1313,
+        "number": 2139,
+        "original_values": {
+          "STT": 2139,
+          "Từ vựng": "식량03",
+          "Nghĩa tiếng Việt": "lương thực",
+          "Cụm từ": "식량을 구하다",
+          "Dịch nghĩa": "tìm kiếm thức ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식량을 구하다",
+      "phrase_vi": "tìm kiếm thức ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2140",
+      "ko": "식료품",
+      "ko_original": "식료품",
+      "vi": "nguyên liệu thực phẩm, thức ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1314,
+        "number": 2140,
+        "original_values": {
+          "STT": 2140,
+          "Từ vựng": "식료품",
+          "Nghĩa tiếng Việt": "nguyên liệu thực phẩm, thức ăn",
+          "Cụm từ": "식료품을 사다",
+          "Dịch nghĩa": "mua thức ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식료품을 사다",
+      "phrase_vi": "mua thức ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2141",
+      "ko": "식물",
+      "ko_original": "식물02",
+      "vi": "thực vật",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1315,
+        "number": 2141,
+        "original_values": {
+          "STT": 2141,
+          "Từ vựng": "식물02",
+          "Nghĩa tiếng Việt": "thực vật",
+          "Cụm từ": "식물을 기르다",
+          "Dịch nghĩa": "nuôi thực vật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식물을 기르다",
+      "phrase_vi": "nuôi thực vật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2142",
+      "ko": "식비",
+      "ko_original": "식비02",
+      "vi": "tiền ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1316,
+        "number": 2142,
+        "original_values": {
+          "STT": 2142,
+          "Từ vựng": "식비02",
+          "Nghĩa tiếng Việt": "tiền ăn",
+          "Cụm từ": "식비를 내다",
+          "Dịch nghĩa": "trả tiền ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식비를 내다",
+      "phrase_vi": "trả tiền ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2143",
+      "ko": "식사량",
+      "ko_original": "식사량",
+      "vi": "lượng thức ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1317,
+        "number": 2143,
+        "original_values": {
+          "STT": 2143,
+          "Từ vựng": "식사량",
+          "Nghĩa tiếng Việt": "lượng thức ăn",
+          "Cụm từ": "식사량을 줄이다",
+          "Dịch nghĩa": "giảm lượng thức ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식사량을 줄이다",
+      "phrase_vi": "giảm lượng thức ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2144",
+      "ko": "식욕",
+      "ko_original": "식욕",
+      "vi": "sự thèm ăn uống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1318,
+        "number": 2144,
+        "original_values": {
+          "STT": 2144,
+          "Từ vựng": "식욕",
+          "Nghĩa tiếng Việt": "sự thèm ăn uống",
+          "Cụm từ": "식욕이 떨어지다",
+          "Dịch nghĩa": "thèm ăn uống rơi xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식욕이 떨어지다",
+      "phrase_vi": "thèm ăn uống rơi xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2145",
+      "ko": "식용유",
+      "ko_original": "식용유",
+      "vi": "dầu ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1319,
+        "number": 2145,
+        "original_values": {
+          "STT": 2145,
+          "Từ vựng": "식용유",
+          "Nghĩa tiếng Việt": "dầu ăn",
+          "Cụm từ": "식용유에 튀기다",
+          "Dịch nghĩa": "chiên trong dầu ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식용유에 튀기다",
+      "phrase_vi": "chiên trong dầu ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2146",
+      "ko": "식중독",
+      "ko_original": "식중독",
+      "vi": "sự ngộ độc thực phẩm, ngộ độc thức ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1320,
+        "number": 2146,
+        "original_values": {
+          "STT": 2146,
+          "Từ vựng": "식중독",
+          "Nghĩa tiếng Việt": "sự ngộ độc thực phẩm, ngộ độc thức ăn",
+          "Cụm từ": "식중독에 걸리다",
+          "Dịch nghĩa": "anh ta nghiện thức ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식중독에 걸리다",
+      "phrase_vi": "anh ta nghiện thức ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2147",
+      "ko": "식품점",
+      "ko_original": "식품점",
+      "vi": "cửa hàng thực phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1321,
+        "number": 2147,
+        "original_values": {
+          "STT": 2147,
+          "Từ vựng": "식품점",
+          "Nghĩa tiếng Việt": "cửa hàng thực phẩm",
+          "Cụm từ": "식품점에서 사다",
+          "Dịch nghĩa": "đi mua sắm ở cửa hàng tạp hóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식품점에서 사다",
+      "phrase_vi": "đi mua sắm ở cửa hàng tạp hóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2148",
+      "ko": "식후",
+      "ko_original": "식후02",
+      "vi": "sau khi ăn, sau bữa ăn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1322,
+        "number": 2148,
+        "original_values": {
+          "STT": 2148,
+          "Từ vựng": "식후02",
+          "Nghĩa tiếng Việt": "sau khi ăn, sau bữa ăn",
+          "Cụm từ": "식후 30분",
+          "Dịch nghĩa": "30 phút sau bữa ăn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "식후 30분",
+      "phrase_vi": "30 phút sau bữa ăn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2149",
+      "ko": "신",
+      "ko_original": "신01",
+      "vi": "giày dép",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1323,
+        "number": 2149,
+        "original_values": {
+          "STT": 2149,
+          "Từ vựng": "신01",
+          "Nghĩa tiếng Việt": "giày dép",
+          "Cụm từ": "신을 신다",
+          "Dịch nghĩa": "mang giày dép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신을 신다",
+      "phrase_vi": "mang giày dép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2150",
+      "ko": "신",
+      "ko_original": "신02",
+      "vi": "tâm trạng phấn khởi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1324,
+        "number": 2150,
+        "original_values": {
+          "STT": 2150,
+          "Từ vựng": "신02",
+          "Nghĩa tiếng Việt": "tâm trạng phấn khởi",
+          "Cụm từ": "신이 나다",
+          "Dịch nghĩa": "ôi Chúa ơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신이 나다",
+      "phrase_vi": "ôi Chúa ơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2151",
+      "ko": "신경",
+      "ko_original": "신경04",
+      "vi": "dây thần kinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1325,
+        "number": 2151,
+        "original_values": {
+          "STT": 2151,
+          "Từ vựng": "신경04",
+          "Nghĩa tiếng Việt": "dây thần kinh",
+          "Cụm từ": "신경을 다치다",
+          "Dịch nghĩa": "tổn thương dây thần kinh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신경을 다치다",
+      "phrase_vi": "tổn thương dây thần kinh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2152",
+      "ko": "신고",
+      "ko_original": "신고01",
+      "vi": "trình báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1326,
+        "number": 2152,
+        "original_values": {
+          "STT": 2152,
+          "Từ vựng": "신고01",
+          "Nghĩa tiếng Việt": "trình báo",
+          "Cụm từ": "분실물 신고",
+          "Dịch nghĩa": "trình báo mất đồ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "분실물 신고",
+      "phrase_vi": "trình báo mất đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2153",
+      "ko": "신념",
+      "ko_original": "신념01",
+      "vi": "lòng tin, niềm tin, đức tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1327,
+        "number": 2153,
+        "original_values": {
+          "STT": 2153,
+          "Từ vựng": "신념01",
+          "Nghĩa tiếng Việt": "lòng tin, niềm tin, đức tin",
+          "Cụm từ": "신념을 지키다",
+          "Dịch nghĩa": "giữ lòng tin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신념을 지키다",
+      "phrase_vi": "giữ lòng tin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2154",
+      "ko": "신뢰",
+      "ko_original": "신뢰02",
+      "vi": "sự tín nhiệm, sự tin cậy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1328,
+        "number": 2154,
+        "original_values": {
+          "STT": 2154,
+          "Từ vựng": "신뢰02",
+          "Nghĩa tiếng Việt": "sự tín nhiệm, sự tin cậy",
+          "Cụm từ": "신뢰를 잃다",
+          "Dịch nghĩa": "mất tín nhiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신뢰를 잃다",
+      "phrase_vi": "mất tín nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2155",
+      "ko": "신맛",
+      "ko_original": "신맛",
+      "vi": "vị chua",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1329,
+        "number": 2155,
+        "original_values": {
+          "STT": 2155,
+          "Từ vựng": "신맛",
+          "Nghĩa tiếng Việt": "vị chua",
+          "Cụm từ": "신맛이 나다",
+          "Dịch nghĩa": "có vị chua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신맛이 나다",
+      "phrase_vi": "có vị chua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2156",
+      "ko": "신문사",
+      "ko_original": "신문사",
+      "vi": "tòa soạn báo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1330,
+        "number": 2156,
+        "original_values": {
+          "STT": 2156,
+          "Từ vựng": "신문사",
+          "Nghĩa tiếng Việt": "tòa soạn báo",
+          "Cụm từ": "신문사에 다니다",
+          "Dịch nghĩa": "đi báo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신문사에 다니다",
+      "phrase_vi": "đi báo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

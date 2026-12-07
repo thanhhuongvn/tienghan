@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-063",
+  "items": [
+    {
+      "id": "topik-intermediate-2383",
+      "ko": "예외",
+      "ko_original": "예외",
+      "vi": "sự ngoại lệ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1557,
+        "number": 2383,
+        "original_values": {
+          "STT": 2383,
+          "Từ vựng": "예외",
+          "Nghĩa tiếng Việt": "sự ngoại lệ",
+          "Cụm từ": "예외로 하다",
+          "Dịch nghĩa": "một ngoại lệ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예외로 하다",
+      "phrase_vi": "một ngoại lệ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2384",
+      "ko": "예의",
+      "ko_original": "예의06",
+      "vi": "lễ nghĩa, phép lịch sự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1558,
+        "number": 2384,
+        "original_values": {
+          "STT": 2384,
+          "Từ vựng": "예의06",
+          "Nghĩa tiếng Việt": "lễ nghĩa, phép lịch sự",
+          "Cụm từ": "예의가 바르다",
+          "Dịch nghĩa": "cư xử lễ phép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예의가 바르다",
+      "phrase_vi": "cư xử lễ phép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2385",
+      "ko": "예절",
+      "ko_original": "예절",
+      "vi": "lễ tiết, nghi thức giao tiếp, lễ nghi phép tắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1559,
+        "number": 2385,
+        "original_values": {
+          "STT": 2385,
+          "Từ vựng": "예절",
+          "Nghĩa tiếng Việt": "lễ tiết, nghi thức giao tiếp, lễ nghi phép tắc",
+          "Cụm từ": "예절을 지키다",
+          "Dịch nghĩa": "giữ lễ tiết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예절을 지키다",
+      "phrase_vi": "giữ lễ tiết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2386",
+      "ko": "예정",
+      "ko_original": "예정02",
+      "vi": "dự định, lịch dự kiến",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1560,
+        "number": 2386,
+        "original_values": {
+          "STT": 2386,
+          "Từ vựng": "예정02",
+          "Nghĩa tiếng Việt": "dự định, lịch dự kiến",
+          "Cụm từ": "예정을 앞당기다",
+          "Dịch nghĩa": "dời lịch dự kiến lên sớm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예정을 앞당기다",
+      "phrase_vi": "dời lịch dự kiến lên sớm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2387",
+      "ko": "예측",
+      "ko_original": "예측",
+      "vi": "sự dự đoán, sự đoán trước, sự tiên đoán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1561,
+        "number": 2387,
+        "original_values": {
+          "STT": 2387,
+          "Từ vựng": "예측",
+          "Nghĩa tiếng Việt": "sự dự đoán, sự đoán trước, sự tiên đoán",
+          "Cụm từ": "예측이 맞다",
+          "Dịch nghĩa": "các dự đoán là đúng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예측이 맞다",
+      "phrase_vi": "các dự đoán là đúng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2388",
+      "ko": "옛날이야기",
+      "ko_original": "옛날이야기",
+      "vi": "truyện cổ tích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1562,
+        "number": 2388,
+        "original_values": {
+          "STT": 2388,
+          "Từ vựng": "옛날이야기",
+          "Nghĩa tiếng Việt": "truyện cổ tích",
+          "Cụm từ": "옛날이야기를 들려주다",
+          "Dịch nghĩa": "kể cho anh một câu chuyện cũ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "옛날이야기를 들려주다",
+      "phrase_vi": "kể cho anh một câu chuyện cũ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2389",
+      "ko": "오늘날",
+      "ko_original": "오늘날",
+      "vi": "ngày nay, hiện tại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1563,
+        "number": 2389,
+        "original_values": {
+          "STT": 2389,
+          "Từ vựng": "오늘날",
+          "Nghĩa tiếng Việt": "ngày nay, hiện tại",
+          "Cụm từ": "오늘날에 이르다",
+          "Dịch nghĩa": "đến ngày nay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오늘날에 이르다",
+      "phrase_vi": "đến ngày nay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2390",
+      "ko": "오락",
+      "ko_original": "오락01",
+      "vi": "môn giải trí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1564,
+        "number": 2390,
+        "original_values": {
+          "STT": 2390,
+          "Từ vựng": "오락01",
+          "Nghĩa tiếng Việt": "môn giải trí",
+          "Cụm từ": "오락 문화",
+          "Dịch nghĩa": "văn hóa giải trí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오락 문화",
+      "phrase_vi": "văn hóa giải trí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2391",
+      "ko": "오락실",
+      "ko_original": "오락실",
+      "vi": "phòng chơi game, phòng giải trí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1565,
+        "number": 2391,
+        "original_values": {
+          "STT": 2391,
+          "Từ vựng": "오락실",
+          "Nghĩa tiếng Việt": "phòng chơi game, phòng giải trí",
+          "Cụm từ": "오락실에서 놀다",
+          "Dịch nghĩa": "chơi ở phòng chơi game"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오락실에서 놀다",
+      "phrase_vi": "chơi ở phòng chơi game",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2392",
+      "ko": "오른발",
+      "ko_original": "오른발",
+      "vi": "chân phải",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1566,
+        "number": 2392,
+        "original_values": {
+          "STT": 2392,
+          "Từ vựng": "오른발",
+          "Nghĩa tiếng Việt": "chân phải",
+          "Cụm từ": "오른발을 쓰다",
+          "Dịch nghĩa": "sử dụng chân phải"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오른발을 쓰다",
+      "phrase_vi": "sử dụng chân phải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2393",
+      "ko": "오른편",
+      "ko_original": "오른편",
+      "vi": "phía phải, bên phải",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1567,
+        "number": 2393,
+        "original_values": {
+          "STT": 2393,
+          "Từ vựng": "오른편",
+          "Nghĩa tiếng Việt": "phía phải, bên phải",
+          "Cụm từ": "오른편에 앉다",
+          "Dịch nghĩa": "ngồi bên phải"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오른편에 앉다",
+      "phrase_vi": "ngồi bên phải",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2394",
+      "ko": "오리",
+      "ko_original": "오리03",
+      "vi": "con vịt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1568,
+        "number": 2394,
+        "original_values": {
+          "STT": 2394,
+          "Từ vựng": "오리03",
+          "Nghĩa tiếng Việt": "con vịt",
+          "Cụm từ": "오리 한 마리",
+          "Dịch nghĩa": "một con vịt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오리 한 마리",
+      "phrase_vi": "một con vịt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2395",
+      "ko": "오염",
+      "ko_original": "오염",
+      "vi": "sự ô nhiễm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1569,
+        "number": 2395,
+        "original_values": {
+          "STT": 2395,
+          "Từ vựng": "오염",
+          "Nghĩa tiếng Việt": "sự ô nhiễm",
+          "Cụm từ": "오염 물질",
+          "Dịch nghĩa": "các chất gây ô nhiễm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오염 물질",
+      "phrase_vi": "các chất gây ô nhiễm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2396",
+      "ko": "오징어",
+      "ko_original": "오징어",
+      "vi": "mực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1570,
+        "number": 2396,
+        "original_values": {
+          "STT": 2396,
+          "Từ vựng": "오징어",
+          "Nghĩa tiếng Việt": "mực",
+          "Cụm từ": "오징어를 먹다",
+          "Dịch nghĩa": "ăn mực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오징어를 먹다",
+      "phrase_vi": "ăn mực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2397",
+      "ko": "오토바이",
+      "ko_original": "오토바이",
+      "vi": "xe máy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1571,
+        "number": 2397,
+        "original_values": {
+          "STT": 2397,
+          "Từ vựng": "오토바이",
+          "Nghĩa tiếng Việt": "xe máy",
+          "Cụm từ": "오토바이를 타다",
+          "Dịch nghĩa": "đi xe máy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오토바이를 타다",
+      "phrase_vi": "đi xe máy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2398",
+      "ko": "오페라",
+      "ko_original": "오페라",
+      "vi": "môn nhạc kịch, opera",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1572,
+        "number": 2398,
+        "original_values": {
+          "STT": 2398,
+          "Từ vựng": "오페라",
+          "Nghĩa tiếng Việt": "môn nhạc kịch, opera",
+          "Cụm từ": "오페라를 보다",
+          "Dịch nghĩa": "nó giống như một vở opera"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오페라를 보다",
+      "phrase_vi": "nó giống như một vở opera",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2399",
+      "ko": "오피스텔",
+      "ko_original": "오피스텔",
+      "vi": "văn phòng dạng khách sạn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1573,
+        "number": 2399,
+        "original_values": {
+          "STT": 2399,
+          "Từ vựng": "오피스텔",
+          "Nghĩa tiếng Việt": "văn phòng dạng khách sạn",
+          "Cụm từ": "오피스텔에 살다",
+          "Dịch nghĩa": "ông ta sống trong một văn phòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오피스텔에 살다",
+      "phrase_vi": "ông ta sống trong một văn phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2400",
+      "ko": "오해",
+      "ko_original": "오해02",
+      "vi": "sự hiểu lầm, sự hiểu sai",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1574,
+        "number": 2400,
+        "original_values": {
+          "STT": 2400,
+          "Từ vựng": "오해02",
+          "Nghĩa tiếng Việt": "sự hiểu lầm, sự hiểu sai",
+          "Cụm từ": "오해를 풀다",
+          "Dịch nghĩa": "nó giải quyết bí ẩn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "오해를 풀다",
+      "phrase_vi": "nó giải quyết bí ẩn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2401",
+      "ko": "옥수수",
+      "ko_original": "옥수수",
+      "vi": "ngô, bắp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1575,
+        "number": 2401,
+        "original_values": {
+          "STT": 2401,
+          "Từ vựng": "옥수수",
+          "Nghĩa tiếng Việt": "ngô, bắp",
+          "Cụm từ": "옥수수를 먹다",
+          "Dịch nghĩa": "ăn ngô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "옥수수를 먹다",
+      "phrase_vi": "ăn ngô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2402",
+      "ko": "온라인",
+      "ko_original": "온라인",
+      "vi": "trực tuyến, nối mạng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1576,
+        "number": 2402,
+        "original_values": {
+          "STT": 2402,
+          "Từ vựng": "온라인",
+          "Nghĩa tiếng Việt": "trực tuyến, nối mạng",
+          "Cụm từ": "온라인 게임",
+          "Dịch nghĩa": "trò chơi trực tuyến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "온라인 게임",
+      "phrase_vi": "trò chơi trực tuyến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2403",
+      "ko": "온몸",
+      "ko_original": "온몸",
+      "vi": "toàn thân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1577,
+        "number": 2403,
+        "original_values": {
+          "STT": 2403,
+          "Từ vựng": "온몸",
+          "Nghĩa tiếng Việt": "toàn thân",
+          "Cụm từ": "온몸이 아프다",
+          "Dịch nghĩa": "toàn bộ cơ thể tôi đau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "온몸이 아프다",
+      "phrase_vi": "toàn bộ cơ thể tôi đau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2404",
+      "ko": "온종일",
+      "ko_original": "온종일",
+      "vi": "cả ngày, suốt ngày",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1578,
+        "number": 2404,
+        "original_values": {
+          "STT": 2404,
+          "Từ vựng": "온종일",
+          "Nghĩa tiếng Việt": "cả ngày, suốt ngày",
+          "Cụm từ": "온종일을 보내다",
+          "Dịch nghĩa": "trải qua cả ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "온종일을 보내다",
+      "phrase_vi": "trải qua cả ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2405",
+      "ko": "온천",
+      "ko_original": "온천02",
+      "vi": "hệ thống suối nước nóng, suối nước nóng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1579,
+        "number": 2405,
+        "original_values": {
+          "STT": 2405,
+          "Từ vựng": "온천02",
+          "Nghĩa tiếng Việt": "hệ thống suối nước nóng, suối nước nóng",
+          "Cụm từ": "온천에 가다",
+          "Dịch nghĩa": "đi đến hệ thống suối nước nóng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "온천에 가다",
+      "phrase_vi": "đi đến hệ thống suối nước nóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2406",
+      "ko": "온통",
+      "ko_original": "온통",
+      "vi": "toàn bộ, khắp, toàn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1580,
+        "number": 2406,
+        "original_values": {
+          "STT": 2406,
+          "Từ vựng": "온통",
+          "Nghĩa tiếng Việt": "toàn bộ, khắp, toàn",
+          "Cụm từ": "온통 그 생각뿐이다",
+          "Dịch nghĩa": "trong đầu chỉ toàn nghĩ đến chuyện đó"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "온통 그 생각뿐이다",
+      "phrase_vi": "trong đầu chỉ toàn nghĩ đến chuyện đó",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2407",
+      "ko": "올",
+      "ko_original": "올02",
+      "vi": "năm nay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1581,
+        "number": 2407,
+        "original_values": {
+          "STT": 2407,
+          "Từ vựng": "올02",
+          "Nghĩa tiếng Việt": "năm nay",
+          "Cụm từ": "올 삼월",
+          "Dịch nghĩa": "tháng 3 tới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "올 삼월",
+      "phrase_vi": "tháng 3 tới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "id": "topik-hanja-intermediate-lesson-020",
+  "items": [
+    {
+      "id": "topik-hanja-642",
+      "ko": "분실",
+      "ko_original": "분실02",
+      "vi": "sự thất lạc",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 643,
+        "number": 642,
+        "original_values": {
+          "STT": 642,
+          "Từ vựng": "분실02",
+          "Chữ Hán": "紛失",
+          "Âm Hán–Việt": "phân thất",
+          "Nghĩa tiếng Việt": "sự thất lạc",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1767
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "紛失",
+      "han_viet": "phân thất",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-643",
+      "ko": "분야",
+      "ko_original": "분야",
+      "vi": "lĩnh vực",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 644,
+        "number": 643,
+        "original_values": {
+          "STT": 643,
+          "Từ vựng": "분야",
+          "Chữ Hán": "分野",
+          "Âm Hán–Việt": "phân dã",
+          "Nghĩa tiếng Việt": "lĩnh vực",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1769
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分野",
+      "han_viet": "phân dã",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-644",
+      "ko": "분포",
+      "ko_original": "분포02",
+      "vi": "sự phân bố, sự phân bổ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 645,
+        "number": 644,
+        "original_values": {
+          "STT": 644,
+          "Từ vựng": "분포02",
+          "Chữ Hán": "分布",
+          "Âm Hán–Việt": "phân bố",
+          "Nghĩa tiếng Việt": "sự phân bố, sự phân bổ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1770
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "分布",
+      "han_viet": "phân bố",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-645",
+      "ko": "분필",
+      "ko_original": "분필03",
+      "vi": "phấn viết, viên phấn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 646,
+        "number": 645,
+        "original_values": {
+          "STT": 645,
+          "Từ vựng": "분필03",
+          "Chữ Hán": "粉筆",
+          "Âm Hán–Việt": "phấn bút",
+          "Nghĩa tiếng Việt": "phấn viết, viên phấn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1771
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "粉筆",
+      "han_viet": "phấn bút",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-646",
+      "ko": "불가",
+      "ko_original": "불가01",
+      "vi": "sự không thể, sự không khả năng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 647,
+        "number": 646,
+        "original_values": {
+          "STT": 646,
+          "Từ vựng": "불가01",
+          "Chữ Hán": "不可",
+          "Âm Hán–Việt": "bất khả",
+          "Nghĩa tiếng Việt": "sự không thể, sự không khả năng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1772
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不可",
+      "han_viet": "bất khả",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-647",
+      "ko": "불교",
+      "ko_original": "불교",
+      "vi": "Phật giáo",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 648,
+        "number": 647,
+        "original_values": {
+          "STT": 647,
+          "Từ vựng": "불교",
+          "Chữ Hán": "佛敎",
+          "Âm Hán–Việt": "phật giáo",
+          "Nghĩa tiếng Việt": "Phật giáo",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1774
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "佛敎",
+      "han_viet": "phật giáo",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-648",
+      "ko": "불리",
+      "ko_original": "불리01",
+      "vi": "bất lợi",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 649,
+        "number": 648,
+        "original_values": {
+          "STT": 648,
+          "Từ vựng": "불리01",
+          "Chữ Hán": "不利",
+          "Âm Hán–Việt": "bất lợi",
+          "Nghĩa tiếng Việt": "bất lợi",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1778
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不利",
+      "han_viet": "bất lợi",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-649",
+      "ko": "불만",
+      "ko_original": "불만",
+      "vi": "sự bất mãn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 650,
+        "number": 649,
+        "original_values": {
+          "STT": 649,
+          "Từ vựng": "불만",
+          "Chữ Hán": "不滿",
+          "Âm Hán–Việt": "bất mãn",
+          "Nghĩa tiếng Việt": "sự bất mãn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1779
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不滿",
+      "han_viet": "bất mãn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-650",
+      "ko": "불법",
+      "ko_original": "불법01",
+      "vi": "sự phi pháp, sự phạm luật",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 651,
+        "number": 650,
+        "original_values": {
+          "STT": 650,
+          "Từ vựng": "불법01",
+          "Chữ Hán": "不法",
+          "Âm Hán–Việt": "bất pháp",
+          "Nghĩa tiếng Việt": "sự phi pháp, sự phạm luật",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1781
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不法",
+      "han_viet": "bất pháp",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-652",
+      "ko": "불어",
+      "ko_original": "불어03",
+      "vi": "tiếng Pháp",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 653,
+        "number": 652,
+        "original_values": {
+          "STT": 652,
+          "Từ vựng": "불어03",
+          "Chữ Hán": "佛語",
+          "Âm Hán–Việt": "phật ngữ",
+          "Nghĩa tiếng Việt": "tiếng Pháp",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1783
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "佛語",
+      "han_viet": "phật ngữ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-653",
+      "ko": "불쾌",
+      "ko_original": "불쾌",
+      "vi": "sự bực mình, sự khó chịu",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 654,
+        "number": 653,
+        "original_values": {
+          "STT": 653,
+          "Từ vựng": "불쾌",
+          "Chữ Hán": "不快",
+          "Âm Hán–Việt": "bất khoái",
+          "Nghĩa tiếng Việt": "sự bực mình, sự khó chịu",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1788
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不快",
+      "han_viet": "bất khoái",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-655",
+      "ko": "불평",
+      "ko_original": "불평01",
+      "vi": "lời phàn nàn, sự bất bình",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 656,
+        "number": 655,
+        "original_values": {
+          "STT": 655,
+          "Từ vựng": "불평01",
+          "Chữ Hán": "不平",
+          "Âm Hán–Việt": "bất bình",
+          "Nghĩa tiếng Việt": "lời phàn nàn, sự bất bình",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1789
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不平",
+      "han_viet": "bất bình",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-656",
+      "ko": "불행",
+      "ko_original": "불행",
+      "vi": "sự bất hạnh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 657,
+        "number": 656,
+        "original_values": {
+          "STT": 656,
+          "Từ vựng": "불행",
+          "Chữ Hán": "不幸",
+          "Âm Hán–Việt": "bất hạnh",
+          "Nghĩa tiếng Việt": "sự bất hạnh",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1792
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "不幸",
+      "han_viet": "bất hạnh",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-657",
+      "ko": "비결",
+      "ko_original": "비결03",
+      "vi": "bí quyết",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 658,
+        "number": 657,
+        "original_values": {
+          "STT": 657,
+          "Từ vựng": "비결03",
+          "Chữ Hán": "祕訣",
+          "Âm Hán–Việt": "bí quyết",
+          "Nghĩa tiếng Việt": "bí quyết",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1795
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "祕訣",
+      "han_viet": "bí quyết",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-659",
+      "ko": "비극",
+      "ko_original": "비극",
+      "vi": "bi kịch",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 660,
+        "number": 659,
+        "original_values": {
+          "STT": 659,
+          "Từ vựng": "비극",
+          "Chữ Hán": "悲劇",
+          "Âm Hán–Việt": "bi kịch",
+          "Nghĩa tiếng Việt": "bi kịch",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1796
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "悲劇",
+      "han_viet": "bi kịch",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-660",
+      "ko": "비난",
+      "ko_original": "비난",
+      "vi": "sự phê bình, sự chỉ trích",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 661,
+        "number": 660,
+        "original_values": {
+          "STT": 660,
+          "Từ vựng": "비난",
+          "Chữ Hán": "非難",
+          "Âm Hán–Việt": "phi nạn",
+          "Nghĩa tiếng Việt": "sự phê bình, sự chỉ trích",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1797
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "非難",
+      "han_viet": "phi nạn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-661",
+      "ko": "비만",
+      "ko_original": "비만01",
+      "vi": "béo phì",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 662,
+        "number": 661,
+        "original_values": {
+          "STT": 661,
+          "Từ vựng": "비만01",
+          "Chữ Hán": "肥滿",
+          "Âm Hán–Việt": "phì mãn",
+          "Nghĩa tiếng Việt": "béo phì",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1799
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "肥滿",
+      "han_viet": "phì mãn",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-662",
+      "ko": "비명",
+      "ko_original": "비명02",
+      "vi": "tiếng thét, tiếng la, tiếng hét",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 663,
+        "number": 662,
+        "original_values": {
+          "STT": 662,
+          "Từ vựng": "비명02",
+          "Chữ Hán": "悲鳴",
+          "Âm Hán–Việt": "bi minh",
+          "Nghĩa tiếng Việt": "tiếng thét, tiếng la, tiếng hét",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1800
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "悲鳴",
+      "han_viet": "bi minh",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-664",
+      "ko": "비법",
+      "ko_original": "비법02",
+      "vi": "bí kíp, phương pháp bí truyền",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 665,
+        "number": 664,
+        "original_values": {
+          "STT": 664,
+          "Từ vựng": "비법02",
+          "Chữ Hán": "祕法",
+          "Âm Hán–Việt": "bí pháp",
+          "Nghĩa tiếng Việt": "bí kíp, phương pháp bí truyền",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1803
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "祕法",
+      "han_viet": "bí pháp",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-665",
+      "ko": "비상",
+      "ko_original": "비상01",
+      "vi": "sự khẩn cấp, sự gấp rút, lệnh khẩn",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 666,
+        "number": 665,
+        "original_values": {
+          "STT": 665,
+          "Từ vựng": "비상01",
+          "Chữ Hán": "非常",
+          "Âm Hán–Việt": "phi thường",
+          "Nghĩa tiếng Việt": "sự khẩn cấp, sự gấp rút, lệnh khẩn",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1804
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "非常",
+      "han_viet": "phi thường",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-666",
+      "ko": "비용",
+      "ko_original": "비용03",
+      "vi": "chi phí",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 667,
+        "number": 666,
+        "original_values": {
+          "STT": 666,
+          "Từ vựng": "비용03",
+          "Chữ Hán": "費用",
+          "Âm Hán–Việt": "phí dụng",
+          "Nghĩa tiếng Việt": "chi phí",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1806
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "費用",
+      "han_viet": "phí dụng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-667",
+      "ko": "비유",
+      "ko_original": "비유01",
+      "vi": "ví von, phép so sánh",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 668,
+        "number": 667,
+        "original_values": {
+          "STT": 667,
+          "Từ vựng": "비유01",
+          "Chữ Hán": "比喩",
+          "Âm Hán–Việt": "tỉ dụ",
+          "Nghĩa tiếng Việt": "ví von, phép so sánh",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1807
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "比喩",
+      "han_viet": "tỉ dụ",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-668",
+      "ko": "비율",
+      "ko_original": "비율02",
+      "vi": "tỉ lệ",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 669,
+        "number": 668,
+        "original_values": {
+          "STT": 668,
+          "Từ vựng": "비율02",
+          "Chữ Hán": "比率",
+          "Âm Hán–Việt": "tỉ suất",
+          "Nghĩa tiếng Việt": "tỉ lệ",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1808
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "比率",
+      "han_viet": "tỉ suất",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-669",
+      "ko": "비중",
+      "ko_original": "비중01",
+      "vi": "tỉ trọng",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 670,
+        "number": 669,
+        "original_values": {
+          "STT": 669,
+          "Từ vựng": "비중01",
+          "Chữ Hán": "比重",
+          "Âm Hán–Việt": "tỉ trọng",
+          "Nghĩa tiếng Việt": "tỉ trọng",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1810
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "比重",
+      "han_viet": "tỉ trọng",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-hanja-670",
+      "ko": "비판",
+      "ko_original": "비판01",
+      "vi": "phê phán, chỉ trích",
+      "source": {
+        "file": "TOPIK_Han_Han_2_am_tiet_So_cap_va_Trung_cap(1).xlsx",
+        "sheet": "Hán Hàn 2 âm tiết",
+        "row": 671,
+        "number": 670,
+        "original_values": {
+          "STT": 670,
+          "Từ vựng": "비판01",
+          "Chữ Hán": "批判",
+          "Âm Hán–Việt": "phê phán",
+          "Nghĩa tiếng Việt": "phê phán, chỉ trích",
+          "Cấp độ": "Trung cấp",
+          "STT file gốc": 1812
+        }
+      },
+      "pos": null,
+      "level": "Trung cấp",
+      "phrase_ko": null,
+      "phrase_vi": null,
+      "hanja": "批判",
+      "han_viet": "phê phán",
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

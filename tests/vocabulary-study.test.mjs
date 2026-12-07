@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {quizOptions,record,normalize,loadProgress} from '../src/vocabulary-engine/study.js';
+import {speakKorean} from '../src/vocabulary-engine/speech.js';
+const catalog=JSON.parse(await readFile('public/vocabulary/catalog.json'));let count=0,short=0;
+for(const c of catalog.collections)for(const t of c.topics)for(const l of t.lessons){const {items}=JSON.parse(await readFile('public/vocabulary/'+l.path));for(const x of items)for(const rev of [false,true]){const q=quizOptions(x,items,rev);assert.ok(q.options.includes(q.answer));assert.equal(new Set(q.options).size,q.options.length);assert.ok(q.options.length<=4);if(q.options.length<4)short++;count++;}}
+let p=record({},'x',true,0);assert.equal(p.x.due,86400000);p=record(p,'x',true,0);assert.equal(p.x.due,259200000);p=record(p,'x',false,0);assert.equal(p.x.wrong,true);assert.equal(p.x.due,600000);assert.equal(normalize('  가다  '),'가다');assert.deepEqual(loadProgress({getItem:()=>'{bad'}),{});let spoken;const env={SpeechSynthesisUtterance:class{constructor(t){this.text=t}},speechSynthesis:{getVoices:()=>[{lang:'ko-KR',name:'Yuna'},{lang:'en-US',name:'Other'}],cancel(){},speak(u){spoken=u}}};assert.ok(speakKorean('가다',.8,env));assert.equal(spoken.voice.name,'Yuna');assert.equal(spoken.rate,.8);assert.equal(speakKorean('가다',1,{}),false);console.log(`PASS: ${count} quiz cases; ${short} with fewer than four choices; SRS, normalization, storage fallback, mocked speech`);

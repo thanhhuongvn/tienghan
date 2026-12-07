@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-011",
+  "items": [
+    {
+      "id": "topik-intermediate-1080",
+      "ko": "국외",
+      "ko_original": "국외02",
+      "vi": "ngoại quốc, ngoài nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 254,
+        "number": 1080,
+        "original_values": {
+          "STT": 1080,
+          "Từ vựng": "국외02",
+          "Nghĩa tiếng Việt": "ngoại quốc, ngoài nước",
+          "Cụm từ": "국외로 수출하다",
+          "Dịch nghĩa": "xuất khẩu sang nước ngoài"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "국외로 수출하다",
+      "phrase_vi": "xuất khẩu sang nước ngoài",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1081",
+      "ko": "국제결혼",
+      "ko_original": "국제결혼",
+      "vi": "việc kết hôn quốc tế, việc kết hôn khác quốc tịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 255,
+        "number": 1081,
+        "original_values": {
+          "STT": 1081,
+          "Từ vựng": "국제결혼",
+          "Nghĩa tiếng Việt": "việc kết hôn quốc tế, việc kết hôn khác quốc tịch",
+          "Cụm từ": "국제결혼 부부",
+          "Dịch nghĩa": "một cặp vợ chồng quốc tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "국제결혼 부부",
+      "phrase_vi": "một cặp vợ chồng quốc tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1082",
+      "ko": "국제선",
+      "ko_original": "국제선",
+      "vi": "tuyến quốc tế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 256,
+        "number": 1082,
+        "original_values": {
+          "STT": 1082,
+          "Từ vựng": "국제선",
+          "Nghĩa tiếng Việt": "tuyến quốc tế",
+          "Cụm từ": "국제선으로 갈아타다",
+          "Dịch nghĩa": "chuyển sang tuyến quốc tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "국제선으로 갈아타다",
+      "phrase_vi": "chuyển sang tuyến quốc tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1083",
+      "ko": "국제화",
+      "ko_original": "국제화",
+      "vi": "sự quốc tế hoá, sự toàn cầu hoá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 257,
+        "number": 1083,
+        "original_values": {
+          "STT": 1083,
+          "Từ vựng": "국제화",
+          "Nghĩa tiếng Việt": "sự quốc tế hoá, sự toàn cầu hoá",
+          "Cụm từ": "국제화 시대",
+          "Dịch nghĩa": "thời đại quốc tế hóa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "국제화 시대",
+      "phrase_vi": "thời đại quốc tế hóa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1084",
+      "ko": "국화",
+      "ko_original": "국화05",
+      "vi": "hoa cúc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 258,
+        "number": 1084,
+        "original_values": {
+          "STT": 1084,
+          "Từ vựng": "국화05",
+          "Nghĩa tiếng Việt": "hoa cúc",
+          "Cụm từ": "국화가 피다",
+          "Dịch nghĩa": "hoa cúc nở"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "국화가 피다",
+      "phrase_vi": "hoa cúc nở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1085",
+      "ko": "국회",
+      "ko_original": "국회",
+      "vi": "quốc hội",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 259,
+        "number": 1085,
+        "original_values": {
+          "STT": 1085,
+          "Từ vựng": "국회",
+          "Nghĩa tiếng Việt": "quốc hội",
+          "Cụm từ": "대한민국 국회",
+          "Dịch nghĩa": "quốc hội Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대한민국 국회",
+      "phrase_vi": "quốc hội Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1086",
+      "ko": "군",
+      "ko_original": "군06",
+      "vi": "huyện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 260,
+        "number": 1086,
+        "original_values": {
+          "STT": 1086,
+          "Từ vựng": "군06",
+          "Nghĩa tiếng Việt": "huyện",
+          "Cụm từ": "가평군",
+          "Dịch nghĩa": "huyện Gapyeong"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가평군",
+      "phrase_vi": "huyện Gapyeong",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1087",
+      "ko": "군대",
+      "ko_original": "군대03",
+      "vi": "quân đội, bộ đội, quân ngũ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 261,
+        "number": 1087,
+        "original_values": {
+          "STT": 1087,
+          "Từ vựng": "군대03",
+          "Nghĩa tiếng Việt": "quân đội, bộ đội, quân ngũ",
+          "Cụm từ": "군대에 가다",
+          "Dịch nghĩa": "vào quân đội"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "군대에 가다",
+      "phrase_vi": "vào quân đội",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1088",
+      "ko": "군사",
+      "ko_original": "군사04",
+      "vi": "quân sự",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 262,
+        "number": 1088,
+        "original_values": {
+          "STT": 1088,
+          "Từ vựng": "군사04",
+          "Nghĩa tiếng Việt": "quân sự",
+          "Cụm từ": "군사 조직",
+          "Dịch nghĩa": "tổ chức quân sự"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "군사 조직",
+      "phrase_vi": "tổ chức quân sự",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1089",
+      "ko": "굴",
+      "ko_original": "굴04",
+      "vi": "đường hầm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 263,
+        "number": 1089,
+        "original_values": {
+          "STT": 1089,
+          "Từ vựng": "굴04",
+          "Nghĩa tiếng Việt": "đường hầm",
+          "Cụm từ": "굴을 파다",
+          "Dịch nghĩa": "đào đường hầm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "굴을 파다",
+      "phrase_vi": "đào đường hầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1090",
+      "ko": "굽",
+      "ko_original": "굽",
+      "vi": "gót (giày)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 264,
+        "number": 1090,
+        "original_values": {
+          "STT": 1090,
+          "Từ vựng": "굽",
+          "Nghĩa tiếng Việt": "gót (giày)",
+          "Cụm từ": "구두의 굽",
+          "Dịch nghĩa": "gót giày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "구두의 굽",
+      "phrase_vi": "gót giày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1091",
+      "ko": "권력",
+      "ko_original": "권력02",
+      "vi": "quyền lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 265,
+        "number": 1091,
+        "original_values": {
+          "STT": 1091,
+          "Từ vựng": "권력02",
+          "Nghĩa tiếng Việt": "quyền lực",
+          "Cụm từ": "권력을 강화하다",
+          "Dịch nghĩa": "củng cố quyền lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "권력을 강화하다",
+      "phrase_vi": "củng cố quyền lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1092",
+      "ko": "권리",
+      "ko_original": "권리",
+      "vi": "quyền lợi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 266,
+        "number": 1092,
+        "original_values": {
+          "STT": 1092,
+          "Từ vựng": "권리",
+          "Nghĩa tiếng Việt": "quyền lợi",
+          "Cụm từ": "권리를 누리다",
+          "Dịch nghĩa": "hưởng quyền lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "권리를 누리다",
+      "phrase_vi": "hưởng quyền lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1093",
+      "ko": "권위",
+      "ko_original": "권위",
+      "vi": "uy quyền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 267,
+        "number": 1093,
+        "original_values": {
+          "STT": 1093,
+          "Từ vựng": "권위",
+          "Nghĩa tiếng Việt": "uy quyền",
+          "Cụm từ": "권위를 세우다",
+          "Dịch nghĩa": "củng cố uy quyền"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "권위를 세우다",
+      "phrase_vi": "củng cố uy quyền",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1094",
+      "ko": "권유",
+      "ko_original": "권유02",
+      "vi": "lời khuyên, lời khuyên nhủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 268,
+        "number": 1094,
+        "original_values": {
+          "STT": 1094,
+          "Từ vựng": "권유02",
+          "Nghĩa tiếng Việt": "lời khuyên, lời khuyên nhủ",
+          "Cụm từ": "간곡한 권유",
+          "Dịch nghĩa": "lời khuyên tha thiết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "간곡한 권유",
+      "phrase_vi": "lời khuyên tha thiết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1095",
+      "ko": "귀가",
+      "ko_original": "귀가03",
+      "vi": "về nhà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 269,
+        "number": 1095,
+        "original_values": {
+          "STT": 1095,
+          "Từ vựng": "귀가03",
+          "Nghĩa tiếng Việt": "về nhà",
+          "Cụm từ": "귀가 시간",
+          "Dịch nghĩa": "giờ về nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "귀가 시간",
+      "phrase_vi": "giờ về nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1096",
+      "ko": "귀국",
+      "ko_original": "귀국02",
+      "vi": "về nước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 270,
+        "number": 1096,
+        "original_values": {
+          "STT": 1096,
+          "Từ vựng": "귀국02",
+          "Nghĩa tiếng Việt": "về nước",
+          "Cụm từ": "유학을 마치고 귀국하다",
+          "Dịch nghĩa": "về nước sau khi đi du học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "유학을 마치고 귀국하다",
+      "phrase_vi": "về nước sau khi đi du học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1097",
+      "ko": "귀신",
+      "ko_original": "귀신01",
+      "vi": "hồn ma",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 271,
+        "number": 1097,
+        "original_values": {
+          "STT": 1097,
+          "Từ vựng": "귀신01",
+          "Nghĩa tiếng Việt": "hồn ma",
+          "Cụm từ": "귀신이 되다",
+          "Dịch nghĩa": "trở thành ma"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "귀신이 되다",
+      "phrase_vi": "trở thành ma",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1098",
+      "ko": "귀하",
+      "ko_original": "귀하",
+      "vi": "kính gửi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 272,
+        "number": 1098,
+        "original_values": {
+          "STT": 1098,
+          "Từ vựng": "귀하",
+          "Nghĩa tiếng Việt": "kính gửi",
+          "Cụm từ": "김민수 귀하",
+          "Dịch nghĩa": "cô là Kim Min-soo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "김민수 귀하",
+      "phrase_vi": "cô là Kim Min-soo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1099",
+      "ko": "규모",
+      "ko_original": "규모",
+      "vi": "quy mô",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 273,
+        "number": 1099,
+        "original_values": {
+          "STT": 1099,
+          "Từ vựng": "규모",
+          "Nghĩa tiếng Việt": "quy mô",
+          "Cụm từ": "규모가 크다",
+          "Dịch nghĩa": "quy mô lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "규모가 크다",
+      "phrase_vi": "quy mô lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1100",
+      "ko": "규정",
+      "ko_original": "규정04",
+      "vi": "quy định",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 274,
+        "number": 1100,
+        "original_values": {
+          "STT": 1100,
+          "Từ vựng": "규정04",
+          "Nghĩa tiếng Việt": "quy định",
+          "Cụm từ": "규정을 지키다",
+          "Dịch nghĩa": "giữ quy định"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "규정을 지키다",
+      "phrase_vi": "giữ quy định",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1101",
+      "ko": "균형",
+      "ko_original": "균형",
+      "vi": "sự cân bằng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 275,
+        "number": 1101,
+        "original_values": {
+          "STT": 1101,
+          "Từ vựng": "균형",
+          "Nghĩa tiếng Việt": "sự cân bằng",
+          "Cụm từ": "균형을 잡다",
+          "Dịch nghĩa": "giữ thăng bằng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "균형을 잡다",
+      "phrase_vi": "giữ thăng bằng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1102",
+      "ko": "그네",
+      "ko_original": "그네02",
+      "vi": "cái xích đu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 276,
+        "number": 1102,
+        "original_values": {
+          "STT": 1102,
+          "Từ vựng": "그네02",
+          "Nghĩa tiếng Việt": "cái xích đu",
+          "Cụm từ": "그네를 타다",
+          "Dịch nghĩa": "đi bằng cái xích đu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "그네를 타다",
+      "phrase_vi": "đi bằng cái xích đu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1103",
+      "ko": "그늘",
+      "ko_original": "그늘",
+      "vi": "bóng, bóng râm, bóng mát, bóng tối",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 277,
+        "number": 1103,
+        "original_values": {
+          "STT": 1103,
+          "Từ vựng": "그늘",
+          "Nghĩa tiếng Việt": "bóng, bóng râm, bóng mát, bóng tối",
+          "Cụm từ": "그늘이 지다",
+          "Dịch nghĩa": "đó là một cái bóng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "그늘이 지다",
+      "phrase_vi": "đó là một cái bóng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1104",
+      "ko": "그래프",
+      "ko_original": "그래프",
+      "vi": "đồ thị, biểu đồ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 278,
+        "number": 1104,
+        "original_values": {
+          "STT": 1104,
+          "Từ vựng": "그래프",
+          "Nghĩa tiếng Việt": "đồ thị, biểu đồ",
+          "Cụm từ": "그래프를 그리다",
+          "Dịch nghĩa": "vẽ biểu đồ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "그래프를 그리다",
+      "phrase_vi": "vẽ biểu đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

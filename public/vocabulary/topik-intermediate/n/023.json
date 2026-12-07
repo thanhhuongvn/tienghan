@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-023",
+  "items": [
+    {
+      "id": "topik-intermediate-1380",
+      "ko": "둥지",
+      "ko_original": "둥지",
+      "vi": "tổ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 554,
+        "number": 1380,
+        "original_values": {
+          "STT": 1380,
+          "Từ vựng": "둥지",
+          "Nghĩa tiếng Việt": "tổ",
+          "Cụm từ": "둥지를 틀다",
+          "Dịch nghĩa": "tạo một tổ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "둥지를 틀다",
+      "phrase_vi": "tạo một tổ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1381",
+      "ko": "뒤편",
+      "ko_original": "뒤편",
+      "vi": "phần sau, mặt sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 555,
+        "number": 1381,
+        "original_values": {
+          "STT": 1381,
+          "Từ vựng": "뒤편",
+          "Nghĩa tiếng Việt": "phần sau, mặt sau",
+          "Cụm từ": "뒤편에 놓다",
+          "Dịch nghĩa": "đặt phần sau xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뒤편에 놓다",
+      "phrase_vi": "đặt phần sau xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1382",
+      "ko": "뒷골목",
+      "ko_original": "뒷골목",
+      "vi": "ngõ sau, hẻm sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 556,
+        "number": 1382,
+        "original_values": {
+          "STT": 1382,
+          "Từ vựng": "뒷골목",
+          "Nghĩa tiếng Việt": "ngõ sau, hẻm sau",
+          "Cụm từ": "뒷골목으로 다니다",
+          "Dịch nghĩa": "đi qua ngõ sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뒷골목으로 다니다",
+      "phrase_vi": "đi qua ngõ sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1383",
+      "ko": "뒷모습",
+      "ko_original": "뒷모습",
+      "vi": "hình ảnh phía sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 557,
+        "number": 1383,
+        "original_values": {
+          "STT": 1383,
+          "Từ vựng": "뒷모습",
+          "Nghĩa tiếng Việt": "hình ảnh phía sau",
+          "Cụm từ": "뒷모습을 보이다",
+          "Dịch nghĩa": "nhìn lại phía sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뒷모습을 보이다",
+      "phrase_vi": "nhìn lại phía sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1384",
+      "ko": "뒷문",
+      "ko_original": "뒷문",
+      "vi": "cửa sau, cửa hậu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 558,
+        "number": 1384,
+        "original_values": {
+          "STT": 1384,
+          "Từ vựng": "뒷문",
+          "Nghĩa tiếng Việt": "cửa sau, cửa hậu",
+          "Cụm từ": "뒷문이 열리다",
+          "Dịch nghĩa": "cửa sau mở ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뒷문이 열리다",
+      "phrase_vi": "cửa sau mở ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1385",
+      "ko": "뒷산",
+      "ko_original": "뒷산",
+      "vi": "núi phía sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 559,
+        "number": 1385,
+        "original_values": {
+          "STT": 1385,
+          "Từ vựng": "뒷산",
+          "Nghĩa tiếng Việt": "núi phía sau",
+          "Cụm từ": "뒷산에 오르다",
+          "Dịch nghĩa": "leo ngọn núi phía sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뒷산에 오르다",
+      "phrase_vi": "leo ngọn núi phía sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1386",
+      "ko": "드라이",
+      "ko_original": "드라이",
+      "vi": "sấy tóc, tạo kiểu bằng máy sấy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 560,
+        "number": 1386,
+        "original_values": {
+          "STT": 1386,
+          "Từ vựng": "드라이",
+          "Nghĩa tiếng Việt": "sấy tóc, tạo kiểu bằng máy sấy",
+          "Cụm từ": "드라이가 잘 되다",
+          "Dịch nghĩa": "sấy tạo kiểu tóc vào nếp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "드라이가 잘 되다",
+      "phrase_vi": "sấy tạo kiểu tóc vào nếp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1387",
+      "ko": "드라이브",
+      "ko_original": "드라이브",
+      "vi": "việc lái xe đi dạo",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 561,
+        "number": 1387,
+        "original_values": {
+          "STT": 1387,
+          "Từ vựng": "드라이브",
+          "Nghĩa tiếng Việt": "việc lái xe đi dạo",
+          "Cụm từ": "드라이브를 나가다",
+          "Dịch nghĩa": "ra khỏi lối vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "드라이브를 나가다",
+      "phrase_vi": "ra khỏi lối vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1388",
+      "ko": "드라이어",
+      "ko_original": "드라이어",
+      "vi": "máy sấy tóc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 562,
+        "number": 1388,
+        "original_values": {
+          "STT": 1388,
+          "Từ vựng": "드라이어",
+          "Nghĩa tiếng Việt": "máy sấy tóc",
+          "Cụm từ": "드라이어로 머리를 말리다",
+          "Dịch nghĩa": "sấy khô tóc bằng máy sấy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "드라이어로 머리를 말리다",
+      "phrase_vi": "sấy khô tóc bằng máy sấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1390",
+      "ko": "드레스",
+      "ko_original": "드레스",
+      "vi": "áo đầm, váy đầm, đầm dài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 564,
+        "number": 1390,
+        "original_values": {
+          "STT": 1390,
+          "Từ vựng": "드레스",
+          "Nghĩa tiếng Việt": "áo đầm, váy đầm, đầm dài",
+          "Cụm từ": "드레스를 입다",
+          "Dịch nghĩa": "mặc áo đầm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "드레스를 입다",
+      "phrase_vi": "mặc áo đầm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1391",
+      "ko": "듣기",
+      "ko_original": "듣기",
+      "vi": "sự nghe hiểu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 565,
+        "number": 1391,
+        "original_values": {
+          "STT": 1391,
+          "Từ vựng": "듣기",
+          "Nghĩa tiếng Việt": "sự nghe hiểu",
+          "Cụm từ": "듣기 평가",
+          "Dịch nghĩa": "đánh giá nghe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "듣기 평가",
+      "phrase_vi": "đánh giá nghe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1392",
+      "ko": "등기",
+      "ko_original": "등기02",
+      "vi": "đăng ký quyền sở hữu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 566,
+        "number": 1392,
+        "original_values": {
+          "STT": 1392,
+          "Từ vựng": "등기02",
+          "Nghĩa tiếng Việt": "đăng ký quyền sở hữu",
+          "Cụm từ": "등기를 이전하다",
+          "Dịch nghĩa": "sang tên quyền sở hữu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "등기를 이전하다",
+      "phrase_vi": "sang tên quyền sở hữu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1393",
+      "ko": "등록",
+      "ko_original": "등록01",
+      "vi": "việc đăng ký",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 567,
+        "number": 1393,
+        "original_values": {
+          "STT": 1393,
+          "Từ vựng": "등록01",
+          "Nghĩa tiếng Việt": "việc đăng ký",
+          "Cụm từ": "신입생 등록",
+          "Dịch nghĩa": "đăng ký sinh viên mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신입생 등록",
+      "phrase_vi": "đăng ký sinh viên mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1394",
+      "ko": "등록금",
+      "ko_original": "등록금",
+      "vi": "phí đăng kí học, phí nhập học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 568,
+        "number": 1394,
+        "original_values": {
+          "STT": 1394,
+          "Từ vựng": "등록금",
+          "Nghĩa tiếng Việt": "phí đăng kí học, phí nhập học",
+          "Cụm từ": "등록금을 내다",
+          "Dịch nghĩa": "trả phí đăng ký"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "등록금을 내다",
+      "phrase_vi": "trả phí đăng ký",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1395",
+      "ko": "등록증",
+      "ko_original": "등록증",
+      "vi": "giấy đăng ký, giấy chứng nhận đăng ký",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 569,
+        "number": 1395,
+        "original_values": {
+          "STT": 1395,
+          "Từ vựng": "등록증",
+          "Nghĩa tiếng Việt": "giấy đăng ký, giấy chứng nhận đăng ký",
+          "Cụm từ": "등록증을 발급받다",
+          "Dịch nghĩa": "được cấp giấy đăng ký"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "등록증을 발급받다",
+      "phrase_vi": "được cấp giấy đăng ký",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1396",
+      "ko": "등산복",
+      "ko_original": "등산복",
+      "vi": "trang phục leo núi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 570,
+        "number": 1396,
+        "original_values": {
+          "STT": 1396,
+          "Từ vựng": "등산복",
+          "Nghĩa tiếng Việt": "trang phục leo núi",
+          "Cụm từ": "등산복을 입다",
+          "Dịch nghĩa": "mặc bộ trang phục leo núi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "등산복을 입다",
+      "phrase_vi": "mặc bộ trang phục leo núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1397",
+      "ko": "등장",
+      "ko_original": "등장01",
+      "vi": "xuất hiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 571,
+        "number": 1397,
+        "original_values": {
+          "STT": 1397,
+          "Từ vựng": "등장01",
+          "Nghĩa tiếng Việt": "xuất hiện",
+          "Cụm từ": "주인공의 등장",
+          "Dịch nghĩa": "nhân vật chính xuất hiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "주인공의 등장",
+      "phrase_vi": "nhân vật chính xuất hiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1398",
+      "ko": "디자이너",
+      "ko_original": "디자이너",
+      "vi": "nhà thiết kế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 572,
+        "number": 1398,
+        "original_values": {
+          "STT": 1398,
+          "Từ vựng": "디자이너",
+          "Nghĩa tiếng Việt": "nhà thiết kế",
+          "Cụm từ": "패션 디자이너",
+          "Dịch nghĩa": "nhà thiết kế thời trang"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "패션 디자이너",
+      "phrase_vi": "nhà thiết kế thời trang",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1399",
+      "ko": "디지털",
+      "ko_original": "디지털",
+      "vi": "kỹ thuật số",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 573,
+        "number": 1399,
+        "original_values": {
+          "STT": 1399,
+          "Từ vựng": "디지털",
+          "Nghĩa tiếng Việt": "kỹ thuật số",
+          "Cụm từ": "디지털 방송",
+          "Dịch nghĩa": "truyền thông kỹ thuật số"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "디지털 방송",
+      "phrase_vi": "truyền thông kỹ thuật số",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1400",
+      "ko": "따님",
+      "ko_original": "따님",
+      "vi": "quý nữ, tiểu thư, cô nhà",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 574,
+        "number": 1400,
+        "original_values": {
+          "STT": 1400,
+          "Từ vựng": "따님",
+          "Nghĩa tiếng Việt": "quý nữ, tiểu thư, cô nhà",
+          "Cụm từ": "둘째 따님",
+          "Dịch nghĩa": "con gái thứ hai"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "둘째 따님",
+      "phrase_vi": "con gái thứ hai",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1401",
+      "ko": "땅바닥",
+      "ko_original": "땅바닥",
+      "vi": "mặt đất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 575,
+        "number": 1401,
+        "original_values": {
+          "STT": 1401,
+          "Từ vựng": "땅바닥",
+          "Nghĩa tiếng Việt": "mặt đất",
+          "Cụm từ": "땅바닥에 놓다",
+          "Dịch nghĩa": "đặt mặt đất xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "땅바닥에 놓다",
+      "phrase_vi": "đặt mặt đất xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1402",
+      "ko": "땅속",
+      "ko_original": "땅속",
+      "vi": "trong lòng đất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 576,
+        "number": 1402,
+        "original_values": {
+          "STT": 1402,
+          "Từ vựng": "땅속",
+          "Nghĩa tiếng Việt": "trong lòng đất",
+          "Cụm từ": "땅속에 묻다",
+          "Dịch nghĩa": "được chôn cất trong đất"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "땅속에 묻다",
+      "phrase_vi": "được chôn cất trong đất",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1403",
+      "ko": "땅콩",
+      "ko_original": "땅콩",
+      "vi": "lạc, đậu phộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 577,
+        "number": 1403,
+        "original_values": {
+          "STT": 1403,
+          "Từ vựng": "땅콩",
+          "Nghĩa tiếng Việt": "lạc, đậu phộng",
+          "Cụm từ": "땅콩을 까먹다",
+          "Dịch nghĩa": "quên đậu phộng đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "땅콩을 까먹다",
+      "phrase_vi": "quên đậu phộng đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1404",
+      "ko": "때",
+      "ko_original": "때02",
+      "vi": "cáu bẩn trên da",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 578,
+        "number": 1404,
+        "original_values": {
+          "STT": 1404,
+          "Từ vựng": "때02",
+          "Nghĩa tiếng Việt": "cáu bẩn trên da",
+          "Cụm từ": "때를 밀다",
+          "Dịch nghĩa": "kỳ ghét, tẩy tế bào chết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "때를 밀다",
+      "phrase_vi": "kỳ ghét, tẩy tế bào chết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1405",
+      "ko": "떼",
+      "ko_original": "떼01",
+      "vi": "bầy, đàn, nhóm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 579,
+        "number": 1405,
+        "original_values": {
+          "STT": 1405,
+          "Từ vựng": "떼01",
+          "Nghĩa tiếng Việt": "bầy, đàn, nhóm",
+          "Cụm từ": "떼를 지어 다니다",
+          "Dịch nghĩa": "đi thành từng nhóm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "떼를 지어 다니다",
+      "phrase_vi": "đi thành từng nhóm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

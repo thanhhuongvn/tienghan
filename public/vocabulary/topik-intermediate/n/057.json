@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-057",
+  "items": [
+    {
+      "id": "topik-intermediate-2232",
+      "ko": "안부",
+      "ko_original": "안부01",
+      "vi": "tin tức sức khỏe, lời hỏi thăm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1406,
+        "number": 2232,
+        "original_values": {
+          "STT": 2232,
+          "Từ vựng": "안부01",
+          "Nghĩa tiếng Việt": "tin tức sức khỏe, lời hỏi thăm",
+          "Cụm từ": "안부를 묻다",
+          "Dịch nghĩa": "hỏi thăm sức khỏe"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안부를 묻다",
+      "phrase_vi": "hỏi thăm sức khỏe",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2233",
+      "ko": "안색",
+      "ko_original": "안색",
+      "vi": "sắc mặt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1407,
+        "number": 2233,
+        "original_values": {
+          "STT": 2233,
+          "Từ vựng": "안색",
+          "Nghĩa tiếng Việt": "sắc mặt",
+          "Cụm từ": "안색이 나쁘다",
+          "Dịch nghĩa": "sắc mặt không tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안색이 나쁘다",
+      "phrase_vi": "sắc mặt không tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2234",
+      "ko": "안심",
+      "ko_original": "안심04",
+      "vi": "sự an tâm, sự yên tâm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1408,
+        "number": 2234,
+        "original_values": {
+          "STT": 2234,
+          "Từ vựng": "안심04",
+          "Nghĩa tiếng Việt": "sự an tâm, sự yên tâm",
+          "Cụm từ": "안심이 되다",
+          "Dịch nghĩa": "yên tâm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안심이 되다",
+      "phrase_vi": "yên tâm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2235",
+      "ko": "안약",
+      "ko_original": "안약",
+      "vi": "thuốc nhỏ mắt, thuốc tra mắt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1409,
+        "number": 2235,
+        "original_values": {
+          "STT": 2235,
+          "Từ vựng": "안약",
+          "Nghĩa tiếng Việt": "thuốc nhỏ mắt, thuốc tra mắt",
+          "Cụm từ": "안약을 넣다",
+          "Dịch nghĩa": "cho thuốc nhỏ mắt vào"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안약을 넣다",
+      "phrase_vi": "cho thuốc nhỏ mắt vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2236",
+      "ko": "안전띠",
+      "ko_original": "안전띠",
+      "vi": "dây an toàn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1410,
+        "number": 2236,
+        "original_values": {
+          "STT": 2236,
+          "Từ vựng": "안전띠",
+          "Nghĩa tiếng Việt": "dây an toàn",
+          "Cụm từ": "안전띠를 매다",
+          "Dịch nghĩa": "đeo dây an toàn đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안전띠를 매다",
+      "phrase_vi": "đeo dây an toàn đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2237",
+      "ko": "안정",
+      "ko_original": "안정01",
+      "vi": "sự ổn định",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1411,
+        "number": 2237,
+        "original_values": {
+          "STT": 2237,
+          "Từ vựng": "안정01",
+          "Nghĩa tiếng Việt": "sự ổn định",
+          "Cụm từ": "안정을 유지하다",
+          "Dịch nghĩa": "duy trì ổn định"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안정을 유지하다",
+      "phrase_vi": "duy trì ổn định",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2238",
+      "ko": "안주",
+      "ko_original": "안주04",
+      "vi": "đồ nhậu, đồ nhắm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1412,
+        "number": 2238,
+        "original_values": {
+          "STT": 2238,
+          "Từ vựng": "안주04",
+          "Nghĩa tiếng Việt": "đồ nhậu, đồ nhắm",
+          "Cụm từ": "안주를 먹다",
+          "Dịch nghĩa": "ăn đồ nhậu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "안주를 먹다",
+      "phrase_vi": "ăn đồ nhậu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2239",
+      "ko": "안팎",
+      "ko_original": "안팎",
+      "vi": "Trong và ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1413,
+        "number": 2239,
+        "original_values": {
+          "STT": 2239,
+          "Từ vựng": "안팎",
+          "Nghĩa tiếng Việt": "Trong và ngoài",
+          "Cụm từ": "나라 안팎",
+          "Dịch nghĩa": "không có quốc gia"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나라 안팎",
+      "phrase_vi": "không có quốc gia",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2240",
+      "ko": "알",
+      "ko_original": "알01",
+      "vi": "trứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1414,
+        "number": 2240,
+        "original_values": {
+          "STT": 2240,
+          "Từ vựng": "알01",
+          "Nghĩa tiếng Việt": "trứng",
+          "Cụm từ": "알에서 깨다",
+          "Dịch nghĩa": "nở ra từ trứng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "알에서 깨다",
+      "phrase_vi": "nở ra từ trứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2241",
+      "ko": "알레르기",
+      "ko_original": "알레르기",
+      "vi": "dị ứng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1415,
+        "number": 2241,
+        "original_values": {
+          "STT": 2241,
+          "Từ vựng": "알레르기",
+          "Nghĩa tiếng Việt": "dị ứng",
+          "Cụm từ": "알레르기를 일으키다",
+          "Dịch nghĩa": "nó gây ra dị ứng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "알레르기를 일으키다",
+      "phrase_vi": "nó gây ra dị ứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2242",
+      "ko": "암",
+      "ko_original": "암08",
+      "vi": "ung thư",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1416,
+        "number": 2242,
+        "original_values": {
+          "STT": 2242,
+          "Từ vựng": "암08",
+          "Nghĩa tiếng Việt": "ung thư",
+          "Cụm từ": "암에 걸리다",
+          "Dịch nghĩa": "anh ta bị ung thư"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "암에 걸리다",
+      "phrase_vi": "anh ta bị ung thư",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2243",
+      "ko": "암기",
+      "ko_original": "암기02",
+      "vi": "học thuộc lòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1417,
+        "number": 2243,
+        "original_values": {
+          "STT": 2243,
+          "Từ vựng": "암기02",
+          "Nghĩa tiếng Việt": "học thuộc lòng",
+          "Cụm từ": "암기 과목",
+          "Dịch nghĩa": "môn học đòi hỏi học thuộc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "암기 과목",
+      "phrase_vi": "môn học đòi hỏi học thuộc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2244",
+      "ko": "압력",
+      "ko_original": "압력",
+      "vi": "áp lực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1418,
+        "number": 2244,
+        "original_values": {
+          "STT": 2244,
+          "Từ vựng": "압력",
+          "Nghĩa tiếng Việt": "áp lực",
+          "Cụm từ": "압력이 높다",
+          "Dịch nghĩa": "áp lực cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "압력이 높다",
+      "phrase_vi": "áp lực cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2245",
+      "ko": "앞길",
+      "ko_original": "앞길01",
+      "vi": "con đường phía trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1419,
+        "number": 2245,
+        "original_values": {
+          "STT": 2245,
+          "Từ vựng": "앞길01",
+          "Nghĩa tiếng Việt": "con đường phía trước",
+          "Cụm từ": "앞길을 건너다",
+          "Dịch nghĩa": "đi qua con đường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "앞길을 건너다",
+      "phrase_vi": "đi qua con đường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2246",
+      "ko": "앞날",
+      "ko_original": "앞날",
+      "vi": "tương lai, ngày sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1420,
+        "number": 2246,
+        "original_values": {
+          "STT": 2246,
+          "Từ vựng": "앞날",
+          "Nghĩa tiếng Việt": "tương lai, ngày sau",
+          "Cụm từ": "앞날을 기약하다",
+          "Dịch nghĩa": "hẹn lại vào một ngày sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "앞날을 기약하다",
+      "phrase_vi": "hẹn lại vào một ngày sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2247",
+      "ko": "앞뒤",
+      "ko_original": "앞뒤",
+      "vi": "phía trước và phía sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1421,
+        "number": 2247,
+        "original_values": {
+          "STT": 2247,
+          "Từ vựng": "앞뒤",
+          "Nghĩa tiếng Việt": "phía trước và phía sau",
+          "Cụm từ": "앞뒤를 돌아보다",
+          "Dịch nghĩa": "nhìn quanh phía trước và phía sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "앞뒤를 돌아보다",
+      "phrase_vi": "nhìn quanh phía trước và phía sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2248",
+      "ko": "앞머리",
+      "ko_original": "앞머리",
+      "vi": "tóc mái, mái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1422,
+        "number": 2248,
+        "original_values": {
+          "STT": 2248,
+          "Từ vựng": "앞머리",
+          "Nghĩa tiếng Việt": "tóc mái, mái",
+          "Cụm từ": "앞머리를 기르다",
+          "Dịch nghĩa": "nuôi tóc mái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "앞머리를 기르다",
+      "phrase_vi": "nuôi tóc mái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2249",
+      "ko": "앞바다",
+      "ko_original": "앞바다",
+      "vi": "vùng biển trước bờ, vùng biển ngoài khơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1423,
+        "number": 2249,
+        "original_values": {
+          "STT": 2249,
+          "Từ vựng": "앞바다",
+          "Nghĩa tiếng Việt": "vùng biển trước bờ, vùng biển ngoài khơi",
+          "Cụm từ": "앞바다로 나가다",
+          "Dịch nghĩa": "đi ra vùng biển ngoài khơi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "앞바다로 나가다",
+      "phrase_vi": "đi ra vùng biển ngoài khơi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2250",
+      "ko": "앞집",
+      "ko_original": "앞집",
+      "vi": "nhà đằng trước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1424,
+        "number": 2250,
+        "original_values": {
+          "STT": 2250,
+          "Từ vựng": "앞집",
+          "Nghĩa tiếng Việt": "nhà đằng trước",
+          "Cụm từ": "앞집에 살다",
+          "Dịch nghĩa": "anh ta sống ở phía trước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "앞집에 살다",
+      "phrase_vi": "anh ta sống ở phía trước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2251",
+      "ko": "애",
+      "ko_original": "애01",
+      "vi": "sốt ruột, nóng lòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1425,
+        "number": 2251,
+        "original_values": {
+          "STT": 2251,
+          "Từ vựng": "애01",
+          "Nghĩa tiếng Việt": "sốt ruột, nóng lòng",
+          "Cụm từ": "애를 태우다",
+          "Dịch nghĩa": "làm cho sốt ruột"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "애를 태우다",
+      "phrase_vi": "làm cho sốt ruột",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2252",
+      "ko": "애기",
+      "ko_original": "애기01",
+      "vi": "em bé (cách nói thân mật)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1426,
+        "number": 2252,
+        "original_values": {
+          "STT": 2252,
+          "Từ vựng": "애기01",
+          "Nghĩa tiếng Việt": "em bé (cách nói thân mật)",
+          "Cụm từ": "애기를 낳다",
+          "Dịch nghĩa": "sinh em bé"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "애기를 낳다",
+      "phrase_vi": "sinh em bé",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2253",
+      "ko": "애완동물",
+      "ko_original": "애완동물",
+      "vi": "thú cưng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1427,
+        "number": 2253,
+        "original_values": {
+          "STT": 2253,
+          "Từ vựng": "애완동물",
+          "Nghĩa tiếng Việt": "thú cưng",
+          "Cụm từ": "애완동물을 기르다",
+          "Dịch nghĩa": "chăn nuôi thú cưng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "애완동물을 기르다",
+      "phrase_vi": "chăn nuôi thú cưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2254",
+      "ko": "애정",
+      "ko_original": "애정02",
+      "vi": "tình cảm, ái tình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1428,
+        "number": 2254,
+        "original_values": {
+          "STT": 2254,
+          "Từ vựng": "애정02",
+          "Nghĩa tiếng Việt": "tình cảm, ái tình",
+          "Cụm từ": "애정을 가지다",
+          "Dịch nghĩa": "có tình cảm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "애정을 가지다",
+      "phrase_vi": "có tình cảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2255",
+      "ko": "액세서리",
+      "ko_original": "액세서리",
+      "vi": "phụ kiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1429,
+        "number": 2255,
+        "original_values": {
+          "STT": 2255,
+          "Từ vựng": "액세서리",
+          "Nghĩa tiếng Việt": "phụ kiện",
+          "Cụm từ": "액세서리를 달다",
+          "Dịch nghĩa": "gắn phụ kiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "액세서리를 달다",
+      "phrase_vi": "gắn phụ kiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2256",
+      "ko": "액수",
+      "ko_original": "액수03",
+      "vi": "số tiền",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1430,
+        "number": 2256,
+        "original_values": {
+          "STT": 2256,
+          "Từ vựng": "액수03",
+          "Nghĩa tiếng Việt": "số tiền",
+          "Cụm từ": "액수가 크다",
+          "Dịch nghĩa": "số tiền lớn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "액수가 크다",
+      "phrase_vi": "số tiền lớn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

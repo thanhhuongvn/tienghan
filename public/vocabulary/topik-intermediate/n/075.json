@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-075",
+  "items": [
+    {
+      "id": "topik-intermediate-2684",
+      "ko": "자원",
+      "ko_original": "자원04",
+      "vi": "tài nguyên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1858,
+        "number": 2684,
+        "original_values": {
+          "STT": 2684,
+          "Từ vựng": "자원04",
+          "Nghĩa tiếng Việt": "tài nguyên",
+          "Cụm từ": "자원이 부족하다",
+          "Dịch nghĩa": "thiếu tài nguyên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자원이 부족하다",
+      "phrase_vi": "thiếu tài nguyên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2685",
+      "ko": "자존심",
+      "ko_original": "자존심",
+      "vi": "lòng tự trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1859,
+        "number": 2685,
+        "original_values": {
+          "STT": 2685,
+          "Từ vựng": "자존심",
+          "Nghĩa tiếng Việt": "lòng tự trọng",
+          "Cụm từ": "자존심을 지키다",
+          "Dịch nghĩa": "giữ lòng tự trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자존심을 지키다",
+      "phrase_vi": "giữ lòng tự trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2686",
+      "ko": "자주색",
+      "ko_original": "자주색",
+      "vi": "màu tím, tía",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1860,
+        "number": 2686,
+        "original_values": {
+          "STT": 2686,
+          "Từ vựng": "자주색",
+          "Nghĩa tiếng Việt": "màu tím, tía",
+          "Cụm từ": "자주색으로 색칠하다",
+          "Dịch nghĩa": "tô màu màu tím"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자주색으로 색칠하다",
+      "phrase_vi": "tô màu màu tím",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2687",
+      "ko": "자취",
+      "ko_original": "자취03",
+      "vi": "sống riêng, tự thuê chỗ ở",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1861,
+        "number": 2687,
+        "original_values": {
+          "STT": 2687,
+          "Từ vựng": "자취03",
+          "Nghĩa tiếng Việt": "sống riêng, tự thuê chỗ ở",
+          "Cụm từ": "자취 생활",
+          "Dịch nghĩa": "cuộc sống tự thuê chỗ ở"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자취 생활",
+      "phrase_vi": "cuộc sống tự thuê chỗ ở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2688",
+      "ko": "작가",
+      "ko_original": "작가01",
+      "vi": "tác giả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1862,
+        "number": 2688,
+        "original_values": {
+          "STT": 2688,
+          "Từ vựng": "작가01",
+          "Nghĩa tiếng Việt": "tác giả",
+          "Cụm từ": "시나리오 작가",
+          "Dịch nghĩa": "tác giả kịch bản"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "시나리오 작가",
+      "phrase_vi": "tác giả kịch bản",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2689",
+      "ko": "작곡",
+      "ko_original": "작곡01",
+      "vi": "sự sáng tác nhạc, sự soạn nhạc, sự viết nhạc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1863,
+        "number": 2689,
+        "original_values": {
+          "STT": 2689,
+          "Từ vựng": "작곡01",
+          "Nghĩa tiếng Việt": "sự sáng tác nhạc, sự soạn nhạc, sự viết nhạc",
+          "Cụm từ": "작곡 공부",
+          "Dịch nghĩa": "học sáng tác"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작곡 공부",
+      "phrase_vi": "học sáng tác",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2690",
+      "ko": "작곡가",
+      "ko_original": "작곡가",
+      "vi": "nhạc sĩ sáng tác, nhà soạn nhạc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1864,
+        "number": 2690,
+        "original_values": {
+          "STT": 2690,
+          "Từ vựng": "작곡가",
+          "Nghĩa tiếng Việt": "nhạc sĩ sáng tác, nhà soạn nhạc",
+          "Cụm từ": "가요 작곡가",
+          "Dịch nghĩa": "nhạc sĩ sáng tác ca khúc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가요 작곡가",
+      "phrase_vi": "nhạc sĩ sáng tác ca khúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2691",
+      "ko": "작동",
+      "ko_original": "작동01",
+      "vi": "sự hoạt động, sự vận hành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1865,
+        "number": 2691,
+        "original_values": {
+          "STT": 2691,
+          "Từ vựng": "작동01",
+          "Nghĩa tiếng Việt": "sự hoạt động, sự vận hành",
+          "Cụm từ": "작동을 멈추다",
+          "Dịch nghĩa": "nó ngừng hoạt động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작동을 멈추다",
+      "phrase_vi": "nó ngừng hoạt động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2692",
+      "ko": "작문",
+      "ko_original": "작문01",
+      "vi": "sự viết lách, sự viết văn, sự làm văn, bài văn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1866,
+        "number": 2692,
+        "original_values": {
+          "STT": 2692,
+          "Từ vựng": "작문01",
+          "Nghĩa tiếng Việt": "sự viết lách, sự viết văn, sự làm văn, bài văn",
+          "Cụm từ": "작문을 읽다",
+          "Dịch nghĩa": "đọc viết lách"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작문을 읽다",
+      "phrase_vi": "đọc viết lách",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2693",
+      "ko": "작성",
+      "ko_original": "작성01",
+      "vi": "việc viết (hồ sơ), làm (giấy tờ)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1867,
+        "number": 2693,
+        "original_values": {
+          "STT": 2693,
+          "Từ vựng": "작성01",
+          "Nghĩa tiếng Việt": "việc viết (hồ sơ), làm (giấy tờ)",
+          "Cụm từ": "보고서 작성",
+          "Dịch nghĩa": "hãy viết báo cáo"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보고서 작성",
+      "phrase_vi": "hãy viết báo cáo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2694",
+      "ko": "작업",
+      "ko_original": "작업01",
+      "vi": "sự tác nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1868,
+        "number": 2694,
+        "original_values": {
+          "STT": 2694,
+          "Từ vựng": "작업01",
+          "Nghĩa tiếng Việt": "sự tác nghiệp",
+          "Cụm từ": "준비 작업",
+          "Dịch nghĩa": "công việc chuẩn bị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "준비 작업",
+      "phrase_vi": "công việc chuẩn bị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2695",
+      "ko": "작용",
+      "ko_original": "작용01",
+      "vi": "tác động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1869,
+        "number": 2695,
+        "original_values": {
+          "STT": 2695,
+          "Từ vựng": "작용01",
+          "Nghĩa tiếng Việt": "tác động",
+          "Cụm từ": "불리한 작용",
+          "Dịch nghĩa": "tác động bất lợi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불리한 작용",
+      "phrase_vi": "tác động bất lợi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2696",
+      "ko": "작은아버지",
+      "ko_original": "작은아버지",
+      "vi": "chú",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1870,
+        "number": 2696,
+        "original_values": {
+          "STT": 2696,
+          "Từ vựng": "작은아버지",
+          "Nghĩa tiếng Việt": "chú",
+          "Cụm từ": "작은아버지를 만나다",
+          "Dịch nghĩa": "gặp chú"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작은아버지를 만나다",
+      "phrase_vi": "gặp chú",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2697",
+      "ko": "작은어머니",
+      "ko_original": "작은어머니",
+      "vi": "thím",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1871,
+        "number": 2697,
+        "original_values": {
+          "STT": 2697,
+          "Từ vựng": "작은어머니",
+          "Nghĩa tiếng Việt": "thím",
+          "Cụm từ": "작은어머니를 만나다",
+          "Dịch nghĩa": "gặp thím"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작은어머니를 만나다",
+      "phrase_vi": "gặp thím",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2698",
+      "ko": "작은집",
+      "ko_original": "작은집",
+      "vi": "nhà chú",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1872,
+        "number": 2698,
+        "original_values": {
+          "STT": 2698,
+          "Từ vựng": "작은집",
+          "Nghĩa tiếng Việt": "nhà chú",
+          "Cụm từ": "작은집에 가다",
+          "Dịch nghĩa": "đi đến nhà chú"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작은집에 가다",
+      "phrase_vi": "đi đến nhà chú",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2699",
+      "ko": "작전",
+      "ko_original": "작전01",
+      "vi": "việc vạch kế hoạch hành động, việc lên kế sách",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1873,
+        "number": 2699,
+        "original_values": {
+          "STT": 2699,
+          "Từ vựng": "작전01",
+          "Nghĩa tiếng Việt": "việc vạch kế hoạch hành động, việc lên kế sách",
+          "Cụm từ": "작전을 생각하다",
+          "Dịch nghĩa": "nghĩ về một hoạt động"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "작전을 생각하다",
+      "phrase_vi": "nghĩ về một hoạt động",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2700",
+      "ko": "작품",
+      "ko_original": "작품01",
+      "vi": "tác phẩm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1874,
+        "number": 2700,
+        "original_values": {
+          "STT": 2700,
+          "Từ vựng": "작품01",
+          "Nghĩa tiếng Việt": "tác phẩm",
+          "Cụm từ": "예술 작품",
+          "Dịch nghĩa": "các tác phẩm nghệ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "예술 작품",
+      "phrase_vi": "các tác phẩm nghệ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2701",
+      "ko": "잔돈",
+      "ko_original": "잔돈02",
+      "vi": "tiền còn thừa, tiền còn lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1875,
+        "number": 2701,
+        "original_values": {
+          "STT": 2701,
+          "Từ vựng": "잔돈02",
+          "Nghĩa tiếng Việt": "tiền còn thừa, tiền còn lại",
+          "Cụm từ": "잔돈을 모으다",
+          "Dịch nghĩa": "thu gom tiền còn thừa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "잔돈을 모으다",
+      "phrase_vi": "thu gom tiền còn thừa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2702",
+      "ko": "잔디밭",
+      "ko_original": "잔디밭",
+      "vi": "đồng cỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1876,
+        "number": 2702,
+        "original_values": {
+          "STT": 2702,
+          "Từ vựng": "잔디밭",
+          "Nghĩa tiếng Việt": "đồng cỏ",
+          "Cụm từ": "잔디밭에 앉다",
+          "Dịch nghĩa": "ngồi ở đồng cỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "잔디밭에 앉다",
+      "phrase_vi": "ngồi ở đồng cỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2703",
+      "ko": "잔소리",
+      "ko_original": "잔소리",
+      "vi": "lời cằn nhằn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1877,
+        "number": 2703,
+        "original_values": {
+          "STT": 2703,
+          "Từ vựng": "잔소리",
+          "Nghĩa tiếng Việt": "lời cằn nhằn",
+          "Cụm từ": "잔소리를 늘어놓다",
+          "Dịch nghĩa": "cằn nhằn liên tục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "잔소리를 늘어놓다",
+      "phrase_vi": "cằn nhằn liên tục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2704",
+      "ko": "잔액",
+      "ko_original": "잔액",
+      "vi": "tiền dư, tiền thừa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1878,
+        "number": 2704,
+        "original_values": {
+          "STT": 2704,
+          "Từ vựng": "잔액",
+          "Nghĩa tiếng Việt": "tiền dư, tiền thừa",
+          "Cụm từ": "잔액이 부족하다",
+          "Dịch nghĩa": "thiếu tiền dư"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "잔액이 부족하다",
+      "phrase_vi": "thiếu tiền dư",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2705",
+      "ko": "잠옷",
+      "ko_original": "잠옷",
+      "vi": "quần áo ngủ, đồ ngủ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1879,
+        "number": 2705,
+        "original_values": {
+          "STT": 2705,
+          "Từ vựng": "잠옷",
+          "Nghĩa tiếng Việt": "quần áo ngủ, đồ ngủ",
+          "Cụm từ": "잠옷을 입다",
+          "Dịch nghĩa": "mặc quần áo ngủ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "잠옷을 입다",
+      "phrase_vi": "mặc quần áo ngủ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2706",
+      "ko": "잠자리",
+      "ko_original": "잠자리02",
+      "vi": "con chuồn chuồn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1880,
+        "number": 2706,
+        "original_values": {
+          "STT": 2706,
+          "Từ vựng": "잠자리02",
+          "Nghĩa tiếng Việt": "con chuồn chuồn",
+          "Cụm từ": "잠자리를 잡다",
+          "Dịch nghĩa": "bắt con chuồn chuồn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "잠자리를 잡다",
+      "phrase_vi": "bắt con chuồn chuồn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2707",
+      "ko": "장가",
+      "ko_original": "장가01",
+      "vi": "lấy vợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1881,
+        "number": 2707,
+        "original_values": {
+          "STT": 2707,
+          "Từ vựng": "장가01",
+          "Nghĩa tiếng Việt": "lấy vợ",
+          "Cụm từ": "장가를 가다",
+          "Dịch nghĩa": "lấy vợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장가를 가다",
+      "phrase_vi": "lấy vợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2708",
+      "ko": "장관",
+      "ko_original": "장관02",
+      "vi": "bộ trưởng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1882,
+        "number": 2708,
+        "original_values": {
+          "STT": 2708,
+          "Từ vựng": "장관02",
+          "Nghĩa tiếng Việt": "bộ trưởng",
+          "Cụm từ": "장관에 임명되다",
+          "Dịch nghĩa": "bộ trưởng được bổ nhiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장관에 임명되다",
+      "phrase_vi": "bộ trưởng được bổ nhiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-060",
+  "items": [
+    {
+      "id": "topik-intermediate-2308",
+      "ko": "여관",
+      "ko_original": "여관03",
+      "vi": "nhà nghỉ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1482,
+        "number": 2308,
+        "original_values": {
+          "STT": 2308,
+          "Từ vựng": "여관03",
+          "Nghĩa tiếng Việt": "nhà nghỉ",
+          "Cụm từ": "여관에서 자다",
+          "Dịch nghĩa": "ngủ ở nhà nghỉ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여관에서 자다",
+      "phrase_vi": "ngủ ở nhà nghỉ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2309",
+      "ko": "여드름",
+      "ko_original": "여드름",
+      "vi": "mụn trứng cá",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1483,
+        "number": 2309,
+        "original_values": {
+          "STT": 2309,
+          "Từ vựng": "여드름",
+          "Nghĩa tiếng Việt": "mụn trứng cá",
+          "Cụm từ": "여드름이 나다",
+          "Dịch nghĩa": "nổi mụn trứng cá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여드름이 나다",
+      "phrase_vi": "nổi mụn trứng cá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2310",
+      "ko": "여럿",
+      "ko_original": "여럿",
+      "vi": "nhiều điều, nhiều việc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1484,
+        "number": 2310,
+        "original_values": {
+          "STT": 2310,
+          "Từ vựng": "여럿",
+          "Nghĩa tiếng Việt": "nhiều điều, nhiều việc",
+          "Cụm từ": "여럿 가운데",
+          "Dịch nghĩa": "trong số nhiều người,"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여럿 가운데",
+      "phrase_vi": "trong số nhiều người,",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2311",
+      "ko": "여름철",
+      "ko_original": "여름철",
+      "vi": "mùa hè",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1485,
+        "number": 2311,
+        "original_values": {
+          "STT": 2311,
+          "Từ vựng": "여름철",
+          "Nghĩa tiếng Việt": "mùa hè",
+          "Cụm từ": "여름철 날씨",
+          "Dịch nghĩa": "thời tiết mùa hè"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여름철 날씨",
+      "phrase_vi": "thời tiết mùa hè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2312",
+      "ko": "여름휴가",
+      "ko_original": "여름휴가",
+      "vi": "nghỉ hè",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1486,
+        "number": 2312,
+        "original_values": {
+          "STT": 2312,
+          "Từ vựng": "여름휴가",
+          "Nghĩa tiếng Việt": "nghỉ hè",
+          "Cụm từ": "여름휴가를 떠나다",
+          "Dịch nghĩa": "đi nghỉ hè"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여름휴가를 떠나다",
+      "phrase_vi": "đi nghỉ hè",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2313",
+      "ko": "여부",
+      "ko_original": "여부01",
+      "vi": "có hay không",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1487,
+        "number": 2313,
+        "original_values": {
+          "STT": 2313,
+          "Từ vựng": "여부01",
+          "Nghĩa tiếng Việt": "có hay không",
+          "Cụm từ": "사실 여부",
+          "Dịch nghĩa": "thực tế là"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사실 여부",
+      "phrase_vi": "thực tế là",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2314",
+      "ko": "여유",
+      "ko_original": "여유",
+      "vi": "sự dư dả, sự thư thả",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1488,
+        "number": 2314,
+        "original_values": {
+          "STT": 2314,
+          "Từ vựng": "여유",
+          "Nghĩa tiếng Việt": "sự dư dả, sự thư thả",
+          "Cụm từ": "여유가 있다",
+          "Dịch nghĩa": "có dư thời gian hoặc tiền bạc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "여유가 있다",
+      "phrase_vi": "có dư thời gian hoặc tiền bạc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2315",
+      "ko": "여인",
+      "ko_original": "여인01",
+      "vi": "phụ nữ, nữ giới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1489,
+        "number": 2315,
+        "original_values": {
+          "STT": 2315,
+          "Từ vựng": "여인01",
+          "Nghĩa tiếng Việt": "phụ nữ, nữ giới",
+          "Cụm từ": "중년 여인",
+          "Dịch nghĩa": "một phụ nữ trung niên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "중년 여인",
+      "phrase_vi": "một phụ nữ trung niên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2316",
+      "ko": "여행가",
+      "ko_original": "여행가",
+      "vi": "người đi du lịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1490,
+        "number": 2316,
+        "original_values": {
+          "STT": 2316,
+          "Từ vựng": "여행가",
+          "Nghĩa tiếng Việt": "người đi du lịch",
+          "Cụm từ": "배낭 여행가",
+          "Dịch nghĩa": "người đi du lịch bụi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배낭 여행가",
+      "phrase_vi": "người đi du lịch bụi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2317",
+      "ko": "역사가",
+      "ko_original": "역사가",
+      "vi": "nhà sử học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1491,
+        "number": 2317,
+        "original_values": {
+          "STT": 2317,
+          "Từ vựng": "역사가",
+          "Nghĩa tiếng Việt": "nhà sử học",
+          "Cụm từ": "역사가가 연구하다",
+          "Dịch nghĩa": "một nhà sử học đang nghiên cứu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "역사가가 연구하다",
+      "phrase_vi": "một nhà sử học đang nghiên cứu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2318",
+      "ko": "역사상",
+      "ko_original": "역사상02",
+      "vi": "trong lịch sử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1492,
+        "number": 2318,
+        "original_values": {
+          "STT": 2318,
+          "Từ vựng": "역사상02",
+          "Nghĩa tiếng Việt": "trong lịch sử",
+          "Cụm từ": "한국 역사상",
+          "Dịch nghĩa": "trong lịch sử Hàn Quốc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한국 역사상",
+      "phrase_vi": "trong lịch sử Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2319",
+      "ko": "역할",
+      "ko_original": "역할",
+      "vi": "vai trò, nhiệm vụ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1493,
+        "number": 2319,
+        "original_values": {
+          "STT": 2319,
+          "Từ vựng": "역할",
+          "Nghĩa tiếng Việt": "vai trò, nhiệm vụ",
+          "Cụm từ": "역할을 정하다",
+          "Dịch nghĩa": "quyết định vai trò"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "역할을 정하다",
+      "phrase_vi": "quyết định vai trò",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2320",
+      "ko": "연",
+      "ko_original": "연02",
+      "vi": "năm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1494,
+        "number": 2320,
+        "original_values": {
+          "STT": 2320,
+          "Từ vựng": "연02",
+          "Nghĩa tiếng Việt": "năm",
+          "Cụm từ": "연 강수량",
+          "Dịch nghĩa": "số lượng mưa hàng năm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연 강수량",
+      "phrase_vi": "số lượng mưa hàng năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2321",
+      "ko": "연간",
+      "ko_original": "연간02",
+      "vi": "trong một năm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1495,
+        "number": 2321,
+        "original_values": {
+          "STT": 2321,
+          "Từ vựng": "연간02",
+          "Nghĩa tiếng Việt": "trong một năm",
+          "Cụm từ": "연간 수입",
+          "Dịch nghĩa": "thu nhập hàng năm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연간 수입",
+      "phrase_vi": "thu nhập hàng năm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2322",
+      "ko": "연고",
+      "ko_original": "연고04",
+      "vi": "thuốc mỡ, thuốc bôi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1496,
+        "number": 2322,
+        "original_values": {
+          "STT": 2322,
+          "Từ vựng": "연고04",
+          "Nghĩa tiếng Việt": "thuốc mỡ, thuốc bôi",
+          "Cụm từ": "연고를 바르다",
+          "Dịch nghĩa": "bôi thuốc mỡ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연고를 바르다",
+      "phrase_vi": "bôi thuốc mỡ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2323",
+      "ko": "연관",
+      "ko_original": "연관06",
+      "vi": "sự liên hệ, sự liên quan",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1497,
+        "number": 2323,
+        "original_values": {
+          "STT": 2323,
+          "Từ vựng": "연관06",
+          "Nghĩa tiếng Việt": "sự liên hệ, sự liên quan",
+          "Cụm từ": "연관이 있다",
+          "Dịch nghĩa": "có liên quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연관이 있다",
+      "phrase_vi": "có liên quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2324",
+      "ko": "연구",
+      "ko_original": "연구03",
+      "vi": "sự nghiên cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1498,
+        "number": 2324,
+        "original_values": {
+          "STT": 2324,
+          "Từ vựng": "연구03",
+          "Nghĩa tiếng Việt": "sự nghiên cứu",
+          "Cụm từ": "연구에 몰두하다",
+          "Dịch nghĩa": "nghiên cứu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구에 몰두하다",
+      "phrase_vi": "nghiên cứu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2325",
+      "ko": "연구소",
+      "ko_original": "연구소",
+      "vi": "viện nghiên cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1499,
+        "number": 2325,
+        "original_values": {
+          "STT": 2325,
+          "Từ vựng": "연구소",
+          "Nghĩa tiếng Việt": "viện nghiên cứu",
+          "Cụm từ": "연구소를 세우다",
+          "Dịch nghĩa": "thiết lập một phòng thí nghiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구소를 세우다",
+      "phrase_vi": "thiết lập một phòng thí nghiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2326",
+      "ko": "연구실",
+      "ko_original": "연구실",
+      "vi": "phòng nghiên cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1500,
+        "number": 2326,
+        "original_values": {
+          "STT": 2326,
+          "Từ vựng": "연구실",
+          "Nghĩa tiếng Việt": "phòng nghiên cứu",
+          "Cụm từ": "연구실에서 공부하다",
+          "Dịch nghĩa": "học trong phòng thí nghiệm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구실에서 공부하다",
+      "phrase_vi": "học trong phòng thí nghiệm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2327",
+      "ko": "연구원",
+      "ko_original": "연구원01",
+      "vi": "nhà nghiên cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1501,
+        "number": 2327,
+        "original_values": {
+          "STT": 2327,
+          "Từ vựng": "연구원01",
+          "Nghĩa tiếng Việt": "nhà nghiên cứu",
+          "Cụm từ": "연구원이 되다",
+          "Dịch nghĩa": "là một nhà nghiên cứu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구원이 되다",
+      "phrase_vi": "là một nhà nghiên cứu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2328",
+      "ko": "연구원",
+      "ko_original": "연구원02",
+      "vi": "viện nghiên cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1502,
+        "number": 2328,
+        "original_values": {
+          "STT": 2328,
+          "Từ vựng": "연구원02",
+          "Nghĩa tiếng Việt": "viện nghiên cứu",
+          "Cụm từ": "연구원에서 일하다",
+          "Dịch nghĩa": "làm việc ở viện nghiên cứu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구원에서 일하다",
+      "phrase_vi": "làm việc ở viện nghiên cứu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2329",
+      "ko": "연구자",
+      "ko_original": "연구자",
+      "vi": "nhà nghiên cứu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1503,
+        "number": 2329,
+        "original_values": {
+          "STT": 2329,
+          "Từ vựng": "연구자",
+          "Nghĩa tiếng Việt": "nhà nghiên cứu",
+          "Cụm từ": "연구자로 일하다",
+          "Dịch nghĩa": "làm việc bằng nhà nghiên cứu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "연구자로 일하다",
+      "phrase_vi": "làm việc bằng nhà nghiên cứu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2330",
+      "ko": "연기",
+      "ko_original": "연기05",
+      "vi": "hoãn, dời lại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1504,
+        "number": 2330,
+        "original_values": {
+          "STT": 2330,
+          "Từ vựng": "연기05",
+          "Nghĩa tiếng Việt": "hoãn, dời lại",
+          "Cụm từ": "무기한 연기",
+          "Dịch nghĩa": "hoãn vô thời hạn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무기한 연기",
+      "phrase_vi": "hoãn vô thời hạn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2331",
+      "ko": "연기",
+      "ko_original": "연기09",
+      "vi": "khói",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1505,
+        "number": 2331,
+        "original_values": {
+          "STT": 2331,
+          "Từ vựng": "연기09",
+          "Nghĩa tiếng Việt": "khói",
+          "Cụm từ": "담배 연기",
+          "Dịch nghĩa": "khói thuốc lá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "담배 연기",
+      "phrase_vi": "khói thuốc lá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2332",
+      "ko": "연기",
+      "ko_original": "연기10",
+      "vi": "diễn xuất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1506,
+        "number": 2332,
+        "original_values": {
+          "STT": 2332,
+          "Từ vựng": "연기10",
+          "Nghĩa tiếng Việt": "diễn xuất",
+          "Cụm từ": "배우의 연기",
+          "Dịch nghĩa": "diễn xuất của diễn viên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "배우의 연기",
+      "phrase_vi": "diễn xuất của diễn viên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

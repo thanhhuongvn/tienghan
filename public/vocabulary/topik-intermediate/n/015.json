@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-015",
+  "items": [
+    {
+      "id": "topik-intermediate-1180",
+      "ko": "끼",
+      "ko_original": "끼01",
+      "vi": "bữa (ăn)",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 354,
+        "number": 1180,
+        "original_values": {
+          "STT": 1180,
+          "Từ vựng": "끼01",
+          "Nghĩa tiếng Việt": "bữa (ăn)",
+          "Cụm từ": "하루 세 끼",
+          "Dịch nghĩa": "ba bữa một ngày"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "하루 세 끼",
+      "phrase_vi": "ba bữa một ngày",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1181",
+      "ko": "나물",
+      "ko_original": "나물01",
+      "vi": "rau dùng làm món namul",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 355,
+        "number": 1181,
+        "original_values": {
+          "STT": 1181,
+          "Từ vựng": "나물01",
+          "Nghĩa tiếng Việt": "rau dùng làm món namul",
+          "Cụm từ": "나물을 다듬다",
+          "Dịch nghĩa": "nhặt rau để chế biến"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나물을 다듬다",
+      "phrase_vi": "nhặt rau để chế biến",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1182",
+      "ko": "나뭇가지",
+      "ko_original": "나뭇가지",
+      "vi": "cành cây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 356,
+        "number": 1182,
+        "original_values": {
+          "STT": 1182,
+          "Từ vựng": "나뭇가지",
+          "Nghĩa tiếng Việt": "cành cây",
+          "Cụm từ": "나뭇가지를 꺾다",
+          "Dịch nghĩa": "bẻ cành cây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나뭇가지를 꺾다",
+      "phrase_vi": "bẻ cành cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1183",
+      "ko": "나뭇잎",
+      "ko_original": "나뭇잎",
+      "vi": "lá cây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 357,
+        "number": 1183,
+        "original_values": {
+          "STT": 1183,
+          "Từ vựng": "나뭇잎",
+          "Nghĩa tiếng Việt": "lá cây",
+          "Cụm từ": "나뭇잎을 따다",
+          "Dịch nghĩa": "tiếp theo lá"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나뭇잎을 따다",
+      "phrase_vi": "tiếp theo lá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1184",
+      "ko": "나비",
+      "ko_original": "나비03",
+      "vi": "con bướm, bươm bướm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 358,
+        "number": 1184,
+        "original_values": {
+          "STT": 1184,
+          "Từ vựng": "나비03",
+          "Nghĩa tiếng Việt": "con bướm, bươm bướm",
+          "Cụm từ": "나비 한 마리",
+          "Dịch nghĩa": "một con bướm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나비 한 마리",
+      "phrase_vi": "một con bướm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1185",
+      "ko": "나이프",
+      "ko_original": "나이프",
+      "vi": "dao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 359,
+        "number": 1185,
+        "original_values": {
+          "STT": 1185,
+          "Từ vựng": "나이프",
+          "Nghĩa tiếng Việt": "dao",
+          "Cụm từ": "나이프로 썰다",
+          "Dịch nghĩa": "cắt nó bằng dao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "나이프로 썰다",
+      "phrase_vi": "cắt nó bằng dao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1186",
+      "ko": "낙엽",
+      "ko_original": "낙엽",
+      "vi": "lá rụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 360,
+        "number": 1186,
+        "original_values": {
+          "STT": 1186,
+          "Từ vựng": "낙엽",
+          "Nghĩa tiếng Việt": "lá rụng",
+          "Cụm từ": "낙엽을 태우다",
+          "Dịch nghĩa": "anh ta sẽ đốt ống buồng trứng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "낙엽을 태우다",
+      "phrase_vi": "anh ta sẽ đốt ống buồng trứng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1187",
+      "ko": "난로",
+      "ko_original": "난로01",
+      "vi": "lò sưởi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 361,
+        "number": 1187,
+        "original_values": {
+          "STT": 1187,
+          "Từ vựng": "난로01",
+          "Nghĩa tiếng Việt": "lò sưởi",
+          "Cụm từ": "난로를 피우다",
+          "Dịch nghĩa": "nhóm lò sưởi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "난로를 피우다",
+      "phrase_vi": "nhóm lò sưởi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1188",
+      "ko": "난리",
+      "ko_original": "난리02",
+      "vi": "sự loạn lạc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 362,
+        "number": 1188,
+        "original_values": {
+          "STT": 1188,
+          "Từ vựng": "난리02",
+          "Nghĩa tiếng Việt": "sự loạn lạc",
+          "Cụm từ": "난리를 피하다",
+          "Dịch nghĩa": "tránh loạn lạc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "난리를 피하다",
+      "phrase_vi": "tránh loạn lạc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1189",
+      "ko": "난방",
+      "ko_original": "난방02",
+      "vi": "sưởi ấm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 363,
+        "number": 1189,
+        "original_values": {
+          "STT": 1189,
+          "Từ vựng": "난방02",
+          "Nghĩa tiếng Việt": "sưởi ấm",
+          "Cụm từ": "난방 시설",
+          "Dịch nghĩa": "thiết bị sưởi ấm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "난방 시설",
+      "phrase_vi": "thiết bị sưởi ấm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1190",
+      "ko": "날개",
+      "ko_original": "날개01",
+      "vi": "cánh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 364,
+        "number": 1190,
+        "original_values": {
+          "STT": 1190,
+          "Từ vựng": "날개01",
+          "Nghĩa tiếng Việt": "cánh",
+          "Cụm từ": "날개를 펴다",
+          "Dịch nghĩa": "anh ta đang mở cánh ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "날개를 펴다",
+      "phrase_vi": "anh ta đang mở cánh ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1191",
+      "ko": "남",
+      "ko_original": "남02",
+      "vi": "nam",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 365,
+        "number": 1191,
+        "original_values": {
+          "STT": 1191,
+          "Từ vựng": "남02",
+          "Nghĩa tiếng Việt": "nam",
+          "Cụm từ": "남자",
+          "Dịch nghĩa": "người đàn ông"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남자",
+      "phrase_vi": "người đàn ông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1192",
+      "ko": "남",
+      "ko_original": "남04",
+      "vi": "phía Nam, hướng Nam",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 366,
+        "number": 1192,
+        "original_values": {
+          "STT": 1192,
+          "Từ vựng": "남04",
+          "Nghĩa tiếng Việt": "phía Nam, hướng Nam",
+          "Cụm từ": "남쪽",
+          "Dịch nghĩa": "phía Nam"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남쪽",
+      "phrase_vi": "phía Nam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1193",
+      "ko": "남매",
+      "ko_original": "남매",
+      "vi": "anh em",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 367,
+        "number": 1193,
+        "original_values": {
+          "STT": 1193,
+          "Từ vựng": "남매",
+          "Nghĩa tiếng Việt": "anh em",
+          "Cụm từ": "남매를 두다",
+          "Dịch nghĩa": "để anh làm việc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남매를 두다",
+      "phrase_vi": "để anh làm việc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1194",
+      "ko": "남미",
+      "ko_original": "남미",
+      "vi": "Nam Mỹ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 368,
+        "number": 1194,
+        "original_values": {
+          "STT": 1194,
+          "Từ vựng": "남미",
+          "Nghĩa tiếng Việt": "Nam Mỹ",
+          "Cụm từ": "남미에 살다",
+          "Dịch nghĩa": "anh ta sống ở Nam Mỹ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남미에 살다",
+      "phrase_vi": "anh ta sống ở Nam Mỹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1195",
+      "ko": "남부",
+      "ko_original": "남부01",
+      "vi": "miền Nam",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 369,
+        "number": 1195,
+        "original_values": {
+          "STT": 1195,
+          "Từ vựng": "남부01",
+          "Nghĩa tiếng Việt": "miền Nam",
+          "Cụm từ": "남부 지방",
+          "Dịch nghĩa": "khu vực miền Nam"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남부 지방",
+      "phrase_vi": "khu vực miền Nam",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1196",
+      "ko": "남북",
+      "ko_original": "남북",
+      "vi": "miền Nam và miền Bắc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 370,
+        "number": 1196,
+        "original_values": {
+          "STT": 1196,
+          "Từ vựng": "남북",
+          "Nghĩa tiếng Việt": "miền Nam và miền Bắc",
+          "Cụm từ": "남북을 잇다",
+          "Dịch nghĩa": "nối liền Nam và Bắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "남북을 잇다",
+      "phrase_vi": "nối liền Nam và Bắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1197",
+      "ko": "낭비",
+      "ko_original": "낭비",
+      "vi": "sự lãng phí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 371,
+        "number": 1197,
+        "original_values": {
+          "STT": 1197,
+          "Từ vựng": "낭비",
+          "Nghĩa tiếng Việt": "sự lãng phí",
+          "Cụm từ": "낭비를 막다",
+          "Dịch nghĩa": "chặn lãng phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "낭비를 막다",
+      "phrase_vi": "chặn lãng phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1198",
+      "ko": "내달",
+      "ko_original": "내달",
+      "vi": "tháng sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 372,
+        "number": 1198,
+        "original_values": {
+          "STT": 1198,
+          "Từ vựng": "내달",
+          "Nghĩa tiếng Việt": "tháng sau",
+          "Cụm từ": "내달 중순",
+          "Dịch nghĩa": "đến giữa tháng tới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "내달 중순",
+      "phrase_vi": "đến giữa tháng tới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1199",
+      "ko": "내부",
+      "ko_original": "내부04",
+      "vi": "bên trong, nội thất",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 373,
+        "number": 1199,
+        "original_values": {
+          "STT": 1199,
+          "Từ vựng": "내부04",
+          "Nghĩa tiếng Việt": "bên trong, nội thất",
+          "Cụm từ": "내부 수리",
+          "Dịch nghĩa": "cửa chữa bên trong"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "내부 수리",
+      "phrase_vi": "cửa chữa bên trong",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1200",
+      "ko": "내외",
+      "ko_original": "내외01",
+      "vi": "trong và ngoài",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 374,
+        "number": 1200,
+        "original_values": {
+          "STT": 1200,
+          "Từ vựng": "내외01",
+          "Nghĩa tiếng Việt": "trong và ngoài",
+          "Cụm từ": "건물 내외",
+          "Dịch nghĩa": "trong và ngoài tòa nhà"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "건물 내외",
+      "phrase_vi": "trong và ngoài tòa nhà",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1201",
+      "ko": "내후년",
+      "ko_original": "내후년",
+      "vi": "hai năm sau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 375,
+        "number": 1201,
+        "original_values": {
+          "STT": 1201,
+          "Từ vựng": "내후년",
+          "Nghĩa tiếng Việt": "hai năm sau",
+          "Cụm từ": "내후년까지 지속되다",
+          "Dịch nghĩa": "nó kéo dài cho đến ngày hôm sau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "내후년까지 지속되다",
+      "phrase_vi": "nó kéo dài cho đến ngày hôm sau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1202",
+      "ko": "냉동",
+      "ko_original": "냉동",
+      "vi": "đông lạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 376,
+        "number": 1202,
+        "original_values": {
+          "STT": 1202,
+          "Từ vựng": "냉동",
+          "Nghĩa tiếng Việt": "đông lạnh",
+          "Cụm từ": "냉동을 시키다",
+          "Dịch nghĩa": "làm đông lạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "냉동을 시키다",
+      "phrase_vi": "làm đông lạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1203",
+      "ko": "냉방",
+      "ko_original": "냉방",
+      "vi": "việc làm lạnh phòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 377,
+        "number": 1203,
+        "original_values": {
+          "STT": 1203,
+          "Từ vựng": "냉방",
+          "Nghĩa tiếng Việt": "việc làm lạnh phòng",
+          "Cụm từ": "냉방을 하다",
+          "Dịch nghĩa": "làm lạnh phòng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "냉방을 하다",
+      "phrase_vi": "làm lạnh phòng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1204",
+      "ko": "냉수",
+      "ko_original": "냉수",
+      "vi": "Nước lạnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 378,
+        "number": 1204,
+        "original_values": {
+          "STT": 1204,
+          "Từ vựng": "냉수",
+          "Nghĩa tiếng Việt": "Nước lạnh",
+          "Cụm từ": "냉수를 마시다",
+          "Dịch nghĩa": "hãy uống nước lạnh đi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "냉수를 마시다",
+      "phrase_vi": "hãy uống nước lạnh đi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

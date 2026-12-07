@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-100",
+  "items": [
+    {
+      "id": "topik-intermediate-3309",
+      "ko": "햇살",
+      "ko_original": "햇살",
+      "vi": "tia mặt trời, tia nắng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2483,
+        "number": 3309,
+        "original_values": {
+          "STT": 3309,
+          "Từ vựng": "햇살",
+          "Nghĩa tiếng Việt": "tia mặt trời, tia nắng",
+          "Cụm từ": "햇살이 따뜻하다",
+          "Dịch nghĩa": "mặt trời ấm áp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "햇살이 따뜻하다",
+      "phrase_vi": "mặt trời ấm áp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3310",
+      "ko": "행사",
+      "ko_original": "행사02",
+      "vi": "sự thực thi, sự thực hiện, sự dùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2484,
+        "number": 3310,
+        "original_values": {
+          "STT": 3310,
+          "Từ vựng": "행사02",
+          "Nghĩa tiếng Việt": "sự thực thi, sự thực hiện, sự dùng",
+          "Cụm từ": "권력 행사",
+          "Dịch nghĩa": "thực hiện quyền lực"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "권력 행사",
+      "phrase_vi": "thực hiện quyền lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3311",
+      "ko": "행사장",
+      "ko_original": "행사장",
+      "vi": "địa điểm tổ chức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2485,
+        "number": 3311,
+        "original_values": {
+          "STT": 3311,
+          "Từ vựng": "행사장",
+          "Nghĩa tiếng Việt": "địa điểm tổ chức",
+          "Cụm từ": "행사장에 다녀오다",
+          "Dịch nghĩa": "ghé qua địa điểm tổ chức sự kiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "행사장에 다녀오다",
+      "phrase_vi": "ghé qua địa điểm tổ chức sự kiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3312",
+      "ko": "행운",
+      "ko_original": "행운02",
+      "vi": "vận may, số sung sướng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2486,
+        "number": 3312,
+        "original_values": {
+          "STT": 3312,
+          "Từ vựng": "행운02",
+          "Nghĩa tiếng Việt": "vận may, số sung sướng",
+          "Cụm từ": "행운이 오다",
+          "Dịch nghĩa": "chúc may mắn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "행운이 오다",
+      "phrase_vi": "chúc may mắn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3313",
+      "ko": "행위",
+      "ko_original": "행위",
+      "vi": "hành vi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2487,
+        "number": 3313,
+        "original_values": {
+          "STT": 3313,
+          "Từ vựng": "행위",
+          "Nghĩa tiếng Việt": "hành vi",
+          "Cụm từ": "불법 행위",
+          "Dịch nghĩa": "hành vi bất hợp pháp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "불법 행위",
+      "phrase_vi": "hành vi bất hợp pháp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3314",
+      "ko": "행정",
+      "ko_original": "행정01",
+      "vi": "hành chính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2488,
+        "number": 3314,
+        "original_values": {
+          "STT": 3314,
+          "Từ vựng": "행정01",
+          "Nghĩa tiếng Việt": "hành chính",
+          "Cụm từ": "행정 기관",
+          "Dịch nghĩa": "cơ quan hành chính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "행정 기관",
+      "phrase_vi": "cơ quan hành chính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3315",
+      "ko": "향",
+      "ko_original": "향03",
+      "vi": "hương, nhang",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2489,
+        "number": 3315,
+        "original_values": {
+          "STT": 3315,
+          "Từ vựng": "향03",
+          "Nghĩa tiếng Việt": "hương, nhang",
+          "Cụm từ": "향을 피우다",
+          "Dịch nghĩa": "thắp hương"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "향을 피우다",
+      "phrase_vi": "thắp hương",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3316",
+      "ko": "향기",
+      "ko_original": "향기01",
+      "vi": "hương thơm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2490,
+        "number": 3316,
+        "original_values": {
+          "STT": 3316,
+          "Từ vựng": "향기01",
+          "Nghĩa tiếng Việt": "hương thơm",
+          "Cụm từ": "향기를 맡다",
+          "Dịch nghĩa": "ngửi hương thơm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "향기를 맡다",
+      "phrase_vi": "ngửi hương thơm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3317",
+      "ko": "향상",
+      "ko_original": "향상01",
+      "vi": "sự cải tiến, sự tiến bộ, sự phát triển, sự tiến triển, sự nâng cao",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2491,
+        "number": 3317,
+        "original_values": {
+          "STT": 3317,
+          "Từ vựng": "향상01",
+          "Nghĩa tiếng Việt": "sự cải tiến, sự tiến bộ, sự phát triển, sự tiến triển, sự nâng cao",
+          "Cụm từ": "기술 향상",
+          "Dịch nghĩa": "những cải tiến kỹ thuật"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "기술 향상",
+      "phrase_vi": "những cải tiến kỹ thuật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3318",
+      "ko": "향수",
+      "ko_original": "향수03",
+      "vi": "nước hoa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2492,
+        "number": 3318,
+        "original_values": {
+          "STT": 3318,
+          "Từ vựng": "향수03",
+          "Nghĩa tiếng Việt": "nước hoa",
+          "Cụm từ": "향수를 뿌리다",
+          "Dịch nghĩa": "xịt nước hoa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "향수를 뿌리다",
+      "phrase_vi": "xịt nước hoa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3319",
+      "ko": "허가",
+      "ko_original": "허가01",
+      "vi": "sự đồng ý, sự chấp thuận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2493,
+        "number": 3319,
+        "original_values": {
+          "STT": 3319,
+          "Từ vựng": "허가01",
+          "Nghĩa tiếng Việt": "sự đồng ý, sự chấp thuận",
+          "Cụm từ": "허가를 받다",
+          "Dịch nghĩa": "nhận đồng ý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "허가를 받다",
+      "phrase_vi": "nhận đồng ý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3320",
+      "ko": "허락",
+      "ko_original": "허락",
+      "vi": "sự cho phép",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2494,
+        "number": 3320,
+        "original_values": {
+          "STT": 3320,
+          "Từ vựng": "허락",
+          "Nghĩa tiếng Việt": "sự cho phép",
+          "Cụm từ": "허락을 받다",
+          "Dịch nghĩa": "được cho phép"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "허락을 받다",
+      "phrase_vi": "được cho phép",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3321",
+      "ko": "허리띠",
+      "ko_original": "허리띠",
+      "vi": "dây lưng, thắt lưng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2495,
+        "number": 3321,
+        "original_values": {
+          "STT": 3321,
+          "Từ vựng": "허리띠",
+          "Nghĩa tiếng Việt": "dây lưng, thắt lưng",
+          "Cụm từ": "허리띠를 매다",
+          "Dịch nghĩa": "buộc dây lưng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "허리띠를 매다",
+      "phrase_vi": "buộc dây lưng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3322",
+      "ko": "허벅지",
+      "ko_original": "허벅지",
+      "vi": "đùi, bắp đùi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2496,
+        "number": 3322,
+        "original_values": {
+          "STT": 3322,
+          "Từ vựng": "허벅지",
+          "Nghĩa tiếng Việt": "đùi, bắp đùi",
+          "Cụm từ": "튼튼한 허벅지",
+          "Dịch nghĩa": "bắp đùi săn chắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "튼튼한 허벅지",
+      "phrase_vi": "bắp đùi săn chắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3323",
+      "ko": "허용",
+      "ko_original": "허용",
+      "vi": "cho phép, chấp thuận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2497,
+        "number": 3323,
+        "original_values": {
+          "STT": 3323,
+          "Từ vựng": "허용",
+          "Nghĩa tiếng Việt": "cho phép, chấp thuận",
+          "Cụm từ": "입학 허용",
+          "Dịch nghĩa": "chấp thuận cho nhập học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입학 허용",
+      "phrase_vi": "chấp thuận cho nhập học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3324",
+      "ko": "현관",
+      "ko_original": "현관01",
+      "vi": "lối vào, sảnh, cửa ra vào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2498,
+        "number": 3324,
+        "original_values": {
+          "STT": 3324,
+          "Từ vựng": "현관01",
+          "Nghĩa tiếng Việt": "lối vào, sảnh, cửa ra vào",
+          "Cụm từ": "현관에 들어서다",
+          "Dịch nghĩa": "bước vào sảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "현관에 들어서다",
+      "phrase_vi": "bước vào sảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3325",
+      "ko": "현대",
+      "ko_original": "현대01",
+      "vi": "hiện đại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2499,
+        "number": 3325,
+        "original_values": {
+          "STT": 3325,
+          "Từ vựng": "현대01",
+          "Nghĩa tiếng Việt": "hiện đại",
+          "Cụm từ": "현대 문명",
+          "Dịch nghĩa": "văn minh hiện đại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "현대 문명",
+      "phrase_vi": "văn minh hiện đại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3326",
+      "ko": "현대인",
+      "ko_original": "현대인",
+      "vi": "người hiện đại",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2500,
+        "number": 3326,
+        "original_values": {
+          "STT": 3326,
+          "Từ vựng": "현대인",
+          "Nghĩa tiếng Việt": "người hiện đại",
+          "Cụm từ": "현대인으로 살다",
+          "Dịch nghĩa": "sống như những người hiện đại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "현대인으로 살다",
+      "phrase_vi": "sống như những người hiện đại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3327",
+      "ko": "현상",
+      "ko_original": "현상04",
+      "vi": "hiện tượng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2501,
+        "number": 3327,
+        "original_values": {
+          "STT": 3327,
+          "Từ vựng": "현상04",
+          "Nghĩa tiếng Việt": "hiện tượng",
+          "Cụm từ": "열대야 현상",
+          "Dịch nghĩa": "hiện tượng đêm nóng nhiệt đới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "열대야 현상",
+      "phrase_vi": "hiện tượng đêm nóng nhiệt đới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3328",
+      "ko": "현실",
+      "ko_original": "현실02",
+      "vi": "hiện thực",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2502,
+        "number": 3328,
+        "original_values": {
+          "STT": 3328,
+          "Từ vựng": "현실02",
+          "Nghĩa tiếng Việt": "hiện thực",
+          "Cụm từ": "현실에 만족하다",
+          "Dịch nghĩa": "hài lòng với thực tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "현실에 만족하다",
+      "phrase_vi": "hài lòng với thực tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3329",
+      "ko": "현장",
+      "ko_original": "현장03",
+      "vi": "hiện trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2503,
+        "number": 3329,
+        "original_values": {
+          "STT": 3329,
+          "Từ vựng": "현장03",
+          "Nghĩa tiếng Việt": "hiện trường",
+          "Cụm từ": "현장에 나가다",
+          "Dịch nghĩa": "ở hiện trường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "현장에 나가다",
+      "phrase_vi": "ở hiện trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3330",
+      "ko": "협력",
+      "ko_original": "협력",
+      "vi": "sự hiệp lực, sự hợp sức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2504,
+        "number": 3330,
+        "original_values": {
+          "STT": 3330,
+          "Từ vựng": "협력",
+          "Nghĩa tiếng Việt": "sự hiệp lực, sự hợp sức",
+          "Cụm từ": "경제 협력",
+          "Dịch nghĩa": "hợp tác kinh tế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "경제 협력",
+      "phrase_vi": "hợp tác kinh tế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3331",
+      "ko": "협조",
+      "ko_original": "협조01",
+      "vi": "sự hiệp trợ, sự hợp lực, sự trợ giúp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2505,
+        "number": 3331,
+        "original_values": {
+          "STT": 3331,
+          "Từ vựng": "협조01",
+          "Nghĩa tiếng Việt": "sự hiệp trợ, sự hợp lực, sự trợ giúp",
+          "Cụm từ": "협조를 요청하다",
+          "Dịch nghĩa": "yêu cầu hiệp trợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "협조를 요청하다",
+      "phrase_vi": "yêu cầu hiệp trợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3332",
+      "ko": "형님",
+      "ko_original": "형님",
+      "vi": "anh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2506,
+        "number": 3332,
+        "original_values": {
+          "STT": 3332,
+          "Từ vựng": "형님",
+          "Nghĩa tiếng Việt": "anh",
+          "Cụm từ": "형님과 아우",
+          "Dịch nghĩa": "anh và em trai anh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "형님과 아우",
+      "phrase_vi": "anh và em trai anh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-3333",
+      "ko": "형성",
+      "ko_original": "형성01",
+      "vi": "sự hình thành",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2507,
+        "number": 3333,
+        "original_values": {
+          "STT": 3333,
+          "Từ vựng": "형성01",
+          "Nghĩa tiếng Việt": "sự hình thành",
+          "Cụm từ": "가치관 형성",
+          "Dịch nghĩa": "xây dựng giá trị"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "가치관 형성",
+      "phrase_vi": "xây dựng giá trị",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

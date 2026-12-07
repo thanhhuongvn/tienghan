@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-070",
+  "items": [
+    {
+      "id": "topik-intermediate-2558",
+      "ko": "의존",
+      "ko_original": "의존",
+      "vi": "sự phụ thuộc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1732,
+        "number": 2558,
+        "original_values": {
+          "STT": 2558,
+          "Từ vựng": "의존",
+          "Nghĩa tiếng Việt": "sự phụ thuộc",
+          "Cụm từ": "알코올 의존",
+          "Dịch nghĩa": "sự phụ thuộc vào rượu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "알코올 의존",
+      "phrase_vi": "sự phụ thuộc vào rượu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2559",
+      "ko": "의지",
+      "ko_original": "의지04",
+      "vi": "dựa vào, nương tựa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1733,
+        "number": 2559,
+        "original_values": {
+          "STT": 2559,
+          "Từ vựng": "의지04",
+          "Nghĩa tiếng Việt": "dựa vào, nương tựa",
+          "Cụm từ": "의지를 하다",
+          "Dịch nghĩa": "nương tựa, trông cậy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "의지를 하다",
+      "phrase_vi": "nương tựa, trông cậy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2560",
+      "ko": "의지",
+      "ko_original": "의지06",
+      "vi": "sự tựa, cái tựa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1734,
+        "number": 2560,
+        "original_values": {
+          "STT": 2560,
+          "Từ vựng": "의지06",
+          "Nghĩa tiếng Việt": "sự tựa, cái tựa",
+          "Cụm từ": "의지가 강하다",
+          "Dịch nghĩa": "tựa mạnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "의지가 강하다",
+      "phrase_vi": "tựa mạnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2561",
+      "ko": "이곳저곳",
+      "ko_original": "이곳저곳",
+      "vi": "chỗ này chỗ nọ, nhiều nơi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1735,
+        "number": 2561,
+        "original_values": {
+          "STT": 2561,
+          "Từ vựng": "이곳저곳",
+          "Nghĩa tiếng Việt": "chỗ này chỗ nọ, nhiều nơi",
+          "Cụm từ": "이곳저곳에 다니다",
+          "Dịch nghĩa": "đi hết chỗ này đến chỗ nọ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이곳저곳에 다니다",
+      "phrase_vi": "đi hết chỗ này đến chỗ nọ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2562",
+      "ko": "이내",
+      "ko_original": "이내05",
+      "vi": "trong vòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1736,
+        "number": 2562,
+        "original_values": {
+          "STT": 2562,
+          "Từ vựng": "이내05",
+          "Nghĩa tiếng Việt": "trong vòng",
+          "Cụm từ": "한 시간 이내",
+          "Dịch nghĩa": "một giờ nữa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "한 시간 이내",
+      "phrase_vi": "một giờ nữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2563",
+      "ko": "이념",
+      "ko_original": "이념",
+      "vi": "ý niệm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1737,
+        "number": 2563,
+        "original_values": {
+          "STT": 2563,
+          "Từ vựng": "이념",
+          "Nghĩa tiếng Việt": "ý niệm",
+          "Cụm từ": "교육 이념",
+          "Dịch nghĩa": "lý tưởng giáo dục"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "교육 이념",
+      "phrase_vi": "lý tưởng giáo dục",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2564",
+      "ko": "이달",
+      "ko_original": "이달01",
+      "vi": "tháng này",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1738,
+        "number": 2564,
+        "original_values": {
+          "STT": 2564,
+          "Từ vựng": "이달01",
+          "Nghĩa tiếng Việt": "tháng này",
+          "Cụm từ": "이달 말",
+          "Dịch nghĩa": "cuối tháng này"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이달 말",
+      "phrase_vi": "cuối tháng này",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2565",
+      "ko": "이동",
+      "ko_original": "이동03",
+      "vi": "sự di động, sự di chuyển",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1739,
+        "number": 2565,
+        "original_values": {
+          "STT": 2565,
+          "Từ vựng": "이동03",
+          "Nghĩa tiếng Việt": "sự di động, sự di chuyển",
+          "Cụm từ": "장소 이동",
+          "Dịch nghĩa": "di chuyển địa điểm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "장소 이동",
+      "phrase_vi": "di chuyển địa điểm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2566",
+      "ko": "이력서",
+      "ko_original": "이력서",
+      "vi": "bản lý lịch",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1740,
+        "number": 2566,
+        "original_values": {
+          "STT": 2566,
+          "Từ vựng": "이력서",
+          "Nghĩa tiếng Việt": "bản lý lịch",
+          "Cụm từ": "이력서를 내다",
+          "Dịch nghĩa": "cho anh sơ yếu lý lịch của tôi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이력서를 내다",
+      "phrase_vi": "cho anh sơ yếu lý lịch của tôi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2567",
+      "ko": "이론",
+      "ko_original": "이론01",
+      "vi": "lý thuyết",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1741,
+        "number": 2567,
+        "original_values": {
+          "STT": 2567,
+          "Từ vựng": "이론01",
+          "Nghĩa tiếng Việt": "lý thuyết",
+          "Cụm từ": "이론을 세우다",
+          "Dịch nghĩa": "xây dựng lý thuyết"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이론을 세우다",
+      "phrase_vi": "xây dựng lý thuyết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2568",
+      "ko": "이름표",
+      "ko_original": "이름표",
+      "vi": "thẻ tên, bảng tên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1742,
+        "number": 2568,
+        "original_values": {
+          "STT": 2568,
+          "Từ vựng": "이름표",
+          "Nghĩa tiếng Việt": "thẻ tên, bảng tên",
+          "Cụm từ": "이름표를 달다",
+          "Dịch nghĩa": "đeo thẻ tên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이름표를 달다",
+      "phrase_vi": "đeo thẻ tên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2569",
+      "ko": "이메일",
+      "ko_original": "이메일",
+      "vi": "thư điện tử",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1743,
+        "number": 2569,
+        "original_values": {
+          "STT": 2569,
+          "Từ vựng": "이메일",
+          "Nghĩa tiếng Việt": "thư điện tử",
+          "Cụm từ": "이메일을 보내다",
+          "Dịch nghĩa": "gửi thư điện tử"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이메일을 보내다",
+      "phrase_vi": "gửi thư điện tử",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2570",
+      "ko": "이미지",
+      "ko_original": "이미지",
+      "vi": "hình ảnh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1744,
+        "number": 2570,
+        "original_values": {
+          "STT": 2570,
+          "Từ vựng": "이미지",
+          "Nghĩa tiếng Việt": "hình ảnh",
+          "Cụm từ": "청각적 이미지",
+          "Dịch nghĩa": "hình ảnh nghe thấy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "청각적 이미지",
+      "phrase_vi": "hình ảnh nghe thấy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2571",
+      "ko": "이민",
+      "ko_original": "이민03",
+      "vi": "sự di dân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1745,
+        "number": 2571,
+        "original_values": {
+          "STT": 2571,
+          "Từ vựng": "이민03",
+          "Nghĩa tiếng Việt": "sự di dân",
+          "Cụm từ": "이민을 가다",
+          "Dịch nghĩa": "di chuyển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이민을 가다",
+      "phrase_vi": "di chuyển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2572",
+      "ko": "이발",
+      "ko_original": "이발03",
+      "vi": "cắt tóc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1746,
+        "number": 2572,
+        "original_values": {
+          "STT": 2572,
+          "Từ vựng": "이발03",
+          "Nghĩa tiếng Việt": "cắt tóc",
+          "Cụm từ": "이발을 하다",
+          "Dịch nghĩa": "làm tóc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이발을 하다",
+      "phrase_vi": "làm tóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2573",
+      "ko": "이벤트",
+      "ko_original": "이벤트",
+      "vi": "sư kiện, sự việc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1747,
+        "number": 2573,
+        "original_values": {
+          "STT": 2573,
+          "Từ vựng": "이벤트",
+          "Nghĩa tiếng Việt": "sư kiện, sự việc",
+          "Cụm từ": "이벤트가 열리다",
+          "Dịch nghĩa": "một sự kiện đang diễn ra"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이벤트가 열리다",
+      "phrase_vi": "một sự kiện đang diễn ra",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2574",
+      "ko": "이별",
+      "ko_original": "이별",
+      "vi": "chia tay, ly biệt",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1748,
+        "number": 2574,
+        "original_values": {
+          "STT": 2574,
+          "Từ vựng": "이별",
+          "Nghĩa tiếng Việt": "chia tay, ly biệt",
+          "Cụm từ": "이별을 선언하다",
+          "Dịch nghĩa": "tuyên bố chia tay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이별을 선언하다",
+      "phrase_vi": "tuyên bố chia tay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2575",
+      "ko": "이비인후과",
+      "ko_original": "이비인후과",
+      "vi": "khoa tai mũi họng, bệnh viện tai mũi họng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1749,
+        "number": 2575,
+        "original_values": {
+          "STT": 2575,
+          "Từ vựng": "이비인후과",
+          "Nghĩa tiếng Việt": "khoa tai mũi họng, bệnh viện tai mũi họng",
+          "Cụm từ": "이비인후과에서 치료하다",
+          "Dịch nghĩa": "điều trị khoa tai mũi họng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이비인후과에서 치료하다",
+      "phrase_vi": "điều trị khoa tai mũi họng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2576",
+      "ko": "이성",
+      "ko_original": "이성08",
+      "vi": "lý tính",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1750,
+        "number": 2576,
+        "original_values": {
+          "STT": 2576,
+          "Từ vựng": "이성08",
+          "Nghĩa tiếng Việt": "lý tính",
+          "Cụm từ": "이성을 잃다",
+          "Dịch nghĩa": "mất lý tính"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이성을 잃다",
+      "phrase_vi": "mất lý tính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2577",
+      "ko": "이성",
+      "ko_original": "이성10",
+      "vi": "giới tính khác, khác giới",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1751,
+        "number": 2577,
+        "original_values": {
+          "STT": 2577,
+          "Từ vựng": "이성10",
+          "Nghĩa tiếng Việt": "giới tính khác, khác giới",
+          "Cụm từ": "이성 친구",
+          "Dịch nghĩa": "anh là một người bạn hợp lý"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이성 친구",
+      "phrase_vi": "anh là một người bạn hợp lý",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2578",
+      "ko": "이왕",
+      "ko_original": "이왕02",
+      "vi": "trước đây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1752,
+        "number": 2578,
+        "original_values": {
+          "STT": 2578,
+          "Từ vựng": "이왕02",
+          "Nghĩa tiếng Việt": "trước đây",
+          "Cụm từ": "이왕의 일",
+          "Dịch nghĩa": "công việc của Vua"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이왕의 일",
+      "phrase_vi": "công việc của Vua",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2579",
+      "ko": "이외",
+      "ko_original": "이외01",
+      "vi": "ngoài, ngoại trừ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1753,
+        "number": 2579,
+        "original_values": {
+          "STT": 2579,
+          "Từ vựng": "이외01",
+          "Nghĩa tiếng Việt": "ngoài, ngoại trừ",
+          "Cụm từ": "관계자 이외",
+          "Dịch nghĩa": "ngoài những người có liên quan"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "관계자 이외",
+      "phrase_vi": "ngoài những người có liên quan",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2580",
+      "ko": "이용자",
+      "ko_original": "이용자",
+      "vi": "người sử dụng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1754,
+        "number": 2580,
+        "original_values": {
+          "STT": 2580,
+          "Từ vựng": "이용자",
+          "Nghĩa tiếng Việt": "người sử dụng",
+          "Cụm từ": "인터넷 이용자",
+          "Dịch nghĩa": "người dùng Internet"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "인터넷 이용자",
+      "phrase_vi": "người dùng Internet",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2581",
+      "ko": "이웃집",
+      "ko_original": "이웃집",
+      "vi": "hàng xóm, láng giềng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1755,
+        "number": 2581,
+        "original_values": {
+          "STT": 2581,
+          "Từ vựng": "이웃집",
+          "Nghĩa tiếng Việt": "hàng xóm, láng giềng",
+          "Cụm từ": "이웃집에 놀러 가다",
+          "Dịch nghĩa": "đi chơi ở nhà hàng xóm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이웃집에 놀러 가다",
+      "phrase_vi": "đi chơi ở nhà hàng xóm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2582",
+      "ko": "이익",
+      "ko_original": "이익02",
+      "vi": "lãi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1756,
+        "number": 2582,
+        "original_values": {
+          "STT": 2582,
+          "Từ vựng": "이익02",
+          "Nghĩa tiếng Việt": "lãi",
+          "Cụm từ": "이익이 남다",
+          "Dịch nghĩa": "lợi ích còn lại"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "이익이 남다",
+      "phrase_vi": "lợi ích còn lại",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

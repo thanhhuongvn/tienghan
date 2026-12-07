@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-074",
+  "items": [
+    {
+      "id": "topik-intermediate-2659",
+      "ko": "입시",
+      "ko_original": "입시04",
+      "vi": "thi tuyển sinh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1833,
+        "number": 2659,
+        "original_values": {
+          "STT": 2659,
+          "Từ vựng": "입시04",
+          "Nghĩa tiếng Việt": "thi tuyển sinh",
+          "Cụm từ": "대학 입시",
+          "Dịch nghĩa": "học đại học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "대학 입시",
+      "phrase_vi": "học đại học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2660",
+      "ko": "입장",
+      "ko_original": "입장02",
+      "vi": "vào cửa, vào bên trong",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1834,
+        "number": 2660,
+        "original_values": {
+          "STT": 2660,
+          "Từ vựng": "입장02",
+          "Nghĩa tiếng Việt": "vào cửa, vào bên trong",
+          "Cụm từ": "무료 입장",
+          "Dịch nghĩa": "vào cửa miễn phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "무료 입장",
+      "phrase_vi": "vào cửa miễn phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2661",
+      "ko": "입장",
+      "ko_original": "입장04",
+      "vi": "lập trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1835,
+        "number": 2661,
+        "original_values": {
+          "STT": 2661,
+          "Từ vựng": "입장04",
+          "Nghĩa tiếng Việt": "lập trường",
+          "Cụm từ": "입장을 밝히다",
+          "Dịch nghĩa": "đưa ra lập trường"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입장을 밝히다",
+      "phrase_vi": "đưa ra lập trường",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2662",
+      "ko": "입장료",
+      "ko_original": "입장료",
+      "vi": "phí vào cửa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1836,
+        "number": 2662,
+        "original_values": {
+          "STT": 2662,
+          "Từ vựng": "입장료",
+          "Nghĩa tiếng Việt": "phí vào cửa",
+          "Cụm từ": "입장료를 내다",
+          "Dịch nghĩa": "trả phí vào cửa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입장료를 내다",
+      "phrase_vi": "trả phí vào cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2663",
+      "ko": "입학식",
+      "ko_original": "입학식",
+      "vi": "lễ nhập học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1837,
+        "number": 2663,
+        "original_values": {
+          "STT": 2663,
+          "Từ vựng": "입학식",
+          "Nghĩa tiếng Việt": "lễ nhập học",
+          "Cụm từ": "입학식을 치르다",
+          "Dịch nghĩa": "tổ chức lễ nhập học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "입학식을 치르다",
+      "phrase_vi": "tổ chức lễ nhập học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2664",
+      "ko": "자",
+      "ko_original": "자01",
+      "vi": "thước",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1838,
+        "number": 2664,
+        "original_values": {
+          "STT": 2664,
+          "Từ vựng": "자01",
+          "Nghĩa tiếng Việt": "thước",
+          "Cụm từ": "자로 재다",
+          "Dịch nghĩa": "đo thước"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자로 재다",
+      "phrase_vi": "đo thước",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2665",
+      "ko": "자",
+      "ko_original": "자14",
+      "vi": "chữ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1839,
+        "number": 2665,
+        "original_values": {
+          "STT": 2665,
+          "Từ vựng": "자14",
+          "Nghĩa tiếng Việt": "chữ",
+          "Cụm từ": "하늘 천 자",
+          "Dịch nghĩa": "chữ thiên, nghĩa là trời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "하늘 천 자",
+      "phrase_vi": "chữ thiên, nghĩa là trời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2666",
+      "ko": "자가용",
+      "ko_original": "자가용",
+      "vi": "xe ô tô gia đình, xe ô tô cá nhân",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1840,
+        "number": 2666,
+        "original_values": {
+          "STT": 2666,
+          "Từ vựng": "자가용",
+          "Nghĩa tiếng Việt": "xe ô tô gia đình, xe ô tô cá nhân",
+          "Cụm từ": "자가용으로 출근하다",
+          "Dịch nghĩa": "lái xe đi làm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자가용으로 출근하다",
+      "phrase_vi": "lái xe đi làm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2667",
+      "ko": "자격",
+      "ko_original": "자격04",
+      "vi": "tư cách, điều kiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1841,
+        "number": 2667,
+        "original_values": {
+          "STT": 2667,
+          "Từ vựng": "자격04",
+          "Nghĩa tiếng Việt": "tư cách, điều kiện",
+          "Cụm từ": "보호자 자격",
+          "Dịch nghĩa": "tư cách người giám hộ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "보호자 자격",
+      "phrase_vi": "tư cách người giám hộ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2668",
+      "ko": "자격증",
+      "ko_original": "자격증",
+      "vi": "giấy chứng nhận",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1842,
+        "number": 2668,
+        "original_values": {
+          "STT": 2668,
+          "Từ vựng": "자격증",
+          "Nghĩa tiếng Việt": "giấy chứng nhận",
+          "Cụm từ": "자격증을 따다",
+          "Dịch nghĩa": "xin giấy chứng nhận"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자격증을 따다",
+      "phrase_vi": "xin giấy chứng nhận",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2669",
+      "ko": "자극",
+      "ko_original": "자극01",
+      "vi": "sự kích thích, sự tác động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1843,
+        "number": 2669,
+        "original_values": {
+          "STT": 2669,
+          "Từ vựng": "자극01",
+          "Nghĩa tiếng Việt": "sự kích thích, sự tác động",
+          "Cụm từ": "피부에 자극이 되다",
+          "Dịch nghĩa": "nó kích thích làn da"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "피부에 자극이 되다",
+      "phrase_vi": "nó kích thích làn da",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2670",
+      "ko": "자기",
+      "ko_original": "자기03",
+      "vi": "mình, tự mình, bản thân mình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1844,
+        "number": 2670,
+        "original_values": {
+          "STT": 2670,
+          "Từ vựng": "자기03",
+          "Nghĩa tiếng Việt": "mình, tự mình, bản thân mình",
+          "Cụm từ": "자기를 반성하다",
+          "Dịch nghĩa": "nó phản ánh bản thân mình"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자기를 반성하다",
+      "phrase_vi": "nó phản ánh bản thân mình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2671",
+      "ko": "자녀",
+      "ko_original": "자녀01",
+      "vi": "con, con cái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1845,
+        "number": 2671,
+        "original_values": {
+          "STT": 2671,
+          "Từ vựng": "자녀01",
+          "Nghĩa tiếng Việt": "con, con cái",
+          "Cụm từ": "자녀를 기르다",
+          "Dịch nghĩa": "nuôi dạy con cái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자녀를 기르다",
+      "phrase_vi": "nuôi dạy con cái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2672",
+      "ko": "자동",
+      "ko_original": "자동01",
+      "vi": "sự tự động",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1846,
+        "number": 2672,
+        "original_values": {
+          "STT": 2672,
+          "Từ vựng": "자동01",
+          "Nghĩa tiếng Việt": "sự tự động",
+          "Cụm từ": "자동으로 움직이다",
+          "Dịch nghĩa": "nó tự động di chuyển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자동으로 움직이다",
+      "phrase_vi": "nó tự động di chuyển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2673",
+      "ko": "자료",
+      "ko_original": "자료03",
+      "vi": "tài liệu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1847,
+        "number": 2673,
+        "original_values": {
+          "STT": 2673,
+          "Từ vựng": "자료03",
+          "Nghĩa tiếng Việt": "tài liệu",
+          "Cụm từ": "자료를 찾다",
+          "Dịch nghĩa": "tìm kiếm dữ liệu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자료를 찾다",
+      "phrase_vi": "tìm kiếm dữ liệu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2674",
+      "ko": "자리",
+      "ko_original": "자리02",
+      "vi": "chiếu, tấm trải",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1848,
+        "number": 2674,
+        "original_values": {
+          "STT": 2674,
+          "Từ vựng": "자리02",
+          "Nghĩa tiếng Việt": "chiếu, tấm trải",
+          "Cụm từ": "자리를 펴다",
+          "Dịch nghĩa": "trải chiếu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자리를 펴다",
+      "phrase_vi": "trải chiếu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2675",
+      "ko": "자막",
+      "ko_original": "자막",
+      "vi": "phụ đề",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1849,
+        "number": 2675,
+        "original_values": {
+          "STT": 2675,
+          "Từ vựng": "자막",
+          "Nghĩa tiếng Việt": "phụ đề",
+          "Cụm từ": "자막이 나오다",
+          "Dịch nghĩa": "phụ đề hiện lên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자막이 나오다",
+      "phrase_vi": "phụ đề hiện lên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2676",
+      "ko": "자매",
+      "ko_original": "자매03",
+      "vi": "chị em gái",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1850,
+        "number": 2676,
+        "original_values": {
+          "STT": 2676,
+          "Từ vựng": "자매03",
+          "Nghĩa tiếng Việt": "chị em gái",
+          "Cụm từ": "자매를 만나다",
+          "Dịch nghĩa": "gặp chị em gái"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자매를 만나다",
+      "phrase_vi": "gặp chị em gái",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2677",
+      "ko": "자본",
+      "ko_original": "자본02",
+      "vi": "vốn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1851,
+        "number": 2677,
+        "original_values": {
+          "STT": 2677,
+          "Từ vựng": "자본02",
+          "Nghĩa tiếng Việt": "vốn",
+          "Cụm từ": "자본이 부족하다",
+          "Dịch nghĩa": "thiếu vốn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자본이 부족하다",
+      "phrase_vi": "thiếu vốn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2678",
+      "ko": "자부심",
+      "ko_original": "자부심",
+      "vi": "lòng tự phụ, lòng tự hào",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1852,
+        "number": 2678,
+        "original_values": {
+          "STT": 2678,
+          "Từ vựng": "자부심",
+          "Nghĩa tiếng Việt": "lòng tự phụ, lòng tự hào",
+          "Cụm từ": "자부심을 느끼다",
+          "Dịch nghĩa": "cảm thấy lòng tự phụ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자부심을 느끼다",
+      "phrase_vi": "cảm thấy lòng tự phụ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2679",
+      "ko": "자살",
+      "ko_original": "자살01",
+      "vi": "sự tự sát",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1853,
+        "number": 2679,
+        "original_values": {
+          "STT": 2679,
+          "Từ vựng": "자살01",
+          "Nghĩa tiếng Việt": "sự tự sát",
+          "Cụm từ": "자살을 시도하다",
+          "Dịch nghĩa": "anh ta cố tự sát"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자살을 시도하다",
+      "phrase_vi": "anh ta cố tự sát",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2680",
+      "ko": "자세",
+      "ko_original": "자세02",
+      "vi": "tư thế",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1854,
+        "number": 2680,
+        "original_values": {
+          "STT": 2680,
+          "Từ vựng": "자세02",
+          "Nghĩa tiếng Việt": "tư thế",
+          "Cụm từ": "자세를 잡다",
+          "Dịch nghĩa": "bắt tư thế"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자세를 잡다",
+      "phrase_vi": "bắt tư thế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2681",
+      "ko": "자신",
+      "ko_original": "자신02",
+      "vi": "tự tin, sự tự tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1855,
+        "number": 2681,
+        "original_values": {
+          "STT": 2681,
+          "Từ vựng": "자신02",
+          "Nghĩa tiếng Việt": "tự tin, sự tự tin",
+          "Cụm từ": "자신이 있다",
+          "Dịch nghĩa": "có tự tin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자신이 있다",
+      "phrase_vi": "có tự tin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2682",
+      "ko": "자신감",
+      "ko_original": "자신감",
+      "vi": "cảm giác tự tin, sự tự tin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1856,
+        "number": 2682,
+        "original_values": {
+          "STT": 2682,
+          "Từ vựng": "자신감",
+          "Nghĩa tiếng Việt": "cảm giác tự tin, sự tự tin",
+          "Cụm từ": "자신감이 넘치다",
+          "Dịch nghĩa": "rất tự tin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자신감이 넘치다",
+      "phrase_vi": "rất tự tin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-2683",
+      "ko": "자연환경",
+      "ko_original": "자연환경",
+      "vi": "môi trường tự nhiên",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1857,
+        "number": 2683,
+        "original_values": {
+          "STT": 2683,
+          "Từ vựng": "자연환경",
+          "Nghĩa tiếng Việt": "môi trường tự nhiên",
+          "Cụm từ": "자연환경을 보호하다",
+          "Dịch nghĩa": "bảo vệ môi trường tự nhiên"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "자연환경을 보호하다",
+      "phrase_vi": "bảo vệ môi trường tự nhiên",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

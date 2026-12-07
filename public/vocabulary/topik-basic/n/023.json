@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-n-lesson-023",
+  "items": [
+    {
+      "id": "topik-basic-989",
+      "ko": "스웨터",
+      "ko_original": "스웨터",
+      "vi": "áo len",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 560,
+        "number": 989,
+        "original_values": {
+          "STT": 989,
+          "Từ vựng": "스웨터",
+          "Nghĩa tiếng Việt": "áo len",
+          "Cụm từ": "스웨터를 입다",
+          "Dịch nghĩa": "mặc áo len"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스웨터를 입다",
+      "phrase_vi": "mặc áo len",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-990",
+      "ko": "스카프",
+      "ko_original": "스카프",
+      "vi": "khăn quàng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 561,
+        "number": 990,
+        "original_values": {
+          "STT": 990,
+          "Từ vựng": "스카프",
+          "Nghĩa tiếng Việt": "khăn quàng",
+          "Cụm từ": "스카프를 매다",
+          "Dịch nghĩa": "thắt khăn quàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스카프를 매다",
+      "phrase_vi": "thắt khăn quàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-991",
+      "ko": "스케이트",
+      "ko_original": "스케이트",
+      "vi": "giày trượt băng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 562,
+        "number": 991,
+        "original_values": {
+          "STT": 991,
+          "Từ vựng": "스케이트",
+          "Nghĩa tiếng Việt": "giày trượt băng",
+          "Cụm từ": "스케이트를 신다",
+          "Dịch nghĩa": "đi giày trượt băng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스케이트를 신다",
+      "phrase_vi": "đi giày trượt băng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-992",
+      "ko": "스키",
+      "ko_original": "스키",
+      "vi": "ván trượt tuyết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 563,
+        "number": 992,
+        "original_values": {
+          "STT": 992,
+          "Từ vựng": "스키",
+          "Nghĩa tiếng Việt": "ván trượt tuyết",
+          "Cụm từ": "스키를 신다",
+          "Dịch nghĩa": "gắn ván trượt tuyết vào chân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스키를 신다",
+      "phrase_vi": "gắn ván trượt tuyết vào chân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-993",
+      "ko": "스키장",
+      "ko_original": "스키장",
+      "vi": "khu trượt tuyết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 564,
+        "number": 993,
+        "original_values": {
+          "STT": 993,
+          "Từ vựng": "스키장",
+          "Nghĩa tiếng Việt": "khu trượt tuyết",
+          "Cụm từ": "스키장에서 놀다",
+          "Dịch nghĩa": "chơi ở khu trượt tuyết"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스키장에서 놀다",
+      "phrase_vi": "chơi ở khu trượt tuyết",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-994",
+      "ko": "스타",
+      "ko_original": "스타",
+      "vi": "ngôi sao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 565,
+        "number": 994,
+        "original_values": {
+          "STT": 994,
+          "Từ vựng": "스타",
+          "Nghĩa tiếng Việt": "ngôi sao",
+          "Cụm từ": "인기 스타",
+          "Dịch nghĩa": "ngôi sao được yêu thích"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "인기 스타",
+      "phrase_vi": "ngôi sao được yêu thích",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-995",
+      "ko": "스트레스",
+      "ko_original": "스트레스",
+      "vi": "căng thẳng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 566,
+        "number": 995,
+        "original_values": {
+          "STT": 995,
+          "Từ vựng": "스트레스",
+          "Nghĩa tiếng Việt": "căng thẳng",
+          "Cụm từ": "스트레스를 풀다",
+          "Dịch nghĩa": "giải tỏa căng thẳng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스트레스를 풀다",
+      "phrase_vi": "giải tỏa căng thẳng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-996",
+      "ko": "스파게티",
+      "ko_original": "스파게티",
+      "vi": "mì spaghetti",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 567,
+        "number": 996,
+        "original_values": {
+          "STT": 996,
+          "Từ vựng": "스파게티",
+          "Nghĩa tiếng Việt": "mì spaghetti",
+          "Cụm từ": "스파게티를 먹다",
+          "Dịch nghĩa": "ăn mì spaghetti"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스파게티를 먹다",
+      "phrase_vi": "ăn mì spaghetti",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-997",
+      "ko": "스포츠",
+      "ko_original": "스포츠",
+      "vi": "thể thao",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 568,
+        "number": 997,
+        "original_values": {
+          "STT": 997,
+          "Từ vựng": "스포츠",
+          "Nghĩa tiếng Việt": "thể thao",
+          "Cụm từ": "스포츠 경기",
+          "Dịch nghĩa": "trận thi đấu thể thao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "스포츠 경기",
+      "phrase_vi": "trận thi đấu thể thao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-998",
+      "ko": "슬픔",
+      "ko_original": "슬픔",
+      "vi": "nỗi buồn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 569,
+        "number": 998,
+        "original_values": {
+          "STT": 998,
+          "Từ vựng": "슬픔",
+          "Nghĩa tiếng Việt": "nỗi buồn",
+          "Cụm từ": "슬픔에 잠기다",
+          "Dịch nghĩa": "chìm trong nỗi buồn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "슬픔에 잠기다",
+      "phrase_vi": "chìm trong nỗi buồn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-999",
+      "ko": "습관",
+      "ko_original": "습관",
+      "vi": "thói quen",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 570,
+        "number": 999,
+        "original_values": {
+          "STT": 999,
+          "Từ vựng": "습관",
+          "Nghĩa tiếng Việt": "thói quen",
+          "Cụm từ": "좋은 습관을 기르다",
+          "Dịch nghĩa": "rèn thói quen tốt"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "좋은 습관을 기르다",
+      "phrase_vi": "rèn thói quen tốt",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1000",
+      "ko": "시",
+      "ko_original": "시06",
+      "vi": "thành phố",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 571,
+        "number": 1000,
+        "original_values": {
+          "STT": 1000,
+          "Từ vựng": "시06",
+          "Nghĩa tiếng Việt": "thành phố",
+          "Cụm từ": "서울시",
+          "Dịch nghĩa": "thành phố Seoul"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "서울시",
+      "phrase_vi": "thành phố Seoul",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1001",
+      "ko": "시",
+      "ko_original": "시10",
+      "vi": "giờ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 572,
+        "number": 1001,
+        "original_values": {
+          "STT": 1001,
+          "Từ vựng": "시10",
+          "Nghĩa tiếng Việt": "giờ",
+          "Cụm từ": "몇 시예요?",
+          "Dịch nghĩa": "mấy giờ?"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "몇 시예요?",
+      "phrase_vi": "mấy giờ?",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1002",
+      "ko": "시간",
+      "ko_original": "시간04",
+      "vi": "thời gian",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 573,
+        "number": 1002,
+        "original_values": {
+          "STT": 1002,
+          "Từ vựng": "시간04",
+          "Nghĩa tiếng Việt": "thời gian",
+          "Cụm từ": "시간이 걸리다",
+          "Dịch nghĩa": "mất thời gian"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시간이 걸리다",
+      "phrase_vi": "mất thời gian",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1003",
+      "ko": "시간표",
+      "ko_original": "시간표",
+      "vi": "thời khóa biểu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 574,
+        "number": 1003,
+        "original_values": {
+          "STT": 1003,
+          "Từ vựng": "시간표",
+          "Nghĩa tiếng Việt": "thời khóa biểu",
+          "Cụm từ": "시간표를 짜다",
+          "Dịch nghĩa": "lập thời khóa biểu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시간표를 짜다",
+      "phrase_vi": "lập thời khóa biểu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1004",
+      "ko": "시계",
+      "ko_original": "시계02",
+      "vi": "đồng hồ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 575,
+        "number": 1004,
+        "original_values": {
+          "STT": 1004,
+          "Từ vựng": "시계02",
+          "Nghĩa tiếng Việt": "đồng hồ",
+          "Cụm từ": "시계를 보다",
+          "Dịch nghĩa": "xem đồng hồ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시계를 보다",
+      "phrase_vi": "xem đồng hồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1005",
+      "ko": "시골",
+      "ko_original": "시골",
+      "vi": "nông thôn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 576,
+        "number": 1005,
+        "original_values": {
+          "STT": 1005,
+          "Từ vựng": "시골",
+          "Nghĩa tiếng Việt": "nông thôn",
+          "Cụm từ": "시골에 살다",
+          "Dịch nghĩa": "sống ở nông thôn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시골에 살다",
+      "phrase_vi": "sống ở nông thôn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1006",
+      "ko": "시내",
+      "ko_original": "시내03",
+      "vi": "nội thành",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 577,
+        "number": 1006,
+        "original_values": {
+          "STT": 1006,
+          "Từ vựng": "시내03",
+          "Nghĩa tiếng Việt": "nội thành",
+          "Cụm từ": "시내와 시외",
+          "Dịch nghĩa": "nội thành và ngoại ô"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시내와 시외",
+      "phrase_vi": "nội thành và ngoại ô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1007",
+      "ko": "시민",
+      "ko_original": "시민",
+      "vi": "người dân, công dân",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 578,
+        "number": 1007,
+        "original_values": {
+          "STT": 1007,
+          "Từ vựng": "시민",
+          "Nghĩa tiếng Việt": "người dân, công dân",
+          "Cụm từ": "시민을 설득하다",
+          "Dịch nghĩa": "thuyết phục người dân"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시민을 설득하다",
+      "phrase_vi": "thuyết phục người dân",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1009",
+      "ko": "시월",
+      "ko_original": "시월01",
+      "vi": "tháng mười",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 580,
+        "number": 1009,
+        "original_values": {
+          "STT": 1009,
+          "Từ vựng": "시월01",
+          "Nghĩa tiếng Việt": "tháng mười",
+          "Cụm từ": "시월 날씨",
+          "Dịch nghĩa": "thời tiết tháng mười"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시월 날씨",
+      "phrase_vi": "thời tiết tháng mười",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1010",
+      "ko": "시작",
+      "ko_original": "시작01",
+      "vi": "sự bắt đầu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 581,
+        "number": 1010,
+        "original_values": {
+          "STT": 1010,
+          "Từ vựng": "시작01",
+          "Nghĩa tiếng Việt": "sự bắt đầu",
+          "Cụm từ": "시작과 끝",
+          "Dịch nghĩa": "khởi đầu và kết thúc"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시작과 끝",
+      "phrase_vi": "khởi đầu và kết thúc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1011",
+      "ko": "시장",
+      "ko_original": "시장04",
+      "vi": "chợ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 582,
+        "number": 1011,
+        "original_values": {
+          "STT": 1011,
+          "Từ vựng": "시장04",
+          "Nghĩa tiếng Việt": "chợ",
+          "Cụm từ": "시장에 가다",
+          "Dịch nghĩa": "đi chợ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시장에 가다",
+      "phrase_vi": "đi chợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1012",
+      "ko": "시청",
+      "ko_original": "시청01",
+      "vi": "tòa thị chính",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 583,
+        "number": 1012,
+        "original_values": {
+          "STT": 1012,
+          "Từ vựng": "시청01",
+          "Nghĩa tiếng Việt": "tòa thị chính",
+          "Cụm từ": "시청 공무원",
+          "Dịch nghĩa": "công chức tòa thị chính"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시청 공무원",
+      "phrase_vi": "công chức tòa thị chính",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1013",
+      "ko": "시험",
+      "ko_original": "시험03",
+      "vi": "bài thi, kỳ thi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 584,
+        "number": 1013,
+        "original_values": {
+          "STT": 1013,
+          "Từ vựng": "시험03",
+          "Nghĩa tiếng Việt": "bài thi, kỳ thi",
+          "Cụm từ": "시험을 보다",
+          "Dịch nghĩa": "thi"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "시험을 보다",
+      "phrase_vi": "thi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-1014",
+      "ko": "식구",
+      "ko_original": "식구01",
+      "vi": "người trong gia đình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 585,
+        "number": 1014,
+        "original_values": {
+          "STT": 1014,
+          "Từ vựng": "식구01",
+          "Nghĩa tiếng Việt": "người trong gia đình",
+          "Cụm từ": "온 식구",
+          "Dịch nghĩa": "mọi người trong gia đình"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "온 식구",
+      "phrase_vi": "mọi người trong gia đình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-008",
+  "items": [
+    {
+      "id": "topik-intermediate-1005",
+      "ko": "공사",
+      "ko_original": "공사02",
+      "vi": "công trình, thi công",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 179,
+        "number": 1005,
+        "original_values": {
+          "STT": 1005,
+          "Từ vựng": "공사02",
+          "Nghĩa tiếng Việt": "công trình, thi công",
+          "Cụm từ": "신축 공사",
+          "Dịch nghĩa": "công trình xây mới"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "신축 공사",
+      "phrase_vi": "công trình xây mới",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1006",
+      "ko": "공식",
+      "ko_original": "공식01",
+      "vi": "chính thức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 180,
+        "number": 1006,
+        "original_values": {
+          "STT": 1006,
+          "Từ vựng": "공식01",
+          "Nghĩa tiếng Việt": "chính thức",
+          "Cụm từ": "공식 발표",
+          "Dịch nghĩa": "thông báo chính thức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공식 발표",
+      "phrase_vi": "thông báo chính thức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1007",
+      "ko": "공업",
+      "ko_original": "공업01",
+      "vi": "công nghiệp",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 181,
+        "number": 1007,
+        "original_values": {
+          "STT": 1007,
+          "Từ vựng": "공업01",
+          "Nghĩa tiếng Việt": "công nghiệp",
+          "Cụm từ": "공업이 발달하다",
+          "Dịch nghĩa": "công nghiệp phát triển"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공업이 발달하다",
+      "phrase_vi": "công nghiệp phát triển",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1008",
+      "ko": "공연",
+      "ko_original": "공연02",
+      "vi": "sự công diễn, sự biểu diễn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 182,
+        "number": 1008,
+        "original_values": {
+          "STT": 1008,
+          "Từ vựng": "공연02",
+          "Nghĩa tiếng Việt": "sự công diễn, sự biểu diễn",
+          "Cụm từ": "공연을 보다",
+          "Dịch nghĩa": "nó giống như một buổi biểu diễn"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공연을 보다",
+      "phrase_vi": "nó giống như một buổi biểu diễn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1009",
+      "ko": "공연장",
+      "ko_original": "공연장",
+      "vi": "sàn diễn, nơi trình diễn",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 183,
+        "number": 1009,
+        "original_values": {
+          "STT": 1009,
+          "Từ vựng": "공연장",
+          "Nghĩa tiếng Việt": "sàn diễn, nơi trình diễn",
+          "Cụm từ": "야외 공연장",
+          "Dịch nghĩa": "khu chơi ngoài trời"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야외 공연장",
+      "phrase_vi": "khu chơi ngoài trời",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1010",
+      "ko": "공주",
+      "ko_original": "공주01",
+      "vi": "công chúa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 184,
+        "number": 1010,
+        "original_values": {
+          "STT": 1010,
+          "Từ vựng": "공주01",
+          "Nghĩa tiếng Việt": "công chúa",
+          "Cụm từ": "왕자와 공주",
+          "Dịch nghĩa": "hoàng tử và công chúa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "왕자와 공주",
+      "phrase_vi": "hoàng tử và công chúa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1011",
+      "ko": "공중전화",
+      "ko_original": "공중전화",
+      "vi": "điện thoại công cộng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 185,
+        "number": 1011,
+        "original_values": {
+          "STT": 1011,
+          "Từ vựng": "공중전화",
+          "Nghĩa tiếng Việt": "điện thoại công cộng",
+          "Cụm từ": "공중전화 박스",
+          "Dịch nghĩa": "thùng truyền không khí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공중전화 박스",
+      "phrase_vi": "thùng truyền không khí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1012",
+      "ko": "공지",
+      "ko_original": "공지04",
+      "vi": "sự thông báo, sự công bố",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 186,
+        "number": 1012,
+        "original_values": {
+          "STT": 1012,
+          "Từ vựng": "공지04",
+          "Nghĩa tiếng Việt": "sự thông báo, sự công bố",
+          "Cụm từ": "공지를 돌리다",
+          "Dịch nghĩa": "xoay vòng quả cầu"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공지를 돌리다",
+      "phrase_vi": "xoay vòng quả cầu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1013",
+      "ko": "공통",
+      "ko_original": "공통",
+      "vi": "sự chung, sự giống nhau",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 187,
+        "number": 1013,
+        "original_values": {
+          "STT": 1013,
+          "Từ vựng": "공통",
+          "Nghĩa tiếng Việt": "sự chung, sự giống nhau",
+          "Cụm từ": "공통 화제",
+          "Dịch nghĩa": "chủ đề chung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공통 화제",
+      "phrase_vi": "chủ đề chung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1014",
+      "ko": "공통점",
+      "ko_original": "공통점",
+      "vi": "điểm chung, điểm giống nhau, điểm tương đồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 188,
+        "number": 1014,
+        "original_values": {
+          "STT": 1014,
+          "Từ vựng": "공통점",
+          "Nghĩa tiếng Việt": "điểm chung, điểm giống nhau, điểm tương đồng",
+          "Cụm từ": "공통점을 찾다",
+          "Dịch nghĩa": "tìm kiếm điểm chung"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공통점을 찾다",
+      "phrase_vi": "tìm kiếm điểm chung",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1015",
+      "ko": "공포",
+      "ko_original": "공포08",
+      "vi": "sự khiếp sợ, sự kinh hoàng, sự hãi hùng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 189,
+        "number": 1015,
+        "original_values": {
+          "STT": 1015,
+          "Từ vựng": "공포08",
+          "Nghĩa tiếng Việt": "sự khiếp sợ, sự kinh hoàng, sự hãi hùng",
+          "Cụm từ": "공포를 느끼다",
+          "Dịch nghĩa": "cảm thấy khiếp sợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공포를 느끼다",
+      "phrase_vi": "cảm thấy khiếp sợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1016",
+      "ko": "공해",
+      "ko_original": "공해01",
+      "vi": "sự ô nhiễm môi trường",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 190,
+        "number": 1016,
+        "original_values": {
+          "STT": 1016,
+          "Từ vựng": "공해01",
+          "Nghĩa tiếng Việt": "sự ô nhiễm môi trường",
+          "Cụm từ": "공해가 심각하다",
+          "Dịch nghĩa": "hư hại nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "공해가 심각하다",
+      "phrase_vi": "hư hại nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1017",
+      "ko": "과",
+      "ko_original": "과10",
+      "vi": "khoa, phòng, ban",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 191,
+        "number": 1017,
+        "original_values": {
+          "STT": 1017,
+          "Từ vựng": "과10",
+          "Nghĩa tiếng Việt": "khoa, phòng, ban",
+          "Cụm từ": "과의 직원",
+          "Dịch nghĩa": "nhân viên của nhóm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과의 직원",
+      "phrase_vi": "nhân viên của nhóm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1018",
+      "ko": "과로",
+      "ko_original": "과로01",
+      "vi": "làm việc quá sức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 192,
+        "number": 1018,
+        "original_values": {
+          "STT": 1018,
+          "Từ vựng": "과로01",
+          "Nghĩa tiếng Việt": "làm việc quá sức",
+          "Cụm từ": "과로로 쓰러지다",
+          "Dịch nghĩa": "gục vì làm việc quá sức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과로로 쓰러지다",
+      "phrase_vi": "gục vì làm việc quá sức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1019",
+      "ko": "과목",
+      "ko_original": "과목02",
+      "vi": "môn học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 193,
+        "number": 1019,
+        "original_values": {
+          "STT": 1019,
+          "Từ vựng": "과목02",
+          "Nghĩa tiếng Việt": "môn học",
+          "Cụm từ": "암기 과목",
+          "Dịch nghĩa": "môn học đòi hỏi học thuộc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "암기 과목",
+      "phrase_vi": "môn học đòi hỏi học thuộc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1020",
+      "ko": "과소비",
+      "ko_original": "과소비",
+      "vi": "việc tiêu xài quá mức",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 194,
+        "number": 1020,
+        "original_values": {
+          "STT": 1020,
+          "Từ vựng": "과소비",
+          "Nghĩa tiếng Việt": "việc tiêu xài quá mức",
+          "Cụm từ": "과소비를 줄이다",
+          "Dịch nghĩa": "giảm tiêu xài quá mức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과소비를 줄이다",
+      "phrase_vi": "giảm tiêu xài quá mức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1021",
+      "ko": "과속",
+      "ko_original": "과속",
+      "vi": "việc chạy vượt tốc độ, sự quá tốc",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 195,
+        "number": 1021,
+        "original_values": {
+          "STT": 1021,
+          "Từ vựng": "과속",
+          "Nghĩa tiếng Việt": "việc chạy vượt tốc độ, sự quá tốc",
+          "Cụm từ": "과속 운전",
+          "Dịch nghĩa": "lái xe quá tốc độ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과속 운전",
+      "phrase_vi": "lái xe quá tốc độ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1022",
+      "ko": "과식",
+      "ko_original": "과식01",
+      "vi": "ăn quá nhiều, ăn quá no",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 196,
+        "number": 1022,
+        "original_values": {
+          "STT": 1022,
+          "Từ vựng": "과식01",
+          "Nghĩa tiếng Việt": "ăn quá nhiều, ăn quá no",
+          "Cụm từ": "과식으로 배탈이 나다",
+          "Dịch nghĩa": "bị đau bụng vì ăn quá nhiều"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과식으로 배탈이 나다",
+      "phrase_vi": "bị đau bụng vì ăn quá nhiều",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1023",
+      "ko": "과외",
+      "ko_original": "과외",
+      "vi": "sự phụ thêm, sự tăng thêm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 197,
+        "number": 1023,
+        "original_values": {
+          "STT": 1023,
+          "Từ vựng": "과외",
+          "Nghĩa tiếng Việt": "sự phụ thêm, sự tăng thêm",
+          "Cụm từ": "과외 업무",
+          "Dịch nghĩa": "làm việc quá mức"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과외 업무",
+      "phrase_vi": "làm việc quá mức",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1024",
+      "ko": "과장",
+      "ko_original": "과장06",
+      "vi": "sự khoa trương, sự phóng đại, sự cường điệu, sự thổi phồng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 198,
+        "number": 1024,
+        "original_values": {
+          "STT": 1024,
+          "Từ vựng": "과장06",
+          "Nghĩa tiếng Việt": "sự khoa trương, sự phóng đại, sự cường điệu, sự thổi phồng",
+          "Cụm từ": "과장이 심하다",
+          "Dịch nghĩa": "khoa trương nghiêm trọng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과장이 심하다",
+      "phrase_vi": "khoa trương nghiêm trọng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1025",
+      "ko": "과장",
+      "ko_original": "과장07",
+      "vi": "trưởng ban, trưởng phòng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 199,
+        "number": 1025,
+        "original_values": {
+          "STT": 1025,
+          "Từ vựng": "과장07",
+          "Nghĩa tiếng Việt": "trưởng ban, trưởng phòng",
+          "Cụm từ": "과장으로 승진하다",
+          "Dịch nghĩa": "được thăng chức thành siêu anh hùng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과장으로 승진하다",
+      "phrase_vi": "được thăng chức thành siêu anh hùng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1026",
+      "ko": "과정",
+      "ko_original": "과정03",
+      "vi": "quá trình",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 200,
+        "number": 1026,
+        "original_values": {
+          "STT": 1026,
+          "Từ vựng": "과정03",
+          "Nghĩa tiếng Việt": "quá trình",
+          "Cụm từ": "과정을 겪다",
+          "Dịch nghĩa": "trải qua quá trình này"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과정을 겪다",
+      "phrase_vi": "trải qua quá trình này",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1027",
+      "ko": "과제",
+      "ko_original": "과제04",
+      "vi": "bài toán",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 201,
+        "number": 1027,
+        "original_values": {
+          "STT": 1027,
+          "Từ vựng": "과제04",
+          "Nghĩa tiếng Việt": "bài toán",
+          "Cụm từ": "과제를 해결하다",
+          "Dịch nghĩa": "giải quyết bài toán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과제를 해결하다",
+      "phrase_vi": "giải quyết bài toán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1028",
+      "ko": "과학",
+      "ko_original": "과학",
+      "vi": "khoa học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 202,
+        "number": 1028,
+        "original_values": {
+          "STT": 1028,
+          "Từ vựng": "과학",
+          "Nghĩa tiếng Việt": "khoa học",
+          "Cụm từ": "과학을 연구하다",
+          "Dịch nghĩa": "nghiên cứu khoa học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과학을 연구하다",
+      "phrase_vi": "nghiên cứu khoa học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1029",
+      "ko": "과학자",
+      "ko_original": "과학자",
+      "vi": "nhà khoa học",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 203,
+        "number": 1029,
+        "original_values": {
+          "STT": 1029,
+          "Từ vựng": "과학자",
+          "Nghĩa tiếng Việt": "nhà khoa học",
+          "Cụm từ": "과학자가 되다",
+          "Dịch nghĩa": "trở thành một nhà khoa học"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "과학자가 되다",
+      "phrase_vi": "trở thành một nhà khoa học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

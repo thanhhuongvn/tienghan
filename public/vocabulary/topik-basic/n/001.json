@@ -1,0 +1,733 @@
+{
+  "id": "topik-basic-n-lesson-001",
+  "items": [
+    {
+      "id": "topik-basic-431",
+      "ko": "가게",
+      "ko_original": "가게",
+      "vi": "cửa hàng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 2,
+        "number": 431,
+        "original_values": {
+          "STT": 431,
+          "Từ vựng": "가게",
+          "Nghĩa tiếng Việt": "cửa hàng",
+          "Cụm từ": "가게에 가다",
+          "Dịch nghĩa": "đi đến cửa hàng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가게에 가다",
+      "phrase_vi": "đi đến cửa hàng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-432",
+      "ko": "가격",
+      "ko_original": "가격03",
+      "vi": "giá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 3,
+        "number": 432,
+        "original_values": {
+          "STT": 432,
+          "Từ vựng": "가격03",
+          "Nghĩa tiếng Việt": "giá",
+          "Cụm từ": "가격이 비싸다",
+          "Dịch nghĩa": "giá cao"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가격이 비싸다",
+      "phrase_vi": "giá cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-433",
+      "ko": "가구",
+      "ko_original": "가구04",
+      "vi": "đồ nội thất",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 4,
+        "number": 433,
+        "original_values": {
+          "STT": 433,
+          "Từ vựng": "가구04",
+          "Nghĩa tiếng Việt": "đồ nội thất",
+          "Cụm từ": "책상 같은 가구",
+          "Dịch nghĩa": "đồ nội thất như bàn học"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "책상 같은 가구",
+      "phrase_vi": "đồ nội thất như bàn học",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-434",
+      "ko": "가방",
+      "ko_original": "가방01",
+      "vi": "cặp, túi xách",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 5,
+        "number": 434,
+        "original_values": {
+          "STT": 434,
+          "Từ vựng": "가방01",
+          "Nghĩa tiếng Việt": "cặp, túi xách",
+          "Cụm từ": "가방을 메다",
+          "Dịch nghĩa": "đeo cặp"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가방을 메다",
+      "phrase_vi": "đeo cặp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-435",
+      "ko": "가수",
+      "ko_original": "가수11",
+      "vi": "ca sĩ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 6,
+        "number": 435,
+        "original_values": {
+          "STT": 435,
+          "Từ vựng": "가수11",
+          "Nghĩa tiếng Việt": "ca sĩ",
+          "Cụm từ": "가수로 일하다",
+          "Dịch nghĩa": "làm ca sĩ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가수로 일하다",
+      "phrase_vi": "làm ca sĩ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-436",
+      "ko": "가슴",
+      "ko_original": "가슴01",
+      "vi": "ngực",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 7,
+        "number": 436,
+        "original_values": {
+          "STT": 436,
+          "Từ vựng": "가슴01",
+          "Nghĩa tiếng Việt": "ngực",
+          "Cụm từ": "가슴이 아프다",
+          "Dịch nghĩa": "đau ngực"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가슴이 아프다",
+      "phrase_vi": "đau ngực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-437",
+      "ko": "가요",
+      "ko_original": "가요02",
+      "vi": "ca khúc phổ thông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 8,
+        "number": 437,
+        "original_values": {
+          "STT": 437,
+          "Từ vựng": "가요02",
+          "Nghĩa tiếng Việt": "ca khúc phổ thông",
+          "Cụm từ": "가요를 부르다",
+          "Dịch nghĩa": "hát ca khúc phổ thông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가요를 부르다",
+      "phrase_vi": "hát ca khúc phổ thông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-438",
+      "ko": "가운데",
+      "ko_original": "가운데",
+      "vi": "ở giữa",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 9,
+        "number": 438,
+        "original_values": {
+          "STT": 438,
+          "Từ vựng": "가운데",
+          "Nghĩa tiếng Việt": "ở giữa",
+          "Cụm từ": "가운데 자리",
+          "Dịch nghĩa": "chỗ ngồi ở giữa"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가운데 자리",
+      "phrase_vi": "chỗ ngồi ở giữa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-439",
+      "ko": "가위",
+      "ko_original": "가위01",
+      "vi": "kéo",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 10,
+        "number": 439,
+        "original_values": {
+          "STT": 439,
+          "Từ vựng": "가위01",
+          "Nghĩa tiếng Việt": "kéo",
+          "Cụm từ": "가위로 자르다",
+          "Dịch nghĩa": "cắt bằng kéo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가위로 자르다",
+      "phrase_vi": "cắt bằng kéo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-440",
+      "ko": "가을",
+      "ko_original": "가을01",
+      "vi": "mùa thu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 11,
+        "number": 440,
+        "original_values": {
+          "STT": 440,
+          "Từ vựng": "가을01",
+          "Nghĩa tiếng Việt": "mùa thu",
+          "Cụm từ": "가을 날씨",
+          "Dịch nghĩa": "thời tiết mùa thu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가을 날씨",
+      "phrase_vi": "thời tiết mùa thu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-441",
+      "ko": "가족",
+      "ko_original": "가족01",
+      "vi": "gia đình",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 12,
+        "number": 441,
+        "original_values": {
+          "STT": 441,
+          "Từ vựng": "가족01",
+          "Nghĩa tiếng Việt": "gia đình",
+          "Cụm từ": "가족과 함께 살다",
+          "Dịch nghĩa": "sống cùng gia đình"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "가족과 함께 살다",
+      "phrase_vi": "sống cùng gia đình",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-442",
+      "ko": "간식",
+      "ko_original": "간식02",
+      "vi": "đồ ăn nhẹ",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 13,
+        "number": 442,
+        "original_values": {
+          "STT": 442,
+          "Từ vựng": "간식02",
+          "Nghĩa tiếng Việt": "đồ ăn nhẹ",
+          "Cụm từ": "간식을 먹다",
+          "Dịch nghĩa": "ăn đồ ăn nhẹ"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "간식을 먹다",
+      "phrase_vi": "ăn đồ ăn nhẹ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-443",
+      "ko": "간장",
+      "ko_original": "간장01",
+      "vi": "nước tương",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 14,
+        "number": 443,
+        "original_values": {
+          "STT": 443,
+          "Từ vựng": "간장01",
+          "Nghĩa tiếng Việt": "nước tương",
+          "Cụm từ": "간장을 넣다",
+          "Dịch nghĩa": "cho nước tương vào"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "간장을 넣다",
+      "phrase_vi": "cho nước tương vào",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-444",
+      "ko": "간호사",
+      "ko_original": "간호사",
+      "vi": "điều dưỡng, y tá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 15,
+        "number": 444,
+        "original_values": {
+          "STT": 444,
+          "Từ vựng": "간호사",
+          "Nghĩa tiếng Việt": "điều dưỡng, y tá",
+          "Cụm từ": "간호사로 일하다",
+          "Dịch nghĩa": "làm điều dưỡng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "간호사로 일하다",
+      "phrase_vi": "làm điều dưỡng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-445",
+      "ko": "갈비",
+      "ko_original": "갈비01",
+      "vi": "sườn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 16,
+        "number": 445,
+        "original_values": {
+          "STT": 445,
+          "Từ vựng": "갈비01",
+          "Nghĩa tiếng Việt": "sườn",
+          "Cụm từ": "갈비를 먹다",
+          "Dịch nghĩa": "ăn sườn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "갈비를 먹다",
+      "phrase_vi": "ăn sườn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-446",
+      "ko": "갈비탕",
+      "ko_original": "갈비탕",
+      "vi": "canh sườn bò",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 17,
+        "number": 446,
+        "original_values": {
+          "STT": 446,
+          "Từ vựng": "갈비탕",
+          "Nghĩa tiếng Việt": "canh sườn bò",
+          "Cụm từ": "갈비탕을 먹다",
+          "Dịch nghĩa": "ăn canh sườn bò"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "갈비탕을 먹다",
+      "phrase_vi": "ăn canh sườn bò",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-447",
+      "ko": "갈색",
+      "ko_original": "갈색",
+      "vi": "màu nâu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 18,
+        "number": 447,
+        "original_values": {
+          "STT": 447,
+          "Từ vựng": "갈색",
+          "Nghĩa tiếng Việt": "màu nâu",
+          "Cụm từ": "갈색 가방",
+          "Dịch nghĩa": "túi màu nâu"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "갈색 가방",
+      "phrase_vi": "túi màu nâu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-448",
+      "ko": "감",
+      "ko_original": "감01",
+      "vi": "quả hồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 19,
+        "number": 448,
+        "original_values": {
+          "STT": 448,
+          "Từ vựng": "감01",
+          "Nghĩa tiếng Việt": "quả hồng",
+          "Cụm từ": "감을 먹다",
+          "Dịch nghĩa": "ăn hồng"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "감을 먹다",
+      "phrase_vi": "ăn hồng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-449",
+      "ko": "감기",
+      "ko_original": "감기04",
+      "vi": "cảm lạnh",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 20,
+        "number": 449,
+        "original_values": {
+          "STT": 449,
+          "Từ vựng": "감기04",
+          "Nghĩa tiếng Việt": "cảm lạnh",
+          "Cụm từ": "감기에 걸리다",
+          "Dịch nghĩa": "bị cảm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "감기에 걸리다",
+      "phrase_vi": "bị cảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-450",
+      "ko": "감기약",
+      "ko_original": "감기약",
+      "vi": "thuốc cảm",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 21,
+        "number": 450,
+        "original_values": {
+          "STT": 450,
+          "Từ vựng": "감기약",
+          "Nghĩa tiếng Việt": "thuốc cảm",
+          "Cụm từ": "감기약을 먹다",
+          "Dịch nghĩa": "uống thuốc cảm"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "감기약을 먹다",
+      "phrase_vi": "uống thuốc cảm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-451",
+      "ko": "감사",
+      "ko_original": "감사08",
+      "vi": "sự biết ơn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 22,
+        "number": 451,
+        "original_values": {
+          "STT": 451,
+          "Từ vựng": "감사08",
+          "Nghĩa tiếng Việt": "sự biết ơn",
+          "Cụm từ": "감사 인사",
+          "Dịch nghĩa": "lời cảm ơn"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "감사 인사",
+      "phrase_vi": "lời cảm ơn",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-452",
+      "ko": "감자",
+      "ko_original": "감자01",
+      "vi": "khoai tây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 23,
+        "number": 452,
+        "original_values": {
+          "STT": 452,
+          "Từ vựng": "감자01",
+          "Nghĩa tiếng Việt": "khoai tây",
+          "Cụm từ": "감자를 삶다",
+          "Dịch nghĩa": "luộc khoai tây"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "감자를 삶다",
+      "phrase_vi": "luộc khoai tây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-453",
+      "ko": "값",
+      "ko_original": "값",
+      "vi": "giá",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 24,
+        "number": 453,
+        "original_values": {
+          "STT": 453,
+          "Từ vựng": "값",
+          "Nghĩa tiếng Việt": "giá",
+          "Cụm từ": "값을 깎다",
+          "Dịch nghĩa": "mặc cả"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "값을 깎다",
+      "phrase_vi": "mặc cả",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-454",
+      "ko": "강",
+      "ko_original": "강01",
+      "vi": "sông",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 25,
+        "number": 454,
+        "original_values": {
+          "STT": 454,
+          "Từ vựng": "강01",
+          "Nghĩa tiếng Việt": "sông",
+          "Cụm từ": "강을 건너다",
+          "Dịch nghĩa": "qua sông"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "강을 건너다",
+      "phrase_vi": "qua sông",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-455",
+      "ko": "강아지",
+      "ko_original": "강아지",
+      "vi": "chó con",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 26,
+        "number": 455,
+        "original_values": {
+          "STT": 455,
+          "Từ vựng": "강아지",
+          "Nghĩa tiếng Việt": "chó con",
+          "Cụm từ": "강아지를 키우다",
+          "Dịch nghĩa": "nuôi chó con"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "강아지를 키우다",
+      "phrase_vi": "nuôi chó con",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-456",
+      "ko": "개",
+      "ko_original": "개03",
+      "vi": "chó",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 27,
+        "number": 456,
+        "original_values": {
+          "STT": 456,
+          "Từ vựng": "개03",
+          "Nghĩa tiếng Việt": "chó",
+          "Cụm từ": "개를 산책시키다",
+          "Dịch nghĩa": "dắt chó đi dạo"
+        }
+      },
+      "pos": "N",
+      "level": "Sơ cấp",
+      "phrase_ko": "개를 산책시키다",
+      "phrase_vi": "dắt chó đi dạo",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

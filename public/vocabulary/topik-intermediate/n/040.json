@@ -1,0 +1,705 @@
+{
+  "id": "topik-intermediate-n-lesson-040",
+  "items": [
+    {
+      "id": "topik-intermediate-1806",
+      "ko": "비용",
+      "ko_original": "비용03",
+      "vi": "chi phí",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 980,
+        "number": 1806,
+        "original_values": {
+          "STT": 1806,
+          "Từ vựng": "비용03",
+          "Nghĩa tiếng Việt": "chi phí",
+          "Cụm từ": "비용이 들다",
+          "Dịch nghĩa": "chi phí"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비용이 들다",
+      "phrase_vi": "chi phí",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1807",
+      "ko": "비유",
+      "ko_original": "비유01",
+      "vi": "ví von, phép so sánh",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 981,
+        "number": 1807,
+        "original_values": {
+          "STT": 1807,
+          "Từ vựng": "비유01",
+          "Nghĩa tiếng Việt": "ví von, phép so sánh",
+          "Cụm từ": "비유를 들다",
+          "Dịch nghĩa": "đưa ra một cách ví von"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비유를 들다",
+      "phrase_vi": "đưa ra một cách ví von",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1808",
+      "ko": "비율",
+      "ko_original": "비율02",
+      "vi": "tỉ lệ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 982,
+        "number": 1808,
+        "original_values": {
+          "STT": 1808,
+          "Từ vựng": "비율02",
+          "Nghĩa tiếng Việt": "tỉ lệ",
+          "Cụm từ": "비율이 낮다",
+          "Dịch nghĩa": "tỷ lệ thấp"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비율이 낮다",
+      "phrase_vi": "tỷ lệ thấp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1809",
+      "ko": "비자",
+      "ko_original": "비자08",
+      "vi": "thị thực xuất nhập cảnh, visa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 983,
+        "number": 1809,
+        "original_values": {
+          "STT": 1809,
+          "Từ vựng": "비자08",
+          "Nghĩa tiếng Việt": "thị thực xuất nhập cảnh, visa",
+          "Cụm từ": "비자를 신청하다",
+          "Dịch nghĩa": "đăng ký thị thực xuất nhập cảnh"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비자를 신청하다",
+      "phrase_vi": "đăng ký thị thực xuất nhập cảnh",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1810",
+      "ko": "비중",
+      "ko_original": "비중01",
+      "vi": "tỉ trọng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 984,
+        "number": 1810,
+        "original_values": {
+          "STT": 1810,
+          "Từ vựng": "비중01",
+          "Nghĩa tiếng Việt": "tỉ trọng",
+          "Cụm từ": "비중이 높다",
+          "Dịch nghĩa": "tỉ trọng cao"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비중이 높다",
+      "phrase_vi": "tỉ trọng cao",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1811",
+      "ko": "비타민",
+      "ko_original": "비타민",
+      "vi": "vitamin",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 985,
+        "number": 1811,
+        "original_values": {
+          "STT": 1811,
+          "Từ vựng": "비타민",
+          "Nghĩa tiếng Việt": "vitamin",
+          "Cụm từ": "비타민을 섭취하다",
+          "Dịch nghĩa": "uống vitamin"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비타민을 섭취하다",
+      "phrase_vi": "uống vitamin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1812",
+      "ko": "비판",
+      "ko_original": "비판01",
+      "vi": "phê phán, chỉ trích",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 986,
+        "number": 1812,
+        "original_values": {
+          "STT": 1812,
+          "Từ vựng": "비판01",
+          "Nghĩa tiếng Việt": "phê phán, chỉ trích",
+          "Cụm từ": "비판을 가하다",
+          "Dịch nghĩa": "lên tiếng phê phán"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비판을 가하다",
+      "phrase_vi": "lên tiếng phê phán",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1813",
+      "ko": "비행",
+      "ko_original": "비행03",
+      "vi": "bay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 987,
+        "number": 1813,
+        "original_values": {
+          "STT": 1813,
+          "Từ vựng": "비행03",
+          "Nghĩa tiếng Việt": "bay",
+          "Cụm từ": "야간 비행",
+          "Dịch nghĩa": "chuyến bay ban đêm"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "야간 비행",
+      "phrase_vi": "chuyến bay ban đêm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1814",
+      "ko": "비행장",
+      "ko_original": "비행장",
+      "vi": "sân bay",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 988,
+        "number": 1814,
+        "original_values": {
+          "STT": 1814,
+          "Từ vựng": "비행장",
+          "Nghĩa tiếng Việt": "sân bay",
+          "Cụm từ": "비행장에 착륙하다",
+          "Dịch nghĩa": "quay xuống sân bay"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "비행장에 착륙하다",
+      "phrase_vi": "quay xuống sân bay",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1815",
+      "ko": "빈자리",
+      "ko_original": "빈자리",
+      "vi": "chỗ trống",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 989,
+        "number": 1815,
+        "original_values": {
+          "STT": 1815,
+          "Từ vựng": "빈자리",
+          "Nghĩa tiếng Việt": "chỗ trống",
+          "Cụm từ": "빈자리에 앉다",
+          "Dịch nghĩa": "ngồi ở chỗ trống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빈자리에 앉다",
+      "phrase_vi": "ngồi ở chỗ trống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1816",
+      "ko": "빗",
+      "ko_original": "빗01",
+      "vi": "lược",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 990,
+        "number": 1816,
+        "original_values": {
+          "STT": 1816,
+          "Từ vựng": "빗01",
+          "Nghĩa tiếng Việt": "lược",
+          "Cụm từ": "빗으로 빗다",
+          "Dịch nghĩa": "chải bằng lược"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빗으로 빗다",
+      "phrase_vi": "chải bằng lược",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1817",
+      "ko": "빗길",
+      "ko_original": "빗길",
+      "vi": "đường mưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 991,
+        "number": 1817,
+        "original_values": {
+          "STT": 1817,
+          "Từ vựng": "빗길",
+          "Nghĩa tiếng Việt": "đường mưa",
+          "Cụm từ": "빗길에 미끄러지다",
+          "Dịch nghĩa": "trượt xuống đường mưa"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빗길에 미끄러지다",
+      "phrase_vi": "trượt xuống đường mưa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1818",
+      "ko": "빗물",
+      "ko_original": "빗물",
+      "vi": "nước mưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 992,
+        "number": 1818,
+        "original_values": {
+          "STT": 1818,
+          "Từ vựng": "빗물",
+          "Nghĩa tiếng Việt": "nước mưa",
+          "Cụm từ": "빗물이 흐르다",
+          "Dịch nghĩa": "nước mưa chảy"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빗물이 흐르다",
+      "phrase_vi": "nước mưa chảy",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1819",
+      "ko": "빗방울",
+      "ko_original": "빗방울",
+      "vi": "hạt mưa, giọt mưa",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 993,
+        "number": 1819,
+        "original_values": {
+          "STT": 1819,
+          "Từ vựng": "빗방울",
+          "Nghĩa tiếng Việt": "hạt mưa, giọt mưa",
+          "Cụm từ": "빗방울이 떨어지다",
+          "Dịch nghĩa": "hạt mưa rơi xuống"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빗방울이 떨어지다",
+      "phrase_vi": "hạt mưa rơi xuống",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1820",
+      "ko": "빚",
+      "ko_original": "빚",
+      "vi": "nợ, món nợ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 994,
+        "number": 1820,
+        "original_values": {
+          "STT": 1820,
+          "Từ vựng": "빚",
+          "Nghĩa tiếng Việt": "nợ, món nợ",
+          "Cụm từ": "빚을 갚다",
+          "Dịch nghĩa": "trả nợ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빚을 갚다",
+      "phrase_vi": "trả nợ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1821",
+      "ko": "빛",
+      "ko_original": "빛",
+      "vi": "tia sáng, ánh sáng",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 995,
+        "number": 1821,
+        "original_values": {
+          "STT": 1821,
+          "Từ vựng": "빛",
+          "Nghĩa tiếng Việt": "tia sáng, ánh sáng",
+          "Cụm từ": "빛이 나다",
+          "Dịch nghĩa": "có ánh sáng"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빛이 나다",
+      "phrase_vi": "có ánh sáng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1822",
+      "ko": "빛깔",
+      "ko_original": "빛깔",
+      "vi": "sắc màu",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 996,
+        "number": 1822,
+        "original_values": {
+          "STT": 1822,
+          "Từ vựng": "빛깔",
+          "Nghĩa tiếng Việt": "sắc màu",
+          "Cụm từ": "빛깔이 곱다",
+          "Dịch nghĩa": "nó đầy màu sắc"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빛깔이 곱다",
+      "phrase_vi": "nó đầy màu sắc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1823",
+      "ko": "빨강",
+      "ko_original": "빨강",
+      "vi": "màu đỏ",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 997,
+        "number": 1823,
+        "original_values": {
+          "STT": 1823,
+          "Từ vựng": "빨강",
+          "Nghĩa tiếng Việt": "màu đỏ",
+          "Cụm từ": "빨강으로 칠하다",
+          "Dịch nghĩa": "màu đỏ"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "빨강으로 칠하다",
+      "phrase_vi": "màu đỏ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1824",
+      "ko": "뺨",
+      "ko_original": "뺨",
+      "vi": "má, gò má",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 998,
+        "number": 1824,
+        "original_values": {
+          "STT": 1824,
+          "Từ vựng": "뺨",
+          "Nghĩa tiếng Việt": "má, gò má",
+          "Cụm từ": "뺨을 때리다",
+          "Dịch nghĩa": "tát vào má"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뺨을 때리다",
+      "phrase_vi": "tát vào má",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1825",
+      "ko": "뼈",
+      "ko_original": "뼈",
+      "vi": "xương",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 999,
+        "number": 1825,
+        "original_values": {
+          "STT": 1825,
+          "Từ vựng": "뼈",
+          "Nghĩa tiếng Việt": "xương",
+          "Cụm từ": "뼈가 굵다",
+          "Dịch nghĩa": "xương to"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뼈가 굵다",
+      "phrase_vi": "xương to",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1826",
+      "ko": "뽀뽀",
+      "ko_original": "뽀뽀",
+      "vi": "sự hôn, cái hôn, cái thơm",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1000,
+        "number": 1826,
+        "original_values": {
+          "STT": 1826,
+          "Từ vựng": "뽀뽀",
+          "Nghĩa tiếng Việt": "sự hôn, cái hôn, cái thơm",
+          "Cụm từ": "뽀뽀를 하다",
+          "Dịch nghĩa": "hôn cô"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뽀뽀를 하다",
+      "phrase_vi": "hôn cô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1827",
+      "ko": "뿌리",
+      "ko_original": "뿌리",
+      "vi": "rễ cây",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1001,
+        "number": 1827,
+        "original_values": {
+          "STT": 1827,
+          "Từ vựng": "뿌리",
+          "Nghĩa tiếng Việt": "rễ cây",
+          "Cụm từ": "뿌리를 자르다",
+          "Dịch nghĩa": "cắt rễ cây"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "뿌리를 자르다",
+      "phrase_vi": "cắt rễ cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1828",
+      "ko": "사건",
+      "ko_original": "사건01",
+      "vi": "sự kiện",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1002,
+        "number": 1828,
+        "original_values": {
+          "STT": 1828,
+          "Từ vựng": "사건01",
+          "Nghĩa tiếng Việt": "sự kiện",
+          "Cụm từ": "사건이 발생하다",
+          "Dịch nghĩa": "xảy ra kiện"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사건이 발생하다",
+      "phrase_vi": "xảy ra kiện",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1829",
+      "ko": "사고방식",
+      "ko_original": "사고방식",
+      "vi": "cách suy nghĩ, lối tư duy",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1003,
+        "number": 1829,
+        "original_values": {
+          "STT": 1829,
+          "Từ vựng": "사고방식",
+          "Nghĩa tiếng Việt": "cách suy nghĩ, lối tư duy",
+          "Cụm từ": "사고방식이 다르다",
+          "Dịch nghĩa": "cách suy nghĩ khác nhau"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사고방식이 다르다",
+      "phrase_vi": "cách suy nghĩ khác nhau",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-intermediate-1830",
+      "ko": "사과",
+      "ko_original": "사과08",
+      "vi": "sự xin lỗi, sự cáo lỗi",
+      "source": {
+        "file": "TOPIK_Trung_cap_3873_tu_vung(1).xlsx",
+        "sheet": "N",
+        "row": 1004,
+        "number": 1830,
+        "original_values": {
+          "STT": 1830,
+          "Từ vựng": "사과08",
+          "Nghĩa tiếng Việt": "sự xin lỗi, sự cáo lỗi",
+          "Cụm từ": "사과를 하다",
+          "Dịch nghĩa": "xin lỗi"
+        }
+      },
+      "pos": "N",
+      "level": "Trung cấp",
+      "phrase_ko": "사과를 하다",
+      "phrase_vi": "xin lỗi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}

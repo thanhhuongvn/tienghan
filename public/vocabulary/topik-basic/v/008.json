@@ -1,0 +1,705 @@
+{
+  "id": "topik-basic-v-lesson-008",
+  "items": [
+    {
+      "id": "topik-basic-187",
+      "ko": "앉다",
+      "ko_original": "앉다",
+      "vi": "ngồi",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 188,
+        "number": 187,
+        "original_values": {
+          "STT": 187,
+          "Từ vựng": "앉다",
+          "Nghĩa tiếng Việt": "ngồi",
+          "Cụm từ": "의자에 앉다",
+          "Dịch nghĩa": "ngồi trên ghế"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "의자에 앉다",
+      "phrase_vi": "ngồi trên ghế",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-188",
+      "ko": "알다",
+      "ko_original": "알다",
+      "vi": "biết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 189,
+        "number": 188,
+        "original_values": {
+          "STT": 188,
+          "Từ vựng": "알다",
+          "Nghĩa tiếng Việt": "biết",
+          "Cụm từ": "사실을 알다",
+          "Dịch nghĩa": "biết sự thật"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "사실을 알다",
+      "phrase_vi": "biết sự thật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-189",
+      "ko": "알리다",
+      "ko_original": "알리다",
+      "vi": "thông báo, cho biết",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 190,
+        "number": 189,
+        "original_values": {
+          "STT": 189,
+          "Từ vựng": "알리다",
+          "Nghĩa tiếng Việt": "thông báo, cho biết",
+          "Cụm từ": "사실을 알리다",
+          "Dịch nghĩa": "cho biết sự thật"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "사실을 알리다",
+      "phrase_vi": "cho biết sự thật",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-190",
+      "ko": "알아보다",
+      "ko_original": "알아보다",
+      "vi": "tìm hiểu",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 191,
+        "number": 190,
+        "original_values": {
+          "STT": 190,
+          "Từ vựng": "알아보다",
+          "Nghĩa tiếng Việt": "tìm hiểu",
+          "Cụm từ": "정보를 알아보다",
+          "Dịch nghĩa": "tìm hiểu thông tin"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "정보를 알아보다",
+      "phrase_vi": "tìm hiểu thông tin",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-191",
+      "ko": "어울리다",
+      "ko_original": "어울리다",
+      "vi": "hòa hợp, hòa đồng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 192,
+        "number": 191,
+        "original_values": {
+          "STT": 191,
+          "Từ vựng": "어울리다",
+          "Nghĩa tiếng Việt": "hòa hợp, hòa đồng",
+          "Cụm từ": "사람들과 어울리다",
+          "Dịch nghĩa": "hòa đồng với mọi người"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "사람들과 어울리다",
+      "phrase_vi": "hòa đồng với mọi người",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-192",
+      "ko": "얻다",
+      "ko_original": "얻다01",
+      "vi": "có được, nhận được",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 193,
+        "number": 192,
+        "original_values": {
+          "STT": 192,
+          "Từ vựng": "얻다01",
+          "Nghĩa tiếng Việt": "có được, nhận được",
+          "Cụm từ": "물건을 얻다",
+          "Dịch nghĩa": "có được món đồ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물건을 얻다",
+      "phrase_vi": "có được món đồ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-193",
+      "ko": "얼다",
+      "ko_original": "얼다01",
+      "vi": "đóng băng, đông lại",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 194,
+        "number": 193,
+        "original_values": {
+          "STT": 193,
+          "Từ vựng": "얼다01",
+          "Nghĩa tiếng Việt": "đóng băng, đông lại",
+          "Cụm từ": "물이 얼다",
+          "Dịch nghĩa": "nước đóng băng"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "물이 얼다",
+      "phrase_vi": "nước đóng băng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-194",
+      "ko": "여쭙다",
+      "ko_original": "여쭙다",
+      "vi": "hỏi, thưa hỏi (khiêm nhường)",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 195,
+        "number": 194,
+        "original_values": {
+          "STT": 194,
+          "Từ vựng": "여쭙다",
+          "Nghĩa tiếng Việt": "hỏi, thưa hỏi (khiêm nhường)",
+          "Cụm từ": "선생님께 여쭙다",
+          "Dịch nghĩa": "hỏi thầy, cô"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "선생님께 여쭙다",
+      "phrase_vi": "hỏi thầy, cô",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-195",
+      "ko": "열다",
+      "ko_original": "열다02",
+      "vi": "mở",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 196,
+        "number": 195,
+        "original_values": {
+          "STT": 195,
+          "Từ vựng": "열다02",
+          "Nghĩa tiếng Việt": "mở",
+          "Cụm từ": "문을 열다",
+          "Dịch nghĩa": "mở cửa"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "문을 열다",
+      "phrase_vi": "mở cửa",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-196",
+      "ko": "열리다",
+      "ko_original": "열리다02",
+      "vi": "được mở, mở ra",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 197,
+        "number": 196,
+        "original_values": {
+          "STT": 196,
+          "Từ vựng": "열리다02",
+          "Nghĩa tiếng Việt": "được mở, mở ra",
+          "Cụm từ": "문이 열리다",
+          "Dịch nghĩa": "cửa mở"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "문이 열리다",
+      "phrase_vi": "cửa mở",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-197",
+      "ko": "오다",
+      "ko_original": "오다01",
+      "vi": "đến",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 198,
+        "number": 197,
+        "original_values": {
+          "STT": 197,
+          "Từ vựng": "오다01",
+          "Nghĩa tiếng Việt": "đến",
+          "Cụm từ": "한국에 오다",
+          "Dịch nghĩa": "đến Hàn Quốc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "한국에 오다",
+      "phrase_vi": "đến Hàn Quốc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-198",
+      "ko": "오르다",
+      "ko_original": "오르다",
+      "vi": "tăng, lên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 199,
+        "number": 198,
+        "original_values": {
+          "STT": 198,
+          "Từ vựng": "오르다",
+          "Nghĩa tiếng Việt": "tăng, lên",
+          "Cụm từ": "값이 오르다",
+          "Dịch nghĩa": "giá tăng"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "값이 오르다",
+      "phrase_vi": "giá tăng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-199",
+      "ko": "올라가다",
+      "ko_original": "올라가다",
+      "vi": "đi lên, leo lên",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 200,
+        "number": 199,
+        "original_values": {
+          "STT": 199,
+          "Từ vựng": "올라가다",
+          "Nghĩa tiếng Việt": "đi lên, leo lên",
+          "Cụm từ": "나무에 올라가다",
+          "Dịch nghĩa": "leo lên cây"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "나무에 올라가다",
+      "phrase_vi": "leo lên cây",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-200",
+      "ko": "올라오다",
+      "ko_original": "올라오다",
+      "vi": "đi lên, lên đây",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 201,
+        "number": 200,
+        "original_values": {
+          "STT": 200,
+          "Từ vựng": "올라오다",
+          "Nghĩa tiếng Việt": "đi lên, lên đây",
+          "Cụm từ": "산에 올라오다",
+          "Dịch nghĩa": "leo lên núi"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "산에 올라오다",
+      "phrase_vi": "leo lên núi",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-201",
+      "ko": "올리다",
+      "ko_original": "올리다01",
+      "vi": "nâng lên, tăng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 202,
+        "number": 201,
+        "original_values": {
+          "STT": 201,
+          "Từ vựng": "올리다01",
+          "Nghĩa tiếng Việt": "nâng lên, tăng",
+          "Cụm từ": "값을 올리다",
+          "Dịch nghĩa": "tăng giá"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "값을 올리다",
+      "phrase_vi": "tăng giá",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-202",
+      "ko": "외우다",
+      "ko_original": "외우다01",
+      "vi": "học thuộc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 203,
+        "number": 202,
+        "original_values": {
+          "STT": 202,
+          "Từ vựng": "외우다01",
+          "Nghĩa tiếng Việt": "học thuộc",
+          "Cụm từ": "단어를 외우다",
+          "Dịch nghĩa": "học thuộc từ vựng"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "단어를 외우다",
+      "phrase_vi": "học thuộc từ vựng",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-203",
+      "ko": "울다",
+      "ko_original": "울다01",
+      "vi": "khóc",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 204,
+        "number": 203,
+        "original_values": {
+          "STT": 203,
+          "Từ vựng": "울다01",
+          "Nghĩa tiếng Việt": "khóc",
+          "Cụm từ": "아기가 울다",
+          "Dịch nghĩa": "em bé khóc"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "아기가 울다",
+      "phrase_vi": "em bé khóc",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-204",
+      "ko": "움직이다",
+      "ko_original": "움직이다",
+      "vi": "di chuyển, cử động",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 205,
+        "number": 204,
+        "original_values": {
+          "STT": 204,
+          "Từ vựng": "움직이다",
+          "Nghĩa tiếng Việt": "di chuyển, cử động",
+          "Cụm từ": "몸을 움직이다",
+          "Dịch nghĩa": "cử động cơ thể"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "몸을 움직이다",
+      "phrase_vi": "cử động cơ thể",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-205",
+      "ko": "웃다",
+      "ko_original": "웃다",
+      "vi": "cười",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 206,
+        "number": 205,
+        "original_values": {
+          "STT": 205,
+          "Từ vựng": "웃다",
+          "Nghĩa tiếng Việt": "cười",
+          "Cụm từ": "활짝 웃다",
+          "Dịch nghĩa": "cười rạng rỡ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "활짝 웃다",
+      "phrase_vi": "cười rạng rỡ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-206",
+      "ko": "원하다",
+      "ko_original": "원하다02",
+      "vi": "muốn, mong muốn",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 207,
+        "number": 206,
+        "original_values": {
+          "STT": 206,
+          "Từ vựng": "원하다02",
+          "Nghĩa tiếng Việt": "muốn, mong muốn",
+          "Cụm từ": "도움을 원하다",
+          "Dịch nghĩa": "muốn được giúp"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "도움을 원하다",
+      "phrase_vi": "muốn được giúp",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-207",
+      "ko": "이기다",
+      "ko_original": "이기다01",
+      "vi": "thắng",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 208,
+        "number": 207,
+        "original_values": {
+          "STT": 207,
+          "Từ vựng": "이기다01",
+          "Nghĩa tiếng Việt": "thắng",
+          "Cụm từ": "경기에서 이기다",
+          "Dịch nghĩa": "thắng trận đấu"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "경기에서 이기다",
+      "phrase_vi": "thắng trận đấu",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-208",
+      "ko": "익다",
+      "ko_original": "익다01",
+      "vi": "chín",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 209,
+        "number": 208,
+        "original_values": {
+          "STT": 208,
+          "Từ vựng": "익다01",
+          "Nghĩa tiếng Việt": "chín",
+          "Cụm từ": "과일이 익다",
+          "Dịch nghĩa": "trái cây chín"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "과일이 익다",
+      "phrase_vi": "trái cây chín",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-209",
+      "ko": "인정받다",
+      "ko_original": "인정받다",
+      "vi": "được công nhận",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 210,
+        "number": 209,
+        "original_values": {
+          "STT": 209,
+          "Từ vựng": "인정받다",
+          "Nghĩa tiếng Việt": "được công nhận",
+          "Cụm từ": "능력을 인정받다",
+          "Dịch nghĩa": "được công nhận năng lực"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "능력을 인정받다",
+      "phrase_vi": "được công nhận năng lực",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-210",
+      "ko": "일어나다",
+      "ko_original": "일어나다",
+      "vi": "thức dậy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 211,
+        "number": 210,
+        "original_values": {
+          "STT": 210,
+          "Từ vựng": "일어나다",
+          "Nghĩa tiếng Việt": "thức dậy",
+          "Cụm từ": "일찍 일어나다",
+          "Dịch nghĩa": "thức dậy sớm"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "일찍 일어나다",
+      "phrase_vi": "thức dậy sớm",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    },
+    {
+      "id": "topik-basic-211",
+      "ko": "일어서다",
+      "ko_original": "일어서다",
+      "vi": "đứng dậy",
+      "source": {
+        "file": "TOPIK_So_cap_1847_tu_vung(1).xlsx",
+        "sheet": "V",
+        "row": 212,
+        "number": 211,
+        "original_values": {
+          "STT": 211,
+          "Từ vựng": "일어서다",
+          "Nghĩa tiếng Việt": "đứng dậy",
+          "Cụm từ": "자리에서 일어서다",
+          "Dịch nghĩa": "đứng dậy khỏi chỗ"
+        }
+      },
+      "pos": "V",
+      "level": "Sơ cấp",
+      "phrase_ko": "자리에서 일어서다",
+      "phrase_vi": "đứng dậy khỏi chỗ",
+      "hanja": null,
+      "han_viet": null,
+      "example_ko": null,
+      "example_vi": null,
+      "audio_url": null
+    }
+  ]
+}
