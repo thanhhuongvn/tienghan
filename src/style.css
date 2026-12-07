@@ -314,3 +314,14 @@ progress::-moz-progress-bar { background: var(--accent-ink); border-radius: var(
   .hero-art { animation: none; }
   .button, .feature, .flashcard-inner { transition: none; }
 }
+
+.vocab-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-block: 1rem;
+}
+
+.vocab-links a {
+  text-align: left;
+}

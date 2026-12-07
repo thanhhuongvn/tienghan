@@ -172,10 +172,20 @@
       <div data-page="study" id="study" class="wrap workspace">
         <header class="workspace-heading">
           <h1 data-vi="Từ vựng tiếng Hàn">한국어 어휘</h1>
-          <p data-vi="Đây là từ vựng mẫu để luyện tập, không phải danh sách từ vựng TOPIK chính thức.">학습용 예시 어휘입니다. 공식 TOPIK 어휘 목록이 아닙니다.</p>
+          <p id="sample-vocab-note" data-vi="Đây là từ vựng mẫu để luyện tập, không phải danh sách từ vựng TOPIK chính thức.">학습용 예시 어휘입니다. 공식 TOPIK 어휘 목록이 아닙니다.</p>
         </header>
-        <nav class="study-tabs" aria-label="어휘 학습 방식" data-vi-label="Cách học từ vựng"><a href="#vocabulary" data-vi="Danh sách từ">어휘 목록</a><a href="#flashcards" data-vi="Thẻ từ vựng">플래시카드</a><a href="#quiz" data-vi="Bài kiểm tra">어휘 퀴즈</a></nav>
-        <section id="vocabulary" data-mode="vocabulary" aria-label="어휘 목록" data-vi-label="Danh sách từ">
+        <section id="vocab-library" data-mode="vocab-library" class="actions">
+          <div id="vocab-book-links" class="vocab-links"></div>
+          <a class="button button-secondary" href="#word-list-view" data-vi="Từ vựng mẫu">예시 어휘</a>
+        </section>
+        <section id="vocab-topics" data-mode="vocab-topics">
+          <a href="#vocabulary" data-vi="← Các bộ từ vựng">← 어휘 목록</a>
+          <h2 id="vocab-book-title"></h2>
+          <div id="vocab-topic-links" class="vocab-links"></div>
+        </section>
+        <p id="vocab-topic-heading" hidden><a href="#vocabulary/topik-ii-doc" data-vi="← Chủ đề">← 주제 목록</a> · <strong id="vocab-topic-title"></strong></p>
+        <nav class="study-tabs" aria-label="어휘 학습 방식" data-vi-label="Cách học từ vựng"><a href="#word-list-view" data-vi="Danh sách từ">어휘 목록</a><a href="#flashcards" data-vi="Thẻ từ vựng">플래시카드</a><a href="#quiz" data-vi="Bài kiểm tra">어휘 퀴즈</a></nav>
+        <section id="word-list-view" data-mode="word-list-view" aria-label="어휘 목록" data-vi-label="Danh sách từ">
           <div class="filters">
             <label><span data-vi="Tìm từ">단어 검색</span><input id="word-search" type="search" placeholder="한국어 또는 베트남어" data-vi-placeholder="Tiếng Hàn hoặc tiếng Việt" /></label>
             <label><span data-vi="Cấp độ TOPIK">TOPIK 수준</span><select id="word-level"><option value="" data-vi="Tất cả">전체</option><option value="I">TOPIK I</option><option value="II">TOPIK II</option></select></label>
@@ -191,6 +201,7 @@
             <button id="shuffle-cards" type="button" class="button button-secondary" data-vi="Xáo trộn">순서 섞기</button>
           </div>
           <label class="meter-label" for="flash-progress"><span data-vi="Tiến độ học tập">학습 진행률</span> <span id="flash-progress-text"></span></label>
+          <label id="card-batch-control" hidden><span data-vi="Lượt flashcard">플래시카드 세트</span><select id="card-batch"></select></label>
           <progress id="flash-progress" max="100" value="0"></progress>
           <div id="flash-content">
             <p id="card-position" class="result-count" aria-live="polite"></p>
@@ -201,7 +212,7 @@
                 </span>
                 <span class="flash-face flash-back" aria-hidden="true">
                   <strong id="flash-meaning" lang="vi"></strong>
-                  <span id="flash-example" lang="ko"></span><span id="flash-translation" lang="vi"></span>
+                  <span id="flash-example" lang="ko"></span><small id="flash-source"></small><span id="flash-translation" lang="vi"></span>
                   <span class="flash-hint" data-vi="Bấm để xem từ">눌러서 단어 보기</span>
                 </span>
               </span>
@@ -209,6 +220,7 @@
             <div class="flash-actions">
               <button id="previous-card" type="button" class="button button-secondary" data-vi="Từ trước">이전 단어</button>
               <button id="flash-speak" class="button button-secondary sound-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-sound"/></svg><span data-vi="Nghe phát âm">발음 듣기</span></button>
+              <button id="flash-example-speak" type="button" class="button button-secondary" data-vi="Nghe câu ví dụ">예문 듣기</button>
               <button id="next-card" type="button" class="button button-secondary" data-vi="Từ tiếp theo">다음 단어</button>
             </div>
             <div class="flash-actions">
@@ -223,7 +235,7 @@
         <section id="quiz" data-mode="quiz" class="quiz-workspace" aria-label="어휘 퀴즈" data-vi-label="Bài kiểm tra từ vựng">
           <form id="quiz-setup" class="quiz-setup">
             <label><span data-vi="Dạng câu hỏi">문제 유형</span><select id="quiz-direction"><option value="ko" data-vi="Từ tiếng Hàn sang tiếng Việt">한국어에서 베트남어로</option><option value="vi" data-vi="Từ tiếng Việt sang tiếng Hàn">베트남어에서 한국어로</option></select></label>
-            <label><span data-vi="Số câu hỏi">문제 수</span><select id="quiz-size"><option value="10" data-vi="10 câu">10문제</option><option value="20" data-vi="20 câu">20문제</option></select></label>
+            <label><span data-vi="Số câu hỏi">문제 수</span><select id="quiz-size"><option value="25" data-vi="25 câu">25문제</option><option value="10" data-vi="10 câu">10문제</option><option value="20" data-vi="20 câu">20문제</option></select></label>
             <button type="submit" class="button button-primary" data-vi="Bắt đầu">퀴즈 시작</button>
           </form>
           <p id="quiz-setup-message" aria-live="polite"></p>

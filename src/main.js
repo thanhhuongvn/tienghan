@@ -1,14 +1,34 @@
 import '@fontsource-variable/noto-sans-kr'
 import './style.css'
 import { makeQuiz, normalizeSearch, shuffle, vocabulary } from './vocabulary.js'
+import reading from './data/topik-reading.json'
 import { openLearningRecord } from './learning-record.js'
 
 const byId = (id) => document.getElementById(id)
 const all = (selector) => [...document.querySelectorAll(selector)]
-const record = openLearningRecord(() => window.localStorage, vocabulary)
-const entries = new Map(vocabulary.map((entry) => [entry.id, entry]))
+const sessionSize = 25
+const collections = new Map(reading.map((book) => [`vocabulary/${book.id}`, book]))
+const topicRoutes = new Map()
+for (const [path, book] of collections) {
+  for (const topic of book.topics) {
+    topicRoutes.set(`${path}/${topic.id}`, {
+      path, topic,
+      words: topic.items.map((item, index) => ({
+        id: item.id, number: index + 1, word: item.ko, meaning: item.vi,
+        example: item.example_ko || '', translation: item.example_vi || '',
+        source: item.source, alternatives: item.meanings, pos: 'entry', level: 'II', topic: topic.id,
+      })),
+    })
+  }
+}
+const allWords = [...vocabulary, ...[...topicRoutes.values()].flatMap(({ words }) => words)]
+const record = openLearningRecord(() => window.localStorage, allWords)
+const entries = new Map(allWords.map((entry) => [entry.id, entry]))
+let studyWords = vocabulary
+let selectedTopic = null
 const dictionary = {
   noun: ['명사', 'Danh từ'], verb: ['동사', 'Động từ'], adjective: ['형용사', 'Tính từ'], adverb: ['부사', 'Trạng từ'],
+  entry: ['단어·표현', 'Từ và cụm từ'], traffic: ['교통', 'Giao thông'],
   nature: ['자연', 'Thiên nhiên'], daily: ['일상', 'Đời sống'], study: ['학습', 'Học tập'],
   travel: ['여행', 'Du lịch'], culture: ['문화', 'Văn hóa'], food: ['음식', 'Ẩm thực'],
   studied: ['학습', 'Đã học'], mastered: ['암기 완료', 'Đã thuộc'], review: ['복습 필요', 'Cần ôn'],
@@ -16,7 +36,11 @@ const dictionary = {
 
 let language = 'ko'
 const local = (ko, vi) => language === 'vi' ? vi : ko
-const term = (key) => dictionary[key] ? local(...dictionary[key]) : key
+const term = (key) => {
+  if (dictionary[key]) return local(...dictionary[key])
+  const topic = selectedTopic?.topic
+  return topic?.id === key ? local(topic.name_ko, topic.name) : key
+}
 const text = (id, value) => { byId(id).textContent = value }
 
 function node(tag, value, lang) {
@@ -46,6 +70,7 @@ for (const button of languageButtons) {
       else element.textContent = values[language]
     }
     for (const option of languageButtons) option.setAttribute('aria-pressed', String(option.dataset.language === language))
+    renderCatalog()
     renderFilterOptions()
     renderWords()
     renderCard()
@@ -76,20 +101,91 @@ function renderMenu() {
   menuButton.setAttribute('aria-expanded', String(smallMenu.matches && menuOpen))
 }
 
+function catalogLink(path, title) {
+  const link = node('a', title)
+  link.className = 'button button-secondary'
+  link.href = '#' + path
+  return link
+}
+
+function bookTitle(book) {
+  return local(book.name_ko || 'TOPIK II 읽기 기출 12회분 어휘', book.name)
+}
+
+function renderCatalog() {
+  byId('vocab-book-links').replaceChildren(...[...collections].map(([path, book]) => catalogLink(path, bookTitle(book))))
+  const path = location.hash.slice(1)
+  const book = collections.get(path)
+  if (book) {
+    text('vocab-book-title', bookTitle(book))
+    byId('vocab-topic-links').replaceChildren(...book.topics.map((topic) =>
+      catalogLink(`${path}/${topic.id}`, local(`${topic.name_ko} · ${topic.items.length}개`, `${topic.name} · ${topic.items.length} mục`))))
+  }
+  if (selectedTopic) {
+    text('vocab-topic-title', local(selectedTopic.topic.name_ko, selectedTopic.topic.name))
+    byId('vocab-topic-heading').querySelector('a').hash = '#' + selectedTopic.path
+  }
+}
+
+function resetBatchOptions() {
+  const size = studyWords.length
+  const options = Array.from({length: Math.ceil(size / sessionSize)}, (_, index) => {
+    const start = index * sessionSize
+    const option = node('option', `${start + 1}–${Math.min(start + sessionSize, size)}`)
+    option.value = index
+    return option
+  })
+  byId('card-batch').replaceChildren(...options)
+}
+
 function selectView(scroll = false) {
   const target = location.hash.slice(1)
   if (target === 'main-content' || target === 'top') return
-  const next = studyModes.has(target) ? 'study'
+  const topicPath = target.split('/').slice(0, 3).join('/')
+  const selection = topicRoutes.get(topicPath) ?? null
+  const inTopic = Boolean(selection)
+  const modeId = inTopic ? (target.split('/')[3] || 'word-list-view')
+    : target === 'vocabulary' ? 'vocab-library'
+      : collections.has(target) ? 'vocab-topics' : target
+  const next = studyModes.has(modeId) ? 'study'
     : aboutSections.has(target) ? 'about'
       : topikSections.has(target) ? 'topik'
         : target === 'progress' ? 'progress' : 'home'
-  const mode = next === 'study' ? target : null
+  const mode = next === 'study' ? modeId : null
+  const learning = mode && !['vocab-library', 'vocab-topics'].includes(mode)
+  byId('sample-vocab-note').hidden = !learning || inTopic
+  byId('vocab-topic-heading').hidden = !inTopic
+  document.querySelector('.study-tabs').hidden = !learning
+  byId('card-batch-control').hidden = !inTopic
+  studyLinks.forEach((link, i) => {
+    link.hash = inTopic ? '#' + topicPath + ['', '/flashcards', '/quiz'][i] : ['#word-list-view', '#flashcards', '#quiz'][i]
+  })
+  quizResults.querySelector('a').hash = inTopic ? '#' + topicPath + '/flashcards' : '#flashcards'
+  byId('quiz-size').disabled = inTopic
+  if (inTopic) byId('quiz-size').value = String(sessionSize)
+  if (selection !== selectedTopic) {
+    selectedTopic = selection
+    studyWords = selection?.words ?? vocabulary
+    cardOrder = studyWords.map(({ id }) => id)
+    cardIndex = 0
+    flipped = false
+    cardMessage = null
+    quiz = null
+    unavailableSize = false
+    resetBatchOptions()
+    reviewOnly.checked = false
+    search.value = level.value = part.value = topic.value = ''
+    renderFilterOptions()
+    renderWords()
+    renderQuiz()
+  }
 
+  renderCatalog()
   for (const panel of pages) panel.hidden = panel.dataset.page !== next
   for (const panel of modes) panel.hidden = panel.dataset.mode !== mode
   const active = next === 'study' ? 'vocabulary' : next === 'topik' ? target : next
   for (const link of [...menuLinks, ...studyLinks]) {
-    const current = link.hash === `#${studyLinks.includes(link) ? mode : active}`
+    const current = studyLinks.includes(link) ? link.hash === '#' + target : link.hash === '#' + active
     if (current) link.setAttribute('aria-current', 'page')
     else link.removeAttribute('aria-current')
   }
@@ -143,7 +239,7 @@ const wordList = byId('word-list')
 function renderFilterOptions() {
   for (const [select, field] of [[part, 'pos'], [topic, 'topic']]) {
     const selected = select.value
-    const options = [...new Set(vocabulary.map((entry) => entry[field]))].map((value) => {
+    const options = [...new Set(studyWords.map((entry) => entry[field]))].map((value) => {
       const option = node('option', term(value))
       option.value = value
       return option
@@ -155,7 +251,7 @@ function renderFilterOptions() {
 
 function renderWords() {
   const query = normalizeSearch(search.value)
-  const words = vocabulary.filter((entry) =>
+  const words = studyWords.filter((entry) =>
     (!level.value || entry.level === level.value) &&
     (!part.value || entry.pos === part.value) &&
     (!topic.value || entry.topic === topic.value) &&
@@ -170,13 +266,25 @@ function renderWords() {
     const item = node('article', '')
     item.className = 'word-row'
     const heading = node('div', '')
-    const number = node('span', entry.id)
+    const number = node('span', entry.number ?? entry.id)
     number.className = 'word-number'
     heading.append(number, node('h3', entry.word, 'ko'), node('p', entry.meaning, 'vi'))
     const details = node('div', '')
     const tags = node('p', `TOPIK ${entry.level} / ${term(entry.pos)} / ${term(entry.topic)}`)
     tags.className = 'word-tags'
-    details.append(tags, node('p', entry.example, 'ko'), node('p', entry.translation, 'vi'))
+    details.append(tags)
+    if (entry.example) details.append(node('p', entry.example, 'ko'), node('p', entry.translation, 'vi'))
+    if (!entry.example && entry.alternatives && entry.alternatives !== entry.meaning) details.append(node('p', entry.alternatives, 'vi'))
+    if (entry.source) {
+      const listen = node('button', local('발음 듣기', 'Nghe cụm từ'))
+      listen.type = 'button'
+      listen.className = 'button button-secondary sound-button'
+      const message = node('p', '')
+      message.className = 'speech-message'
+      message.setAttribute('aria-live', 'polite')
+      listen.addEventListener('click', () => speak(entry.word, listen))
+      details.append(node('small', local('출처: ', 'Nguồn: ') + entry.source), listen, message)
+    }
     item.append(heading, details)
     wordList.append(item)
   }
@@ -210,7 +318,7 @@ function renderSpeechMessages() {
 }
 
 async function speak(word, button) {
-  const message = button.closest('.daily-word, .flash-workspace').querySelector('.speech-message')
+  const message = button.closest('.daily-word, .flash-workspace, .word-row').querySelector('.speech-message')
   const request = ++speechRequest
   const setMessage = (key) => {
     if (request !== speechRequest) return
@@ -218,7 +326,7 @@ async function speak(word, button) {
     renderSpeechMessages()
   }
   for (const [element, key] of speechMessages) {
-    if (key !== 'waiting') continue
+    if (key !== 'waiting' && element.isConnected) continue
     speechMessages.delete(element)
     element.textContent = ''
   }
@@ -242,7 +350,10 @@ async function speak(word, button) {
       })
     }
     if (request !== speechRequest) return
-    const voice = synth.getVoices().find(({ lang }) => /^ko(?:[-_]|$)/i.test(lang))
+    const korean = synth.getVoices().filter(({ lang }) => /^ko(?:[-_]|$)/i.test(lang))
+    const female = [/SunHi/i, /JiMin/i, /SeoHyeon/i, /Yuna|유나/i, /Heami|해미/i]
+    const voice = female.map((name) => korean.find(({ name: label }) => name.test(label))).find(Boolean)
+      || (!selectedTopic ? korean[0] : undefined)
     if (!voice) {
       setMessage('unsupported')
       return
@@ -270,7 +381,10 @@ let cardMessage = null
 let flashEntry = null
 
 function activeCards() {
-  return reviewOnly.checked ? cardOrder.filter((id) => record.data.words[id] === 'review') : cardOrder
+  const cards = reviewOnly.checked ? cardOrder.filter((id) => record.data.words[id] === 'review') : cardOrder
+  if (!selectedTopic) return cards
+  const start = reviewOnly.checked ? 0 : Number(byId('card-batch').value) * sessionSize
+  return cards.slice(start, start + sessionSize)
 }
 
 function renderCard() {
@@ -280,7 +394,7 @@ function renderCard() {
   byId('flash-content').hidden = !flashEntry
   byId('flash-empty').hidden = Boolean(flashEntry)
   shuffleCards.disabled = cards.length < 2
-  const { percent } = record.summary()
+  const percent = Math.round(studyWords.filter(({ id }) => record.data.words[id]).length / studyWords.length * 100)
   byId('flash-progress').value = percent
   text('flash-progress-text', `${percent}%`)
   text('flash-feedback', cardMessage ? `${cardMessage.word}: ${term(cardMessage.status)}` : '')
@@ -289,6 +403,8 @@ function renderCard() {
   text('flash-word', flashEntry.word)
   text('flash-meaning', flashEntry.meaning)
   text('flash-example', flashEntry.example)
+  text('flash-source', flashEntry.source || '')
+  byId('flash-example-speak').hidden = !flashEntry.example
   text('flash-translation', flashEntry.translation)
   flip.setAttribute('aria-pressed', String(flipped))
   front.setAttribute('aria-hidden', String(flipped))
@@ -311,11 +427,16 @@ flip.addEventListener('click', () => {
 })
 byId('previous-card').addEventListener('click', () => moveCard(cardIndex - 1))
 byId('next-card').addEventListener('click', () => moveCard(cardIndex + 1))
+byId('card-batch').addEventListener('change', () => moveCard(0))
 reviewOnly.addEventListener('change', () => moveCard(0))
 shuffleCards.addEventListener('click', () => {
-  cardOrder = shuffle(cardOrder)
+  if (selectedTopic && !reviewOnly.checked) {
+    const offset = Number(byId('card-batch').value) * sessionSize
+    cardOrder.splice(offset, sessionSize, ...shuffle(cardOrder.slice(offset, offset + sessionSize)))
+  } else cardOrder = shuffle(cardOrder)
   moveCard(0)
 })
+byId('flash-example-speak').addEventListener('click', (event) => speak(flashEntry.example, event.currentTarget))
 byId('flash-speak').addEventListener('click', (event) => speak(flashEntry.word, event.currentTarget))
 for (const [id, status] of [['mark-mastered', 'mastered'], ['mark-review', 'review']]) {
   byId(id).addEventListener('click', () => {
@@ -391,8 +512,8 @@ quizSetup.addEventListener('submit', (event) => {
   event.preventDefault()
   const direction = byId('quiz-direction').value
   const size = Number(byId('quiz-size').value)
-  const questions = makeQuiz(vocabulary, size, direction)
-  unavailableSize = questions.length !== size
+  const questions = makeQuiz(studyWords, selectedTopic ? Math.min(size, studyWords.length) : size, direction)
+  unavailableSize = selectedTopic ? questions.length === 0 : questions.length !== size
   if (!unavailableSize) quiz = { direction, questions, index: 0, answers: [], score: 0, finished: false }
   renderQuiz()
   if (quiz) byId('quiz-prompt').focus()
