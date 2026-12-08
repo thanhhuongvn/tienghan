@@ -393,6 +393,97 @@ function activeCards() {
   return cards.slice(start, start + sessionSize)
 }
 
+// V2.2.2 Legacy Navigation
+const legacyPrev = byId('previous-card')
+const legacyNext = byId('next-card')
+
+const legacyNavigation = node('div', '')
+legacyNavigation.className = 'v222-navigation'
+
+flip.before(legacyNavigation)
+legacyNavigation.append(legacyPrev, flip, legacyNext)
+
+legacyPrev.classList.add('v222-arrow')
+legacyNext.classList.add('v222-arrow')
+
+const legacyNumber = node('p', '')
+legacyNumber.className = 'v222-number'
+legacyNavigation.before(legacyNumber)
+
+const legacyHint = node('p', '')
+legacyHint.className = 'v222-keyboard-hint'
+legacyNavigation.after(legacyHint)
+
+legacyNavigation.tabIndex = 0
+
+function updateLegacyNavigation() {
+  legacyPrev.textContent = '❮'
+  legacyNext.textContent = '❯'
+
+  legacyPrev.setAttribute('aria-label',
+    local('이전 카드','Thẻ trước'))
+  legacyNext.setAttribute('aria-label',
+    local('다음 카드','Thẻ tiếp theo'))
+
+  legacyPrev.title = local('이전 카드','Thẻ trước')
+  legacyNext.title = local('다음 카드','Thẻ tiếp theo')
+
+  legacyNumber.textContent = flashEntry
+    ? 'No. ' + (flashEntry.number ??
+        studyWords.findIndex(x=>x.id===flashEntry.id)+1)
+    : ''
+
+  legacyHint.textContent = local(
+    '← → 이동 · Space 뒤집기',
+    '← → Chuyển thẻ · Space lật thẻ'
+  )
+}
+
+legacyNavigation.addEventListener('keydown', e=>{
+  if(!flashEntry || e.altKey || e.ctrlKey ||
+     e.metaKey || e.shiftKey)return
+
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault()
+    const button = e.key==='ArrowLeft'
+      ? legacyPrev : legacyNext
+    if(!button.disabled)button.click()
+  }else if(e.code==='Space' &&
+           e.target===legacyNavigation){
+    e.preventDefault()
+    flip.click()
+  }
+})
+
+let legacyTouchX=0
+let legacyTouchY=0
+let legacyTouchActive=false
+
+flip.addEventListener('touchstart',e=>{
+  legacyTouchActive=e.touches.length===1
+  legacyTouchX=e.changedTouches[0].clientX
+  legacyTouchY=e.changedTouches[0].clientY
+},{passive:true})
+
+flip.addEventListener('touchcancel',()=>{
+  legacyTouchActive=false
+},{passive:true})
+
+flip.addEventListener('touchend',e=>{
+  if(!legacyTouchActive)return
+  legacyTouchActive=false
+
+  const dx=e.changedTouches[0].clientX-legacyTouchX
+  const dy=e.changedTouches[0].clientY-legacyTouchY
+
+  if(Math.abs(dx)>55 &&
+     Math.abs(dx)>Math.abs(dy)*1.5){
+    if(e.cancelable)e.preventDefault()
+    const button=dx<0?legacyNext:legacyPrev
+    if(!button.disabled)button.click()
+  }
+},{passive:false})
+
 function renderCard() {
   const cards = activeCards()
   cardIndex = Math.min(cardIndex, Math.max(0, cards.length - 1))
@@ -404,6 +495,7 @@ function renderCard() {
   byId('flash-progress').value = percent
   text('flash-progress-text', `${percent}%`)
   text('flash-feedback', cardMessage ? `${cardMessage.word}: ${term(cardMessage.status)}` : '')
+  updateLegacyNavigation()
   if (!flashEntry) return
   text('card-position', `${cardIndex + 1} / ${cards.length}`)
   text('flash-word', flashEntry.word)
