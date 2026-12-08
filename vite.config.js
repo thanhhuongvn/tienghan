@@ -26,6 +26,7 @@ export default defineConfig({
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         admin: fileURLToPath(new URL('./admin.html', import.meta.url)),
         exam: fileURLToPath(new URL('./exam.html', import.meta.url)),
+        writing: fileURLToPath(new URL('./writing.html', import.meta.url)),
         hanja: fileURLToPath(new URL('./hanja.html', import.meta.url))
       }
     }
