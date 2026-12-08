@@ -175,3 +175,55 @@ a.v2-library-card:hover,a.v2-library-card:focus-visible{background:var(--blush,#
     transition:none;
   }
 }
+
+/* V2.3 Lite Access */
+.v23-access-panel {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #e4bdcf;
+  border-radius: 24px;
+  background: linear-gradient(145deg,#fffafb,#f9e3ed);
+  color: #70465c;
+  text-align: center;
+  box-shadow: 0 8px 24px #a75e8412;
+  box-sizing: border-box;
+}
+.v23-access-panel form {
+  display: grid;
+  gap: 12px;
+  margin: 1.5rem 0;
+}
+.v23-access-panel input,
+.v23-access-panel button {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px;
+  border-radius: 12px;
+  font: inherit;
+  box-sizing: border-box;
+}
+.v23-access-panel input {
+  background: white;
+  border: 1px solid #e4bdcf;
+  color: #70465c;
+}
+.v23-access-panel button {
+  border: 0;
+  background: #a75e84;
+  color: white;
+  cursor: pointer;
+}
+.v23-access-panel button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+.v23-access-panel a {
+  color: #884568;
+}
+@media(max-width:600px) {
+  .v23-access-panel {
+    margin: 1rem auto;
+    padding: 1.2rem;
+  }
+}

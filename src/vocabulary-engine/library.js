@@ -1,3 +1,9 @@
+// V2.3 Lite Access
+import {
+  requiresAccess,
+  checkAccess,
+  renderAccessGate
+} from './access.js'
 import {mountStudy} from './study.js'
 import {createVocabularyLoader} from './loader.js'
 export const loader = createVocabularyLoader()
@@ -12,9 +18,24 @@ export function mountLibrary({root, legacy, language}){
  try{const data=await loader.catalog();if(current!==generation)return;
  const [, , bookId, topicId, lessonId]=path.split('/');
  const book=data.collections.find(c=>c.id===bookId);const topic=book?.topics.find(t=>t.id===topicId);
+ if(book && requiresAccess(bookId)){
+   const allowed = await checkAccess();
+   if(current !== generation)return;
+   if(!allowed){
+     renderAccessGate(
+       root, vi,
+       ()=>render(path),
+       ()=>current===generation &&
+           location.hash.slice(1)===path
+     );
+     return;
+   }
+ }
+
+
  root.replaceChildren();
  const link=(p,k,v,d)=>libraryCard(p,k,v,d);
- if(!bookId){root.append(element('h2',tr('TOPIK 어휘 학습관','Thư viện từ vựng TOPIK')));const grid=element('div','','v2-library-grid');for(const c of data.collections)grid.append(link('vocabulary/new/'+c.id,c.name_ko,c.name,`${c.count.toLocaleString('vi-VN')} ${tr('개','mục từ')}`));grid.append(link(legacy.path,legacy.ko,legacy.vi,'6.800 · 12 '+tr('주제','chủ đề')));const map=element('a','','v2-library-card');map.href='/hanja.html';map.append(element('strong','한자어 마인드맵'),element('span','Sơ đồ tư duy Hán Hàn'),element('small','Beta · 1.968 mục từ'));grid.append(map);root.append(grid);return;}
+ if(!bookId){root.append(element('h2',tr('TOPIK 어휘 학습관','Thư viện từ vựng TOPIK')));const grid=element('div','','v2-library-grid');for(const c of data.collections)grid.append(link('vocabulary/new/'+c.id,'🔒 '+c.name_ko,c.name,`${c.count.toLocaleString('vi-VN')} ${tr('개 · 회원 전용','mục từ · Cần mã')}`));grid.append(link(legacy.path,legacy.ko,legacy.vi,'6.800 · 12 '+tr('주제 · 무료','chủ đề · Miễn phí')));const map=element('a','','v2-library-card');map.href='/hanja.html';map.append(element('strong','한자어 마인드맵'),element('span','Sơ đồ tư duy Hán Hàn'),element('small','Beta · 1.968 mục từ'));grid.append(map);root.append(grid);return;}
  if(!book|| (topicId&&!topic))throw new Error(tr('찾을 수 없습니다.','Không tìm thấy danh mục.'));
  root.append(link(topicId?'vocabulary/new/'+book.id:'vocabulary',tr('← 돌아가기','← Quay lại'),'',''),element('h2',tr(book.name_ko,book.name)));
  const grid=element('div','','v2-library-grid');root.append(grid);
