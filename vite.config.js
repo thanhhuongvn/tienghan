@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 export default defineConfig({
   server: {
     proxy: {
-      '^/exam-backend/functions/v1/(topik-auth|topik-exam)(?:[?].*)?$': {
+      '^/exam-backend/functions/v1/(topik-auth|topik-exam|topik-hanja)(?:[?].*)?$': {
         target: 'https://kddglbxpgeggbisnyiok.supabase.co',
         changeOrigin: true,
         rewrite: path => path.replace(/^\/exam-backend/, ''),
@@ -25,7 +25,8 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         admin: fileURLToPath(new URL('./admin.html', import.meta.url)),
-        exam: fileURLToPath(new URL('./exam.html', import.meta.url))
+        exam: fileURLToPath(new URL('./exam.html', import.meta.url)),
+        hanja: fileURLToPath(new URL('./hanja.html', import.meta.url))
       }
     }
   }

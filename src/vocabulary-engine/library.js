@@ -32,10 +32,9 @@ export function mountLibrary({root, legacy, language}){
    }
  }
 
-
  root.replaceChildren();
  const link=(p,k,v,d)=>libraryCard(p,k,v,d);
- if(!bookId){root.append(element('h2',tr('TOPIK 어휘 학습관','Thư viện từ vựng TOPIK')));const grid=element('div','','v2-library-grid');for(const c of data.collections)grid.append(link('vocabulary/new/'+c.id,'🔒 '+c.name_ko,c.name,`${c.count.toLocaleString('vi-VN')} ${tr('개 · 회원 전용','mục từ · Cần mã')}`));grid.append(link(legacy.path,legacy.ko,legacy.vi,'6.800 · 12 '+tr('주제 · 무료','chủ đề · Miễn phí')));const map=element('a','','v2-library-card');map.href='/hanja.html';map.append(element('strong','한자어 마인드맵'),element('span','Sơ đồ tư duy Hán Hàn'),element('small','Beta · 1.968 mục từ'));grid.append(map);root.append(grid);return;}
+ if(!bookId){root.append(element('h2',tr('TOPIK 어휘 학습관','Thư viện từ vựng TOPIK')));const grid=element('div','','v2-library-grid');grid.append(link(legacy.path,legacy.ko,legacy.vi,'6.800 · 12 '+tr('주제 · 무료','chủ đề · Miễn phí')));for(const c of ["topik-basic", "topik-intermediate", "topik-1500"].map(id=>data.collections.find(c=>c.id===id)))grid.append(link('vocabulary/new/'+c.id,'🔒 '+c.name_ko,c.name,`${c.count.toLocaleString('vi-VN')} ${tr('개 · 회원 전용','mục từ · Cần mã')}`));const map=element('a','','v2-library-card');map.href='/hanja.html';map.append(element('strong','🔒 흐엉아이유 TOPIK 한자어'),element('span','Từ vựng TOPIK Hán Hàn Việt huongiu'),element('small','Giải mã gốc Hán – Mở rộng vốn từ'));grid.append(map);root.append(grid);return;}
  if(!book|| (topicId&&!topic))throw new Error(tr('찾을 수 없습니다.','Không tìm thấy danh mục.'));
  root.append(link(topicId?'vocabulary/new/'+book.id:'vocabulary',tr('← 돌아가기','← Quay lại'),'',''),element('h2',tr(book.name_ko,book.name)));
  const grid=element('div','','v2-library-grid');root.append(grid);
