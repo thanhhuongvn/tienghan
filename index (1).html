@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="한국어 어휘 학습과 TOPIK 시험 대비를 위한 학습 공간" data-vi-content="Không gian học từ vựng tiếng Hàn và luyện thi TOPIK" />
+    <title>HUONGIU | Website học liệu nội bộ TOPIK</title>
+  <style>
+.hu-icon{width:1.15em;height:1.15em;flex:none;vertical-align:middle}.main-menu>a .hu-icon{margin-inline-end:.35em;color:#a16b85}.hu-hub{padding:clamp(24px,5vw,58px) 0 24px;background:#fffbf8}.hu-heading{text-align:center;max-width:900px;margin:0 auto 26px}.hu-heading h1{font-size:clamp(1.35rem,3vw,2.1rem);line-height:1.35;color:#704257;margin:12px 0}.hu-brand{font-weight:700;letter-spacing:.12em;color:#a16b85}.hu-heading p{color:#826674;margin:6px 0}.hu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.hu-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;text-decoration:none!important;background:#fff;border:1px solid #eddee5;border-radius:18px;padding:20px 8px;min-height:155px;color:#51404a;transition:transform .18s,box-shadow .18s}.hu-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px #70425712}.hu-card:focus-visible,.hu-progress:focus-visible{outline:3px solid #a16b85;outline-offset:3px}.hu-card strong{font-size:clamp(.95rem,2vw,1.15rem)}.hu-card small{color:#826674;font-size:.8rem}.hu-card .hu-status{font-size:.78rem;color:#92536b}.hu-card.hu-planned .hu-status{color:#74666c}.hu-icon-tile{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--tile);color:var(--ink)}.hu-icon-tile .hu-icon{width:29px;height:29px}.hu-progress{display:flex;align-items:center;gap:12px;background:#f5ece8;border-radius:14px;padding:14px 18px;margin-top:14px;color:#704257;text-decoration:none!important}.hu-progress .hu-icon{width:25px;height:25px;color:#74896b}.hu-progress .hu-arrow{margin-left:auto}.hu-note{text-align:center;color:#967080;font-size:.85rem;margin:20px 0 0}.hu-hub+.hero{display:flex;flex-direction:column}.hu-hub+.hero .landing-main{order:2}.hu-hub+.hero .daily-word{order:1}.hu-hub+.hero{padding-top:0}.hu-hub+.hero .daily-word{margin-top:18px}@media(max-width:650px){.hu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hu-card{min-height:135px;padding:14px 6px}}@media(prefers-reduced-motion:reduce){.hu-card{transition:none}.hu-card:hover{transform:none}}
+</style>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true"><symbol id="icon-book" viewBox="0 0 24 24"><path d="M3 5h6a3 3 0 0 1 3 3v12a4 4 0 0 0-4-2H3zM21 5h-6a3 3 0 0 0-3 3v12a4 4 0 0 1 4-2h5z"/></symbol><symbol id="icon-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="16" rx="2"/><path d="M4 7v12a3 3 0 0 0 3 3h9M11 8h5m-5 4h5"/></symbol><symbol id="icon-quiz" viewBox="0 0 24 24"><path d="M8 4H5v17h14V4h-3M9 3h6v4H9zM8 13l2 2 5-5"/></symbol><symbol id="icon-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15v-3m5 3V9m5 6V5"/></symbol><symbol id="icon-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol><symbol id="icon-roof" viewBox="0 0 24 24"><path d="M2 16c5 0 7-3 10-8 3 5 5 8 10 8M6 16h12M8 16v5m8-5v5M5 21h14"/></symbol></svg>
+    <a href="#main-content" class="skip-link" data-vi="Đến nội dung chính">본문 바로가기</a>
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-roof"/></svg></span><span data-vi="Học liệu HUONGIU">HUONGIU 학습실</span></a>
+        <div class="header-actions">
+          <a href="#progress" class="header-progress" data-vi="Tiến độ của tôi">나의 학습 현황</a>
+          <div class="language-control" role="group" aria-label="언어" data-vi-label="Ngôn ngữ" hidden>
+            <button type="button" data-language="ko" lang="ko" aria-pressed="true">한국어</button>
+            <button type="button" data-language="vi" lang="vi" aria-pressed="false">Tiếng Việt</button>
+          </div>
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" data-vi="Menu" hidden>메뉴</button>
+        </div>
+      </div>
+      <nav id="main-menu" class="wrap main-menu" aria-label="주 메뉴" data-vi-label="Menu chính">
+        <a href="#home"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3zM9 20v-6h6v6"/></svg><span data-vi="Trang chủ">홈</span></a>
+        <a href="#about"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-8-8-12 5-4 5-5 8 8 11 8 3 9 1 8-11 0-9-1-6-8-6-4 1z"/><circle cx="12" cy="12" r="2"/></svg><span data-vi="Giới thiệu">자기소개</span></a>
+        <a href="#vocabulary"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h6a3 3 0 0 1 3 3v12a4 4 0 0 0-4-2H3zM21 5h-6a3 3 0 0 0-3 3v12a4 4 0 0 1 4-2h5z"/></svg><span data-vi="Từ vựng">한국어 어휘</span></a>
+        <a href="#grammar"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v5a3 3 0 1 1 4 0V4h6v6h-4a3 3 0 1 0 0 4h4v6H4v-6h4a3 3 0 1 0 0-4H4z"/></svg><span data-vi="Ngữ pháp">한국어 문법</span><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></a>
+        <a href="#reading"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6m-6 4h6m-6 4h4"/></svg><span data-vi="Luyện đọc">TOPIK 읽기</span><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></a>
+        <a href="#listening"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="12" width="5" height="8" rx="2"/><rect x="16" y="12" width="5" height="8" rx="2"/></svg><span data-vi="Luyện nghe">TOPIK 듣기</span><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></a>
+        <a href="/writing.html"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 16-1 5 5-1L21 7l-4-4zM14 6l4 4M3 21h18"/></svg><span data-vi="Luyện viết TOPIK">TOPIK 쓰기</span></a>
+        <a href="/exam.html"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m8 12 2 2 5-5M8 17h8"/></svg><span data-vi="Thi thử TOPIK">모의고사</span></a>
+        <a href="#progress"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9M12 15C4 15 3 9 3 6c6 0 9 3 9 9ZM12 12c0-6 4-9 9-9 0 6-3 9-9 9Z"/></svg><span data-vi="Tiến độ của tôi">나의 학습 현황</span></a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <noscript><p class="wrap notice">어휘 활동과 언어 전환을 사용하려면 JavaScript를 켜 주세요.</p></noscript>
+      <div data-page="home" id="home">
+<section class="hu-hub" aria-labelledby="hu-title"><div class="wrap"><div class="hu-heading"><div class="hu-brand">HUONGIU · 흐엉아이유 ♡</div><h1 id="hu-title">WEBSITE HỌC LIỆU NỘI BỘ TOPIK HUONGIU</h1><p>HUONGIU 수강생 전용 TOPIK 학습실</p><p lang="vi">Dành cho học viên HUONGIU</p></div><div class="hu-grid"><a class="hu-card" href="#vocabulary" style="--tile:#eaf0e5;--ink:#617c56"><span class="hu-icon-tile"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h6a3 3 0 0 1 3 3v12a4 4 0 0 0-4-2H3zM21 5h-6a3 3 0 0 0-3 3v12a4 4 0 0 1 4-2h5z"/></svg></span><strong>한국어 어휘</strong><small lang="vi">Từ vựng</small><span class="hu-status"><span data-vi="Bắt đầu học →">학습 시작 →</span></span></a><a class="hu-card hu-planned" href="#grammar" style="--tile:#faf0df;--ink:#98773c"><span class="hu-icon-tile"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v5a3 3 0 1 1 4 0V4h6v6h-4a3 3 0 1 0 0 4h4v6H4v-6h4a3 3 0 1 0 0-4H4z"/></svg></span><strong>한국어 문법</strong><small lang="vi">Ngữ pháp</small><span class="hu-status"><span data-vi="Sắp ra mắt">개발 예정</span></span></a><a class="hu-card hu-planned" href="#reading" style="--tile:#e8eff7;--ink:#587ba3"><span class="hu-icon-tile"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6m-6 4h6m-6 4h4"/></svg></span><strong>TOPIK 읽기</strong><small lang="vi">Luyện đọc</small><span class="hu-status"><span data-vi="Sắp ra mắt">개발 예정</span></span></a><a class="hu-card hu-planned" href="#listening" style="--tile:#fcece2;--ink:#a66b50"><span class="hu-icon-tile"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="12" width="5" height="8" rx="2"/><rect x="16" y="12" width="5" height="8" rx="2"/></svg></span><strong>TOPIK 듣기</strong><small lang="vi">Luyện nghe</small><span class="hu-status"><span data-vi="Sắp ra mắt">개발 예정</span></span></a><a class="hu-card" href="/writing.html" style="--tile:#f0e7f8;--ink:#7955a5"><span class="hu-icon-tile"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 16-1 5 5-1L21 7l-4-4zM14 6l4 4M3 21h18"/></svg></span><strong>TOPIK 쓰기</strong><small lang="vi">Luyện viết TOPIK</small><span class="hu-status"><span data-vi="Bắt đầu học →">학습 시작 →</span></span></a><a class="hu-card" href="/exam.html" style="--tile:#f9e5eb;--ink:#a65b78"><span class="hu-icon-tile"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m8 12 2 2 5-5M8 17h8"/></svg></span><strong>모의고사</strong><small lang="vi">Thi thử TOPIK</small><span class="hu-status"><span data-vi="Bắt đầu học →">학습 시작 →</span></span></a></div><a class="hu-progress" href="#progress"><svg class="hu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9M12 15C4 15 3 9 3 6c6 0 9 3 9 9ZM12 12c0-6 4-9 9-9 0 6-3 9-9 9Z"/></svg><strong><span data-vi="Tiến độ học tập của tôi">나의 학습 현황</span></strong><span class="hu-arrow" aria-hidden="true">→</span></a><p class="hu-note">매일 조금씩, 꿈에 한 걸음 더 ♡</p></div></section>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="landing-main">
+            <div class="wrap landing-inner">
+              <div class="landing-copy">
+                <h1 id="hero-title" data-vi="Cùng tiếng Hàn, mở ra một thế giới rộng lớn hơn">한국어와 함께, 더 넓은 세상으로</h1>
+                <p class="hero-description" data-vi="Hãy bắt đầu học tiếng Hàn một cách bài bản và thú vị, từ từ vựng đến luyện thi TOPIK.">한국어 어휘부터 TOPIK 시험 대비까지, 체계적이고 즐거운 한국어 학습을 시작하세요.</p>
+                <div class="hero-actions">
+                  <div class="hero-primary-actions">
+                  <a href="#vocabulary" class="button button-primary" data-vi="Bắt đầu học từ vựng">어휘 학습 시작하기</a>
+                  <a href="#topik" class="button button-secondary" data-vi="Khám phá lộ trình TOPIK">TOPIK 학습 살펴보기</a>
+                  </div>
+                  <a class="hero-progress" href="#progress"><svg class="icon" aria-hidden="true"><use href="#icon-chart"/></svg><span data-vi="Tiến độ của tôi">나의 학습 현황</span></a>
+                </div>
+              </div>
+              <figure class="hero-art">
+                <img src="/src/assets/seoul-hanji.svg" width="760" height="530" fetchpriority="high" alt="벚꽃 아래 한옥 지붕과 남산타워를 담은 서울의 봄" data-vi-alt="Mùa xuân Seoul với mái nhà hanok, hoa anh đào và tháp Namsan" />
+                <figcaption><span data-vi="Mùa xuân Seoul, Namsan và nhà hanok">서울의 봄, 남산과 한옥</span></figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="wrap daily-word" role="group" aria-labelledby="daily-title">
+            <div class="daily-label"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><h2 id="daily-title" data-vi="Từ tiếng Hàn hôm nay">오늘의 한국어 단어</h2></div>
+            <div class="daily-content"><strong id="daily-word" lang="ko">봄</strong><span id="daily-meaning" lang="vi">mùa xuân</span><span id="daily-example" lang="ko">봄에 벚꽃이 피어요.</span></div>
+            <button id="daily-speak" class="button button-secondary sound-button" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#icon-sound"/></svg><span data-vi="Nghe phát âm">발음 듣기</span></button>
+            <p class="speech-message" aria-live="polite"></p>
+          </div>
+        </section>
+        <section class="wrap section home-study" aria-labelledby="home-study-title">
+          <h2 id="home-study-title" data-vi="Học từ vựng tiếng Hàn">한국어 어휘 학습</h2>
+          <div class="feature-grid">
+            <a class="feature" href="#vocabulary"><span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg></span><h3 data-vi="Danh sách từ">어휘 목록</h3><p data-vi="Tìm kiếm bằng tiếng Hàn hoặc tiếng Việt, theo cấp độ và chủ đề.">한국어와 베트남어로 검색하고, 수준과 주제별로 찾아보세요.</p></a>
+            <a class="feature" href="#flashcards"><span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cards"/></svg></span><h3 data-vi="Thẻ từ vựng">플래시카드</h3><p data-vi="Nghe phát âm, xem ví dụ và lưu từ cần ôn.">발음과 예문을 익히고, 다시 볼 단어를 모아보세요.</p></a>
+            <a class="feature" href="#quiz"><span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#icon-quiz"/></svg></span><h3 data-vi="Bài kiểm tra">어휘 퀴즈</h3><p data-vi="Kiểm tra trí nhớ với 10 hoặc 20 câu hỏi.">10문제 또는 20문제로 기억을 확인해 보세요.</p></a>
+          </div>
+        </section>
+      </div>
+
+      <div data-page="about" id="about-page">      <!-- 자기소개 -->
+      <section class="section wrap" id="about" aria-labelledby="about-title">
+        <div class="about-panel">
+          <div class="about-mark" aria-hidden="true"><span>한</span><span>글</span></div>
+          <div>
+            <h1 id="about-title" data-vi="Giới thiệu">자기소개</h1>
+            <p class="profile-name">NGUYEN THI THANH HUONG</p>
+            <p class="profile-tagline" data-vi="Tôi đang xây dựng con đường học tiếng Hàn và giảng dạy TOPIK.">한국어 학습과 TOPIK 교육의 길을 만들어 가는 사람</p>
+            <p class="profile-description" data-vi="Tôi muốn chia sẻ niềm vui học tiếng Hàn và tạo tài liệu giúp người học tiến bộ từng bước.">한국어를 배우는 즐거움을 나누고, 학습자가 한 걸음씩 나아갈 수 있는 자료를 만들고 싶어요.</p>
+            <p data-vi="Xin chào, tôi là NGUYEN THI THANH HUONG. Tôi quan tâm đến việc giảng dạy tiếng Hàn và tìm cách giải thích phù hợp với trình độ của người học.">안녕하세요, NGUYEN THI THANH HUONG입니다. 한국어 교육에 관심을 두고 학습자의 눈높이에서 언어를 설명하는 방법을 고민하고 있어요.</p>
+            <p data-vi="Tôi muốn soạn ví dụ dùng trong đời sống, làm tài liệu ôn tập và xây dựng nội dung hữu ích cho người chuẩn bị thi TOPIK.">일상에서 써 볼 수 있는 예문과 복습하기 좋은 학습 자료를 만들고, TOPIK을 준비하는 분들에게 도움이 될 콘텐츠를 기획하고 싶습니다.</p>
+          </div>
+        </div>
+        <dl class="profile-facts">
+          <div><dt data-vi="Quốc tịch">국적</dt><dd data-vi="Việt Nam">베트남</dd></div>
+          <div><dt data-vi="Nơi sinh sống">거주 지역</dt><dd data-vi="Hà Nội, Việt Nam">베트남 하노이</dd></div>
+          <div><dt data-vi="Học vấn">학력</dt><dd data-vi="Tốt nghiệp ngành Quản trị kinh doanh tại Đại học Kinh tế Quốc dân Việt Nam năm 2017">2017년 베트남 국민경제대학교 경영학 전공 졸업</dd></div>
+          <div><dt data-vi="Kinh nghiệm">경력</dt><dd data-vi="Khoảng 7 năm làm công tác hành chính tại cơ sở giáo dục">교육기관에서 약 7년간 행정 업무 수행</dd></div>
+          <div><dt data-vi="Hiện tại">현재</dt><dd data-vi="Đang theo học tại trường sau đại học aSSIST">aSSIST 대학원 재학 중</dd></div>
+          <div><dt data-vi="Mối quan tâm">관심 분야</dt><dd data-vi="Giảng dạy tiếng Hàn, TOPIK, AI và công nghệ giáo dục">한국어 교육, TOPIK, AI, 에듀테크</dd></div></dl><div class="profile-notes"><h3 data-vi="Triết lý giáo dục">교육 철학</h3><p data-vi="Tôi muốn giải thích phù hợp với trình độ người học và giúp họ ghi nhớ qua ví dụ thực tế cùng việc luyện tập lặp lại.">학습자의 눈높이에 맞춰 설명하고, 바로 써 볼 수 있는 예문과 반복 학습으로 배운 내용을 익히도록 돕고 싶습니다.</p><h3 data-vi="Mục tiêu của khóa học này">이 수업의 학습 목표</h3><p data-vi="Học từ vựng trong ngữ cảnh và hình thành thói quen tự ôn bằng ví dụ và bài tập.">어휘를 문장 속에서 익히고, 예문과 연습 문제를 활용해 스스로 복습하는 습관을 기릅니다.</p>
+        </div>
+      </section>
+
+      <!-- 관심 분야 -->
+      <section class="section wrap" id="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title" data-vi="Mối quan tâm">관심 분야</h2>
+        <div class="interest-grid">
+          <article class="interest-card">
+            <span class="card-mark mark-pink" aria-hidden="true">가</span>
+            <h3 data-vi="Học tiếng Hàn">한국어 학습</h3>
+            <p data-vi="Cách diễn đạt và ví dụ có thể áp dụng ngay trong đời sống">일상에서 바로 써 볼 수 있는 표현과 예문</p>
+          </article>
+          <article class="interest-card">
+            <span class="card-mark mark-peach" aria-hidden="true">문</span>
+            <h3 data-vi="Luyện thi TOPIK">TOPIK 대비</h3>
+            <p data-vi="Luyện tập từng bước để làm quen với các dạng đề thi">시험 유형을 익히는 단계별 연습</p>
+          </article>
+          <article class="interest-card">
+            <span class="card-mark mark-lilac" aria-hidden="true">語</span>
+            <h3 data-vi="Học từ vựng tiếng Hàn">한국어 어휘 학습</h3>
+            <p data-vi="Học nghĩa và cách dùng từ trong câu">문장 속에서 단어의 뜻과 쓰임 익히기</p>
+          </article>
+          <article class="interest-card">
+            <span class="card-mark mark-green" aria-hidden="true">쓸</span>
+            <h3 data-vi="Tạo nội dung giáo dục với AI">AI를 활용한 교육 콘텐츠 제작</h3>
+            <p data-vi="Soạn ví dụ và bài tập phù hợp với trình độ của người học">학습 수준에 맞는 예문과 연습 문제 만들기</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 앞으로 만들고 싶은 프로젝트 -->
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <h2 id="projects-title" data-vi="Những dự án tôi muốn thực hiện">앞으로 만들고 싶은 프로젝트</h2>
+          <div class="project-grid">
+            <article class="project-card">
+              <h3 data-vi="Trang web học từ vựng TOPIK">TOPIK 어휘 학습 웹사이트</h3>
+              <p data-vi="Tôi muốn nhóm từ vựng thường gặp trong kỳ thi theo chủ đề để người học luyện qua ví dụ và câu đố ngắn.">시험에 자주 나오는 어휘를 주제별로 모아 예문과 짧은 퀴즈로 익히는 공간을 만들고 싶어요.</p>
+              <span class="placeholder" data-vi="[Liên kết dự án]">[프로젝트 링크]</span>
+            </article>
+            <article class="project-card">
+              <h3 data-vi="Trang bài tập tiếng Hàn">한국어 연습 문제 페이지</h3>
+              <p data-vi="Tôi đang lên ý tưởng cho một trang luyện ngữ pháp và đọc hiểu theo cấp độ, kèm giải thích để tự ôn tập.">문법과 읽기 문제를 수준별로 풀고, 해설을 보며 스스로 복습할 수 있는 페이지를 구상하고 있어요.</p>
+              <span class="placeholder" data-vi="[Liên kết dự án]">[프로젝트 링크]</span>
+            </article>
+            <article class="project-card">
+              <h3 data-vi="Kho tài liệu học tập">학습 자료 아카이브</h3>
+              <p data-vi="Tôi muốn sắp xếp sổ từ vựng, phiếu bài tập và tài liệu ôn tập theo chủ đề và trình độ để dễ tìm.">어휘 노트, 활동지, 복습 자료를 주제와 수준에 따라 쉽게 찾아볼 수 있도록 정리하고 싶어요.</p>
+              <span class="placeholder" data-vi="[Liên kết dự án]">[프로젝트 링크]</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 학습 목표 -->
+      <section class="section wrap" id="vision" aria-labelledby="vision-title">
+        <div class="vision-panel">
+
+          <h2 id="vision-title" data-vi="Tầm nhìn giáo dục">미래 교육 비전</h2>
+          <p data-vi="Tôi muốn xây dựng một trang web để người học trau dồi từ vựng theo nhịp độ của mình và tự dùng những cách diễn đạt đã học. Tôi dự định bổ sung dần ví dụ và bài tập để mọi người có thể học đều đặn ngay cả khi chỉ có ít thời gian.">학습자가 자신의 속도에 맞춰 어휘를 익히고, 배운 표현을 직접 써 볼 수 있는 웹사이트를 만들고 싶어요. 짧은 시간에도 꾸준히 공부할 수 있도록 예문과 연습 문제를 차근차근 쌓아 갈 계획입니다.</p>
+        </div>
+      </section>
+
+      <!-- 추후 추가할 연락처 자리 -->
+      <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-vi="Liên hệ và liên kết">연락처와 링크</h2>
+        <dl class="contact-list">
+          <div><dt data-vi="Email">이메일</dt><dd data-vi="[Địa chỉ email]">[이메일 주소]</dd></div>
+          <div><dt data-vi="Blog">블로그</dt><dd data-vi="[Liên kết blog]">[블로그 링크]</dd></div>
+          <div><dt data-vi="Trang web">웹사이트</dt><dd data-vi="[Liên kết trang web]">[사이트 링크]</dd></div>
+        </dl>
+      </section>
+</div>
+
+      <div data-page="study" id="study" class="wrap workspace">
+        <header class="workspace-heading">
+          <h1 data-vi="Từ vựng tiếng Hàn">한국어 어휘</h1>
+          <p id="sample-vocab-note" data-vi="Đây là từ vựng mẫu để luyện tập, không phải danh sách từ vựng TOPIK chính thức.">학습용 예시 어휘입니다. 공식 TOPIK 어휘 목록이 아닙니다.</p>
+        </header>
+        <section id="vocab-library" data-mode="vocab-library" class="actions">
+          <div id="v2-library-root" aria-live="polite"></div>
+          <div id="vocab-book-links" hidden></div>
+          <a class="button button-secondary" href="#word-list-view" data-vi="Từ vựng mẫu">예시 어휘</a>
+        </section>
+        <section id="vocab-topics" data-mode="vocab-topics">
+          <a href="#vocabulary" data-vi="← Các bộ từ vựng">← 어휘 목록</a>
+          <h2 id="vocab-book-title"></h2>
+          <div id="vocab-topic-links" class="vocab-links"></div>
+        </section>
+        <p id="vocab-topic-heading" hidden><a href="#vocabulary/topik-ii-doc" data-vi="← Chủ đề">← 주제 목록</a> · <strong id="vocab-topic-title"></strong></p>
+        <nav class="study-tabs" aria-label="어휘 학습 방식" data-vi-label="Cách học từ vựng"><a href="#word-list-view" data-vi="Danh sách từ">어휘 목록</a><a href="#flashcards" data-vi="Thẻ từ vựng">플래시카드</a><a href="#quiz" data-vi="Bài kiểm tra">어휘 퀴즈</a></nav>
+        <section id="word-list-view" data-mode="word-list-view" aria-label="어휘 목록" data-vi-label="Danh sách từ">
+          <div class="filters">
+            <label><span data-vi="Tìm từ">단어 검색</span><input id="word-search" type="search" placeholder="한국어 또는 베트남어" data-vi-placeholder="Tiếng Hàn hoặc tiếng Việt" /></label>
+            <label><span data-vi="Cấp độ TOPIK">TOPIK 수준</span><select id="word-level"><option value="" data-vi="Tất cả">전체</option><option value="I">TOPIK I</option><option value="II">TOPIK II</option></select></label>
+            <label><span data-vi="Từ loại">품사</span><select id="word-pos"><option value="" data-vi="Tất cả">전체</option></select></label>
+            <label><span data-vi="Chủ đề">주제</span><select id="word-topic"><option value="" data-vi="Tất cả">전체</option></select></label>
+          </div>
+          <p class="result-count" id="word-count" aria-live="polite"></p>
+          <div id="word-list" class="word-list"></div>
+        </section>
+        <section id="flashcards" data-mode="flashcards" class="flash-workspace" aria-label="플래시카드" data-vi-label="Thẻ từ vựng">
+          <div class="flash-toolbar">
+            <label class="checkbox"><input type="checkbox" id="review-only" /><span data-vi="Chỉ từ cần ôn">복습이 필요한 단어만</span></label>
+            <button id="shuffle-cards" type="button" class="button button-secondary" data-vi="Xáo trộn">순서 섞기</button>
+          </div>
+          <label class="meter-label" for="flash-progress"><span data-vi="Tiến độ học tập">학습 진행률</span> <span id="flash-progress-text"></span></label>
+          <label id="card-batch-control" hidden><span data-vi="Lượt flashcard">플래시카드 세트</span><select id="card-batch"></select></label>
+          <progress id="flash-progress" max="100" value="0"></progress>
+          <div id="flash-content">
+            <p id="card-position" class="result-count" aria-live="polite"></p>
+            <button type="button" id="flip-card" class="flashcard" aria-pressed="false">
+              <span class="flashcard-inner">
+                <span class="flash-face flash-front">
+                  <strong id="flash-word" lang="ko"></strong><span class="flash-hint" data-vi="Bấm để xem nghĩa">눌러서 뜻 보기</span>
+                </span>
+                <span class="flash-face flash-back" aria-hidden="true">
+                  <strong id="flash-meaning" lang="vi"></strong>
+                  <span id="flash-example" lang="ko"></span><small id="flash-source"></small><span id="flash-translation" lang="vi"></span>
+                  <span class="flash-hint" data-vi="Bấm để xem từ">눌러서 단어 보기</span>
+                </span>
+              </span>
+            </button>
+            <div class="flash-actions">
+              <button id="previous-card" type="button" class="button button-secondary" data-vi="Từ trước">이전 단어</button>
+              <button id="flash-speak" class="button button-secondary sound-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-sound"/></svg><span data-vi="Nghe phát âm">발음 듣기</span></button>
+              <button id="flash-example-speak" type="button" class="button button-secondary" data-vi="Nghe câu ví dụ">예문 듣기</button>
+              <button id="next-card" type="button" class="button button-secondary" data-vi="Từ tiếp theo">다음 단어</button>
+            </div>
+            <div class="flash-actions">
+              <button id="mark-mastered" type="button" class="button button-primary" data-vi="Đã thuộc">암기 완료</button>
+              <button id="mark-review" type="button" class="button button-secondary" data-vi="Cần ôn">복습 필요</button>
+            </div>
+          </div>
+          <p id="flash-empty" hidden><span data-vi="Chưa có từ nào cần ôn.">복습할 단어가 없습니다.</span></p>
+          <p class="speech-message" aria-live="polite"></p>
+          <p id="flash-feedback" class="feedback" aria-live="polite"></p>
+        </section>
+        <section id="quiz" data-mode="quiz" class="quiz-workspace" aria-label="어휘 퀴즈" data-vi-label="Bài kiểm tra từ vựng">
+          <form id="quiz-setup" class="quiz-setup">
+            <label><span data-vi="Dạng câu hỏi">문제 유형</span><select id="quiz-direction"><option value="ko" data-vi="Từ tiếng Hàn sang tiếng Việt">한국어에서 베트남어로</option><option value="vi" data-vi="Từ tiếng Việt sang tiếng Hàn">베트남어에서 한국어로</option></select></label>
+            <label><span data-vi="Số câu hỏi">문제 수</span><select id="quiz-size"><option value="25" data-vi="25 câu">25문제</option><option value="10" data-vi="10 câu">10문제</option><option value="20" data-vi="20 câu">20문제</option></select></label>
+            <button type="submit" class="button button-primary" data-vi="Bắt đầu">퀴즈 시작</button>
+          </form>
+          <p id="quiz-setup-message" aria-live="polite"></p>
+          <div id="quiz-play" hidden>
+            <p id="quiz-position" class="result-count" aria-live="polite"></p>
+            <h2 id="quiz-prompt" tabindex="-1"></h2>
+            <div id="quiz-options" class="quiz-options"></div>
+            <p id="quiz-feedback" class="feedback" role="status"></p>
+            <button id="quiz-next" type="button" class="button button-primary" data-vi="Tiếp theo">다음</button>
+          </div>
+          <div id="quiz-results" hidden>
+            <h2 id="quiz-score" tabindex="-1"></h2>
+            <h3 data-vi="Ôn câu sai">오답 복습</h3>
+            <ul id="quiz-mistakes" class="mistake-list"></ul>
+            <p id="quiz-perfect" hidden><span data-vi="Bạn đã trả lời đúng tất cả các câu.">모든 문제를 맞혔어요.</span></p>
+            <div class="flash-actions">
+              <button id="quiz-reset" type="button" class="button button-primary" data-vi="Bài kiểm tra mới">새 퀴즈</button>
+              <a href="#flashcards" class="button button-secondary" data-vi="Ôn lại bằng thẻ từ">플래시카드에서 복습하기</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section data-page="topik" id="topik" class="wrap workspace" aria-labelledby="topik-title">
+        <h1 id="topik-title" data-vi="Lộ trình luyện thi TOPIK">TOPIK 학습 로드맵</h1>
+        <p data-vi="Hiện có từ vựng, luyện viết và thi thử TOPIK. Các mục khác đang được phát triển.">어휘, TOPIK 쓰기 및 모의고사를 이용할 수 있습니다. 다른 과정은 준비 중입니다.</p>
+        <div class="module-list">
+          <article class="module-row" id="grammar"><div><h3 data-vi="Ngữ pháp tiếng Hàn">한국어 문법</h3><p data-vi="Học ý nghĩa và cách dùng các cấu trúc ngữ pháp qua ví dụ và bài tập.">주요 문법의 뜻과 쓰임을 예문과 연습 문제로 익히는 과정입니다.</p></div><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></article>
+          <article class="module-row" id="reading"><div><h3 data-vi="Đọc TOPIK">TOPIK 읽기</h3><p data-vi="Luyện đọc và tìm thông tin chính theo từng dạng câu hỏi.">문제 유형별로 지문을 읽고 핵심 정보를 찾는 연습을 준비하고 있습니다.</p></div><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></article>
+          <article class="module-row" id="listening"><div><h3 data-vi="Nghe TOPIK">TOPIK 듣기</h3><p data-vi="Nghe hội thoại và thông báo, rồi luyện cách làm từng dạng câu.">대화와 안내 방송을 듣고 유형별 풀이 방법을 익히는 과정입니다.</p></div><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></article>
+          <article class="module-row" id="writing"><div><h3 data-vi="Luyện viết TOPIK">TOPIK 쓰기</h3><p data-vi="Học và luyện viết câu 51">51번 쓰기 학습 및 연습</p></div><a class="button button-primary" href="/writing.html" data-vi="Bắt đầu học">학습 시작</a></article>
+          <article class="module-row" id="past-papers"><div><h3 data-vi="Phân tích và giải đề TOPIK">TOPIK 기출문제 분석 및 해설</h3><p data-vi="Tìm hiểu mục đích ra đề và cách giải theo từng dạng.">기출문제의 출제 의도와 풀이를 유형별로 살펴봅니다.</p></div><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></article>
+          <article class="module-row" id="mock"><div><h3 data-vi="Thi thử TOPIK">모의고사</h3><p data-vi="Đề thi và bài luyện tập">기출문제와 연습 문제</p></div><a class="button button-primary" href="/exam.html" data-vi="Bắt đầu học">학습 시작</a></article>
+          <article class="module-row" id="feedback"><div><h3 data-vi="Phản hồi bài viết TOPIK bằng AI">AI 기반 TOPIK 쓰기 피드백</h3><p data-vi="Dự kiến hỗ trợ xem lại bài viết và gợi ý cách chỉnh sửa.">쓰기 답안을 점검하고 수정 방향을 제시하는 기능을 계획하고 있습니다.</p></div><span class="planned-label" data-vi="Sắp phát triển">개발 예정</span></article>
+        </div>
+        <a href="#vocabulary" class="button button-primary" data-vi="Bắt đầu học từ vựng">어휘 학습 시작하기</a>
+      </section>
+
+      <section data-page="progress" id="progress" class="wrap workspace" aria-labelledby="progress-title">
+        <h1 id="progress-title" data-vi="Tiến độ của tôi">나의 학습 현황</h1>
+        <p data-vi="Lịch sử học tập được lưu trên trình duyệt này.">학습 기록은 이 브라우저에 저장됩니다.</p>
+        <p id="storage-status" class="feedback" role="status"></p>
+        <dl class="progress-stats">
+          <div><dt data-vi="Tổng số từ">전체 어휘</dt><dd id="stat-total">0</dd></div>
+          <div><dt data-vi="Đã học">학습한 어휘</dt><dd id="stat-studied">0</dd></div>
+          <div><dt data-vi="Đã thuộc">암기 완료</dt><dd id="stat-mastered">0</dd></div>
+          <div><dt data-vi="Cần ôn">복습 필요</dt><dd id="stat-review">0</dd></div>
+        </dl>
+        <label class="meter-label" for="learning-progress"><span data-vi="Tiến độ học tập">학습 진행률</span> <span id="progress-text"></span></label>
+        <progress id="learning-progress" max="100" value="0"></progress>
+        <div class="progress-history">
+          <section><h2 data-vi="Điểm kiểm tra">퀴즈 점수</h2><ol id="score-history"></ol></section>
+          <section><h2 data-vi="Lịch sử học tập">학습 기록</h2><ol id="activity-history"></ol></section>
+        </div>
+        <a href="#flashcards" class="button button-primary" data-vi="Học bằng thẻ từ">플래시카드 학습하기</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-roof"/></svg></span><span data-vi="Học liệu HUONGIU">HUONGIU 학습실</span></a>
+        <div><a href="#about" data-vi="Giới thiệu">자기소개</a><a href="#topik" data-vi="Luyện thi TOPIK">TOPIK 학습</a><a href="#top" data-vi="Về đầu trang">맨 위로</a></div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
