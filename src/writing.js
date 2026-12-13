@@ -20,7 +20,28 @@ async function rpc(action,args={}){const {data,error}=await supabase.rpc('writin
 function msg(s){$('message').textContent=s}
 function run(fn){return async e=>{e?.preventDefault();if(busy)return;busy=true;try{await fn(e)}catch(err){msg(({INTERNAL_ONLY:'Nội dung đang kiểm duyệt nội bộ.',ANSWER_REQUIRED:'Vui lòng điền đủ đáp án.',RATE_LIMIT:'Vui lòng thử lại sau một phút.',ACCESS_REQUIRED:'Vui lòng nhập mã truy cập.',NETWORK_ERROR:'Không kết nối được. Vui lòng thử lại.'})[err.message]||err.message)}finally{busy=false}}}
 function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=run(fn);return b}
-async function catalog(){const data=await rpc('catalog');$('modules').replaceChildren(...data.map(m=>{const x=document.createElement('span');x.textContent=`${m.question_number} · ${m.title_ko} · ${m.access_mode}`;return x}))}
+async function catalog(){
+ const modules=$('modules');
+ // Render navigation even if the legacy W51 catalog is temporarily unavailable.
+ const make=(number,title,mode)=>{
+  const x=document.createElement(number===52?'a':'button');
+  x.className='writing-module';x.dataset.number=String(number);
+  x.textContent=`${number} · ${title}`;
+  if(number===52){x.href='/w52.html';}
+  else {x.type='button';if(number===51)x.onclick=()=>home();else x.disabled=true;}
+  return x;
+ };
+ const render=rows=>modules.replaceChildren(...rows.map(m=>make(Number(m.question_number),m.title_ko,m.access_mode)));
+ const fallback=[{question_number:51,title_ko:'실용문 완성'},{question_number:52,title_ko:'설명문 완성'}];
+ render(fallback);
+ const data=await rpc('catalog');
+ if(Array.isArray(data)){
+  const rows=data.filter(m=>Number(m.question_number)!==52);
+  if(!rows.some(m=>Number(m.question_number)===51))rows.push(fallback[0]);
+  rows.push(fallback[1]);rows.sort((a,b)=>Number(a.question_number)-Number(b.question_number));render(rows);
+ }
+ // Access to W52 is enforced by its existing server-side RPC, not by this link.
+}
 async function progress(){if(admin)return;const p=await rpc('progress');$('progress').textContent=`Đã luyện ${p.length} hoạt động · ${p.filter(x=>x.state.status==='correct').length} đúng`;return p}
 async function load(t,wrong=false){type=t;records.clear();$('practice').querySelector('.completion-report')?.remove();items=await rpc('list',{type:t});if(wrong){const p=await progress()||[];const ids=new Set(p.filter(x=>x.state.status!=='correct').map(x=>x.id));items=items.filter(x=>ids.has(x.id))}index=0;if(!items.length){$('practice').hidden=true;msg('Không có bài khả dụng.');return}await show();await progress()}
 async function show(){current=await rpc('question',{id:items[index].id,direction:direction()});$('practice').hidden=$('legacy-tools').hidden;$('position').textContent=`${names[type-1]} · ${index+1}/${items.length}${admin?' · '+({editorial_draft:'Bản nháp',needs_review:'Cần duyệt',approved:'Đã duyệt',published:'Đã phát hành',archived:'Lưu trữ'}[current.status]||current.status):''}`;$('prompt').textContent=current.prompt;$('practice').dataset.mode=current.mode;$('prev').disabled=index===0;$('next').disabled=index===items.length-1;$('reverse').parentElement.hidden=current.mode!=='flashcard';$('bar').style.width=`${(index+1)/items.length*100}%`; $('prompt').onclick=current.mode==='flashcard'?run(()=>!$('submit').disabled&&submit()):null;$('result').replaceChildren();$('fields').replaceChildren();$('ratings').hidden=true;$('review').hidden=!admin;$('submit').disabled=false;$('submit').textContent=current.mode==='flashcard'?'Lật thẻ':'Kiểm tra';if(current.hint){const p=document.createElement('p');p.textContent=current.hint;$('fields').append(p)}if(current.mode==='choice'){for(const option of current.options){const l=document.createElement('label');const i=document.createElement('input');i.type='radio';i.name='A';i.value=option;i.required=true;l.append(i,document.createTextNode(option));$('fields').append(l)}}else if(current.mode!=='flashcard'){for(const key of current.mode==='two_blank'?['A','B']:['A']){const i=document.createElement('textarea');i.name=key;i.placeholder=key==='A'?'Đáp án ㄱ':'Đáp án ㄴ';i.maxLength=1000;i.required=true;$('fields').append(i)}}}
