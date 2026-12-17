@@ -1,5 +1,6 @@
 import '@fontsource-variable/noto-sans-kr'
 import './exam.css'
+import './huongiu-ui.css'
 import { rich, setRich, richValue } from './rich-text.js'
 import { examAPI as api } from './exam-api.js'
 
@@ -15,6 +16,7 @@ let clock = null
 let deadline = null
 let busy = false
 let submitting = false
+let flagged = new Set()
 
 const el = (tag, text = '', cls = '') => {
   const n = document.createElement(tag)
@@ -137,50 +139,64 @@ async function catalog() {
   await leaveAttempt()
   screen.replaceChildren()
   message('Đang tải danh mục...')
-  const [data, types] = await Promise.all([
-    api.catalog(), api.listTypes()
-  ])
+  const [data, types] = await Promise.all([api.catalog(), api.listTypes()])
   message('')
-
-  const official = panel('01. 기출문제 – Đề thi chính thức')
-  const mock = panel('02. 모의고사 – Đề thi thử nội bộ')
-
-  for (const [category, parent] of [
-    ['official', official], ['mock', mock]
+  const skills = panel('Phòng thi TOPIK II')
+  skills.classList.add('hu-exam-skills')
+  const skillGrid = el('div', '', 'hu-skill-grid')
+  for (const [name, ko, icon, enabled, tone] of [
+    ['Nghe', '듣기', '♫', false, 'listen'],
+    ['Đọc', '읽기', '▤', true, 'read'],
+    ['Viết', '쓰기', '✎', false, 'write']
   ]) {
-    const collections = data.collections.filter(
-      c => c.category === category
-    )
-    if (!collections.length) {
-      parent.append(el('p', 'Chưa có bộ đề được mở.'))
-    }
-    for (const c of collections) {
-      parent.append(button(
-        `${title(c)} (${c.exam_count} đề)`,
-        () => listExams(c)
-      ))
-    }
+    const tile = button('', () => collections.scrollIntoView({block:'start'}), 'hu-skill '+tone)
+    tile.append(el('span', icon, 'hu-skill-icon'), el('strong', name+' · '+ko),
+      el('small', enabled ? 'Bắt đầu luyện thi' : 'Đang phát triển'))
+    tile.disabled = !enabled
+    skillGrid.append(tile)
   }
+  skills.append(skillGrid)
+  const collections = panel('Thư viện đề thi Đọc')
+  const items = data.collections.filter(c => ['official','mock'].includes(c.category))
+    .sort((a,b) => Number(b.category==='official')-Number(a.category==='official'))
+  if (!items.length) collections.append(el('p','Chưa có bộ đề được mở.'))
+  for (const c of items) {
+    const card = button('', () => {
+      if(c.category==='official') return officialModes(c, types.types)
+      return listExams(c)
+    }, 'hu-exam-collection')
+    card.append(el('span', c.category==='official'?'▤':'☷', 'hu-collection-icon'))
+    const copy=el('span','','hu-collection-copy')
+    copy.append(el('strong',title(c)),el('small',c.exam_count+' đề'+
+      (c.category==='official'?' · Thi theo kỳ hoặc luyện theo dạng':'')))
+    card.append(copy,el('span','›','hu-collection-chevron'))
+    collections.append(card)
+  }
+  // Keep the existing practice entry available even if no official collection is open.
+  if(!items.some(c=>c.category==='official') && types.types.length) {
+    collections.append(button('Luyện theo dạng bài',()=>listTypes(types.types)))
+  }
+}
 
-  const practice = el('div', '', 'panel')
-  official.append(practice)
-  practice.append(el('h3',
-    '유형별 연습 – Luyện đề theo dạng'))
-  if (!types.types.length) {
-    practice.append(el('p', 'Chưa có dạng bài được mở.'))
-  }
-  const grid = el('div', '', 'grid')
+function officialModes(collection, types) {
+  screen.replaceChildren()
+  screen.append(button('← Thư viện đề thi',catalog))
+  const p=panel(title(collection))
+  p.append(button('▤  Thi theo kỳ · Full đề',()=>listExams(collection),'hu-exam-mode'),
+    button('☷  Luyện theo dạng bài',()=>listTypes(types,collection),'hu-exam-mode'))
+}
+function listTypes(types, collection) {
+  screen.replaceChildren()
+  screen.append(button('← Quay lại',()=>collection?officialModes(collection,types):catalog()))
+  const practice=panel('Luyện đề theo dạng')
+  if(!types.length) practice.append(el('p','Chưa có dạng bài được mở.'))
+  const grid=el('div','','grid')
   practice.append(grid)
-
-  for (const t of types.types) {
-    const p = panel(title(t), grid)
-    p.append(el('p',
-      `Câu ${t.first_question}–${t.last_question} · ${t.question_count} câu`
-    ))
-    if (t.strategy_vi) p.append(rich('p', t.strategy_vi))
-    p.append(button('Luyện tập · 연습 시작', async () => {
-      await start('practice', t.id)
-    }))
+  for(const t of types){
+    const p=panel(title(t),grid)
+    p.append(el('p',`Câu ${t.first_question}–${t.last_question} · ${t.question_count} câu`))
+    if(t.strategy_vi)p.append(rich('p',t.strategy_vi))
+    p.append(button('Luyện tập',()=>start('practice',t.id)))
   }
 }
 
@@ -222,6 +238,7 @@ async function loadAttempt(id) {
     return
   }
   attempt = data
+  flagged = new Set()
   index = 0
   answers = new Map(data.questions.map(
     q => [q.question_id, q.selected_option]
@@ -269,7 +286,24 @@ function choose(id, value) {
   saveTimer = setTimeout(() => {
     flush().catch(error)
   }, 600)
-  renderQuestion()
+  // Update selections in place so that loaded question images and scroll are preserved.
+  screen.querySelectorAll('.option').forEach((b,i)=>{
+    b.classList.toggle('selected',value===i+1)
+    b.setAttribute('aria-pressed',String(value===i+1))
+  })
+  updateLiveSummary()
+}
+function updateLiveSummary(){
+  const total=attempt.questions.length
+  const done=[...answers.values()].filter(v=>v!=null).length
+  const label=$('hu-live-count')
+  if(label)label.textContent=`Đã trả lời ${done}/${total} câu`
+  const meter=$('hu-live-progress')
+  if(meter){meter.max=total;meter.value=done}
+  screen.querySelectorAll('.exam-toolbar .numbers button').forEach((b,i)=>{
+    b.classList.toggle('selected',answers.get(attempt.questions[i].question_id)!=null)
+    b.classList.toggle('hu-flagged',flagged.has(attempt.questions[i].question_id))
+  })
 }
 
 async function flush() {
@@ -337,22 +371,25 @@ function renderQuestion() {
   bar.append(timer)
   const answered = [...answers.values()]
     .filter(v => v != null).length
-  bar.append(el('p',
-    `Đã trả lời ${answered}/${attempt.questions.length} câu`
-  ))
+  const count=el('p',`Đã trả lời ${answered}/${attempt.questions.length} câu`)
+  count.id='hu-live-count'
+  const track=el('progress')
+  track.id='hu-live-progress';track.max=attempt.questions.length;track.value=answered
+  track.setAttribute('aria-label','Tiến độ làm bài')
+  bar.append(count,track)
   const numbers = el('div', '', 'numbers')
   attempt.questions.forEach((item, i) => {
     const b = button(String(i + 1), () => {
       index = i
       renderQuestion()
       if (window.matchMedia('(max-width: 768px)').matches) {
-        screen.querySelector('.exam-toolbar')
-          ?.scrollIntoView({ block: 'start' })
+        screen.scrollIntoView({ block: 'start' })
       }
     }, answers.get(item.question_id) != null
       ? 'selected' : '')
     b.setAttribute('aria-current',
       i === index ? 'true' : 'false')
+    b.classList.toggle('hu-flagged',flagged.has(item.question_id))
     numbers.append(b)
   })
   const toggle = button(
@@ -375,6 +412,19 @@ function renderQuestion() {
   const p = panel(
     `Câu ${index + 1} · 문항 ${q.question_number}`
   )
+  const flag=button('',()=>{
+    if(flagged.has(q.question_id))flagged.delete(q.question_id)
+    else flagged.add(q.question_id)
+    updateFlag()
+    updateLiveSummary()
+  },'hu-flag')
+  function updateFlag(){
+    const active=flagged.has(q.question_id)
+    flag.textContent=active?'⚑ Đã đánh dấu':'⚐ Đánh dấu xem lại'
+    flag.setAttribute('aria-pressed',String(active))
+  }
+  updateFlag()
+  p.append(flag)
   if (q.exam_number) {
     p.append(el('p', `TOPIK ${q.exam_number}회`))
   }
@@ -415,13 +465,12 @@ function renderQuestion() {
   clear.disabled = expired() || submitting
   p.append(clear)
 
-  const actions = el('div', '', 'actions')
+  const actions = el('div', '', 'actions exam-live-actions')
   const prev = button('Câu trước · 이전', () => {
     index--
     renderQuestion()
     if (window.matchMedia('(max-width: 768px)').matches) {
-      screen.querySelector('.exam-toolbar')
-        ?.scrollIntoView({ block: 'start' })
+      screen.scrollIntoView({ block: 'start' })
     }
   })
   prev.disabled = index === 0
@@ -429,21 +478,27 @@ function renderQuestion() {
     index++
     renderQuestion()
     if (window.matchMedia('(max-width: 768px)').matches) {
-      screen.querySelector('.exam-toolbar')
-        ?.scrollIntoView({ block: 'start' })
+      screen.scrollIntoView({ block: 'start' })
     }
   })
   next.disabled = index === attempt.questions.length - 1
   actions.append(prev, next,
-    button('Lưu bài · 저장', flush),
-    button('Nộp bài · 제출', submitAttempt))
+    button('Lưu bài', flush),
+    button('Nộp bài', submitAttempt,'hu-submit'))
   p.append(actions)
   tick()
 }
 
 async function submitAttempt() {
   if (!attempt || submitting) return
-  if (!confirm('Bạn chắc chắn muốn nộp bài?')) return
+  const missing=attempt.questions.map((q,i)=>answers.get(q.question_id)==null?i+1:null).filter(v=>v!=null)
+  const summary=`Đã trả lời ${attempt.questions.length-missing.length}/${attempt.questions.length} câu.
+`+
+    (missing.length?`Chưa trả lời: ${missing.join(', ')}.
+`:'')+
+    `Đánh dấu xem lại: ${flagged.size} câu.
+Bạn chắc chắn muốn nộp bài?`
+  if (!confirm(summary)) return
   submitting = true
   const id = attempt.attempt_id
   clearTimeout(saveTimer)
@@ -468,65 +523,109 @@ async function submitAttempt() {
 
 async function review(id) {
   await leaveAttempt()
-  const [data, paper] = await Promise.all([
-    api.review(id), api.getAttempt(id)
-  ])
+  const [data, paper] = await Promise.all([api.review(id), api.getAttempt(id)])
   screen.replaceChildren()
-  screen.append(button('Về lịch sử · 학습 기록', () => history()))
-  const result = panel('Kết quả · 시험 결과')
-  result.append(el('h3', `${data.score}/${data.max_score} điểm`))
-  result.append(el('p',
-    `Đúng ${data.correct_count}/${data.total_questions} câu`
-  ))
-  for (const r of data.review) {
-    const q = paper.questions.find(
-      q => q.question_id === r.question_id
-    )
-    const p = panel(`Câu ${r.display_order} · ${r.is_correct ? 'Đúng' : 'Sai hoặc bỏ trống'}`)
-    if (q) {
-      const g = paper.groups.find(
-        g => g.group_id === q.group_id
-      )
-      if (g?.instruction_ko)
-        p.append(rich('p', g.instruction_ko))
-      if (g?.passage_ko)
-        p.append(rich('p', g.passage_ko, 'passage'))
-      if (g?.has_media)
-        media(p, id, 'group', g.group_id)
-      p.append(rich('p', q.instruction_ko || ''))
-      p.append(rich('p', q.content_ko || '', 'question-text'))
-      if (q.has_media)
-        media(p, id, 'question', q.question_id)
-      for (let n = 1; n <= 4; n++) {
-        const option = rich('div', '',
-          n === r.correct_option ? 'correct' : '')
-        setRich(option, q['option_'+n] || '',
-          `${['①','②','③','④'][n-1]} `)
+  screen.append(button('← Lịch sử làm bài', () => history()))
+  const rows=data.review.slice()
+  const state=r=>r.selected_option==null?'blank':r.is_correct?'correct':'wrong'
+  const counts={all:rows.length,correct:0,wrong:0,blank:0}
+  for(const r of rows)counts[state(r)]++
+  const result=panel('Kết quả bài thi')
+  result.classList.add('hu-review-result')
+  result.append(el('strong',`${data.score}/${data.max_score} điểm`,'hu-result-score'))
+  const stats=el('div','','hu-result-stats')
+  for(const [key,label] of [['correct','Câu đúng'],['wrong','Câu sai'],['blank','Bỏ trống']]){
+    const box=el('div','','hu-stat '+key)
+    box.append(el('strong',counts[key]),el('small',label))
+    stats.append(box)
+  }
+  result.append(stats)
+  const shortcuts=el('div','','hu-result-actions')
+  shortcuts.append(button(`Chữa ${counts.wrong} câu sai`,()=>setFilter('wrong',true),'hu-review-wrong'),
+    button('Xem toàn bộ câu',()=>setFilter('all',true)))
+  shortcuts.firstChild.disabled=!counts.wrong
+  result.append(shortcuts)
+  const menu=panel('Chữa đề')
+  menu.classList.add('hu-review-menu')
+  const tabs=el('div','','hu-review-filters')
+  menu.append(tabs)
+  const selector=el('details','','hu-review-selector')
+  selector.open=true
+  selector.append(el('summary','Chọn câu muốn xem'))
+  const numbers=el('div','','hu-review-numbers')
+  selector.append(numbers)
+  menu.append(selector)
+  const content=el('div','','hu-review-content')
+  screen.append(content)
+  let filter='all', current=0
+  const filtered=()=>rows.filter(r=>filter==='all'||state(r)===filter)
+  const labels={all:'Tất cả',wrong:'Câu sai',correct:'Câu đúng',blank:'Bỏ trống'}
+  function setFilter(value,scroll=false){
+    filter=value;current=0;draw()
+    if(scroll)menu.scrollIntoView({block:'start'})
+  }
+  function go(i){
+    current=i;draw()
+    content.scrollIntoView({block:'start'})
+  }
+  function draw(){
+    const subset=filtered()
+    tabs.replaceChildren()
+    for(const key of ['all','wrong','correct','blank']){
+      const b=button(`${labels[key]} (${counts[key]})`,()=>setFilter(key),'hu-filter '+key)
+      b.setAttribute('aria-pressed',String(filter===key))
+      tabs.append(b)
+    }
+    numbers.replaceChildren()
+    subset.forEach((r,i)=>{
+      const b=button(String(r.display_order),()=>go(i),'hu-review-number '+state(r))
+      b.setAttribute('aria-current',String(i===current))
+      b.setAttribute('aria-label',`Câu ${r.display_order} · ${labels[state(r)]}`)
+      numbers.append(b)
+    })
+    content.replaceChildren()
+    if(!subset.length){content.append(el('p','Không có câu trong nhóm này.'));return}
+    const r=subset[current]
+    const q=paper.questions.find(q=>q.question_id===r.question_id)
+    const p=panel(`Câu ${r.display_order} · ${labels[state(r)]}`,content)
+    if(q){
+      const g=paper.groups.find(g=>g.group_id===q.group_id)
+      if(g?.instruction_ko)p.append(rich('p',g.instruction_ko))
+      if(g?.passage_ko)p.append(rich('div',g.passage_ko,'passage'))
+      if(g?.has_media)media(p,id,'group',g.group_id)
+      p.append(rich('p',q.instruction_ko||''))
+      p.append(rich('p',q.content_ko||'','question-text'))
+      if(q.has_media)media(p,id,'question',q.question_id)
+      for(let n=1;n<=4;n++){
+        const cls='hu-review-option '+(n===r.correct_option?'correct':n===r.selected_option?'wrong':'')
+        const option=rich('div','',cls)
+        setRich(option,q['option_'+n]||'',`${['①','②','③','④'][n-1]} `)
+        if(n===r.correct_option)option.append(el('small','✓ Đáp án đúng'))
+        if(n===r.selected_option)option.append(el('small','Bạn đã chọn'))
         p.append(option)
       }
     }
-    p.append(el('p',
-      `Bạn chọn: ${r.selected_option ?? 'Bỏ trống'} · Đáp án: ${r.correct_option}`
-    ))
-    for (const [key, label] of [
-      ['translation_vi', 'Dịch nghĩa'],
-      ['explanation_vi', 'Giải thích'],
-      ['vocabulary', 'Từ vựng'],
-      ['grammar', 'Ngữ pháp'],
-      ['option_analysis', 'Phân tích phương án'],
-      ['exam_tip', 'Mẹo làm bài']
-    ]) {
-      if (r[key]) {
-        p.append(el('h3', label))
-        p.append(richValue(
-          r[key],
-          key === 'explanation_vi'
-            ? 'question-text legacy-explanation'
-            : 'question-text'
-        ))
-      }
+    p.append(el('p',`Bạn chọn: ${r.selected_option??'Bỏ trống'} · Đáp án: ${r.correct_option}`,'hu-review-answer'))
+    for(const [key,label] of [
+      ['explanation_vi','Giải thích'],['translation_vi','Dịch nghĩa'],['vocabulary','Từ vựng'],
+      ['grammar','Ngữ pháp'],['option_analysis','Phân tích phương án'],['exam_tip','Mẹo làm bài']
+    ]){
+      if(!r[key])continue
+      const detail=el('details','','hu-review-detail')
+      detail.open=key==='explanation_vi'
+      detail.append(el('summary',label),richValue(r[key],key==='explanation_vi'?'question-text legacy-explanation':'question-text'))
+      p.append(detail)
     }
+    const nav=el('div','','hu-review-nav')
+    const prev=button('← Trước',()=>go(current-1))
+    const next=button('Tiếp →',()=>go(current+1))
+    prev.disabled=current===0
+    next.disabled=current===subset.length-1
+    nav.append(prev,el('span',`${current+1}/${subset.length}`),next)
+    content.append(nav)
+    if(subset.length>1)content.append(button('↑ Chọn câu khác',()=>menu.scrollIntoView({block:'start'}),'hu-review-jump'))
   }
+  draw()
 }
 
 async function history(offset = 0) {

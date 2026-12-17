@@ -1,3 +1,4 @@
+import './huongiu-ui.css'
 import {
   checkAccess,
   renderAccessGate

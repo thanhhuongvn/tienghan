@@ -1,6 +1,7 @@
 import '@fontsource-variable/noto-sans-kr'
 import './style.css'
 import './vocabulary-engine/library.css'
+import './huongiu-ui.css'
 import { mountLibrary } from './vocabulary-engine/library.js'
 import { makeQuiz, normalizeSearch, shuffle, vocabulary } from './vocabulary.js'
 import reading from './data/topik-reading.json'

@@ -1,5 +1,6 @@
 import {openFoundation,closeFoundation} from './w51-foundation.js'
 import './writing.css'
+import './huongiu-ui.css'
 import {supabase} from './supabase-client.js'
 import {getExamSession,activateExamCode} from './exam-api.js'
 function report(host,title,total,records,flash=false){

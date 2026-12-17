@@ -260,3 +260,78 @@ img {
     overflow-wrap: anywhere;
   }
 }
+
+/* HUONGIU 2.0: mobile-first assessment and review. */
+body:has(.exam-wrap){--hu-paper:#f7faf6;--hu-pink:#e2eee5;--hu-berry:#3d7158;--hu-border:#d5e3d9}
+.exam-wrap .exam-hero{background:linear-gradient(120deg,#e1eee4,#faf3e8)!important;color:#3d7158;padding:24px}
+.exam-header a{font-weight:650;text-decoration:none;color:#3d7158}
+.exam-wrap h2,.exam-wrap h3{color:#365e48;line-height:1.4}
+#screen .hu-skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#screen .hu-skill{display:flex;flex-direction:column;gap:4px;text-align:center;align-items:center;padding:12px 6px;background:#fff;border-radius:16px;min-width:0}
+#screen .hu-skill-icon,.hu-collection-icon{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:12px;font-size:24px;background:#e2eee5;color:#3d7158}
+#screen .hu-skill.listen .hu-skill-icon{background:#f9e3d7;color:#a66b50}
+#screen .hu-skill.read .hu-skill-icon{background:#e1ecf9;color:#4e78b0}
+#screen .hu-skill.write .hu-skill-icon{background:#ede3f8;color:#8055aa}
+#screen .hu-skill small{font-size:.75rem;line-height:1.3}
+#screen .hu-skill:disabled{opacity:.7}
+#screen .hu-exam-collection{display:flex;align-items:center;text-align:left;gap:12px;width:100%;margin:10px 0;border:1px solid #dce6dd;border-radius:16px;background:#fff;padding:14px}
+.hu-collection-copy{display:grid;gap:4px;flex:1;min-width:0;overflow-wrap:anywhere}
+.hu-collection-copy small{color:#6a766b}
+.hu-collection-chevron{font-size:24px;color:#517c64}
+#screen .hu-exam-mode{width:100%;display:block;text-align:left;background:#f1f7f2;margin:10px 0;padding:14px;border-radius:14px}
+#screen:has(.exam-live-actions) .exam-toolbar{position:sticky;top:0;z-index:4;background:#fff}
+body:has(.exam-live-actions) .exam-hero,body:has(.exam-live-actions) #navigation{display:none}
+#screen:has(.exam-live-actions) .exam-toolbar>p{margin:0}
+#timer{font-size:1.2rem;font-variant-numeric:tabular-nums;color:#376e52}
+#hu-live-progress{height:7px;width:100%;accent-color:#6c9d7c;display:block;margin:5px 0}
+#screen .exam-toolbar .numbers{display:none}
+#screen .exam-toolbar.numbers-open .numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));max-height:32vh;overflow-y:auto;margin:8px 0 0}
+#screen .mobile-number-toggle{display:block;width:100%;min-height:44px;background:#f4f8f5}
+#screen .numbers .selected{background:#dceee0;color:#365e48;border-color:#a5c3ad}
+#screen .numbers button[aria-current=true]{outline:2px solid #3d7158;outline-offset:-2px}
+#screen .numbers .hu-flagged{box-shadow:inset 0 -4px #d7aa57}
+#screen .option.selected{background:#e0eee4!important;border-color:#6a9b7c!important}
+#screen .hu-flag{background:#f9f5eb;font-size:.86rem}
+#screen .hu-flag[aria-pressed=true]{background:#f8e4be;border-color:#c99a49}
+#screen .hu-submit,#screen .hu-result-actions button:last-child{background:#3d7158;color:#fff;border-color:#3d7158}
+#screen .hu-review-result{background:#eef6ef}
+.hu-result-score{display:block;text-align:center;font-size:clamp(1.8rem,6vw,2.6rem);color:#3d7158}
+.hu-result-stats,.hu-result-actions,.hu-review-filters{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
+.hu-result-actions,.hu-review-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hu-stat{padding:10px;border-radius:12px;text-align:center;display:grid;gap:2px}
+.hu-stat strong{font-size:1.5rem}
+.hu-stat.correct,.hu-review-number.correct,.hu-filter.correct[aria-pressed=true]{background:#e0eee3;color:#3c714d}
+.hu-stat.wrong,.hu-review-number.wrong,.hu-filter.wrong[aria-pressed=true],#screen .hu-review-wrong{background:#f9e0e0;color:#a34646}
+.hu-stat.blank,.hu-review-number.blank,.hu-filter.blank[aria-pressed=true]{background:#eeeae4;color:#766d64}
+.hu-filter.all[aria-pressed=true]{background:#e3eee7;color:#3d7158}
+.hu-filter[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-2px}
+.hu-review-menu button,.hu-result-actions button{min-width:0;padding:10px 6px;font-size:.9rem}
+.hu-review-selector summary,.hu-review-detail summary{cursor:pointer;font-weight:650;padding:10px 6px;min-height:44px;color:#365e48}
+.hu-review-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:6px;padding:6px 0;max-height:33vh;overflow-y:auto}
+.hu-review-numbers button{min-height:44px;padding:4px}
+.hu-review-number[aria-current=true]{background:#3d7158!important;color:white!important;outline:2px solid #244d37;outline-offset:-2px}
+.hu-review-content{scroll-margin-top:12px}
+.hu-review-option{padding:12px;margin:8px 0;border:1px solid #e3e4de;border-radius:12px;background:#fff}
+.hu-review-option.correct{background:#e1f0e3;border-color:#9ac3a3;color:#386647}
+.hu-review-option.wrong{background:#f9e0e0;border-color:#e2b2b2;color:#a34646}
+.hu-review-option small{display:block;font-size:.8rem;font-weight:650}
+.hu-review-answer{font-weight:650}
+.hu-review-detail{border:1px solid #dce8dd;background:#f8fbf8;border-radius:12px;padding:4px 10px;margin:10px 0;overflow-x:auto}
+.hu-review-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;background:#fff;border:1px solid #dce6dd;padding:8px;border-radius:14px;position:sticky;bottom:0;z-index:3}
+.hu-review-nav span{font-size:.85rem}
+.hu-review-jump{margin:10px 0;width:100%}
+@media(max-width:768px){
+  body:has(.exam-live-actions) .exam-wrap{padding-bottom:114px;margin-bottom:0}
+  #screen .exam-live-actions{position:fixed;bottom:0;left:0;right:0;z-index:5;margin:0;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -5px 22px #294b3720;border-top:1px solid #dce6dd}
+  #screen .exam-live-actions button{min-height:44px}
+  #screen .exam-toolbar{padding:8px}
+  #screen .exam-toolbar .numbers{grid-template-columns:repeat(5,minmax(0,1fr))}
+  #screen .hu-review-numbers{grid-template-columns:repeat(6,minmax(0,1fr))}
+  #screen .hu-review-numbers button{min-width:0}
+  #screen .hu-skill-grid{gap:6px}
+  #screen .hu-skill{font-size:.9rem}
+  #screen .hu-exam-collection{padding:12px;gap:9px}
+  .hu-review-nav{bottom:0;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+  .hu-review-menu,.hu-review-result{scroll-margin-top:8px}
+}
+@media(max-width:360px){#screen .hu-review-numbers{grid-template-columns:repeat(5,minmax(0,1fr))}}
