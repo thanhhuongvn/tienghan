@@ -1,4 +1,4 @@
-
+import './content-protection.js'
 const SUPABASE_URL =
   (import.meta.env.DEV
     ? '/exam-backend'
