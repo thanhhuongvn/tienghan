@@ -1,9 +1,12 @@
 import '@fontsource-variable/noto-sans-kr'
 import './listening.css'
 import { supabase } from './supabase-client.js'
+import { getExamSession, activateExamCode } from './exam-api.js'
+import './content-protection.js'
 const $=id=>document.getElementById(id), root=$('listen-screen'), notice=$('listen-notice'), player=$('listen-player')
+let isAdmin=false;
 const bucket='huongiu-listening-private'
-const labels={INTERNAL_ONLY:'Chỉ Admin được kiểm thử nội bộ.',TIME_EXPIRED:'Hết thời gian. Chỉ chấm đáp án đã lưu.',RUN_NOT_FOUND:'Không tìm thấy lượt thi.',SUBMIT_REQUIRED:'Cần nộp bài trước khi xem đáp án.',ALREADY_SUBMITTED:'Bài đã được nộp.',PRACTICE_ONLY:'Chỉ có thể xem phụ đề khi luyện tập.',INVALID_MODE:'Chế độ học không hợp lệ.'}
+const labels={INTERNAL_ONLY:'Phần nghe chưa mở cho học viên.',ACCESS_REQUIRED:'Nhập mã truy cập TOPIK hợp lệ.',INVALID_SESSION:'Mã hoặc phiên đăng nhập đã hết hạn.',RATE_LIMIT:'Thao tác quá nhanh. Vui lòng đợi một phút.',ADMIN_REQUIRED:'Chỉ Admin được kiểm định audio.',TIME_EXPIRED:'Hết thời gian. Chỉ chấm đáp án đã lưu.',RUN_NOT_FOUND:'Không tìm thấy lượt thi.',SUBMIT_REQUIRED:'Cần nộp bài trước khi xem đáp án.',ALREADY_SUBMITTED:'Bài đã được nộp.',PRACTICE_ONLY:'Chỉ có thể xem phụ đề khi luyện tập.',INVALID_MODE:'Chế độ học không hợp lệ.'}
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text??'';if(cls)n.className=cls;return n}
 const add=(p,tag,text,cls)=>{const n=el(tag,text,cls);p.append(n);return n}
 let catalog=null,run=null,index=0,answers={},dirty={},clock=null,clockOffset=0,actionBusy=false,saveChain=Promise.resolve(),saveTimer=null,reviewFilter='all',reviewRows=[],mediaCache=new Map(),audio=null,audioAsset=null,audioEpoch=0,clipEnd=null,mediaMode='',audioReady=false,screenEpoch=0,activeClipId=null,qcExam=null,qcFilter="pending"
@@ -13,17 +16,28 @@ function fail(e){message(labels[e.message]||e.message||'Không thể kết nối
 function button(p,text,fn,cls=''){const b=add(p,'button',text,cls);b.type='button';b.onclick=async()=>{if(actionBusy)return;actionBusy=true;b.disabled=true;message('');try{await fn()}catch(e){fail(e)}finally{actionBusy=false;if(b.isConnected)b.disabled=false}};return b}
 function tile(p,title,sub,fn){const b=button(p,'',fn,'listen-tile');add(b,'strong',title);add(b,'small',sub);return b}
 function panel(title){const p=add(root,'section','','listen-panel');if(title)add(p,'h2',title);return p}
-async function rpc(action,args={}){const {data,error}=await supabase.rpc('huongiu_listening_l36',{p_action:action,p_args:args});if(error)throw Error(error.message);return data}
-async function media(path){if(!path||!/^((listening\/\d+\.mp3)|(images\/listening\/\d+-\d+\.(png|jpg|jpeg|webp)))$/i.test(path))throw Error('Đường dẫn media không hợp lệ.');const saved=mediaCache.get(path);if(saved&&saved.until>Date.now())return saved.url;const {data,error}=await supabase.storage.from(bucket).createSignedUrl(path,7200);if(error)throw Error('Không tải được audio/hình. Kiểm tra Storage: '+error.message);mediaCache.set(path,{url:data.signedUrl,until:Date.now()+6900000});return data.signedUrl}
+async function rpc(action,args={}){const {data,error}=await supabase.rpc('huongiu_listening_l42',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
+async function media(path){if(!path||!/^((listening\/\d+\.mp3)|(images\/listening\/\d+-\d+\.(png|jpg|jpeg|webp)))$/i.test(path))throw Error('Đường dẫn media không hợp lệ.');const saved=mediaCache.get(path);if(saved&&saved.until>Date.now())return saved.url;let url,ttl;
+ if(isAdmin){const {data,error}=await supabase.storage.from(bucket).createSignedUrl(path,7200);if(error)throw Error('Không tải được audio/hình.');url=data.signedUrl;ttl=7200}
+ else{const token=getExamSession();if(!token)throw Error('ACCESS_REQUIRED');const res=await fetch(import.meta.env.VITE_SUPABASE_URL+'/functions/v1/topik-listening-media',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,path}),cache:'no-store'});const result=await res.json();if(!res.ok||!result.url)throw Error(result.error||'Không tải được audio/hình.');url=result.url;ttl=result.expires_in}
+ mediaCache.set(path,{url,until:Date.now()+Math.max(60,ttl-300)*1000});return url}
 function stopClock(){clearInterval(clock);clock=null}
 function stopAudio(){resetClip();audioEpoch++;if(audio){audio.pause();audio.removeAttribute('src');audio.load()}audio=null;audioAsset=null;clipEnd=null;mediaMode='';audioReady=false;activeClipId=null;player.replaceChildren();player.hidden=true}
 function clear({keepAudio=false}={}){screenEpoch++;root.replaceChildren();stopClock();if(!keepAudio)stopAudio()}
-function lock(){clearTimeout(saveTimer);saveTimer=null;stopClock();stopAudio();root.replaceChildren();root.hidden=true;$('listen-nav').hidden=true;$('listen-access').hidden=false;run=null;answers={};dirty={};catalog=null;mediaCache.clear();bilingualCache.clear()}
-async function connect(){lock();const {data,error}=await supabase.rpc('huongiu_listening_admin_v1');if(error)throw Error(error.message);if(data!==true)throw Error('INTERNAL_ONLY');catalog=await rpc('catalog');$('listen-access').hidden=true;$('listen-nav').hidden=false;root.hidden=false;await home()}
+function lock(){isAdmin=false;clearTimeout(saveTimer);saveTimer=null;stopClock();stopAudio();root.replaceChildren();root.hidden=true;$('listen-nav').hidden=true;$('listen-access').hidden=false;run=null;answers={};dirty={};catalog=null;mediaCache.clear();bilingualCache.clear()}
+async function connect(){lock();isAdmin=false;const who=await rpc('whoami');isAdmin=who.admin===true;$('listen-qc').hidden=!isAdmin;catalog=await rpc('catalog');$('listen-access').hidden=true;$('listen-nav').hidden=false;root.hidden=false;await home()}
+function mountMemberGate(){
+ const gate=$('listen-access');if(!gate||$('listen-member-form'))return;
+ for(const p of gate.querySelectorAll('p'))if(/nội bộ|admin/i.test(p.textContent))p.textContent='Dùng mã truy cập TOPIK đã được cấp để vào học.';
+ const form=add(gate,'form');form.id='listen-member-form';form.style.display='grid';form.style.gap='8px';form.style.marginTop='12px';
+ const label=add(form,'label','Mã truy cập TOPIK');const input=add(label,'input');input.type='password';input.autocomplete='off';input.required=true;input.style.display='block';input.style.width='100%';
+ const submit=add(form,'button','Vào học');submit.type='submit';
+ form.onsubmit=async e=>{e.preventDefault();if(actionBusy)return;actionBusy=true;submit.disabled=true;try{await activateExamCode(input.value);input.value='';await connect()}catch(err){fail(err)}finally{submit.disabled=false;actionBusy=false}};
+}
 function back(p,fn=home){button(p,'‹ Quay lại',fn)}
 async function leave(){bilingualCache.clear();clearTimeout(saveTimer);saveTimer=null;if(run&&!run.submitted_at&&Object.keys(dirty).length)await flush();run=null;dirty={};autoNext=false;autoPlayNext=false}
 let activeCollection=null;
-async function home(){await leave();clear();catalog=await rpc('catalog');const p=panel('Thư viện đề Nghe');const g=add(p,'div','','listen-grid listen-tiles-mode');for(const c of catalog.collections){tile(g,c.title_vi,c.exam_count+' đề · 3 chế độ học',()=>collection(c.id))}if(!catalog.collections.length)add(p,'p','Chưa có bộ đề được mở.');add(p,'p','Audio đã xác minh lời nói: '+catalog.qc_verified+' nhóm. Bản nội bộ chưa phát hành.','listen-muted')}
+async function home(){await leave();clear();catalog=await rpc('catalog');const p=panel('Thư viện đề Nghe');const g=add(p,'div','','listen-grid listen-tiles-mode');for(const c of catalog.collections){tile(g,c.title_vi,c.exam_count+' đề · 3 chế độ học',()=>collection(c.id))}if(!catalog.collections.length)add(p,'p','Chưa có bộ đề được mở.');if(isAdmin)add(p,'p','Audio đã xác minh lời nói: '+catalog.qc_verified+' nhóm.','listen-muted')}
 function collection(id){activeCollection=id;clear();back(root);const c=catalog.collections.find(x=>x.id===id);const p=panel(c.title_vi);const g=add(p,'div','','listen-grid listen-tiles-mode');tile(g,'Thi thử thực chiến 50 câu','Nghe liên tục · tính giờ · chấm điểm',()=>exams('exam'));tile(g,'Luyện nghe linh hoạt 50 câu','Nghe lại · tốc độ · song ngữ',()=>exams('practice_exam'));tile(g,'Luyện nghe theo dạng',currentTypes().length+' dạng · nghe lại · tốc độ · song ngữ',()=>types())}
 const currentExams=()=>catalog.exams.filter(x=>x.collection_id===activeCollection)
 const currentTypes=()=>catalog.types.filter(x=>x.collection_id===activeCollection)
@@ -207,8 +221,7 @@ async function bilingual(q){
  if(!run||(!run.submitted_at&&!['practice','practice_exam'].includes(run.mode)))throw Error('PRACTICE_ONLY');
  const key=run.id+'|'+q.id;
  if(bilingualCache.has(key))return bilingualCache.get(key);
- const {data,error}=await supabase.rpc('huongiu_listening_l41',{p_id:run.id,p_question_id:q.id});
- if(error)throw Error(error.message);
+ const data=await rpc('bilingual',{id:run.id,question_id:q.id});
  if(!data||data.question_id!==q.id||data.group_id!==q.audio_group.id)throw Error('Bản dịch không khớp câu hỏi.');
  bilingualCache.set(key,data);return data;
 }
@@ -276,4 +289,4 @@ function on(id,fn){$(id).onclick=async()=>{if(actionBusy)return;actionBusy=true;
 on('listen-retry',connect);on('listen-catalog',home);on('listen-history',history);on('listen-qc',qc)
 supabase.auth.onAuthStateChange(event=>{if(event==='SIGNED_OUT')lock()})
 window.addEventListener('beforeunload',e=>{if(Object.keys(dirty).length){e.preventDefault();e.returnValue=''}})
-connect().catch(fail)
+mountMemberGate();connect().catch(fail)
