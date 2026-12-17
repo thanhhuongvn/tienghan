@@ -155,11 +155,18 @@ async function catalog() {
     tile.disabled = !enabled
     skillGrid.append(tile)
     if(tone==='listen'){
-      // Admin-only internal link. Fail closed if Supabase is not connected.
+      // Admin or enabled Listening members; exam catalog already validates the TOPIK code.
+      tile.querySelector('small').textContent='Đang kiểm tra quyền…'
       import('./supabase-client.js').then(async ({supabase})=>{
-        const {data,error}=await supabase.rpc('huongiu_listening_admin_v1')
-        if(!error&&data===true&&tile.isConnected){tile.disabled=false;tile.querySelector('small').textContent='Kiểm thử nội bộ'}
-      }).catch(()=>{})
+        const {data,error}=await supabase.rpc('huongiu_listening_l42',{p_action:'whoami',p_token:null,p_args:{}})
+        if(!tile.isConnected)return
+        if(!error&&(data?.admin===true||data?.members_enabled===true)){
+          tile.disabled=false
+          tile.querySelector('small').textContent='Bắt đầu luyện thi'
+        }else{
+          tile.querySelector('small').textContent=error?'Chưa kiểm tra được quyền':'Chưa mở quyền'
+        }
+      }).catch(()=>{if(tile.isConnected)tile.querySelector('small').textContent='Chưa kiểm tra được quyền'})
     }
   }
   skills.append(skillGrid)

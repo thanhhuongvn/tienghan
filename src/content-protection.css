@@ -1,0 +1,16 @@
+/* Disable selection and iOS long-press callout for protected static content.
+   Keep editable fields usable, and exempt school admin after server verification. */
+html.hu-copy-protected body,
+html.hu-copy-protected body * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none;
+}
+html.hu-copy-protected input,
+html.hu-copy-protected textarea,
+html.hu-copy-protected [contenteditable]:not([contenteditable="false"]),
+html.hu-copy-protected [contenteditable]:not([contenteditable="false"]) * {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  -webkit-touch-callout: default;
+}
