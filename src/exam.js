@@ -149,11 +149,18 @@ async function catalog() {
     ['Đọc', '읽기', '▤', true, 'read'],
     ['Viết', '쓰기', '✎', false, 'write']
   ]) {
-    const tile = button('', () => collections.scrollIntoView({block:'start'}), 'hu-skill '+tone)
+    const tile = button('', () => tone==='listen' ? location.assign('/listening.html') : collections.scrollIntoView({block:'start'}), 'hu-skill '+tone)
     tile.append(el('span', icon, 'hu-skill-icon'), el('strong', name+' · '+ko),
       el('small', enabled ? 'Bắt đầu luyện thi' : 'Đang phát triển'))
     tile.disabled = !enabled
     skillGrid.append(tile)
+    if(tone==='listen'){
+      // Admin-only internal link. Fail closed if Supabase is not connected.
+      import('./supabase-client.js').then(async ({supabase})=>{
+        const {data,error}=await supabase.rpc('huongiu_listening_admin_v1')
+        if(!error&&data===true&&tile.isConnected){tile.disabled=false;tile.querySelector('small').textContent='Kiểm thử nội bộ'}
+      }).catch(()=>{})
+    }
   }
   skills.append(skillGrid)
   const collections = panel('Thư viện đề thi Đọc')
