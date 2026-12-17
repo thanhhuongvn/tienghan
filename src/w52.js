@@ -1,4 +1,5 @@
 import './w52.css'
+import './huongiu-ui.css'
 import {supabase} from './supabase-client.js'
 import {getExamSession,activateExamCode} from './exam-api.js'
 const $=id=>document.getElementById(id), root=$('content'), notice=$('notice');

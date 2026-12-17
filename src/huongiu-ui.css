@@ -1,0 +1,136 @@
+/* HUONGIU UI 2.0 / visual-only shared layer. Existing data, access, and grading stay unchanged. */
+:root{
+  --hu-paper:#fbf7f2;--hu-white:#fffdfa;--hu-ink:#382b33;
+  --hu-pink:#f8e4ed;--hu-berry:#843e59;--hu-border:#e8d5df;
+  --hu-radius:18px;--hu-shadow:0 5px 18px #75435b0c;
+  --hu-touch:44px;
+}
+body{background-color:var(--hu-paper)}
+/* Page-specific palettes retain the writing module's original colors. */
+body:has(#practice):not(:has(#flashcards)),body:has(#fv2-app),body:has(#w51-extra){--hu-pink:#f1eaf9;--hu-berry:#6b4691;--hu-border:#e2d5ee;--hu-paper:#faf7fd}
+body:has(#w52){--hu-pink:#e7f3e8;--hu-berry:#326746;--hu-border:#d0e4d3;--hu-paper:#f4f9f3}
+#home .hu-hub{padding:clamp(14px,2.5vw,32px) 0 16px;background:var(--hu-paper)}
+#home .hu-heading.hu-home-banner{
+  max-width:none;margin:0 0 18px;padding:clamp(16px,3vw,42px);
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,30%);
+  gap:12px;align-items:center;text-align:left;overflow:hidden;
+  background:linear-gradient(90deg,#fff2f5f5 0%,#fff2f5df 45%,#fff2f53b 100%),url('/src/assets/seoul-spring.webp') center/cover;
+  border:1px solid #f0d5e0;border-radius:24px;box-shadow:var(--hu-shadow)
+}
+#home .hu-banner-copy{min-width:0}
+#home .hu-banner-copy h1{margin:.4rem 0;font-size:clamp(1.35rem,3.5vw,3.25rem);line-height:1.22;color:var(--hu-berry);letter-spacing:-.035em;text-wrap:balance;overflow-wrap:anywhere}
+#home .hu-banner-copy p{font-size:clamp(.8rem,1.5vw,1.05rem);color:#624b58;margin:0 0 12px}
+#home .hu-banner-copy .hu-brand{font-size:.78rem;color:#843e59;letter-spacing:.035em}
+#home .hu-banner-copy .button{background:#843e59;color:white;border-color:#843e59;border-radius:12px;min-height:44px}
+#home .hu-mascot{display:block;width:100%;max-width:290px;height:auto;justify-self:end;object-fit:contain}
+.site-header .hu-brand-avatar{width:44px;height:44px;background:#f5e1e9;overflow:hidden;display:grid;place-items:center;border-radius:12px}
+.site-header .hu-brand-avatar img{width:100%;height:100%;object-fit:contain}
+#home .hu-grid{gap:12px}
+#home .hu-card{min-height:112px;background:#fffdfa;flex-direction:row;flex-wrap:wrap;align-content:center;justify-content:flex-start;text-align:left;padding:16px;gap:3px 12px;box-shadow:var(--hu-shadow);border-color:var(--hu-border);border-radius:18px}
+#home .hu-card .hu-icon-tile{width:48px;height:48px;border-radius:14px}
+#home .hu-card strong{flex:1;min-width:0;overflow-wrap:anywhere;color:#513746;font-size:1rem}
+#home .hu-card small{width:100%;font-size:.88rem;color:#66505a}
+#home .hu-status{font-size:.8rem}
+#home .hu-progress{border:1px solid var(--hu-border);background:#f5e5ed;border-radius:16px;min-height:52px}
+#home .hu-note{display:none}
+/* Existing secondary hero and daily word remain available, but do not crowd the first screen. */
+#home .landing-main{background:#faf0f1;border:0}
+#home .landing-inner{padding-block:clamp(18px,3vw,28px);gap:20px}
+#home .hero .landing-copy h1{font-size:clamp(1.4rem,3vw,2.2rem);max-width:25ch}
+#home .hero-art img{max-height:180px;object-fit:contain}
+#home .hero-description{margin-top:.65rem;font-size:.95rem}
+#home .hero-primary-actions{margin-top:.9rem}
+#home .feature,.v2-library-card,.module-row,.word-row{border-radius:var(--hu-radius);box-shadow:var(--hu-shadow)}
+#v2-library-root .v2-library-card{border-color:var(--hu-border)}
+#v2-library-root a.v2-library-card{position:relative;padding-inline-end:2.2rem}
+#v2-library-root a.v2-library-card::after{content:'›';position:absolute;top:16px;right:14px;color:var(--hu-berry);font-size:1.6rem;line-height:1}
+#v2-library-root a.v2-library-card strong::before{content:'';display:block;width:34px;height:34px;margin-bottom:8px;border-radius:10px;background:#f4e2eb url('/huongiu/book.svg') center/22px no-repeat}
+button.button,.v2-study-button,.menu-toggle,.language-control button,#screen button,#w52 button,#practice button,#fv2-app button,#w51-extra button,#hanja-content button{min-height:var(--hu-touch)}
+/* Same three-column flashcard navigation, aligned with the word. */
+.v222-navigation,.v221-navigation,#fv2-app .fv2-card-nav,#w52 .w52-card-nav,.card-navigation,.w51-arrows,.hu-hanja-card-nav{
+  display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;align-items:center;min-width:0
+}
+.v222-navigation{padding:10px;background:var(--hu-pink);border:1px solid var(--hu-border);border-radius:20px;box-shadow:var(--hu-shadow)}
+.v222-navigation .flash-face,.v221-navigation .v22-card-face,#fv2-app .fv2-card-nav .fv2-front,#w52 .w52-card-face,#practice[data-mode=flashcard] #prompt,.training-panel[data-mode=flash] .training-card,.hu-hanja-card-nav .center{
+  min-width:0;overflow-wrap:anywhere;border:1px solid var(--hu-border);border-radius:16px;background:var(--hu-pink);color:var(--hu-berry);box-shadow:none;text-align:center
+}
+.v222-navigation .flash-face{border:1px solid var(--hu-border);background:var(--hu-pink);min-height:220px}
+.v221-navigation .v22-card-face{min-height:210px}
+.v222-navigation .flash-face strong,.v221-navigation .v22-card-face{font-size:clamp(1.4rem,5vw,2.5rem);line-height:1.4}
+.v222-navigation .v222-arrow,.v22-flashcard .v221-arrow,#fv2-app .fv2-card-nav button,#w52 .w52-card-nav button,.card-navigation button,.w51-arrows button,.hu-hanja-card-nav>button{
+  width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;border-radius:50%;border:1px solid var(--hu-border);background:#fff;color:var(--hu-berry);font-size:22px;display:grid;place-items:center
+}
+.hu-hanja-card-nav .center{margin:0;padding:18px 8px;min-height:170px;display:grid;align-content:center}
+.hu-hanja-card-nav .center strong{font-size:clamp(1.4rem,5vw,2rem)}
+/* Only answer groups, not other tool controls. Reveal styling is applied after existing grading. */
+.hu-quiz-choices,.quiz-options,#learning .nodes{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.hu-quiz-choices>button,.quiz-options .quiz-option,#screen .option,#fv2-app .fv2-option,#w52 .w52-choice,#legacy-options button,#learning .nodes button{
+  width:100%;min-height:48px;min-width:0;text-align:left;padding:12px 14px;border-radius:14px;overflow-wrap:anywhere;white-space:normal
+}
+.hu-quiz-choices>button{background:#fff;border:1px solid var(--hu-border);color:var(--hu-ink)}
+.hu-quiz-choices .hu-answer-correct,.hu-quiz-choices .hu-answer-correct:disabled{background:#e2f1e5;border-color:#78a98a;color:#315641;opacity:1}
+.hu-quiz-choices .hu-answer-incorrect,.hu-quiz-choices .hu-answer-incorrect:disabled{background:#fbe4e4;border-color:#d38b8b;color:#8b3f45;opacity:1}
+#screen .option{background:#fffdfa;white-space:pre-wrap}
+#screen .option.selected{background:#f6dfe9;border-color:#9a4d70}
+#screen .option.correct{background:#e3f1e5;color:#315641;border-color:#86af8f}
+.exam-wrap .panel,.exam-hero{border-radius:18px;box-shadow:var(--hu-shadow)}
+.exam-wrap .exam-hero{background:linear-gradient(110deg,#f9e3ed,#fff4e8)}
+.exam-toolbar{border-radius:14px;box-shadow:var(--hu-shadow)}
+.exam-toolbar button,.numbers button{min-width:44px;min-height:44px}
+#screen .question-text,#screen .passage{font-size:1.05rem;line-height:1.85}
+#screen .option.exam-rich{line-height:1.7}
+#hanja-content .hub button{border-radius:15px;box-shadow:var(--hu-shadow)}
+#hanja-content header{background:linear-gradient(130deg,#f8e2eb,#fff4ee)}
+#hanja-content .map-scroll{overscroll-behavior:contain}
+button:focus-visible,a:focus-visible{outline-offset:3px}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 24px)}
+  .site-header .header-inner{gap:8px;min-height:56px}
+  .site-header .brand{font-size:.98rem;gap:6px}
+  .site-header .brand-mark{width:36px;height:36px}
+  #home .hu-heading.hu-home-banner{grid-template-columns:minmax(0,1fr) minmax(90px,35%);padding:15px 12px;gap:6px}
+  #home .hu-banner-copy h1{font-size:clamp(1.2rem,5.3vw,1.8rem)}
+  #home .hu-banner-copy .button{font-size:.85rem;padding:.45rem .65rem}
+  #home .hu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  #home .hu-card{padding:10px;min-height:112px;gap:5px;align-content:flex-start}
+  #home .hu-card .hu-icon-tile{width:36px;height:36px;border-radius:10px}
+  #home .hu-card .hu-icon-tile .hu-icon{width:22px;height:22px}
+  #home .hu-card strong{font-size:.9rem}
+  #home .hu-card small{font-size:.78rem}
+  #home .hu-status{font-size:.72rem}
+  #home .landing-inner{padding-block:18px}
+  #home .hero-art img{max-height:135px}
+  .v222-navigation{padding:6px;gap:4px}
+  .v221-navigation,#fv2-app .fv2-card-nav,#w52 .w52-card-nav,.card-navigation,.w51-arrows,.hu-hanja-card-nav{gap:4px}
+  .v222-navigation .flash-face{min-height:200px;padding:14px 6px}
+  .v221-navigation .v22-card-face{min-height:180px;padding:12px 6px}
+  .v222-navigation .flash-face strong,.v221-navigation .v22-card-face{font-size:clamp(1.15rem,5.2vw,1.6rem)}
+  .flash-actions{gap:8px}
+  .flash-actions>.button{flex:1 1 120px}
+  #v2-library-root .v2-library-grid{gap:10px}
+  #v2-library-root .v2-library-card{padding:14px}
+  #v2-library-root a.v2-library-card{padding-inline-end:2.1rem}
+  #screen .panel{padding:12px}
+  .exam-wrap{width:calc(100% - 24px);margin-top:12px}
+  #screen .option{padding:12px;min-height:48px}
+  .exam-toolbar{padding:8px}
+  #screen .numbers{gap:5px}
+  #screen .numbers button{padding:4px;min-width:44px}
+  #hanja-content{padding:12px}
+  #hanja-content .hub{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #hanja-content .hub button{padding:12px;overflow-wrap:anywhere}
+  #hanja-content #learn-area{padding:12px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hu-card,.v222-arrow,.v221-arrow{transition:none!important;animation:none!important}
+}
+
+/* Match actual rendered vocabulary cards to the existing writing module card rhythm. */
+.v22-flashcard{max-width:740px;margin-inline:auto;padding:clamp(10px,2vw,20px)}
+.v22-flashcard .v221-navigation{width:100%;max-width:680px;margin-inline:auto}
+.v22-flashcard .v221-navigation .v22-card-face{background:var(--hu-pink);border:1px solid var(--hu-border);min-height:220px;line-height:1.45;padding:16px 8px}
+#fv2-app .fv2-card-nav .fv2-front,#practice[data-mode=flashcard] #prompt,.training-panel[data-mode=flash] .training-card{min-height:200px;display:grid;align-content:center;padding:16px 8px;margin:0}
+#quiz-options{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+#quiz-options .quiz-option{min-height:48px;border-radius:14px;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#fv2-app .fv2-option,#w52 .w52-choice,#practice #fields label{min-height:48px;display:flex;align-items:center;gap:8px;border-radius:12px}
+@media(max-width:600px){.v22-flashcard .v221-navigation .v22-card-face{min-height:200px;font-size:clamp(1.2rem,5.5vw,1.65rem)}.v22-flashcard{padding:10px 6px}#fv2-app .fv2-card-nav .fv2-front,#practice[data-mode=flashcard] #prompt,.training-panel[data-mode=flash] .training-card{min-height:180px}}
