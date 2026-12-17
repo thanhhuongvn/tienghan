@@ -1,3 +1,4 @@
+import { attachStudentName } from './student-identity.js'
 import {supabase} from './supabase-client.js'
 import {getExamSession} from './exam-api.js'
 import './w51-training.css'
@@ -7,7 +8,7 @@ function report(host,title,total,records,flash=false){
  if(box)return;
  box=document.createElement('section');box.className='completion-report';
  for(const [tag,t] of [['small','HUONGIU · TOPIK II 쓰기 51'],['h2','ĐÃ HOÀN THÀNH BÀI · 학습 완료'],['h3',title],['h2',`${records.size}/${total}`],['p',new Date().toLocaleString('vi-VN')],['p','오늘도 수고하셨습니다!'],['small','Chụp màn hình nếu cần báo cáo.']]){const n=document.createElement(tag);n.textContent=t;box.append(n)}
- host.append(box);
+ host.append(box);attachStudentName(box);
 }
 
 let activePattern="";let tipViews=new Map();

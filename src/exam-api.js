@@ -133,6 +133,7 @@ export async function activateExamCode(code) {
   })
 
   setExamSession(data.session_token)
+  setTimeout(reportPresence,0)
 
   return data
 }
@@ -261,4 +262,46 @@ export const examAPI = {
       media_kind: kind,
       media_id: mediaId,
     }),
+}
+
+// Non-blocking presence reporting. Browser ID is random, local to this browser;
+// it is not a fingerprint. No access is denied from the observed count.
+let lastPresenceKey='',lastPresenceAt=0
+function trackingModule(){
+ const p=location.pathname.toLowerCase()
+ if(p.endsWith('/listening.html'))return 'Nghe'
+ if(p.endsWith('/exam.html'))return 'Đọc'
+ if(p.endsWith('/w52.html'))return 'Viết 52'
+ if(p.endsWith('/writing.html'))return 'Viết 51'
+ if(p.endsWith('/hanja.html'))return 'Hanja'
+ if(p==='/'||p.endsWith('/index.html')){
+  const h=location.hash.toLowerCase()
+  if(h.includes('vocab')||h.includes('library'))return 'Từ vựng'
+  return 'Trang chủ'
+ }
+ return null
+}
+async function reportPresence(){
+ if(typeof document==='undefined'||document.visibilityState!=='visible')return
+ const token=getExamSession(),module=trackingModule()
+ if(!token||!module)return
+ const key=token+'|'+module,now=Date.now()
+ if(lastPresenceKey===key&&now-lastPresenceAt<240000)return
+ lastPresenceKey=key;lastPresenceAt=now
+ let device=null
+ try{
+  device=localStorage.getItem('huongiu_device_v2')
+  if(!/^[0-9a-f-]{36}$/i.test(device||'')){device=crypto.randomUUID();localStorage.setItem('huongiu_device_v2',device)}
+ }catch{device=null}
+ try{
+  const {supabase}=await import('./supabase-client.js')
+  if(getExamSession()!==token)return
+  await supabase.rpc('huongiu_record_activity_v2',{p_token:token,p_module:module,p_device:device})
+ }catch{/* tracking is optional; never block study */}
+}
+if(typeof window!=='undefined'){
+ setTimeout(reportPresence,1200)
+ setInterval(reportPresence,300000)
+ window.addEventListener('hashchange',()=>{void reportPresence()})
+ document.addEventListener('visibilitychange',()=>{void reportPresence()})
 }

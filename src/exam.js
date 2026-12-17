@@ -1,3 +1,4 @@
+import { attachStudentName } from './student-identity.js'
 import '@fontsource-variable/noto-sans-kr'
 import './exam.css'
 import './huongiu-ui.css'
@@ -547,6 +548,7 @@ async function review(id) {
   const result=panel('Kết quả bài thi')
   result.classList.add('hu-review-result')
   result.append(el('strong',`${data.score}/${data.max_score} điểm`,'hu-result-score'))
+  attachStudentName(result)
   const stats=el('div','','hu-result-stats')
   for(const [key,label] of [['correct','Câu đúng'],['wrong','Câu sai'],['blank','Bỏ trống']]){
     const box=el('div','','hu-stat '+key)
