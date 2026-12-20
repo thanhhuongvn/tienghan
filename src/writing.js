@@ -26,16 +26,19 @@ async function catalog(){
  const modules=$('modules');
  // Render navigation even if the legacy W51 catalog is temporarily unavailable.
  const make=(number,title,mode)=>{
-  const x=document.createElement(number===52?'a':'button');
+  const x=document.createElement(number===52||number===54?'a':'button');
   x.className='writing-module';x.dataset.number=String(number);
   x.textContent=`${number} · ${title}`;
   if(number===52){x.href='/w52.html';}
+  else if(number===54){x.href='/w54.html';}
   else {x.type='button';if(number===51)x.onclick=()=>home();else x.disabled=true;}
   return x;
  };
- const render=rows=>modules.replaceChildren(...rows.map(m=>make(Number(m.question_number),m.title_ko,m.access_mode)));
+ let w54Available=false,currentRows=[];
+ const render=rows=>{currentRows=rows;const visible=rows.filter(m=>Number(m.question_number)!==54);if(w54Available)visible.push({question_number:54,title_ko:'HUONGIU 쓰기 54 MASTER'});visible.sort((a,b)=>Number(a.question_number)-Number(b.question_number));modules.replaceChildren(...visible.map(m=>make(Number(m.question_number),m.title_ko,m.access_mode)));};
  const fallback=[{question_number:51,title_ko:'실용문 완성'},{question_number:52,title_ko:'설명문 완성'}];
  render(fallback);
+ void supabase.rpc('w54_v1',{p_action:'whoami',p_token:getExamSession(),p_args:{}}).then(({data,error})=>{if(!error&&(data?.admin||data?.available)){w54Available=true;render(currentRows)}}).catch(()=>{});
  const data=await rpc('catalog');
  if(Array.isArray(data)){
   const rows=data.filter(m=>Number(m.question_number)!==52);
