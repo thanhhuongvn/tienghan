@@ -2,7 +2,8 @@ import './hhv-course.css'
 import {createHhvData} from './hhv-course-data.js'
 const e = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const norm = v => String(v ?? '').normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ')
-const label = (ko,hv)=>e(ko)+' ('+e(hv)+')'
+const hvLabel = hv=>'('+e(hv)+')'
+const label = (ko,hv)=>e(ko)+' '+hvLabel(hv)
 const action=(a,t,opt='')=>`<button type="button" data-action="${a}" ${opt.includes('primary')?'class="primary"':''} ${opt.includes('disabled')?'disabled':''}>${t}</button>`
 const shuffle = a => {a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='huongiu_hhv_progress_v1'}={}) {
@@ -15,7 +16,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
  try{saved=JSON.parse(storage.getItem(storageKey)||'{}')||{}}catch{}
  let day=Math.max(1,Math.min(30,Number(saved.day)||1)),gi=0,groups=D.groupsForDay(day),all=groups.flatMap(g=>g.items),mode='ko',tab='map',view='study',lookup=null,lp=0,trail=[],selectedWord=null,picker=false,notice='',revealed=new Set()
  let mastered=new Set(Array.isArray(saved.mastered)?saved.mastered:[]),wrong=new Set(Array.isArray(saved.wrong)?saved.wrong:[])
- let direction='ko',queue=[],pos=0,opened=false,graded=false,answerText='',opts=[],selected=null,isReview=false
+ let direction='ko',queue=[],pos=0,opened=false,graded=false,answerText='',opts=[],selected=null,isReview=false,round=new Map()
  function save(){try{storage.setItem(storageKey,JSON.stringify({day,mastered:[...mastered],wrong:[...wrong]}))}catch{}}
  function mark(w,ok){if(ok){mastered.add(w.id);wrong.delete(w.id)}else{mastered.delete(w.id);wrong.add(w.id)}save()}
  const dayWrong=()=>all.filter(i=>wrong.has(i.id))
@@ -31,9 +32,9 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   const row=i=>pairs===1?1:1+Math.round(Math.floor(i/2)*(rc-1)/(pairs-1))
   const lines=list.map((_,i)=>`<line x1="50" y1="50" x2="${i%2?83:17}" y2="${(row(i)-.5)*100/rc}" stroke="#a4cdbd" stroke-width="1.1" vector-effect="non-scaling-stroke"/>`).join('')
   return `<div class="network" style="grid-template-rows:repeat(${rc},minmax(76px,1fr))"><svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${lines}</svg><div class="core" style="grid-row:${Math.ceil(rc/2)}"><strong>${e(ko)}</strong><span>(${e(hv)})</span></div>${list.map((w,i)=>{
-   const on=isLookup||mode==='all'||revealed.has(w.id),k=on||mode==='ko',v=on||mode==='vi'
+   const on=isLookup||mode==='all'||revealed.has(w.id),k=on||mode==='ko',h=on||mode==='vi'
    const tag=mixed&&mixed.find(r=>w.course_root_ids.includes(r.id))
-   return `<button type="button" class="word" style="grid-column:${i%2?3:1};grid-row:${row(i)}" data-word="${e(w.id)}" ${isLookup?'':`aria-pressed="${on}"`}>${k?`<strong>${e(w.ko)}</strong>`:'<span class="masked">Mở tiếng Hàn</span>'}${on?`<span class="hv">(${e(w.han_viet)})</span>`:''}${v?`<span class="vi">${e(w.vi)}</span>`:''}${!on&&mode==='ko'?'<span class="masked">Mở nghĩa</span>':''}${tag&&on?`<span class="root-tag">${e(tag.label)}</span>`:''}</button>`
+   return `<button type="button" class="word" style="grid-column:${i%2?3:1};grid-row:${row(i)}" data-word="${e(w.id)}" ${isLookup?'':`aria-pressed="${on}"`}>${k?`<strong>${e(w.ko)}</strong>`:''}${h?`<span class="hv ${!on?'hv-prompt':''}">${hvLabel(w.han_viet)}</span>`:''}${on?`<span class="vi">${e(w.vi)}</span>`:''}${!on?`<span class="masked">${mode==='ko'?'Mở âm Hán Việt':'Mở tiếng Hàn'}</span>`:''}${tag&&on?`<span class="root-tag">${e(tag.label)}</span>`:''}</button>`
   }).join('')}</div>`
  }
  function sortedStudy(g) {
@@ -46,7 +47,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
  function map(){
   const g=groups[gi],rs=groupRoots(g),mixed=rs.length>1?g.roots:null
   const pick=picker?`<div class="root-picker"><strong>Chọn gốc để tra cứu</strong>${rs.map(r=>`<button type="button" data-start-root="${e(r.id)}">${rootLabel(r.id)} — ${e(r.label)}</button>`).join('')}</div>`:''
-  return tabs()+rootBtns()+`<section class="surface"><div class="heading"><strong>${label(g.ko,g.han_viet)}</strong><span class="small">Gốc ${gi+1}/5 · 10 từ</span></div><div class="small">${e(g.meaning)}${mixed?' · Nhóm gồm '+rs.length+' gốc Hán đồng âm':''}</div>${modeButtons([['ko','Hàn → Việt'],['vi','Việt → Hàn'],['all','Hiện cả hai']],mode,'mode')}${graph(sortedStudy(g),g.ko,g.han_viet,false,mixed)}<p class="hint">${mode==='all'?'Xem nghĩa và âm Hán Việt.':'Phán đoán trước, chạm để mở đáp án.'}</p></section>${action('lookup','Tra cứu mở rộng ↗','primary')}${pick}`
+  return tabs()+rootBtns()+`<section class="surface"><div class="heading"><strong>${label(g.ko,g.han_viet)}</strong><span class="small">Gốc ${gi+1}/5 · 10 từ</span></div><div class="small">${e(g.meaning)}${mixed?' · Nhóm gồm '+rs.length+' gốc Hán đồng âm':''}</div>${modeButtons([['ko','Hàn → Hán Việt'],['vi','Hán Việt → Hàn'],['all','Hiện cả hai']],mode,'mode')}${graph(sortedStudy(g),g.ko,g.han_viet,false,mixed)}<p class="hint">${mode==='all'?'Xem nghĩa và âm Hán Việt.':'Phán đoán trước, chạm để mở đáp án.'}</p></section>${action('lookup','Tra cứu mở rộng ↗','primary')}${pick}`
  }
  function lookupScreen(){
   const r=roots[lookup],ids=D.related(lookup),page=ids.slice(lp*10,lp*10+10)
@@ -54,27 +55,46 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   const path=[...trail.map(x=>x.r),lookup].slice(-4)
   return `<section class="surface"><div class="heading"><strong>Tra cứu mở rộng</strong><span class="small">Ưu tiên từ học tập</span></div><div class="path">${path.map(rootLabel).join(' › ')}</div><div class="small">${e(r.meaning||'')} · ${ids.length} từ liên quan</div>${graph(page.map(k=>words[k]),r.ko,r.han_viet,true)}<p class="hint">Chạm vào một từ để chuyển sang gốc liên quan.</p>${others.length>1?`<div class="root-picker">${others.map(id=>`<button type="button" data-jump="${e(id)}">${rootLabel(id)}</button>`).join('')}</div>`:''}${notice?`<div class="status">${e(notice)}</div>`:''}<div class="actions">${action('less','← Từ trước',lp===0?'disabled':'')}<span class="small">${ids.length?lp*10+1:0}–${Math.min((lp+1)*10,ids.length)} / ${ids.length}</span>${action('more','Xem thêm →',(lp+1)*10>=ids.length?'disabled':'primary')}</div></section><div class="actions">${action('back','← Quay lại',trail.length?'':'disabled')}${action('return','Về bài học','primary')}</div><p class="hint">Tra cứu không làm thay đổi tiến độ học.</p>`
  }
- const val=w=>direction==='ko'?w.vi:w.ko
- const matching=w=>all.filter(x=>norm(direction==='ko'?x.ko:x.vi)===norm(direction==='ko'?w.ko:w.vi))
+ const val=w=>direction==='ko'?w.han_viet:w.ko
+ const promptKey=w=>norm(direction==='ko'?w.ko:w.han_viet)
+ const matching=w=>all.filter(x=>promptKey(x)===promptKey(w))
+ // Hangul homographs need a visible distinction to make the question unambiguous.
+ const ambiguous=w=>new Set(matching(w).map(x=>norm(val(x)))).size>1
+ const hint=w=>ambiguous(w)&&w.hanja?`<small class="homograph">${e(w.hanja)}</small>`:''
+ const prompt=w=>direction==='ko'?e(w.ko):hvLabel(w.han_viet)
+ const answer=w=>direction==='ko'?hvLabel(val(w)):e(val(w))
+ const modeName=()=>({flash:'Thẻ từ',quiz:'Trắc nghiệm',type:'Gõ từ'}[tab])
  function resetQuestion(){opened=false;graded=false;answerText='';opts=[];selected=null}
- function start(kind,review=false){tab=kind;queue=review?dayWrong():all.slice();isReview=review;pos=0;resetQuestion()}
+ function start(kind,review=false){tab=kind;queue=review?dayWrong():all.slice();isReview=review;pos=0;round=new Map();if(kind==='type')direction='vi';resetQuestion()}
  function choices(w){
   if(opts.length)return opts
+  // Exclude any other valid reading/spelling for the visible prompt, and duplicate labels.
   const used=new Set(matching(w).map(x=>norm(val(x))))
   const rest=shuffle(all).filter(x=>{const v=norm(val(x));if(used.has(v))return false;used.add(v);return true})
   opts=shuffle([w,...rest.slice(0,3)]);return opts
  }
+ function nextPending(){
+  if(round.size===queue.length){pos=queue.length;resetQuestion();return}
+  for(let step=1;step<=queue.length;step++){
+   const n=(pos+step)%queue.length
+   if(!round.has(queue[n].id)){pos=n;resetQuestion();return}
+  }
+ }
+ function completion(){
+  const total=queue.length,ok=[...round.values()].filter(Boolean).length
+  const directionText=direction==='ko'?'Hàn → Hán Việt':'Hán Việt → Hàn'
+  return tabs()+`<section class="surface completion"><div class="done-icon" aria-hidden="true">✓</div><h3>Hoàn thành luyện tập!</h3><p>HUONGIU HÁN HÀN VIỆT · Ngày ${String(day).padStart(2,'0')} / 30</p><p>${modeName()} · ${directionText}${isReview?' · Ôn tập':''}</p><div class="progress"><span style="width:100%"></span></div><strong>${total}/${total} từ đã luyện</strong><div class="result-grid"><div><strong>${ok}</strong><small>${tab==='flash'?'Đã nhớ':'Đúng'}</small></div><div><strong>${total-ok}</strong><small>${tab==='flash'?'Chưa thuộc':'Sai'}</small></div></div><p class="small">Chụp màn hình để lưu kết quả luyện tập.</p>${action('review','Ôn từ chưa thuộc',dayWrong().length?'primary':'disabled')}${action('restart','Luyện lại cả bài')}</section>`
+ }
  function practice(){
-  if(pos>=queue.length)return tabs()+`<section class="surface"><strong>${isReview?'Hoàn thành lượt ôn':'Hoàn thành lượt luyện tập'}</strong><p class="small">${dayWrong().length} từ cần ôn lại</p>${action('review','Lặp lại từ chưa thuộc',dayWrong().length?'primary':'disabled')}${action('restart','Luyện lại cả bài')}</section>`
-  const w=queue[pos],prompt=tab==='type'||direction==='vi'?w.vi:w.ko;let body=tabs()+`<section class="surface"><div class="heading"><strong>${isReview?'Ôn từ chưa thuộc':{flash:'Thẻ từ',quiz:'Trắc nghiệm',type:'Gõ đáp án'}[tab]}</strong><span class="small">${pos+1}/${queue.length} · Cần ôn: ${dayWrong().length}</span></div><div class="progress"><span style="width:${(pos+1)*100/queue.length}%"></span></div>`
-  if(tab!=='type')body+=modeButtons([['ko','Hàn → Việt'],['vi','Việt → Hàn']],direction,'direction')
+  if(pos>=queue.length)return completion()
+  const w=queue[pos];let body=tabs()+`<section class="surface"><div class="heading"><strong>${isReview?'Ôn từ chưa thuộc':modeName()}</strong><span class="small">${pos+1}/${queue.length} · Cần ôn: ${dayWrong().length}</span></div><div class="progress" aria-label="Đã luyện ${round.size}/${queue.length}"><span style="width:${round.size*100/queue.length}%"></span></div>`
+  if(tab!=='type')body+=modeButtons([['ko','Hàn → Hán Việt'],['vi','Hán Việt → Hàn']],direction,'direction')
   if(tab==='flash'){
-   const alt=[...new Set(matching(w).map(val))].filter(x=>x!==val(w))
-   body+=`<button type="button" class="flash" data-action="flip"><strong>${e(prompt)}</strong>${opened?`<span class="answer">${e(val(w))} (${e(w.han_viet)})</span>${alt.length?`<small>Cũng có thể gặp: ${e(alt.join(' / '))}</small>`:''}`:'<small>Chạm để mở đáp án</small>'}</button><div class="actions">${action('again','Chưa thuộc',opened?'':'disabled')}${action('known','Đã nhớ',opened?'primary':'disabled')}</div>`
+   body+=`<button type="button" class="flash" data-action="flip" aria-pressed="${opened}"><strong>${prompt(w)}</strong>${hint(w)}${opened?`<span class="answer">${answer(w)}</span><span class="meaning">${e(w.vi)}</span>`:'<small>Chạm để mở đáp án</small>'}</button><div class="actions card-nav">${action('card-prev','← Thẻ trước',pos===0?'disabled':'')}<span class="small">${pos+1}/${queue.length}</span>${action('card-next','Thẻ sau →',pos===queue.length-1?'disabled':'')}</div><div class="actions">${action('again','Chưa thuộc',opened?'':'disabled')}${action('known','Đã nhớ',opened?'primary':'disabled')}</div><p class="hint">Đã luyện ${round.size}/${queue.length} từ${round.has(w.id)?' · Thẻ này: '+(round.get(w.id)?'Đã nhớ':'Chưa thuộc'):''}</p>`
   }else if(tab==='quiz'){
-   body+=`<div class="flash"><strong>${e(prompt)}</strong></div><div class="options">${choices(w).map((o,i)=>`<button type="button" data-choice="${i}" class="${graded?(norm(val(o))===norm(val(w))?'right':selected===i?'wrong':''):''}" ${graded?'disabled':''}>${e(val(o))}</button>`).join('')}</div>${graded?`<div class="status">${e(answerText)} · ${label(w.ko,w.han_viet)} — ${e(w.vi)}</div>${action('advance','Câu tiếp theo','primary')}`:''}`
+   body+=`<div class="flash"><strong>${prompt(w)}</strong>${hint(w)}</div><div class="options">${choices(w).map((o,i)=>`<button type="button" data-choice="${i}" class="${graded?(norm(val(o))===norm(val(w))?'right':selected===i?'wrong':''):''}" ${graded?'disabled':''}>${answer(o)}</button>`).join('')}</div>${graded?`<div class="status">${e(answerText)} · ${label(w.ko,w.han_viet)} — ${e(w.vi)}</div>${action('advance',round.size===queue.length?'Xem kết quả':'Câu tiếp theo','primary')}`:''}`
   }else{
-   body+=`<div class="flash"><strong>${e(prompt)}</strong></div>${graded?`<div class="status">${e(answerText)} · ${label(w.ko,w.han_viet)}</div>${action('advance','Câu tiếp theo','primary')}`:'<input data-hhv-input aria-label="Nhập từ tiếng Hàn" placeholder="Nhập tiếng Hàn" lang="ko" autocomplete="off">'+action('check','Kiểm tra','primary')}`
+   body+=`<div class="flash"><strong>${prompt(w)}</strong>${hint(w)}</div>${graded?`<div class="status">${e(answerText)} · ${label(w.ko,w.han_viet)} — ${e(w.vi)}</div>${action('advance',round.size===queue.length?'Xem kết quả':'Câu tiếp theo','primary')}`:'<input data-hhv-input aria-label="Nhập từ tiếng Hàn" placeholder="Nhập tiếng Hàn" lang="ko" autocomplete="off">'+action('check','Kiểm tra','primary')}`
   }
   return body+`</section><div class="actions">${action('review','Ôn từ chưa thuộc',dayWrong().length?'':'disabled')}${action('restart','Luyện lại từ đầu')}</div>`
  }
@@ -82,8 +102,8 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
  function setDay(d){day=Math.max(1,Math.min(30,Number(d)||1));groups=D.groupsForDay(day);all=groups.flatMap(g=>g.items);gi=0;view='study';tab='map';picker=false;revealed.clear();save()}
  function startLookup(r){if(!roots[r])return;view='lookup';lookup=r;lp=0;trail=[];notice='';selectedWord=null;picker=false}
  function goRoot(r){trail.push({r:lookup,p:lp});lookup=r;lp=0;notice='';selectedWord=null}
- function grade(ok,w){graded=true;answerText=ok?'Đúng rồi!':'Cần ôn lại';mark(w,ok)}
- function check(){if(graded)return;const input=screen.querySelector('[data-hhv-input]');if(!input||!input.value.trim()){input?.focus();return}const w=queue[pos];grade(all.some(q=>norm(q.vi)===norm(w.vi)&&norm(q.ko)===norm(input.value)),w);render()}
+ function grade(ok,w){graded=true;answerText=ok?'Đúng rồi!':'Cần ôn lại';round.set(w.id,ok);mark(w,ok)}
+ function check(){if(graded)return;const input=screen.querySelector('[data-hhv-input]');if(!input||!input.value.trim()){input?.focus();return}const w=queue[pos];grade(norm(w.ko)===norm(input.value),w);render()}
  shell.addEventListener('change',ev=>{if(ev.target.matches('[data-day-select]')){setDay(ev.target.value);render()}})
  shell.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ev.target.matches('[data-hhv-input]')&&!ev.isComposing){ev.preventDefault();check()}})
  shell.addEventListener('click',ev=>{
@@ -92,7 +112,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   if(p.group!==undefined){gi=Number(p.group);picker=false}
   else if(p.tab){if(p.tab==='map')tab='map';else if(tab!==p.tab){direction=p.tab==='type'?'vi':'ko';start(p.tab)}}
   else if(p.mode){mode=p.mode;revealed.clear()}
-  else if(p.direction){direction=p.direction;resetQuestion()}
+  else if(p.direction){if(direction!==p.direction){direction=p.direction;pos=0;round=new Map();resetQuestion()}}
   else if(p.word){
    if(view==='study'){if(revealed.has(p.word))revealed.delete(p.word);else revealed.add(p.word)}
    else{const ww=words[p.word];if(!ww)return;const rr=ww.root_ids.filter(id=>id!==lookup&&roots[id]&&!(['U5F3A','U5F37'].includes(lookup)&&['U5F3A','U5F37'].includes(id)));if(rr.length===1)goRoot(rr[0]);else{selectedWord=p.word;notice=rr.length?'':'Từ này không có gốc khác để mở.'}}
@@ -108,8 +128,9 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   else if(a==='more'){lp=Math.min(Math.ceil(D.related(lookup).length/10)-1,lp+1);notice='';selectedWord=null}
   else if(a==='back'){const p=trail.pop();if(p){lookup=p.r;lp=p.p;notice='';selectedWord=null}}
   else if(a==='flip')opened=!opened
-  else if(a==='again'||a==='known'){mark(queue[pos],a==='known');pos++;resetQuestion()}
-  else if(a==='advance'){pos++;resetQuestion()}
+  else if(a==='card-prev'||a==='card-next'){pos=Math.max(0,Math.min(queue.length-1,pos+(a==='card-prev'?-1:1)));resetQuestion()}
+  else if(a==='again'||a==='known'){if(!opened)return;const w=queue[pos],ok=a==='known';round.set(w.id,ok);mark(w,ok);nextPending()}
+  else if(a==='advance'){if(!graded)return;nextPending()}
   else if(a==='review'){if(dayWrong().length)start(tab,true)}
   else if(a==='restart')start(tab)
   else if(a==='check'){check();return}

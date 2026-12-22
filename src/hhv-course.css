@@ -54,3 +54,19 @@
 @media(max-width:365px){#hhv-course{padding:3px}#hhv-course .screen{padding:8px}#hhv-course .surface{padding:8px}#hhv-course .network{gap:4px;grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr)}#hhv-course .word strong{font-size:16px}#hhv-course .word .vi,#hhv-course .word .hv{font-size:11px}#hhv-course .roots small{font-size:11px}#hhv-course .core span{font-size:11px}}
 
 #hhv-course .day-select{width:auto;flex:1;min-height:44px;font-size:14px;text-align:center} #hhv-course .root-tag{font-size:11px;color:#3f6e5e;border-radius:6px;background:#dfeee6;padding:2px 4px} #hhv-course .root-picker{display:grid;gap:5px} #hhv-course .root-picker button{text-align:left} #hhv-course header{background:var(--paper);text-align:left;border-radius:0} #hhv-course .lesson small{color:#d7efe7} #hhv-course .word{min-height:76px} #hhv-course .core{font-size:12px;min-height:65px} #hhv-course .core strong{color:white} #hhv-course .core span{color:white} #hhv-course .modes button{white-space:normal} #hhv-course .roots button{min-height:58px} #hhv-course .roots small{font-size:11px} #hhv-course .screen{max-width:100%} #hhv-course[hidden]{display:none!important}
+/* HHV 1.1: prioritize the Sino-Vietnamese reading in the reverse direction. */
+#hhv-course .word .hv-prompt{font-size:clamp(13px,3.5vw,17px);font-weight:700;color:var(--ink)}
+#hhv-course .card-nav button{font-size:13px;min-height:44px}
+#hhv-course .card-nav span{min-width:45px;text-align:center}
+#hhv-course .flash .homograph{font-size:17px;color:var(--sub)}
+#hhv-course .flash .answer{font-size:23px;overflow-wrap:anywhere}
+#hhv-course .flash .meaning{font-size:15px;color:var(--sub);overflow-wrap:anywhere}
+#hhv-course .flash strong{overflow-wrap:anywhere}
+#hhv-course .completion{text-align:center;gap:12px}
+#hhv-course .completion h3{font-size:23px;margin:0;color:var(--green)}
+#hhv-course .completion p{margin:0}
+#hhv-course .done-icon{display:grid;place-items:center;width:58px;height:58px;margin:4px auto;background:var(--mint);color:var(--green);border-radius:50%;font-size:30px;font-weight:700}
+#hhv-course .result-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#hhv-course .result-grid>div{display:grid;gap:3px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+#hhv-course .result-grid strong{font-size:23px}
+#hhv-course .result-grid small{color:var(--sub);font-size:13px}
