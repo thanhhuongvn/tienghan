@@ -227,3 +227,94 @@ a.v2-library-card:hover,a.v2-library-card:focus-visible{background:var(--blush,#
     padding: 1.2rem;
   }
 }
+
+/* HUONGIU vocabulary UI — scoped styling, no changes to access or word data. */
+#study{padding-block:clamp(18px,3vw,34px)}
+#study>.workspace-heading{margin-bottom:12px}
+#study>.workspace-heading h1{font-size:clamp(20px,3.2vw,30px);line-height:1.35;color:#79374f}
+#study #vocab-library{display:block}
+#study #vocab-library[hidden],#study #vocab-topics[hidden],#study [hidden]{display:none!important}
+#study #v2-library-root{display:grid;gap:14px;min-width:0}
+#study #vocab-library>a.button{margin-top:15px;min-height:44px;font-size:.85rem}
+#study .hu-vocab-hero,#study .hu-vocab-tile,#study .hu-vocab-room{--tone:#79374f;--tone-bg:#f7e9ef;--tone-line:#e9cdd9;--tone-soft:#f1dce6}
+#study [data-tone="green"]{--tone:#327454;--tone-bg:#edf6ef;--tone-line:#cee4d5;--tone-soft:#dceee1}
+#study [data-tone="purple"]{--tone:#76548e;--tone-bg:#f3edf9;--tone-line:#dfd2ec;--tone-soft:#e8def3}
+#study [data-tone="blue"]{--tone:#416c9a;--tone-bg:#eef3fa;--tone-line:#d4e1f0;--tone-soft:#e0eaf7}
+#study [data-tone="orange"]{--tone:#936736;--tone-bg:#fbf1e5;--tone-line:#ead8c1;--tone-soft:#f5e5d1}
+#study .hu-vocab-hero{display:grid;gap:6px;padding:clamp(16px,3vw,24px);background:linear-gradient(130deg,var(--tone-bg),#fffaf7);border:1px solid var(--tone-line);border-radius:18px;margin:0;color:var(--tone)}
+#study .hu-vocab-hero h2{font-size:clamp(19px,3vw,27px);line-height:1.35;margin:0;overflow-wrap:anywhere;color:var(--tone)}
+#study .hu-vocab-hero strong{font-size:clamp(14px,2vw,17px);color:var(--tone)}
+#study .hu-vocab-hero small{font-size:13px;color:#675b65}
+#study .hu-vocab-back{display:inline-flex;align-items:center;justify-self:start;gap:8px;width:fit-content;max-width:100%;min-height:44px;padding:7px 12px;border:1px solid #e8d7de;border-radius:11px;background:#fffdfa;color:#79374f;text-decoration:none;font-size:14px;line-height:1.45;box-shadow:none}
+#study .hu-vocab-back small{color:#876b79;font-size:11px}
+#study #vocab-topics>.hu-vocab-back{margin-bottom:12px}
+#study #vocab-topics>.hu-vocab-hero{margin-bottom:15px}
+#study .hu-vocab-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}
+#study .hu-vocab-books{grid-template-columns:repeat(3,minmax(0,1fr))}
+#study .hu-vocab-tile{position:relative;min-height:126px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0;padding:15px;border:1px solid var(--tone-line);border-radius:15px;background:var(--tone-bg);color:var(--tone);text-decoration:none;box-shadow:0 3px 9px #4b283b06;overflow-wrap:anywhere;transition:border-color .15s,background .15s}
+#study .hu-vocab-tile:hover,#study .hu-vocab-tile:focus-visible{border-color:var(--tone);outline:2px solid var(--tone-line);outline-offset:2px}
+#study .hu-vocab-icon{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:12px;background:var(--tone-soft);color:var(--tone)}
+#study .hu-vocab-copy{display:grid;gap:4px;min-width:0;flex:1}
+#study .hu-vocab-copy strong{font-size:clamp(15px,2vw,19px);line-height:1.35;color:var(--tone)}
+#study .hu-vocab-copy span{font-size:14px;font-weight:550;color:#453c44}
+#study .hu-vocab-copy small{font-size:12px;color:#73656f}
+#study .hu-vocab-chevron{position:absolute;top:13px;right:14px;font-size:24px;line-height:1;color:var(--tone)}
+#study .hu-vocab-feature{grid-column:1/-1;min-height:86px;flex-direction:row;align-items:center}
+#study .hu-vocab-feature .hu-vocab-copy{padding-inline-end:20px}
+#study .hu-vocab-lessons .hu-vocab-tile{min-height:94px}
+#study .hu-vocab-lessons .hu-vocab-icon{display:none}
+#study .hu-vocab-lesson-nav{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;align-items:center}
+#study .hu-vocab-step,#study .hu-vocab-lesson-nav select{display:grid;place-items:center;min-height:44px;border:1px solid #e6d3dd;border-radius:11px;background:white;color:#79374f;text-decoration:none;font-size:15px;font-weight:600}
+#study .hu-vocab-step[aria-disabled=true]{opacity:.4;pointer-events:none}
+#study .hu-vocab-lesson-nav select{display:block;width:100%;min-width:0;padding:8px 10px;font:inherit}
+#study .hu-vocab-lesson-chips{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(38px,1fr));gap:6px}
+#study .hu-vocab-lesson-chips a{display:grid;place-items:center;min-height:40px;background:#fff;border:1px solid #e6d6dd;border-radius:9px;color:#79374f;text-decoration:none;font-size:13px}
+#study .hu-vocab-lesson-chips a[aria-current=page]{color:#fff;background:#985d7a;border-color:#985d7a}
+#study .hu-vocab-room{display:grid;gap:12px;min-width:0;color:#493d45}
+#study .hu-vocab-mode-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+#study .hu-vocab-room .v2-study-button{min-height:44px;white-space:normal;overflow-wrap:anywhere;border:1px solid var(--tone-line);border-radius:11px;background:white;color:var(--tone);font-size:14px;line-height:1.3}
+#study .hu-vocab-room .v2-study-button[aria-pressed=true],#study .hu-vocab-room .hu-vocab-primary{background:var(--tone);color:white;border-color:var(--tone);font-weight:650}
+#study .hu-vocab-directions{display:flex;gap:7px;flex-wrap:wrap}
+#study .hu-vocab-directions:empty{display:none}
+#study .hu-vocab-directions button{flex:1}
+#study .hu-vocab-settings{border:1px solid var(--tone-line);border-radius:12px;background:#fffdfa;padding:9px 12px}
+#study .hu-vocab-settings summary{cursor:pointer;padding:5px 0;font-size:14px;color:var(--tone);font-weight:600}
+#study .hu-vocab-settings-grid{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:9px}
+#study .hu-vocab-settings-grid input[type=search],#study .hu-vocab-settings-grid select{flex:1;min-width:125px;width:auto}
+#study .hu-vocab-auto{display:flex;align-items:center;gap:7px;font-size:14px}
+#study .hu-vocab-auto input{min-height:0;width:18px;height:18px;accent-color:var(--tone)}
+#study .hu-vocab-stat{display:grid;gap:5px;font-size:13px}
+#study .hu-vocab-stat .v22-progress{height:7px;background:var(--tone-soft);accent-color:var(--tone)}
+#study .hu-vocab-stat .v22-progress::-webkit-progress-bar{background:var(--tone-soft)}
+#study .hu-vocab-stat .v22-progress::-webkit-progress-value{background:var(--tone)}
+#study .hu-vocab-stat .v22-progress::-moz-progress-bar{background:var(--tone)}
+#study .hu-vocab-stat .v22-progress-label{color:var(--tone)}
+#study .hu-vocab-body{min-width:0}
+#study .hu-vocab-list-tools{display:flex;gap:7px;justify-content:flex-end;margin-bottom:9px}
+#study .hu-vocab-reveal-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#study .hu-vocab-reveal{background:#fff;border:1px solid var(--tone-line);border-radius:13px;overflow:hidden;min-width:0}
+#study .hu-vocab-reveal .hu-vocab-reveal-toggle{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:9px;align-items:center;width:100%;min-height:56px;text-align:left;background:var(--tone-bg);border:0;border-radius:0;padding:11px}
+#study .hu-vocab-reveal-toggle strong{font-size:17px;overflow-wrap:anywhere}
+#study .hu-vocab-reveal-toggle small{color:#7a6f79}
+#study .hu-vocab-reveal-detail{padding:11px;display:grid;gap:9px;min-width:0}
+#study .hu-vocab-reveal-detail>strong{color:var(--tone);font-size:16px}
+#study .hu-vocab-sound{width:44px;min-height:44px;padding:4px}
+#study .hu-vocab-practice{display:grid;gap:12px;padding:16px;border:1px solid var(--tone-line);background:#fffdfa;border-radius:17px;max-width:740px;margin:0 auto;min-width:0}
+#study .hu-vocab-practice h3{font-size:clamp(22px,4vw,30px);color:var(--tone);overflow-wrap:anywhere;text-align:center;padding:15px 0}
+#study .hu-vocab-practice.v22-flashcard{background:var(--tone-bg);min-height:0}
+#study .hu-vocab-practice .v22-card-face{color:var(--tone);background:#fff;border-color:var(--tone-line);min-height:160px;font-size:clamp(20px,4vw,30px)}
+#study .hu-vocab-position{text-align:center;color:var(--tone)}
+#study .hu-vocab-actions,#study .hu-vocab-results{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#study .hu-vocab-answer{display:grid;gap:9px;overflow-wrap:anywhere}
+#study .hu-vocab-answer:empty{display:none}
+#study .hu-vocab-room .hu-answer-correct,#study .hu-vocab-room .hu-answer-correct:disabled{background:#e2f1e5;color:#315641;border-color:#78a98a;opacity:1}
+#study .hu-vocab-room .hu-answer-incorrect,#study .hu-vocab-room .hu-answer-incorrect:disabled{background:#fbe4e4;color:#8b3f45;border-color:#d38b8b;opacity:1}
+#study .hu-vocab-completion{max-width:650px;margin:auto;display:grid;gap:10px;text-align:center;padding:20px;background:white;border:1px solid var(--tone-line);border-radius:18px}
+#study .hu-vocab-completion h3{color:var(--tone);font-size:23px}
+#study .hu-vocab-done{display:grid;place-items:center;margin:auto;border-radius:50%;width:56px;height:56px;color:var(--tone);background:var(--tone-soft);font-size:29px;font-weight:bold}
+#study .hu-vocab-results>div{display:grid;gap:3px;border-radius:11px;background:var(--tone-bg);padding:12px}
+#study .hu-vocab-results strong{font-size:24px;color:var(--tone)}
+@media(max-width:800px){#study .hu-vocab-grid,#study .hu-vocab-books{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#study .hu-vocab-grid{gap:8px}#study .hu-vocab-tile{min-height:115px;padding:11px;gap:8px}#study .hu-vocab-copy strong{font-size:15px}#study .hu-vocab-copy span{font-size:12px}#study .hu-vocab-copy small{font-size:11px}#study .hu-vocab-icon{width:35px;height:35px}#study .hu-vocab-icon svg{width:22px;height:22px}#study .hu-vocab-hero{padding:13px}#study .hu-vocab-back{font-size:12px}#study .hu-vocab-back small{font-size:10px}#study .hu-vocab-mode-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#study .hu-vocab-reveal-list{grid-template-columns:1fr}#study .hu-vocab-practice{padding:10px}#study .hu-vocab-room .v2-study-button{font-size:13px}#study .hu-vocab-settings-grid input[type=search],#study .hu-vocab-settings-grid select{min-width:100%;width:100%}}
+
+#study #vocab-library.hu-vocab-inner>a.button{display:none}
