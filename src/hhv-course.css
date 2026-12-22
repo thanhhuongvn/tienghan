@@ -70,3 +70,48 @@
 #hhv-course .result-grid>div{display:grid;gap:3px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
 #hhv-course .result-grid strong{font-size:23px}
 #hhv-course .result-grid small{color:var(--sub);font-size:13px}
+
+/* HHV library navigation: program catalog, discovery, practice and personal tools. */
+#hanja-content>header{padding:22px 16px;border-radius:20px}
+#hanja-content>header h1{margin:5px 0;font-size:clamp(25px,4vw,34px)}
+#hanja-content>header p{margin:6px 0;font-size:14px}
+#hanja-content>.bar{gap:10px;justify-content:space-between}
+#hanja-content>.bar>a{color:#285b47;font-size:14px;font-weight:600;text-decoration:none}
+#hanja-content>.bar label{font-size:13px;color:#57645b;display:flex;align-items:center;gap:8px}
+#hanja-content>.bar select{width:auto;min-width:110px;font-size:13px;padding:8px}
+#hanja-content #hub.hhv-dashboard{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:14px 0 24px}
+#hanja-content #hub[hidden],#hanja-content .hhv-module-nav[hidden]{display:none!important}
+#hub .hhv-nav-group{--group-ink:#2a634e;--group-bg:#f0f8f2;--group-border:#cce2d3;--group-icon:#daeddf;min-width:0}
+#hub .hhv-nav-explore{--group-ink:#45678b;--group-bg:#f1f5fb;--group-border:#d4e0f0;--group-icon:#e0eaf7}
+#hub .hhv-nav-practice{--group-ink:#78578e;--group-bg:#f7f2fb;--group-border:#e3d8ed;--group-icon:#eee2f5}
+#hub .hhv-nav-personal{--group-ink:#9b6260;--group-bg:#fdf2ef;--group-border:#eed9d3;--group-icon:#f8e4df}
+#hub .hhv-nav-heading{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:10px}
+#hub .hhv-nav-heading h2{font-size:clamp(15px,2.2vw,20px);font-weight:700;line-height:1.35;margin:0;color:var(--group-ink)}
+#hub .hhv-nav-heading>span{flex-shrink:0;color:var(--group-ink);font-size:12px;opacity:.85}
+#hub .hhv-nav-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#hub .hhv-nav-practice .hhv-nav-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#hanja-content #hub .hhv-nav-card{min-height:100px;display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--group-border);background:var(--group-bg);border-radius:14px;box-shadow:none;text-align:left;min-width:0;overflow-wrap:anywhere;color:var(--group-ink)}
+#hub .hhv-nav-card:hover{filter:none;border-color:var(--group-ink)}
+#hub .hhv-nav-icon{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--group-icon);color:var(--group-ink)}
+#hub .hhv-nav-copy{display:grid;gap:3px;flex:1;min-width:0}
+#hub .hhv-nav-copy strong{font-size:clamp(14px,2vw,18px);line-height:1.3;font-weight:700}
+#hub .hhv-nav-copy small{font-size:12px;font-weight:400;color:#626b65;line-height:1.3}
+#hub .hhv-nav-description{font-size:12px;line-height:1.4;color:#626b65}
+#hub .hhv-nav-chevron{font-size:22px;align-self:center}
+#hanja-content .hhv-module-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 6px;scroll-margin-top:12px}
+#hanja-content .hhv-module-nav button{background:white;border:1px solid #cddfd5;color:#285b47;font-size:13px;font-weight:600}
+#hanja-content .hhv-module-nav strong{font-size:14px;color:#285b47;text-align:right}
+@media(max-width:600px){
+ #hanja-content>header{padding:16px 10px}
+ #hanja-content #hub.hhv-dashboard{gap:17px}
+ #hub .hhv-nav-grid,#hub .hhv-nav-practice .hhv-nav-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #hanja-content #hub .hhv-nav-card{position:relative;flex-direction:column;align-items:flex-start;gap:8px;min-height:125px;padding:12px}
+ #hub .hhv-nav-icon{width:38px;height:38px;border-radius:9px}
+ #hub .hhv-nav-icon svg{width:22px;height:22px}
+ #hub .hhv-nav-copy strong{font-size:14px}
+ #hub .hhv-nav-copy small,#hub .hhv-nav-description{font-size:11px}
+ #hub .hhv-nav-chevron{position:absolute;right:10px;top:12px}
+ #hub .hhv-nav-heading>span{font-size:10px}
+ #hub .hhv-nav-heading h2{font-size:15px}
+ #hanja-content .hhv-module-nav{flex-wrap:wrap}
+}

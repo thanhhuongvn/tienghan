@@ -1,4 +1,5 @@
 import './hhv-course.css'
+import {attachStudentName} from './student-identity.js'
 import {createHhvData} from './hhv-course-data.js'
 const e = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const norm = v => String(v ?? '').normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ')
@@ -16,7 +17,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
  try{saved=JSON.parse(storage.getItem(storageKey)||'{}')||{}}catch{}
  let day=Math.max(1,Math.min(30,Number(saved.day)||1)),gi=0,groups=D.groupsForDay(day),all=groups.flatMap(g=>g.items),mode='ko',tab='map',view='study',lookup=null,lp=0,trail=[],selectedWord=null,picker=false,notice='',revealed=new Set()
  let mastered=new Set(Array.isArray(saved.mastered)?saved.mastered:[]),wrong=new Set(Array.isArray(saved.wrong)?saved.wrong:[])
- let direction='ko',queue=[],pos=0,opened=false,graded=false,answerText='',opts=[],selected=null,isReview=false,round=new Map()
+ let direction='ko',queue=[],pos=0,opened=false,graded=false,answerText='',opts=[],selected=null,isReview=false,round=new Map(),completedAt=null
  function save(){try{storage.setItem(storageKey,JSON.stringify({day,mastered:[...mastered],wrong:[...wrong]}))}catch{}}
  function mark(w,ok){if(ok){mastered.add(w.id);wrong.delete(w.id)}else{mastered.delete(w.id);wrong.add(w.id)}save()}
  const dayWrong=()=>all.filter(i=>wrong.has(i.id))
@@ -65,7 +66,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
  const answer=w=>direction==='ko'?hvLabel(val(w)):e(val(w))
  const modeName=()=>({flash:'Thẻ từ',quiz:'Trắc nghiệm',type:'Gõ từ'}[tab])
  function resetQuestion(){opened=false;graded=false;answerText='';opts=[];selected=null}
- function start(kind,review=false){tab=kind;queue=review?dayWrong():all.slice();isReview=review;pos=0;round=new Map();if(kind==='type')direction='vi';resetQuestion()}
+ function start(kind,review=false){tab=kind;queue=review?dayWrong():all.slice();isReview=review;pos=0;round=new Map();completedAt=null;if(kind==='type')direction='vi';resetQuestion()}
  function choices(w){
   if(opts.length)return opts
   // Exclude any other valid reading/spelling for the visible prompt, and duplicate labels.
@@ -74,7 +75,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   opts=shuffle([w,...rest.slice(0,3)]);return opts
  }
  function nextPending(){
-  if(round.size===queue.length){pos=queue.length;resetQuestion();return}
+  if(round.size===queue.length){completedAt=completedAt||new Date();pos=queue.length;resetQuestion();return}
   for(let step=1;step<=queue.length;step++){
    const n=(pos+step)%queue.length
    if(!round.has(queue[n].id)){pos=n;resetQuestion();return}
@@ -82,8 +83,10 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
  }
  function completion(){
   const total=queue.length,ok=[...round.values()].filter(Boolean).length
+  const finished=completedAt||new Date()
+  const timestamp=new Intl.DateTimeFormat('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(finished)
   const directionText=direction==='ko'?'Hàn → Hán Việt':'Hán Việt → Hàn'
-  return tabs()+`<section class="surface completion"><div class="done-icon" aria-hidden="true">✓</div><h3>Hoàn thành luyện tập!</h3><p>HUONGIU HÁN HÀN VIỆT · Ngày ${String(day).padStart(2,'0')} / 30</p><p>${modeName()} · ${directionText}${isReview?' · Ôn tập':''}</p><div class="progress"><span style="width:100%"></span></div><strong>${total}/${total} từ đã luyện</strong><div class="result-grid"><div><strong>${ok}</strong><small>${tab==='flash'?'Đã nhớ':'Đúng'}</small></div><div><strong>${total-ok}</strong><small>${tab==='flash'?'Chưa thuộc':'Sai'}</small></div></div><p class="small">Chụp màn hình để lưu kết quả luyện tập.</p>${action('review','Ôn từ chưa thuộc',dayWrong().length?'primary':'disabled')}${action('restart','Luyện lại cả bài')}</section>`
+  return tabs()+`<section class="surface completion"><div class="done-icon" aria-hidden="true">✓</div><h3>Hoàn thành luyện tập!</h3><p>HUONGIU HÁN HÀN VIỆT · Ngày ${String(day).padStart(2,'0')} / 30</p><p>${modeName()} · ${directionText}${isReview?' · Ôn tập':''}</p><div class="progress"><span style="width:100%"></span></div><strong>${total}/${total} từ đã luyện</strong><div class="result-grid"><div><strong>${ok}</strong><small>${tab==='flash'?'Đã nhớ':'Đúng'}</small></div><div><strong>${total-ok}</strong><small>${tab==='flash'?'Chưa thuộc':'Sai'}</small></div></div><p>Hoàn thành lúc: <strong>${e(timestamp)}</strong> (GMT+7)</p><p class="small">Chụp màn hình để lưu kết quả luyện tập.</p>${action('review','Ôn từ chưa thuộc',dayWrong().length?'primary':'disabled')}${action('restart','Luyện lại cả bài')}</section>`
  }
  function practice(){
   if(pos>=queue.length)return completion()
@@ -98,11 +101,11 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   }
   return body+`</section><div class="actions">${action('review','Ôn từ chưa thuộc',dayWrong().length?'':'disabled')}${action('restart','Luyện lại từ đầu')}</div>`
  }
- function render(){screen.innerHTML=strip()+(view==='lookup'?lookupScreen():selector()+(tab==='map'?map():practice()))+`<p class="notice"><strong>Lưu ý:</strong> ${e(course.notice)}</p><p class="hint">Tiến độ được lưu trên trình duyệt này.</p>`}
+ function render(){screen.innerHTML=strip()+(view==='lookup'?lookupScreen():selector()+(tab==='map'?map():practice()))+`<p class="notice"><strong>Lưu ý:</strong> ${e(course.notice)}</p><p class="hint">Tiến độ được lưu trên trình duyệt này.</p>`;if(view==='study'&&tab!=='map'&&pos>=queue.length){const report=screen.querySelector('.completion');if(report)attachStudentName(report)}}
  function setDay(d){day=Math.max(1,Math.min(30,Number(d)||1));groups=D.groupsForDay(day);all=groups.flatMap(g=>g.items);gi=0;view='study';tab='map';picker=false;revealed.clear();save()}
  function startLookup(r){if(!roots[r])return;view='lookup';lookup=r;lp=0;trail=[];notice='';selectedWord=null;picker=false}
  function goRoot(r){trail.push({r:lookup,p:lp});lookup=r;lp=0;notice='';selectedWord=null}
- function grade(ok,w){graded=true;answerText=ok?'Đúng rồi!':'Cần ôn lại';round.set(w.id,ok);mark(w,ok)}
+ function grade(ok,w){graded=true;answerText=ok?'Đúng rồi!':'Cần ôn lại';round.set(w.id,ok);if(round.size===queue.length&&!completedAt)completedAt=new Date();mark(w,ok)}
  function check(){if(graded)return;const input=screen.querySelector('[data-hhv-input]');if(!input||!input.value.trim()){input?.focus();return}const w=queue[pos];grade(norm(w.ko)===norm(input.value),w);render()}
  shell.addEventListener('change',ev=>{if(ev.target.matches('[data-day-select]')){setDay(ev.target.value);render()}})
  shell.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ev.target.matches('[data-hhv-input]')&&!ev.isComposing){ev.preventDefault();check()}})
@@ -112,7 +115,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   if(p.group!==undefined){gi=Number(p.group);picker=false}
   else if(p.tab){if(p.tab==='map')tab='map';else if(tab!==p.tab){direction=p.tab==='type'?'vi':'ko';start(p.tab)}}
   else if(p.mode){mode=p.mode;revealed.clear()}
-  else if(p.direction){if(direction!==p.direction){direction=p.direction;pos=0;round=new Map();resetQuestion()}}
+  else if(p.direction){if(direction!==p.direction){direction=p.direction;pos=0;round=new Map();completedAt=null;resetQuestion()}}
   else if(p.word){
    if(view==='study'){if(revealed.has(p.word))revealed.delete(p.word);else revealed.add(p.word)}
    else{const ww=words[p.word];if(!ww)return;const rr=ww.root_ids.filter(id=>id!==lookup&&roots[id]&&!(['U5F3A','U5F37'].includes(lookup)&&['U5F3A','U5F37'].includes(id)));if(rr.length===1)goRoot(rr[0]);else{selectedWord=p.word;notice=rr.length?'':'Từ này không có gốc khác để mở.'}}
@@ -129,7 +132,7 @@ export function mountHhvCourse(shell, data, {storage=localStorage,storageKey='hu
   else if(a==='back'){const p=trail.pop();if(p){lookup=p.r;lp=p.p;notice='';selectedWord=null}}
   else if(a==='flip')opened=!opened
   else if(a==='card-prev'||a==='card-next'){pos=Math.max(0,Math.min(queue.length-1,pos+(a==='card-prev'?-1:1)));resetQuestion()}
-  else if(a==='again'||a==='known'){if(!opened)return;const w=queue[pos],ok=a==='known';round.set(w.id,ok);mark(w,ok);nextPending()}
+  else if(a==='again'||a==='known'){if(!opened)return;const w=queue[pos],ok=a==='known';round.set(w.id,ok);if(round.size===queue.length&&!completedAt)completedAt=new Date();mark(w,ok);nextPending()}
   else if(a==='advance'){if(!graded)return;nextPending()}
   else if(a==='review'){if(dayWrong().length)start(tab,true)}
   else if(a==='restart')start(tab)
