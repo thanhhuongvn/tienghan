@@ -2,7 +2,7 @@ import '@fontsource-variable/noto-sans-kr'
 import './style.css'
 import './vocabulary-engine/library.css'
 import './huongiu-ui.css'
-import { mountLibrary } from './vocabulary-engine/library.js'
+import { mountLibrary, renderLegacyTopics, renderLegacyRoom } from './vocabulary-engine/library.js'
 import { makeQuiz, normalizeSearch, shuffle, vocabulary } from './vocabulary.js'
 import reading from './data/topik-reading.json'
 import { openLearningRecord } from './learning-record.js'
@@ -119,18 +119,18 @@ const legacyBook = [...collections][0]
 const renderV2 = mountLibrary({root: byId('v2-library-root'), legacy: {path:legacyBook[0],ko:legacyBook[1].name_ko || 'TOPIK II 읽기 기출 12회 어휘',vi:'Từ vựng qua 12 bộ đề Đọc TOPIK II'},language:()=>language})
 function renderCatalog() {
   const route = location.hash.slice(1)
+  byId('vocab-library').classList.toggle('hu-vocab-inner',route!=='vocabulary')
   if (route === 'vocabulary' || route.startsWith('vocabulary/new/')) renderV2(route)
   byId('vocab-book-links').replaceChildren(...[...collections].map(([path, book]) => catalogLink(path, bookTitle(book))))
   const path = location.hash.slice(1)
   const book = collections.get(path)
   if (book) {
     text('vocab-book-title', bookTitle(book))
-    byId('vocab-topic-links').replaceChildren(...book.topics.map((topic) =>
-      catalogLink(`${path}/${topic.id}`, local(`${topic.name_ko} · ${topic.items.length}개`, `${topic.name} · ${topic.items.length} mục`))))
+    renderLegacyTopics(byId('vocab-topics'),path,book)
   }
   if (selectedTopic) {
-    text('vocab-topic-title', local(selectedTopic.topic.name_ko, selectedTopic.topic.name))
-    byId('vocab-topic-heading').querySelector('a').hash = '#' + selectedTopic.path
+    const topicPath=path.split('/').slice(0,3).join('/')
+    renderLegacyRoom(byId('v2-library-root'),{path:topicPath,book:collections.get(selectedTopic.path),topic:selectedTopic.topic,words:selectedTopic.words,record,language:()=>language,target:path})
   }
 }
 
@@ -151,7 +151,7 @@ function selectView(scroll = false) {
   const topicPath = target.split('/').slice(0, 3).join('/')
   const selection = topicRoutes.get(topicPath) ?? null
   const inTopic = Boolean(selection)
-  const modeId = inTopic ? (target.split('/')[3] || 'word-list-view')
+  const modeId = inTopic ? 'vocab-library'
     : (target === 'vocabulary' || target.startsWith('vocabulary/new/')) ? 'vocab-library'
       : collections.has(target) ? 'vocab-topics' : target
   const next = studyModes.has(modeId) ? 'study'
@@ -161,9 +161,9 @@ function selectView(scroll = false) {
   const mode = next === 'study' ? modeId : null
   const learning = mode && !['vocab-library', 'vocab-topics'].includes(mode)
   byId('sample-vocab-note').hidden = !learning || inTopic
-  byId('vocab-topic-heading').hidden = !inTopic
+  byId('vocab-topic-heading').hidden = true
   document.querySelector('.study-tabs').hidden = !learning
-  byId('card-batch-control').hidden = !inTopic
+  byId('card-batch-control').hidden = !inTopic || !learning
   studyLinks.forEach((link, i) => {
     link.hash = inTopic ? '#' + topicPath + ['', '/flashcards', '/quiz'][i] : ['#word-list-view', '#flashcards', '#quiz'][i]
   })
@@ -203,7 +203,7 @@ function selectView(scroll = false) {
     const focusWasInMenu = smallMenu.matches && menu.contains(document.activeElement)
     if ((next === 'topik' && target !== 'topik') || (next === 'about' && target !== 'about' && target !== 'about-page')) {
       byId(target)?.scrollIntoView()
-    } else if (page !== next || lastMode !== mode || target === 'home') {
+    } else if (page !== next || lastMode !== mode || target === 'home' || inTopic || target.startsWith('vocabulary/new/')) {
       window.scrollTo({ top: 0, behavior: 'instant' })
     }
     if (page !== next || lastMode !== mode || focusWasInMenu) byId('main-content').focus({ preventScroll: true })
