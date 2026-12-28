@@ -143,3 +143,15 @@ td button { font-size: 12px; margin: 3px; white-space: nowrap; }
  .leader-dots { gap: 2px; }
  .leader-dots span { width: 6px; height: 6px; }
 }
+
+/* Admin authentication controls */
+.admin-password-input { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; align-items:center; }
+.admin-password-input input { min-width:0; }
+.admin-password-toggle { min-width:65px; font-size:13px; align-self:stretch; }
+.admin-forgot-password { background:transparent!important; border:1px solid #e4cdd8; }
+.admin-password-note { color:#715d66; font-size:13px; margin:3px 0; }
+.admin-password-note.error { color:#a13f48; }
+.admin-password-note:empty { display:none; }
+.admin-password-panel { max-width:520px; margin:24px auto; scroll-margin-top:16px; }
+.admin-password-panel h2 { color:#914263; }
+.admin-account-actions { display:flex; flex-wrap:wrap; gap:8px; }

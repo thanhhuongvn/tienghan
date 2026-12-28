@@ -12,6 +12,12 @@ let selectedRows=[]
 let batchMode=false
 let quickFilter=""
 let monitoringClass=""
+const RECOVERY_URL='https://onthitopik.netlify.app/admin?reset=1'
+const recoveryArrival=new URLSearchParams(location.search).get('reset')==='1'||new URLSearchParams(location.hash.slice(1)).get('type')==='recovery'
+let recoveryUserId=null
+let recoveryPending=recoveryArrival
+let recoverySignal=null
+let resetSentAt=0
 
 const statusNames = {
   active: 'Đang hiệu lực',
@@ -32,6 +38,9 @@ function clearNewCode() {
 
 function showLogin() {
   authorized = false
+  if($('password-recovery-panel'))$('password-recovery-panel').hidden=true
+  if($('change-password-panel'))$('change-password-panel').hidden=true
+  clearPasswordFields()
   codes = []
   issued=[]
   selectedRows=[]
@@ -360,6 +369,121 @@ function mountMonitor(){
  issue.classList.add('issue-panel')
 }
 
+// Password management uses only the supported Supabase Auth client.
+function cleanRecoveryUrl(){
+ const url=new URL(location.href);url.searchParams.delete('reset');url.searchParams.delete('code');url.hash=''
+ history.replaceState(history.state,'',url.pathname+url.search)
+}
+function clearPasswordFields(){
+ for(const id of ['password','change-current','change-new','change-confirm','recovery-new','recovery-confirm']){
+  const input=$(id);if(!input)continue
+  input.value='';input.type='password'
+  const toggle=$(id+'-toggle');if(toggle){toggle.textContent='Hiện';toggle.setAttribute('aria-pressed','false')}
+ }
+}
+function addPasswordToggle(input){
+ const wrapper=node('div','',{className:'admin-password-input'})
+ input.before(wrapper);wrapper.append(input)
+ const button=node('button','Hiện',{type:'button',id:input.id+'-toggle',className:'secondary admin-password-toggle'})
+ button.setAttribute('aria-controls',input.id);button.setAttribute('aria-pressed','false')
+ button.onclick=()=>{const visible=input.type==='password';input.type=visible?'text':'password';button.textContent=visible?'Ẩn':'Hiện';button.setAttribute('aria-pressed',String(visible))}
+ wrapper.append(button)
+}
+function passwordField(form,id,label,autocomplete){
+ const l=node('label',label),input=node('input','',{id,type:'password',required:true,autocomplete})
+ input.minLength=autocomplete==='new-password'?12:1;input.maxLength=72;l.append(input);form.append(l);addPasswordToggle(input)
+ return input
+}
+function passwordError(box,text){box.textContent=text;box.classList.toggle('error',Boolean(text))}
+function validNewPassword(p,confirmation,current=''){
+ if(p!==confirmation)return 'Hai mật khẩu mới không khớp.'
+ if(p===current)return 'Hãy chọn mật khẩu mới khác mật khẩu cũ.'
+ if(p.length<12||new TextEncoder().encode(p).length>72||!/[a-z]/.test(p)||!/[A-Z]/.test(p)||!/[0-9]/.test(p)||!/[!@#$%^&*()_+=[\]{};:\x27"\\|<>?,.\/~-]/.test(p))return 'Mật khẩu cần từ 12 ký tự, tối đa 72 byte, có chữ hoa, chữ thường, số và ký tự đặc biệt.'
+ return ''
+}
+function mountPasswordManagement(){
+ const login=$('login-form'),loginPanel=$('login-panel')
+ addPasswordToggle($('password'))
+ const forgot=node('button','Quên mật khẩu?',{type:'button',className:'secondary admin-forgot-password'})
+ const forgotStatus=node('p','',{className:'admin-password-note'});forgotStatus.setAttribute('role','status')
+ login.append(forgot,forgotStatus)
+ forgot.onclick=()=>{
+  if(busy||recoveryUserId)return
+  const email=$('email');if(!email.reportValidity())return
+  if(Date.now()-resetSentAt<60000){passwordError(forgotStatus,'Vui lòng chờ ít nhất 60 giây trước khi gửi lại.');return}
+  if(!confirm('Gửi email đặt lại mật khẩu tới '+email.value.trim()+'?'))return
+  resetSentAt=Date.now()
+  const target=email.value.trim()
+  void run(async()=>{
+   passwordError(forgotStatus,'')
+   const {error}=await supabase.auth.resetPasswordForEmail(target,{redirectTo:RECOVERY_URL})
+   if(error){passwordError(forgotStatus,'Chưa gửi được email. Kiểm tra cấu hình gửi email Supabase hoặc thử lại sau.');return}
+   forgotStatus.textContent='Nếu tài khoản hợp lệ, email khôi phục sẽ được gửi. Hãy kiểm tra Hộp thư đến và Spam.'
+  })
+ }
+ const recovery=node('section','',{id:'password-recovery-panel',className:'panel admin-password-panel',hidden:true})
+ recovery.append(node('h2','Đặt lại mật khẩu Admin'),node('p','Nhập mật khẩu mới. Tối thiểu 12 ký tự, có chữ hoa, chữ thường, số và ký tự đặc biệt.',{className:'admin-password-note'}))
+ const resetForm=node('form');const resetNew=passwordField(resetForm,'recovery-new','Mật khẩu mới','new-password'),resetConfirm=passwordField(resetForm,'recovery-confirm','Xác nhận mật khẩu mới','new-password')
+ const resetStatus=node('p','',{className:'admin-password-note'});resetStatus.setAttribute('role','status')
+ const cancel=node('button','Hủy và về đăng nhập',{type:'button',className:'secondary'})
+ resetForm.append(node('button','Đặt lại mật khẩu',{type:'submit'}),cancel,resetStatus);recovery.append(resetForm);loginPanel.after(recovery)
+ cancel.onclick=()=>{if(busy)return;void run(async()=>{recoveryPending=false;recoveryUserId=null;showLogin();cleanRecoveryUrl();await supabase.auth.signOut({scope:'local'});message('Đã hủy đặt lại mật khẩu.')})}
+ resetForm.onsubmit=e=>{
+  e.preventDefault()
+  if(busy||!recoveryUserId)return
+  const password=resetNew.value,err=validNewPassword(password,resetConfirm.value)
+  if(err){passwordError(resetStatus,err);return}
+  const expected=recoveryUserId
+  void run(async()=>{
+   try{
+    const {data,error}=await supabase.auth.getUser()
+    if(error||data.user?.id!==expected||recoveryUserId!==expected){passwordError(resetStatus,'Phiên khôi phục không hợp lệ. Hãy yêu cầu email mới.');return}
+    // Reuse the existing server-side Admin gate; do not render student data.
+    const check=await rpc('huongiu_admin_students_v4')
+    if(!Array.isArray(check)||recoveryUserId!==expected){passwordError(resetStatus,'Không xác minh được quyền Admin.');return}
+    const updated=await supabase.auth.updateUser({password})
+    if(updated.error){passwordError(resetStatus,'Không đặt được mật khẩu. Kiểm tra yêu cầu bảo mật hoặc xin email khôi phục mới.');return}
+    recoveryPending=false;recoveryUserId=null;cleanRecoveryUrl();showLogin()
+    const signedOut=await supabase.auth.signOut({scope:'global'})
+    message(signedOut.error?'Đã đổi mật khẩu, nhưng chưa xác nhận đăng xuất tất cả phiên. Hãy đăng nhập lại nếu cần.':'Đã đặt mật khẩu mới. Đăng nhập bằng mật khẩu mới nhé.',Boolean(signedOut.error))
+   }catch{passwordError(resetStatus,'Không xác minh được tài khoản Admin hoặc kết nối đã gián đoạn. Thử lại sau.')}
+   finally{clearPasswordFields()}
+  })
+ }
+ const change=node('section','',{id:'change-password-panel',className:'panel admin-password-panel',hidden:true})
+ change.append(node('h2','Đổi mật khẩu Admin'),node('p','Sau khi đổi, bạn sẽ đăng xuất. Hãy lưu Excel mã vừa cấp trước khi đổi mật khẩu.',{className:'admin-password-note'}))
+ const changeForm=node('form'),current=passwordField(changeForm,'change-current','Mật khẩu hiện tại','current-password'),newPass=passwordField(changeForm,'change-new','Mật khẩu mới','new-password'),confirmation=passwordField(changeForm,'change-confirm','Xác nhận mật khẩu mới','new-password')
+ const changeStatus=node('p','',{className:'admin-password-note'});changeStatus.setAttribute('role','status')
+ const close=node('button','Hủy',{type:'button',className:'secondary'});close.onclick=()=>{clearPasswordFields();change.hidden=true;passwordError(changeStatus,'')}
+ changeForm.append(node('button','Lưu mật khẩu mới',{type:'submit'}),close,changeStatus);change.append(changeForm)
+ const logout=$('logout'),toolbar=logout.parentElement,actions=node('div','',{className:'admin-account-actions'})
+ logout.before(actions);actions.append(logout)
+ const changeButton=node('button','Đổi mật khẩu',{type:'button',className:'secondary'});actions.prepend(changeButton)
+ toolbar.after(change)
+ changeButton.onclick=()=>{if(!authorized||busy||recoveryUserId)return;clearPasswordFields();passwordError(changeStatus,'');change.hidden=false;change.scrollIntoView({behavior:'smooth',block:'start'});current.focus()}
+ changeForm.onsubmit=e=>{
+  e.preventDefault()
+  if(!authorized||busy||recoveryUserId)return
+  const old=current.value,password=newPass.value,err=validNewPassword(password,confirmation.value,old)
+  if(err){passwordError(changeStatus,err);return}
+  if(issued.length&&!confirm('Bạn đã lưu Excel các mã vừa cấp chưa? Đổi mật khẩu sẽ đăng xuất.'))return
+  void run(async()=>{
+   try{
+    const {data,error}=await supabase.auth.getUser()
+    if(error||!data.user?.email||!authorized){passwordError(changeStatus,'Phiên Admin không hợp lệ. Hãy đăng nhập lại.');return}
+    const verified=await supabase.auth.signInWithPassword({email:data.user.email,password:old})
+    if(verified.error||verified.data.user?.id!==data.user.id||!authorized){passwordError(changeStatus,'Mật khẩu hiện tại không đúng hoặc chưa xác minh được.');return}
+    const updated=await supabase.auth.updateUser({password,current_password:old})
+    if(updated.error){passwordError(changeStatus,'Không đổi được mật khẩu. Kiểm tra yêu cầu bảo mật hoặc thử lại.');return}
+    showLogin()
+    const signedOut=await supabase.auth.signOut({scope:'global'})
+    message(signedOut.error?'Đã đổi mật khẩu, nhưng chưa xác nhận đăng xuất tất cả phiên. Hãy đăng nhập lại nếu cần.':'Đã đổi mật khẩu. Hãy đăng nhập lại bằng mật khẩu mới.',Boolean(signedOut.error))
+   }catch{passwordError(changeStatus,'Không xác minh được kết nối. Hãy thử lại.')}
+   finally{clearPasswordFields()}
+  })
+ }
+}
+
 function mountManagement(){
  const form=$('create-form')
  const l=node('label','Mã lớp'),input=node('input','',{id:'class-code',maxLength:40,placeholder:'VD: TOPIK4-A'});l.append(input);form.prepend(l)
@@ -420,15 +544,17 @@ function mountManagement(){
 }
 mountManagement()
 mountMonitor()
+mountPasswordManagement()
 
 $('login-form').addEventListener('submit', event => {
   event.preventDefault()
+  if(recoveryUserId)return
   run(async () => {
     const { error } = await supabase.auth.signInWithPassword({
       email: $('email').value.trim(),
       password: $('password').value
     })
-    $('password').value = ''
+    clearPasswordFields()
     if (error) {
       message('Email hoặc mật khẩu không hợp lệ, hoặc không thể kết nối.', true)
       return
@@ -523,13 +649,39 @@ $('search').addEventListener('input', render)
 $('status-filter').addEventListener('change', render)
 $('refresh').addEventListener('click', () => run(loadCodes))
 
-supabase.auth.onAuthStateChange(event => {
-  if (event === 'SIGNED_OUT') showLogin()
+// Recovery may only be entered after Supabase confirms PASSWORD_RECOVERY.
+// Never treat a URL parameter alone (or an old logged-in session) as proof.
+supabase.auth.onAuthStateChange((event,session) => {
+  if (event === 'SIGNED_OUT') { recoveryUserId=null;showLogin() }
+  if (event === 'PASSWORD_RECOVERY' && recoveryPending && session?.user?.id) {
+    recoveryUserId=session.user.id
+    showLogin()
+    $('login-panel').hidden=true
+    $('password-recovery-panel').hidden=false
+    message('')
+    if(recoverySignal)recoverySignal()
+  }
 })
 
 async function init() {
   const { data, error } = await supabase.auth.getSession()
-  if (error || !data.session) {
+  // The auth client processes the incoming link before getSession resolves.
+  if(recoveryArrival){
+   // Auth-js may notify PASSWORD_RECOVERY on a later task after session initialization.
+   if(!error&&!recoveryUserId&&data?.session){
+    await new Promise(resolve=>{
+     const timer=setTimeout(()=>{recoverySignal=null;resolve()},2500)
+     recoverySignal=()=>{clearTimeout(timer);recoverySignal=null;resolve()}
+    })
+   }
+   recoveryPending=false
+   if(!error&&recoveryUserId&&data?.session?.user?.id===recoveryUserId)return
+   recoveryUserId=null;showLogin();cleanRecoveryUrl()
+   if(data?.session)await supabase.auth.signOut({scope:'local'})
+   message('Liên kết đặt lại mật khẩu không hợp lệ hoặc đã hết hạn. Hãy yêu cầu gửi lại email.',true)
+   return
+  }
+  if (error || !data?.session) {
     showLogin()
     return
   }
