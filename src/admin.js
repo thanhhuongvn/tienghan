@@ -42,6 +42,7 @@ function showLogin() {
   if($('issued-output'))$('issued-output').textContent=''
   if($('issued-student'))$('issued-student').replaceChildren()
   if($('old-code-import'))$('old-code-import').value=''
+  if($('list-export-status'))$('list-export-status').textContent=''
   $('code-list').replaceChildren()
   clearNewCode()
   $('dashboard').hidden = true
@@ -181,6 +182,41 @@ function exportIssued(){
  const counts=new Map()
  const rows=issued.map(c=>{const k=c.class_code||'';const n=(counts.get(k)||0)+1;counts.set(k,n);return[k,n,c.student_label,c.access_code,c.duration_months+' tháng',studentMessage(c)]})
  downloadExcel([['Mã lớp','STT','Họ tên','Mã truy cập đầy đủ','Thời hạn','Tin nhắn gửi học viên'],...rows],'HUONGIU_MA_TRUY_CAP_MOI.xlsx')
+}
+// Recover existing codes without issuing or modifying any student account.
+async function exportSavedClass(klass,sourceRows=null,statusElement=null){
+ if(!authorized||busy||batchMode)return
+ const report=(text,error=false)=>{
+  message(text,error);
+  if(statusElement){statusElement.textContent=text;statusElement.classList.toggle('error',error)}
+ }
+ if(!klass||klass==='__none__'){report('Chọn mã lớp cụ thể trước khi tải mã đầy đủ.',true);return}
+ const source=sourceRows===null?codes:sourceRows
+ const eligible=source.filter(c=>c.class_code===klass&&(c.status==='active'||c.status==='not_activated'))
+ const available=eligible.filter(c=>c.code_saved===true)
+ const missing=eligible.length-available.length
+ if(!available.length){report('Không có mã hiệu lực/chưa kích hoạt đã lưu trong phạm vi chọn. Mã cũ chưa lưu cần đối chiếu Excel gốc.',true);return}
+ if(available.length>150){report('Chọn bộ lọc nhỏ hơn (tối đa 150 mã mỗi lần).',true);return}
+ if(!confirm('Tải Excel chứa '+available.length+' mã truy cập đầy đủ của lớp '+klass+'?'+(missing?' Có '+missing+' mã chưa lưu, không có trong file.':'')+' Chỉ lưu file ở nơi riêng tư; không chia sẻ cả danh sách cho học viên.'))return
+ const ordered=[...available].sort((a,b)=>String(a.student_label||'').localeCompare(String(b.student_label||''),'vi')||String(a.id).localeCompare(String(b.id)))
+ await run(async()=>{
+  const recovered=[]
+  try{
+   for(const c of ordered){
+    if(!authorized)throw Error('Phiên Admin đã kết thúc.')
+    const r=await rpc('huongiu_admin_reveal_code_v4',{p_code_id:c.id})
+    if(!authorized||!r?.access_code)throw Error('Không thể lấy một mã đã lưu.')
+    recovered.push({...c,access_code:r.access_code})
+    report('Đang lấy mã đã cấp: '+recovered.length+'/'+ordered.length+'…')
+   }
+   const rows=recovered.map((c,i)=>[c.class_code,i+1,c.student_label,c.access_code,c.duration_months+' tháng',studentMessage(c)])
+   downloadExcel([['Mã lớp','STT','Họ tên','Mã truy cập đầy đủ','Thời hạn','Tin nhắn gửi học viên'],...rows],'HUONGIU_MA_TRUY_CAP_'+klass.replace(/[^a-zA-Z0-9_-]/g,'_')+'.xlsx')
+   report('Đã chuẩn bị Excel '+rows.length+' mã của lớp '+klass+'.'+(missing?' Bỏ qua '+missing+' mã chưa lưu.':''))
+  }catch(e){
+   report('Chưa xuất Excel vì không lấy được đủ mã. Hãy làm mới danh sách rồi thử lại. Không có mã nào bị thay đổi.',true)
+   throw e
+  }finally{recovered.length=0}
+ })
 }
 function exportManage(){
  downloadExcel([['Mã lớp','STT','Họ tên','Mã truy cập (che)','Ngày kích hoạt','Ngày hết hạn','Lần truy cập gần nhất','Hoạt động 7 ngày','Thiết bị đăng ký','Trạng thái'],...selectedRows.map(c=>[c.class_code,c.stt,c.student_label,c.code_hint?'••••'+c.code_hint:'',date(c.activated_at),date(c.expires_at),date(c.last_seen_at),activityText(c),String(c.registered_devices||0)+'/3',statusNames[c.status]||c.status])],'HUONGIU_DANH_SACH_HOC_VIEN.xlsx')
@@ -328,7 +364,7 @@ function mountManagement(){
  const form=$('create-form')
  const l=node('label','Mã lớp'),input=node('input','',{id:'class-code',maxLength:40,placeholder:'VD: TOPIK4-A'});l.append(input);form.prepend(l)
  const filters=$('status-filter').parentElement,klass=node('select','',{id:'class-filter'});klass.append(new Option('Tất cả lớp',''));filters.prepend(klass);klass.onchange=render
- const exp=node('button','Xuất Excel danh sách',{type:'button',className:'secondary'});exp.onclick=exportManage;filters.append(exp);const ext=node('button','Gia hạn cả lớp',{type:'button',className:'secondary'});ext.onclick=extendClass;filters.append(ext)
+ const exp=node('button','Xuất Excel danh sách',{type:'button',className:'secondary'});exp.onclick=exportManage;filters.append(exp);const expFull=node('button','Tải Excel mã đầy đủ',{type:'button',className:'secondary'});expFull.onclick=()=>exportSavedClass(klass.value,[...selectedRows],$('list-export-status'));filters.append(expFull);filters.after(node('p','',{id:'list-export-status',className:'list-count'}));const ext=node('button','Gia hạn cả lớp',{type:'button',className:'secondary'});ext.onclick=extendClass;filters.append(ext)
  const head=$('code-list').closest('table').querySelector('thead tr')
  head.replaceChildren(...['Mã lớp','STT','Họ tên','Mã truy cập','Kích hoạt','Hết hạn','Lần truy cập cuối','Hoạt động 7 ngày','Thiết bị đăng ký','Trạng thái','Thao tác'].map(t=>node('th',t)))
  const details=node('details');details.append(node('summary','Cấp mã hàng loạt (tối đa 150 học viên)'))
@@ -336,7 +372,8 @@ function mountManagement(){
  const names=node('textarea','',{id:'batch-names',rows:9,placeholder:'Mỗi dòng: họ tên\nHoặc dán 2 cột: mã lớp [Tab] họ tên'});names.style.width='100%';details.append(names)
  const dur=node('select','',{id:'batch-months'});for(const n of [1,3,6,12])dur.append(new Option(n+' tháng',n));dur.value='3';details.append(dur)
  const btn=node('button','Tạo mã hàng loạt',{type:'button'});details.append(btn)
- const p=node('p','Chưa tạo mã. Mỗi nhóm 10 người được xử lý riêng để tránh quá tải.');details.append(p)
+ const p=node('p','Chưa tạo mã. Mỗi nhóm 10 người được xử lý riêng để tránh quá tải.');p.setAttribute('role','status');details.append(p)
+ const restoreBtn=node('button','Tải lại Excel mã đầy đủ của lớp này',{type:'button',className:'secondary'});restoreBtn.onclick=()=>{const k=batchClass.value.trim();const actual=codes.find(c=>(c.class_code||'').toLowerCase()===k.toLowerCase())?.class_code;exportSavedClass(actual||k,null,p)};details.append(restoreBtn)
  const issuedPanel=node('div','',{id:'issued-panel',hidden:true});issuedPanel.append(node('p','',{id:'issued-count'}))
  const expNew=node('button','Tải Excel mã đầy đủ',{type:'button'});expNew.onclick=exportIssued
  const clear=node('button','Đã lưu Excel, ẩn danh sách mã',{type:'button',className:'secondary'});clear.onclick=()=>{if(confirm('Bạn đã lưu file Excel mã gốc chưa?')){issued=[];$('issued-panel').hidden=true;$('issued-output').textContent='';clearNewCode()}}
@@ -350,15 +387,15 @@ function mountManagement(){
  if(!rows.length||rows.length>300||rows.some(v=>v.length>100||v.includes('\t'))){message('Chỉ dán một cột mã, tối đa 300 dòng.',true);return}
  if(!confirm('Đối chiếu và lưu '+rows.length+' mã đã cấp? Không thay đổi mã hay thời hạn.'))return;
  void run(async()=>{const result=await rpc('huongiu_admin_import_codes_v4',{p_codes:rows});oldCodes.value='';await loadCodes();message('Đã lưu '+result.saved+' mã khớp; bỏ qua '+result.skipped+' mã không khớp/đã thu hồi.')})};
- form.after(details,recover,issuedPanel)
+ form.after(details,issuedPanel,recover)
  btn.onclick=async()=>{
   if(!authorized||busy||batchMode)return
   const rows=names.value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean).map(line=>{
     const parts=line.split(/\t|\|/);return {class_code:parts.length>1?parts[0].trim():batchClass.value.trim(),name:parts.length>1?parts.slice(1).join(' ').trim():line}
   })
-  if(!rows.length||rows.length>150||rows.some(r=>!r.name||r.name.length>120||r.class_code.length>40)){message('Nhập từ 1 đến 150 học viên và mã lớp hợp lệ.',true);return}
+  if(!rows.length||rows.length>150||rows.some(r=>!r.name||r.name.length>120||r.class_code.length>40)){p.textContent='Nhập từ 1 đến 150 học viên và mã lớp hợp lệ.';message(p.textContent,true);return}
   const k=r=>r.class_code.toLowerCase()+'|'+r.name.toLowerCase()
-  if(new Set(rows.map(k)).size!==rows.length||rows.some(r=>codes.some(c=>c.status!=='revoked'&&k({class_code:c.class_code||'',name:c.student_label||''})===k(r)))){message('Có học viên trùng tên trong cùng lớp. Kiểm tra trước khi tạo.',true);return}
+  if(new Set(rows.map(k)).size!==rows.length||rows.some(r=>codes.some(c=>c.status!=='revoked'&&k({class_code:c.class_code||'',name:c.student_label||''})===k(r)))){p.textContent='Có học viên trùng tên trong cùng lớp. Nếu đã cấp mã, bấm Tải lại Excel mã đầy đủ của lớp này.';message(p.textContent,true);return}
   if(!confirm('Tạo '+rows.length+' mã? Mã được lưu mã hóa để Admin xem lại. Bạn vẫn nên tải Excel dự phòng.'))return
   batchMode=true
   await run(async()=>{
@@ -370,7 +407,7 @@ function mountManagement(){
      if(!Array.isArray(result)||result.length!==group.length||result.some(c=>!c.access_code))throw new Error('INVALID_BATCH_RESPONSE')
      showIssued(result);done+=result.length;p.textContent='Đã tạo và nhận '+done+'/'+rows.length+' mã'
     }
-    names.value='';await loadCodes();message('Đã tạo đủ mã; hãy tải Excel mã đầy đủ ngay.')
+    names.value='';await loadCodes();message('Đã tạo đủ mã; hãy tải Excel mã đầy đủ ngay.');p.textContent='Đã tạo '+done+'/'+rows.length+' mã. Bấm Tải Excel mã đầy đủ ngay bên dưới.';if(!$('issued-panel').hidden)$('issued-panel').scrollIntoView({behavior:'smooth',block:'center'})
    }catch(e){
     p.textContent='Đã nhận '+done+'/'+rows.length+' mã. Dừng tại lô lỗi (không tự thử lại). Tải Excel mã đã nhận; làm mới danh sách rồi kiểm tra lô tiếp theo.'
     message('Lỗi tạo lô: '+(e.message||'Không kết nối được'),true)
