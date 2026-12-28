@@ -10,9 +10,11 @@ let authorized = false
 let issued=[]
 let selectedRows=[]
 let batchMode=false
+let quickFilter=""
+let monitoringClass=""
 
 const statusNames = {
-  active: 'Đang hoạt động',
+  active: 'Đang hiệu lực',
   not_activated: 'Chưa kích hoạt',
   expired: 'Hết hạn',
   revoked: 'Đã thu hồi'
@@ -33,6 +35,9 @@ function showLogin() {
   codes = []
   issued=[]
   selectedRows=[]
+  quickFilter='';monitoringClass=''
+  for(const id of ['monitor-overview','monitor-classes','monitor-alerts','monitor-leaders'])if($(id))$(id).replaceChildren()
+  if($('monitor-scope'))$('monitor-scope').replaceChildren(new Option('Tất cả lớp',''))
   if($('issued-panel'))$('issued-panel').hidden=true
   if($('issued-output'))$('issued-output').textContent=''
   if($('issued-student'))$('issued-student').replaceChildren()
@@ -83,6 +88,8 @@ function render() {
   $('revoked').textContent =
     codes.filter(c => c.status === 'revoked').length
 
+  const now=Date.now()
+  renderMonitor(now)
   const search=$('search').value.trim().toLowerCase()
   const filter=$('status-filter').value
   const klass=$('class-filter').value
@@ -91,7 +98,9 @@ function render() {
   const seq=new Map()
   selectedRows=[...codes].sort((a,b)=>(a.class_code||'').localeCompare(b.class_code||'','vi')||String(a.student_label||'').localeCompare(String(b.student_label||''),'vi')).map(c=>{
     const k=c.class_code||'';const n=(seq.get(k)||0)+1;seq.set(k,n);return {...c,stt:n}
-  }).filter(c=>String(c.student_label??'').toLowerCase().includes(search)&&(!filter||c.status===filter)&&(!klass||(klass==='__none__'?!c.class_code:c.class_code===klass)))
+  }).filter(c=>String(c.student_label??'').toLowerCase().includes(search)&&(!filter||c.status===filter)&&(!klass||(klass==='__none__'?!c.class_code:c.class_code===klass))&&matchesQuick(c,quickFilter,now))
+  $('quick-filter').value=quickFilter
+  $('list-count').textContent='Hiển thị '+selectedRows.length+' / '+codes.length+' mã'
   for(const c of selectedRows){
     const row=document.createElement('tr')
     cell(row,c.class_code||'—')
@@ -101,7 +110,7 @@ function render() {
     cell(row,date(c.activated_at))
     cell(row,date(c.expires_at))
     cell(row,date(c.last_seen_at))
-    cell(row,c.modules_7d?.length?c.activity_days_7d+' ngày · '+c.modules_7d.join(', '):'Chưa ghi nhận')
+    cell(row,activityText(c))
     const dev=cell(row,String(c.registered_devices||0)+'/3')
     if(c.registered_devices>=3){dev.style.color='#b45309';dev.style.fontWeight='bold';dev.textContent+=' ⚠'}
     cell(row,statusNames[c.status]??c.status)
@@ -126,6 +135,7 @@ async function loadCodes() {
   f.replaceChildren(new Option('Tất cả lớp',''),new Option('Chưa có lớp','__none__'))
   for(const cl of [...new Set(codes.map(c=>c.class_code).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'vi')))f.append(new Option(cl,cl))
   f.value=[...f.options].some(o=>o.value===old)?old:''
+  if(monitoringClass&&!classMatchesAny(monitoringClass))monitoringClass=''
   authorized = true
   $('login-panel').hidden = true
   $('dashboard').hidden = false
@@ -173,15 +183,154 @@ function exportIssued(){
  downloadExcel([['Mã lớp','STT','Họ tên','Mã truy cập đầy đủ','Thời hạn','Tin nhắn gửi học viên'],...rows],'HUONGIU_MA_TRUY_CAP_MOI.xlsx')
 }
 function exportManage(){
- downloadExcel([['Mã lớp','STT','Họ tên','Mã truy cập (che)','Ngày kích hoạt','Ngày hết hạn','Lần truy cập gần nhất','Hoạt động 7 ngày','Thiết bị đăng ký','Trạng thái'],...selectedRows.map(c=>[c.class_code,c.stt,c.student_label,c.code_hint?'••••'+c.code_hint:'',date(c.activated_at),date(c.expires_at),date(c.last_seen_at),c.modules_7d?.length?c.activity_days_7d+' ngày · '+c.modules_7d.join(', '):'Chưa ghi nhận',String(c.registered_devices||0)+'/3',statusNames[c.status]||c.status])],'HUONGIU_DANH_SACH_HOC_VIEN.xlsx')
+ downloadExcel([['Mã lớp','STT','Họ tên','Mã truy cập (che)','Ngày kích hoạt','Ngày hết hạn','Lần truy cập gần nhất','Hoạt động 7 ngày','Thiết bị đăng ký','Trạng thái'],...selectedRows.map(c=>[c.class_code,c.stt,c.student_label,c.code_hint?'••••'+c.code_hint:'',date(c.activated_at),date(c.expires_at),date(c.last_seen_at),activityText(c),String(c.registered_devices||0)+'/3',statusNames[c.status]||c.status])],'HUONGIU_DANH_SACH_HOC_VIEN.xlsx')
 }
+// Class dashboard: derived entirely from the existing authorized student list.
+const DAY_MS=86400000
+const quickOptions=[
+ ['','Tất cả hoạt động'],
+ ['studied','Có hoạt động 7 ngày'],
+ ['regular','Hoạt động 5–7 ngày'],
+ ['pending','Chưa kích hoạt'],
+ ['inactive7','Không truy cập ≥ 7 ngày'],
+ ['inactive3','Không truy cập 3–6 ngày'],
+ ['expiring','Hết hạn trong 7 ngày'],
+ ['device3','Đủ 3 thiết bị']
+]
+function activityDays(c){return Math.max(0,Math.min(7,Number(c.activity_days_7d)||0))}
+function activityText(c){const days=activityDays(c);return days?days+' ngày'+(c.modules_7d?.length?' · '+c.modules_7d.join(', '):''):'Chưa ghi nhận'}
+function timestamp(v){const t=v?Date.parse(v):NaN;return Number.isFinite(t)?t:null}
+function inactiveDays(c,now){
+ const times=[timestamp(c.last_seen_at),timestamp(c.activated_at)].filter(t=>t!==null)
+ return times.length?Math.max(0,Math.floor((now-Math.max(...times))/DAY_MS)):null
+}
+function matchesQuick(c,key,now){
+ if(!key)return true
+ if(key==='pending')return c.status==='not_activated'
+ if(c.status!=='active')return false
+ const days=inactiveDays(c,now),expires=timestamp(c.expires_at)
+ switch(key){
+  case 'studied':return activityDays(c)>0
+  case 'regular':return activityDays(c)>=5
+  case 'inactive7':return days!==null&&days>=7
+  case 'inactive3':return days!==null&&days>=3&&days<7
+  case 'expiring':return expires!==null&&expires>now&&expires<=now+7*DAY_MS
+  case 'device3':return Number(c.registered_devices)>=3
+  default:return false
+ }
+}
+function classMatches(c,k){return !k||(k==='__none__'?!c.class_code:c.class_code===k)}
+function classMatchesAny(k){return codes.some(c=>classMatches(c,k))}
+function summarized(rows,now){
+ return {total:rows.length,active:rows.filter(c=>c.status==='active').length,pending:rows.filter(c=>c.status==='not_activated').length,expired:rows.filter(c=>c.status==='expired').length,revoked:rows.filter(c=>c.status==='revoked').length,studied:rows.filter(c=>matchesQuick(c,'studied',now)).length}
+}
+function rankStudents(rows,now){
+ return rows.filter(c=>matchesQuick(c,'studied',now)).sort((a,b)=>activityDays(b)-activityDays(a)||(timestamp(b.last_seen_at)||0)-(timestamp(a.last_seen_at)||0)||String(a.student_label||'').localeCompare(String(b.student_label||''),'vi')).slice(0,10)
+}
+function jumpToList(k='',quick='',status=''){
+ if(!authorized||busy)return
+ $('class-filter').value=k
+ $('status-filter').value=status
+ $('search').value=''
+ quickFilter=quick
+ render()
+ $('student-list-panel').scrollIntoView({behavior:'smooth',block:'start'})
+}
+function monitorButton(title,value,sub,callback,tone=''){
+ const b=node('button','',{type:'button',className:'monitor-metric '+tone})
+ b.append(node('span',title,{className:'metric-label'}),node('strong',String(value)),node('small',sub))
+ b.onclick=callback
+ return b
+}
+function renderMonitor(now){
+ const root=$('class-monitor')
+ if(!root)return
+ // Only redraw the scope selector when its choices actually change.
+ const scope=$('monitor-scope')
+ const classKeys=[...new Set(codes.map(c=>c.class_code||'__none__'))].sort((a,b)=>a==='__none__'?1:b==='__none__'?-1:a.localeCompare(b,'vi'))
+ const desired=['',...classKeys]
+ if(JSON.stringify([...scope.options].map(o=>o.value))!==JSON.stringify(desired)){
+  scope.replaceChildren(...desired.map(k=>new Option(k==='__none__'?'Chưa có lớp':k||'Tất cả lớp',k)))
+ }
+ scope.value=monitoringClass
+ const rows=codes.filter(c=>classMatches(c,monitoringClass))
+ const overall=summarized(rows,now)
+ const overview=$('monitor-overview');overview.replaceChildren(
+  monitorButton('Mã đang hiệu lực',overall.active,'Có thể truy cập',()=>jumpToList(monitoringClass,'','active'),'valid'),
+  monitorButton('Hoạt động 7 ngày',overall.studied,'Có ghi nhận truy cập',()=>jumpToList(monitoringClass,'studied'),'positive'),
+  monitorButton('Hoạt động 5–7 ngày',rows.filter(c=>matchesQuick(c,'regular',now)).length,'Học đều trong 7 ngày',()=>jumpToList(monitoringClass,'regular'),'positive')
+ )
+ const cardGrid=$('monitor-classes')
+ cardGrid.replaceChildren()
+ for(const key of classKeys.filter(k=>!monitoringClass||monitoringClass===k)){
+  const items=codes.filter(c=>classMatches(c,key)),m=summarized(items,now)
+  const card=node('button','',{className:'monitor-class-card',type:'button'})
+  const h=node('div','',{className:'class-card-heading'})
+  h.append(node('strong',key==='__none__'?'Chưa có lớp':key),node('span',m.total+' mã ›'))
+  const line=node('div','',{className:'class-card-number'});line.append(node('strong',String(m.studied)),node('span',' / '+m.active+' mã hiệu lực có hoạt động 7 ngày'))
+  const bar=node('div','',{className:'class-progress'}),fill=node('span');fill.style.width=(m.active?100*m.studied/m.active:0)+'%';bar.append(fill)
+  const detail=node('div','',{className:'class-card-meta'});detail.append(node('span',m.pending+' chưa kích hoạt'),node('span',m.expired+' hết hạn'),node('span',m.revoked+' thu hồi'))
+  card.append(h,line,bar,detail);card.onclick=()=>jumpToList(key)
+  cardGrid.append(card)
+ }
+ if(!cardGrid.children.length)cardGrid.append(node('p','Chưa có lớp hoặc mã truy cập.'))
+ const alerts=$('monitor-alerts');alerts.replaceChildren()
+ for(const [key,title] of [['pending','Chưa kích hoạt'],['inactive7','Vắng từ 7 ngày'],['inactive3','Vắng 3–6 ngày'],['expiring','Sắp hết hạn (7 ngày)'],['device3','Đủ 3 thiết bị']]){
+  const n=rows.filter(c=>matchesQuick(c,key,now)).length
+  const b=node('button','',{type:'button',className:'monitor-alert'+(n&&key!=='device3'?' needs-attention':'')})
+  b.append(node('span',title),node('strong',String(n)),node('span','›',{className:'monitor-chevron'}))
+  b.onclick=()=>jumpToList(monitoringClass,key);alerts.append(b)
+ }
+ const leaders=$('monitor-leaders');leaders.replaceChildren()
+ const ranked=rankStudents(rows,now)
+ ranked.forEach((c,i)=>{
+  const row=node('li','',{className:'monitor-leader'}),name=node('div','',{className:'leader-name'})
+  name.append(node('strong',String(c.student_label||'Chưa có tên')),node('small',(c.class_code||'Chưa có lớp')+' · '+(c.modules_7d?.length?c.modules_7d.join(', '):'Có hoạt động')))
+  const days=node('div','',{className:'leader-days'}),dots=node('div','',{className:'leader-dots'})
+  for(let j=0;j<7;j++)dots.append(node('span','',{className:j<activityDays(c)?'filled':''}))
+  dots.setAttribute('aria-hidden','true');days.append(node('strong',activityDays(c)+'/7 ngày'),dots)
+  row.append(node('span',String(i+1),{className:'leader-rank'}),name,days);leaders.append(row)
+ })
+ if(!ranked.length)leaders.append(node('li','Chưa ghi nhận hoạt động trong 7 ngày.',{className:'monitor-empty'}))
+}
+function mountMonitor(){
+ const issue=$('create-form').closest('.panel'),list=$('code-list').closest('.panel')
+ list.id='student-list-panel'
+ const oldStats=$('total').closest('.stats');oldStats.hidden=true
+ const activeOption=[...$('status-filter').options].find(o=>o.value==='active')
+ if(activeOption)activeOption.textContent='Đang hiệu lực'
+ const root=node('section','',{className:'panel class-monitor',id:'class-monitor'})
+ const heading=node('div','',{className:'monitor-header'})
+ const titles=node('div');titles.append(node('h2','학습 현황 · Theo dõi học viên'),node('p','Hoạt động trong 7 ngày gần nhất · Bấm số liệu để lọc danh sách'))
+ const scopeLabel=node('label','Phạm vi theo dõi'),scope=node('select','',{id:'monitor-scope'});scope.append(new Option('Tất cả lớp',''));scopeLabel.append(scope);scope.onchange=()=>{monitoringClass=scope.value;renderMonitor(Date.now())}
+ heading.append(titles,scopeLabel)
+ const overview=node('div','',{id:'monitor-overview',className:'monitor-overview'})
+ const classes=node('div','',{id:'monitor-classes',className:'monitor-class-grid'})
+ const lower=node('div','',{className:'monitor-lower'})
+ const reminders=node('section','',{className:'monitor-subpanel'});reminders.append(node('h3','Cần theo dõi & nhắc nhở'),node('div','',{id:'monitor-alerts'}))
+ const leaders=node('section','',{className:'monitor-subpanel'});leaders.append(node('h3','Top 10 · Hoạt động đều'),node('ol','',{id:'monitor-leaders'}))
+ lower.append(reminders,leaders)
+ root.append(heading,overview,node('h3','Tổng quan theo lớp'),classes,lower,node('p','Thống kê theo ngày có ghi nhận truy cập, không phải thời lượng học hay số bài đã hoàn thành. Các nhóm nhắc nhở có thể trùng nhau.',{className:'monitor-note'}))
+ issue.after(root)
+ const quick=node('select','',{id:'quick-filter'});quick.setAttribute('aria-label','Lọc hoạt động học viên')
+ quick.append(...quickOptions.map(([k,v])=>new Option(v,k)))
+ quick.onchange=()=>{quickFilter=quick.value;render()}
+ $('status-filter').after(quick)
+ const reset=node('button','Xóa bộ lọc',{type:'button',className:'secondary'});reset.onclick=()=>{ $('search').value='';$('class-filter').value='';$('status-filter').value='';quickFilter='';render()}
+ $('refresh').parentElement.append(reset)
+ $('refresh').parentElement.after(node('p','',{id:'list-count',className:'list-count'}))
+ $('class-filter').setAttribute('aria-label','Lọc mã lớp')
+ // Existing issue actions, including the vault and batch creation, remain unchanged.
+ issue.classList.add('issue-panel')
+}
+
 function mountManagement(){
  const form=$('create-form')
  const l=node('label','Mã lớp'),input=node('input','',{id:'class-code',maxLength:40,placeholder:'VD: TOPIK4-A'});l.append(input);form.prepend(l)
  const filters=$('status-filter').parentElement,klass=node('select','',{id:'class-filter'});klass.append(new Option('Tất cả lớp',''));filters.prepend(klass);klass.onchange=render
  const exp=node('button','Xuất Excel danh sách',{type:'button',className:'secondary'});exp.onclick=exportManage;filters.append(exp);const ext=node('button','Gia hạn cả lớp',{type:'button',className:'secondary'});ext.onclick=extendClass;filters.append(ext)
  const head=$('code-list').closest('table').querySelector('thead tr')
- head.replaceChildren(...['Mã lớp','STT','Họ tên','Mã truy cập','Kích hoạt','Hết hạn','Lần học cuối','Hoạt động 7 ngày','Thiết bị đăng ký','Trạng thái','Thao tác'].map(t=>node('th',t)))
+ head.replaceChildren(...['Mã lớp','STT','Họ tên','Mã truy cập','Kích hoạt','Hết hạn','Lần truy cập cuối','Hoạt động 7 ngày','Thiết bị đăng ký','Trạng thái','Thao tác'].map(t=>node('th',t)))
  const details=node('details');details.append(node('summary','Cấp mã hàng loạt (tối đa 150 học viên)'))
  const batchClass=appendInput(details,'batch-class','Mã lớp mặc định')
  const names=node('textarea','',{id:'batch-names',rows:9,placeholder:'Mỗi dòng: họ tên\nHoặc dán 2 cột: mã lớp [Tab] họ tên'});names.style.width='100%';details.append(names)
@@ -233,6 +382,7 @@ function mountManagement(){
  window.addEventListener('beforeunload',e=>{if(issued.length){e.preventDefault();e.returnValue=''}})
 }
 mountManagement()
+mountMonitor()
 
 $('login-form').addEventListener('submit', event => {
   event.preventDefault()
