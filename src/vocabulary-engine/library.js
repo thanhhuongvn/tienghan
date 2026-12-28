@@ -1,3 +1,4 @@
+import {memberAccount} from '../member-state.js'
 // HUONGIU vocabulary catalog. Existing routes, access policy and loader are retained.
 import {requiresAccess,checkAccess,renderAccessGate} from './access.js'
 import {mountStudy} from './study.js'
@@ -23,6 +24,7 @@ export function renderLegacyRoom(root,{path,book,topic,words,record,language,tar
  root.replaceChildren(back(path.split('/').slice(0,2).join('/'),'Danh sách chủ đề','주제 목록'),hero(book.name_ko||'TOPIK II 읽기 기출 12회분 어휘',topic.name_ko+' · '+topic.name,num(words.length)+' từ · '+total+' bài',themes[topic.id]),lessonNav(path,lessons,String(n),l=>path+'/bai/'+l.id));
  const convert=w=>({id:w.id,ko:w.word,vi:w.meaning,example_ko:w.example,example_vi:w.translation,source:w.source,alternatives:w.alternatives});
  const lesson={id:path+'/bai/'+n,items:slice.map(convert)};
+ if(!memberAccount()){const sign=el('button','Đăng nhập mã để lưu tiến độ trên nhiều thiết bị','v2-study-button');sign.type='button';sign.onclick=()=>renderAccessGate(root,true,()=>renderLegacyRoom(root,{path,book,topic,words,record,language,target}),()=>root.isConnected);root.append(sign)}
  mountStudy(root,lesson,language()==='vi',{initialMode:mode,identity:(book.name_ko||'TOPIK II 읽기 기출 12회분 어휘')+' · '+topic.name+' · Bài '+pad(n),tone:themes[topic.id],legacyRecord:record,distractorPool:words.map(convert)});
 }
 export function mountLibrary({root,legacy,language}){

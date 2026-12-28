@@ -1,3 +1,4 @@
+import {ensureExamMember} from './exam-api.js'
 import { attachStudentName } from './student-identity.js'
 import {supabase} from './supabase-client.js'
 import {getExamSession} from './exam-api.js'
@@ -7,7 +8,7 @@ const labels={collocation:'Học cụm từ',ko_vi:'Nghĩa Hàn → Việt',vi_k
 const appNames=['','Chia và biến đổi ngữ pháp','Phân biệt ngữ pháp','Sửa lỗi sai','Nhận diện tín hiệu','Chọn cách diễn đạt','Viết có hướng dẫn'];
 const statuses={correct:'Đúng',incorrect:'Chưa đúng',alternative:'Đáp án tương đương',needs_review:'Cần tự đối chiếu',revealed:'Đã xem',known:'Đã nhớ',missed:'Chưa nhớ'};
 let root,section,lesson,items=[],index=0,mode='forward',records=new Map(),busy=false,epoch=0,admin=false,review=false;
-const rpc=async(action,args={})=>{const {data,error}=await supabase.rpc('w51_foundation',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data};
+const rpc=async(action,args={})=>{await ensureExamMember();const {data,error}=await supabase.rpc('w51_foundation',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data};
 const knowledge=async()=>{const {data,error}=await supabase.rpc('w51_foundation_knowledge',{p_token:getExamSession(),p_lesson:lesson.id});if(error)throw Error(error.message);return data};
 function safe(fn){return async()=>{if(busy)return;busy=true;const e=epoch;try{await fn()}catch(err){if(e===epoch)root?.prepend(el('p',({INTERNAL_ONLY:'Nội dung đang kiểm thử nội bộ.',INVALID_SESSION:'Vui lòng nhập mã truy cập hợp lệ.',RATE_LIMIT:'Vui lòng thử lại sau một phút.'})[err.message]||err.message,'fv2-error'))}finally{busy=false}}}
 function btn(t,fn){const b=el('button',t);b.type='button';b.onclick=safe(fn);return b}

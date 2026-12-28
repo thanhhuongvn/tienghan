@@ -1,3 +1,4 @@
+import {ensureExamMember} from './exam-api.js'
 import { attachStudentName } from './student-identity.js'
 import {supabase} from './supabase-client.js'
 import {getExamSession} from './exam-api.js'
@@ -16,7 +17,7 @@ const root=document.getElementById('w51-app');
 let section=7,ids=[],idx=0,method='flash',hint=0,busy=false,revealed=false,ratings=new Map(),catalog=[];
 const el=(tag,text)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x};
 const status=el('p');status.setAttribute('role','status');const controls=el('div'),panel=el('div'),nav=el('div');root.append(status,controls,panel);controls.className="training-controls";panel.className="training-panel";
-async function rpc(action,args={}){const {data,error}=await supabase.rpc('w51_training',{p_action:action,p_token:getExamSession(),p_args:{section,...args}});if(error)throw Error(error.message);return data}
+async function rpc(action,args={}){await ensureExamMember();const {data,error}=await supabase.rpc('w51_training',{p_action:action,p_token:getExamSession(),p_args:{section,...args}});if(error)throw Error(error.message);return data}
 function safe(fn){return async()=>{if(busy)return;busy=true;try{status.textContent='';await fn()}catch(e){status.textContent=e.message==='INTERNAL_ONLY'?'Nội dung đang kiểm duyệt nội bộ.':e.message}finally{busy=false}}}
 function btn(label,fn){const b=el('button',label);b.type='button';b.onclick=safe(fn);return b}
 function select(options){const s=el('select');for(const [v,l] of options){const o=el('option',l);o.value=v;s.append(o)}return s}

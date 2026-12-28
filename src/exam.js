@@ -32,6 +32,8 @@ const message = text => {
 
 function error(e) {
   const labels = {
+    DEVICE_LIMIT: 'Mã đã đủ 3 thiết bị. Liên hệ giáo viên để đặt lại.',
+    DEVICE_MISMATCH: 'Thiết bị không khớp. Vui lòng nhập lại mã.',
     INVALID_SESSION: 'Phiên đăng nhập không hợp lệ.',
     ACCESS_CODE_REJECTED: 'Mã truy cập không hợp lệ.',
     CONTENT_UNAVAILABLE: 'Nội dung chưa được mở.',
@@ -39,7 +41,7 @@ function error(e) {
     NETWORK_ERROR: 'Không thể kết nối máy chủ.',
     REQUEST_TIMEOUT: 'Kết nối quá thời gian.'
   }
-  message(labels[e.code] || e.message || 'Có lỗi xảy ra.')
+  message(labels[e.code || e.message] || e.message || 'Có lỗi xảy ra.')
   if (e.code === 'INVALID_SESSION') logout()
 }
 

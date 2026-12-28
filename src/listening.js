@@ -1,3 +1,4 @@
+import {ensureExamMember} from './exam-api.js'
 import { attachStudentName } from './student-identity.js'
 import '@fontsource-variable/noto-sans-kr'
 import './listening.css'
@@ -7,7 +8,7 @@ import './content-protection.js'
 const $=id=>document.getElementById(id), root=$('listen-screen'), notice=$('listen-notice'), player=$('listen-player')
 let isAdmin=false;
 const bucket='huongiu-listening-private'
-const labels={INTERNAL_ONLY:'Phần nghe chưa mở cho học viên.',ACCESS_REQUIRED:'Nhập mã truy cập TOPIK hợp lệ.',INVALID_SESSION:'Mã hoặc phiên đăng nhập đã hết hạn.',RATE_LIMIT:'Thao tác quá nhanh. Vui lòng đợi một phút.',ADMIN_REQUIRED:'Chỉ Admin được kiểm định audio.',TIME_EXPIRED:'Hết thời gian. Chỉ chấm đáp án đã lưu.',RUN_NOT_FOUND:'Không tìm thấy lượt thi.',SUBMIT_REQUIRED:'Cần nộp bài trước khi xem đáp án.',ALREADY_SUBMITTED:'Bài đã được nộp.',PRACTICE_ONLY:'Chỉ có thể xem phụ đề khi luyện tập.',INVALID_MODE:'Chế độ học không hợp lệ.'}
+const labels={DEVICE_LIMIT:'Mã đã đủ 3 thiết bị. Liên hệ giáo viên để đặt lại.',DEVICE_MISMATCH:'Thiết bị không khớp. Vui lòng nhập lại mã.',INTERNAL_ONLY:'Phần nghe chưa mở cho học viên.',ACCESS_REQUIRED:'Nhập mã truy cập TOPIK hợp lệ.',INVALID_SESSION:'Mã hoặc phiên đăng nhập đã hết hạn.',RATE_LIMIT:'Thao tác quá nhanh. Vui lòng đợi một phút.',ADMIN_REQUIRED:'Chỉ Admin được kiểm định audio.',TIME_EXPIRED:'Hết thời gian. Chỉ chấm đáp án đã lưu.',RUN_NOT_FOUND:'Không tìm thấy lượt thi.',SUBMIT_REQUIRED:'Cần nộp bài trước khi xem đáp án.',ALREADY_SUBMITTED:'Bài đã được nộp.',PRACTICE_ONLY:'Chỉ có thể xem phụ đề khi luyện tập.',INVALID_MODE:'Chế độ học không hợp lệ.'}
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text??'';if(cls)n.className=cls;return n}
 const add=(p,tag,text,cls)=>{const n=el(tag,text,cls);p.append(n);return n}
 let catalog=null,run=null,index=0,answers={},dirty={},clock=null,clockOffset=0,actionBusy=false,saveChain=Promise.resolve(),saveTimer=null,reviewFilter='all',reviewRows=[],mediaCache=new Map(),audio=null,audioAsset=null,audioEpoch=0,clipEnd=null,mediaMode='',audioReady=false,screenEpoch=0,activeClipId=null,qcExam=null,qcFilter="pending"
@@ -17,7 +18,7 @@ function fail(e){message(labels[e.message]||e.message||'Không thể kết nối
 function button(p,text,fn,cls=''){const b=add(p,'button',text,cls);b.type='button';b.onclick=async()=>{if(actionBusy)return;actionBusy=true;b.disabled=true;message('');try{await fn()}catch(e){fail(e)}finally{actionBusy=false;if(b.isConnected)b.disabled=false}};return b}
 function tile(p,title,sub,fn){const b=button(p,'',fn,'listen-tile');add(b,'strong',title);add(b,'small',sub);return b}
 function panel(title){const p=add(root,'section','','listen-panel');if(title)add(p,'h2',title);return p}
-async function rpc(action,args={}){const {data,error}=await supabase.rpc('huongiu_listening_l42',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
+async function rpc(action,args={}){await ensureExamMember();const {data,error}=await supabase.rpc('huongiu_listening_l42',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
 async function media(path){if(!path||!/^((listening\/\d+\.mp3)|(images\/listening\/\d+-\d+\.(png|jpg|jpeg|webp)))$/i.test(path))throw Error('Đường dẫn media không hợp lệ.');const saved=mediaCache.get(path);if(saved&&saved.until>Date.now())return saved.url;let url,ttl;
  if(isAdmin){const {data,error}=await supabase.storage.from(bucket).createSignedUrl(path,7200);if(error)throw Error('Không tải được audio/hình.');url=data.signedUrl;ttl=7200}
  else{const token=getExamSession();if(!token)throw Error('ACCESS_REQUIRED');const res=await fetch(import.meta.env.VITE_SUPABASE_URL+'/functions/v1/topik-listening-media',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,path}),cache:'no-store'});const result=await res.json();if(!res.ok||!result.url)throw Error(result.error||'Không tải được audio/hình.');url=result.url;ttl=result.expires_in}

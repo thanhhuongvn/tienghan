@@ -80,7 +80,7 @@ export function renderAccessGate(root, vi, onSuccess, isCurrent) {
       if (isCurrent()) onSuccess()
     } catch (error) {
       if (!isCurrent()) return
-      status.textContent = error.status === 429
+      status.textContent = /DEVICE_LIMIT|DEVICE_MISMATCH/.test(error.message) ? tr('등록 기기 한도에 도달했습니다.','Mã đã đủ 3 thiết bị. Liên hệ giáo viên để đặt lại thiết bị.') : error.status === 429
         ? tr('잠시 후 다시 시도하세요.',
              'Bạn đã thử quá nhiều lần. Vui lòng thử lại sau.')
         : error.status === 0 || error.status >= 500

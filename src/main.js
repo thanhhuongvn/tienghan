@@ -1,3 +1,5 @@
+import {ensureExamMember,getExamSession} from './exam-api.js'
+import {memberStorage,memberAccount} from './member-state.js'
 import '@fontsource-variable/noto-sans-kr'
 import './style.css'
 import './vocabulary-engine/library.css'
@@ -25,7 +27,9 @@ for (const [path, book] of collections) {
   }
 }
 const allWords = [...vocabulary, ...[...topicRoutes.values()].flatMap(({ words }) => words)]
-const record = openLearningRecord(() => window.localStorage, allWords)
+let account=null, currentRecord
+function getRecord(){const next=memberAccount();if(!currentRecord||next!==account){account=next;currentRecord=openLearningRecord(()=>memberStorage(),allWords)}return currentRecord}
+const record={get data(){return getRecord().data},get available(){return getRecord().available},mark(...a){return getRecord().mark(...a)},finishQuiz(...a){return getRecord().finishQuiz(...a)},summary(){return getRecord().summary()}}
 const entries = new Map(allWords.map((entry) => [entry.id, entry]))
 let studyWords = vocabulary
 let selectedTopic = null
@@ -661,11 +665,9 @@ function renderProgress() {
   byId('activity-history').replaceChildren(...(activity.length ? activity : [node('li', local('아직 학습 기록이 없습니다.', 'Chưa có lịch sử học tập.'))]))
 }
 
-renderFilterOptions()
-renderWords()
-renderCard()
-renderQuiz()
-renderProgress()
-selectView()
-renderMenu()
-window.addEventListener('hashchange', () => selectView(true))
+async function initMemberHome(){
+ if(getExamSession())try{await ensureExamMember()}catch(e){console.warn('Member progress unavailable',e.message)}
+ renderFilterOptions();renderWords();renderCard();renderQuiz();renderProgress();selectView();renderMenu()
+ window.addEventListener('hashchange', () => selectView(true))
+}
+initMemberHome()

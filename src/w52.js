@@ -1,3 +1,5 @@
+import {memberStorage} from './member-state.js'
+import {ensureExamMember} from './exam-api.js'
 import { attachStudentName } from './student-identity.js'
 import './w52.css'
 import './huongiu-ui.css'
@@ -8,20 +10,20 @@ const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.te
 const add=(host,tag,text,cls)=>{const n=el(tag,text,cls);host.append(n);return n};
 const labels={correct:'Đúng',incorrect:'Sai',needs_review:'Cần xem xét',unanswered:'Chưa trả lời',known:'Đã nhớ',missed:'Chưa nhớ',revealed:'Đã lật thẻ'};
 const modes={internal:'Nội bộ',disabled:'Tắt',members:'Thành viên',public:'Công khai'};
-const errors={INTERNAL_ONLY:'Nội dung đang khóa nội bộ. Hãy đăng nhập Admin.',ACCESS_REQUIRED:'Cần mã TOPIK hợp lệ.',INVALID_SESSION:'Phiên mã TOPIK hết hạn hoặc không hợp lệ.',RATE_LIMIT:'Quá nhiều yêu cầu. Vui lòng thử lại sau một phút.',RELEASE_NOT_APPROVED:'Chưa được tác giả cho phép phát hành.',TIME_EXPIRED_FINISH_REQUIRED:'Đã hết giờ. Hãy nộp bài để nhận kết quả.',RUN_NOT_FOUND:'Không tìm thấy lượt làm bài của phiên hiện tại.',NOT_AVAILABLE:'Nội dung không khả dụng.',RECOGNITION_ALREADY_CHECKED:'Câu nhận diện đã chấm; không thể đổi đáp án trong lượt này.'};
+const errors={DEVICE_LIMIT:"Mã đã đủ 3 thiết bị, liên hệ giáo viên.",DEVICE_MISMATCH:"Vui lòng nhập lại mã.",INTERNAL_ONLY:'Nội dung đang khóa nội bộ. Hãy đăng nhập Admin.',ACCESS_REQUIRED:'Cần mã TOPIK hợp lệ.',INVALID_SESSION:'Phiên mã TOPIK hết hạn hoặc không hợp lệ.',RATE_LIMIT:'Quá nhiều yêu cầu. Vui lòng thử lại sau một phút.',RELEASE_NOT_APPROVED:'Chưa được tác giả cho phép phát hành.',TIME_EXPIRED_FINISH_REQUIRED:'Đã hết giờ. Hãy nộp bài để nhận kết quả.',RUN_NOT_FOUND:'Không tìm thấy lượt làm bài của phiên hiện tại.',NOT_AVAILABLE:'Nội dung không khả dụng.',RECOGNITION_ALREADY_CHECKED:'Câu nhận diện đã chấm; không thể đổi đáp án trong lượt này.'};
 let admin=false,catalog=null,busy=false,timer=null,run=null,idx=0,answers={},question=null,sectionId=null,lessonId=null,clockOffset=0,questionCache=new Map();
 let activeForm=false, pendingTimer=null, saveChain=Promise.resolve(), dirty=false, checkedRecognition=new Set();
 const cacheKey='huongiu_w52_run_v1';
 function message(s,err=false){notice.textContent=s;notice.classList.toggle('w52-error',err)}
-async function rpc(action,args={}){const {data,error}=await supabase.rpc('w52_v1',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
+async function rpc(action,args={}){await ensureExamMember();const {data,error}=await supabase.rpc('w52_v1',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
 function stopClock(){if(timer!==null)clearInterval(timer);timer=null}
 function clear(){stopClock();clearTimeout(pendingTimer);pendingTimer=null;activeForm=false;root.replaceChildren()}
 function action(fn){return async e=>{e?.preventDefault();if(busy)return;busy=true;message('');const controls=[...document.querySelectorAll('#w52 button')].filter(b=>!b.disabled);controls.forEach(b=>b.disabled=true);try{if(activeForm&&dirty&&(!run?.deadline_at||Date.now()+clockOffset<Date.parse(run.deadline_at)))await save();await fn(e)}catch(err){message(errors[err.message]||err.message||'Không kết nối được.',true)}finally{controls.forEach(b=>{if(b.isConnected)b.disabled=false});busy=false}}}
 function btn(host,text,fn,secondary=false){const b=add(host,'button',text,secondary?'secondary':'');b.type='button';b.onclick=action(fn);return b}
 function row(host=root){return add(host,'div',null,'w52-row')}
-function remember(){try{sessionStorage.setItem(cacheKey,JSON.stringify({run_id:run.run_id,index:idx}))}catch{}}
-function forget(){try{sessionStorage.removeItem(cacheKey)}catch{}}
-function cached(){try{return JSON.parse(sessionStorage.getItem(cacheKey)||'null')}catch{return null}}
+function remember(){try{(admin?sessionStorage:memberStorage()).setItem(cacheKey,JSON.stringify({run_id:run.run_id,index:idx}))}catch{}}
+function forget(){try{(admin?sessionStorage:memberStorage()).removeItem(cacheKey)}catch{}}
+function cached(){try{return JSON.parse((admin?sessionStorage:memberStorage()).getItem(cacheKey)||'null')}catch{return null}}
 function title(text){add(root,'h2',text)}
 function back(fn=home){btn(root,'← Quay lại',fn,true)}
 const titles={'W52-01':'Phản xạ hô ứng','W52-02':'Từ vựng và Collocation','W52-03':'Luyện viết giữa câu','W52-04':'Luyện viết cuối câu','W52-05':'Luyện tổng hợp','W52-06':'Luyện viết theo cấu trúc','W52-07':'Kiểm tra kiến thức','W52-08':'Luyện đề hoàn chỉnh','W52-09':'Thử thách phản xạ'};

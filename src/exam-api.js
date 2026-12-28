@@ -1,3 +1,4 @@
+import {registerDevice,openMemberState,resetMemberState,flushMemberState} from './member-state.js'
 import './content-protection.js'
 const SUPABASE_URL =
   (import.meta.env.DEV
@@ -7,39 +8,38 @@ const SUPABASE_URL =
 const SESSION_KEY = 'topik_exam_session_v1'
 
 let memoryToken = null
-
+let migrated = false
 export function getExamSession() {
-  try {
-    return sessionStorage.getItem(SESSION_KEY) || memoryToken
-  } catch {
-    return memoryToken
-  }
+ try {
+  let token=localStorage.getItem(SESSION_KEY)
+  if(!migrated){migrated=true;const old=sessionStorage.getItem(SESSION_KEY);if(!token&&old){localStorage.setItem(SESSION_KEY,old);token=old}sessionStorage.removeItem(SESSION_KEY)}
+  return token || memoryToken
+ } catch {return memoryToken || sessionStorage.getItem(SESSION_KEY)}
 }
-
 export function setExamSession(token) {
-  if (!/^[0-9a-f]{64}$/.test(token)) {
-    throw new Error('INVALID_SESSION')
-  }
-
-  memoryToken = token
-
-  try {
-    sessionStorage.setItem(SESSION_KEY, token)
-  } catch {
-    // Session remains available in memory.
-  }
+ if(!/^[0-9a-f]{64}$/.test(token))throw Error('INVALID_SESSION')
+ memoryToken=token
+ localStorage.setItem(SESSION_KEY,token)
+ sessionStorage.removeItem(SESSION_KEY)
+ migrated=true
 }
-
 export function clearExamSession() {
-  memoryToken = null
-
-  try {
-    sessionStorage.removeItem(SESSION_KEY)
-  } catch {
-    // Storage may be unavailable.
-  }
+ memoryToken=null;migrated=true;resetMemberState()
+ try{localStorage.removeItem(SESSION_KEY);sessionStorage.removeItem(SESSION_KEY)}catch{}
 }
-
+let preparedToken=null,preparing=null
+export async function ensureExamMember(){
+ const token=getExamSession();if(!token)return null
+ if(preparedToken===token)return
+ if(preparing?.token===token)return preparing.promise
+ const promise=(async()=>{try{await openMemberState(token);if(getExamSession()!==token)throw Error('INVALID_SESSION');preparedToken=token}catch(e){if(/INVALID_SESSION|DEVICE_LIMIT|DEVICE_MISMATCH/.test(e.message)&&getExamSession()===token)clearExamSession();throw e}})()
+ preparing={token,promise}
+ try{return await promise}finally{if(preparing?.promise===promise)preparing=null}
+}
+if(typeof window!=='undefined'){
+ window.addEventListener('storage',e=>{if(e.key===SESSION_KEY){memoryToken=null;migrated=true;resetMemberState();window.location.reload()}})
+ window.addEventListener('huongiu:member-logout',async()=>{if(!confirm('Đăng xuất mã hiện tại? Hãy lưu/nộp bài đang làm trước khi đăng xuất.'))return;try{await flushMemberState()}catch{if(!confirm('Có tiến độ chưa đồng bộ. Dữ liệu cục bộ còn giữ cho mã này. Vẫn đăng xuất?'))return}clearExamSession();location.reload()})
+}
 export class ExamAPIError extends Error {
   constructor(code, status, retryAfter = 0) {
     super(code)
@@ -132,7 +132,12 @@ export async function activateExamCode(code) {
     access_code: accessCode,
   })
 
+  try{await flushMemberState()}catch{}
+  const account = await registerDevice(data.session_token)
+  resetMemberState()
   setExamSession(data.session_token)
+  await openMemberState(data.session_token,account)
+  preparedToken=data.session_token
   setTimeout(reportPresence,0)
 
   return data
@@ -144,6 +149,7 @@ export async function validateExamSession() {
   if (!token) return false
 
   try {
+    await ensureExamMember()
     const data = await request('topik-auth', {
       action: 'validate',
       session_token: token,
@@ -157,7 +163,7 @@ export async function validateExamSession() {
     return true
 
   } catch (error) {
-    if (error.status === 401) {
+    if (error.status === 401 || /INVALID_SESSION|DEVICE_LIMIT|DEVICE_MISMATCH/.test(error.message)) {
       clearExamSession()
       return false
     }
@@ -180,6 +186,7 @@ export async function examRequest(
   }
 
   try {
+    await ensureExamMember()
     return await request('topik-exam', {
       ...params,
       action,
@@ -272,6 +279,7 @@ function trackingModule(){
  if(p.endsWith('/listening.html'))return 'Nghe'
  if(p.endsWith('/exam.html'))return 'Đọc'
  if(p.endsWith('/w52.html'))return 'Viết 52'
+ if(p.endsWith('/w54.html'))return 'Viết 54'
  if(p.endsWith('/writing.html'))return 'Viết 51'
  if(p.endsWith('/hanja.html'))return 'Hanja'
  if(p==='/'||p.endsWith('/index.html')){
@@ -296,6 +304,7 @@ async function reportPresence(){
  try{
   const {supabase}=await import('./supabase-client.js')
   if(getExamSession()!==token)return
+  await ensureExamMember()
   await supabase.rpc('huongiu_record_activity_v2',{p_token:token,p_module:module,p_device:device})
  }catch{/* tracking is optional; never block study */}
 }

@@ -1,3 +1,4 @@
+import {ensureExamMember} from './exam-api.js'
 import { attachStudentName } from './student-identity.js'
 import {openFoundation,closeFoundation} from './w51-foundation.js'
 import './writing.css'
@@ -18,9 +19,9 @@ const names=['Flashcard collocation','Trắc nghiệm tiểu từ','Bẫy điể
 let records=new Map();
 let items=[],index=0,current=null,admin=false,type=1,busy=false
 const direction=()=>$('reverse').checked?'reverse':'forward'
-async function rpc(action,args={}){const {data,error}=await supabase.rpc('writing_v1',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
+async function rpc(action,args={}){await ensureExamMember();const {data,error}=await supabase.rpc('writing_v1',{p_action:action,p_token:getExamSession(),p_args:args});if(error)throw Error(error.message);return data}
 function msg(s){$('message').textContent=s}
-function run(fn){return async e=>{e?.preventDefault();if(busy)return;busy=true;try{await fn(e)}catch(err){msg(({INTERNAL_ONLY:'Nội dung đang kiểm duyệt nội bộ.',ANSWER_REQUIRED:'Vui lòng điền đủ đáp án.',RATE_LIMIT:'Vui lòng thử lại sau một phút.',ACCESS_REQUIRED:'Vui lòng nhập mã truy cập.',NETWORK_ERROR:'Không kết nối được. Vui lòng thử lại.'})[err.message]||err.message)}finally{busy=false}}}
+function run(fn){return async e=>{e?.preventDefault();if(busy)return;busy=true;try{await fn(e)}catch(err){msg(({DEVICE_LIMIT:'Mã đã đủ 3 thiết bị. Liên hệ giáo viên để đặt lại.',DEVICE_MISMATCH:'Vui lòng nhập lại mã.',INTERNAL_ONLY:'Nội dung đang kiểm duyệt nội bộ.',ANSWER_REQUIRED:'Vui lòng điền đủ đáp án.',RATE_LIMIT:'Vui lòng thử lại sau một phút.',ACCESS_REQUIRED:'Vui lòng nhập mã truy cập.',NETWORK_ERROR:'Không kết nối được. Vui lòng thử lại.'})[err.message]||err.message)}finally{busy=false}}}
 function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=run(fn);return b}
 async function catalog(){
  const modules=$('modules');

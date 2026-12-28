@@ -1,3 +1,4 @@
+import {memberStorage} from '../member-state.js'
 import {hanjaQuiz, relatedHanja} from './hanja.js';
 import {speakKorean} from './speech.js';
 import {attachStudentName} from '../student-identity.js';
@@ -19,7 +20,7 @@ export function quizOptions(item,items,reverse=false,random=Math.random){
 export function mountStudy(root,lesson,vi,{initialMode,identity='',tone='pink',legacyRecord=null,distractorPool=lesson.items}={}){
  const tr=(k,v)=>vi?v:k,el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n};
  const btn=(text,fn,cls='')=>{const b=el('button',text,'v2-study-button '+cls);b.type='button';b.onclick=fn;return b};
- let storage;try{storage=globalThis.localStorage}catch{}
+ let storage;try{storage=memberStorage()}catch{}
  let progress=loadProgress(storage),mode='list',reverse=false,viewDirection='ko',index=0,flipped=false,filter='all',query='',rate=1,auto=false,round=new Map(),revealed=new Set(),graded=false,finishedAt=null,feedback='',complete=false;
  const statusFor=x=>legacyRecord?({streak:legacyRecord.data.words[x.id]==='mastered'?1:0,wrong:legacyRecord.data.words[x.id]==='review',attempts:legacyRecord.data.words[x.id]?1:0}):progress[x.id]||{};
  const nums=new Map(lesson.items.map((x,i)=>[x.id,i+1]));let order=[...lesson.items],pool=[...order];
