@@ -412,3 +412,56 @@ body:has(.hu-smart-live) #screen,
   #screen .hu-smart-question-card .passage,
   #screen .hu-smart-question-card .question-text {padding:10px 12px;}
 }
+
+/* HUONGIU exam room — common green / rose theme (reading and listening). */
+#screen .hu-smart-question-card {
+  background:#fffdfa;
+  border-color:#d5e2d8;
+}
+#screen .hu-smart-shared {background:#eaf3ed;border-color:#b9d2c1;border-top-color:#84ae94;}
+#screen .hu-smart-paper.hu-smart-has-shared .question-text {
+  background:#fff5f7;border-color:#ead4de;
+}
+#screen .hu-smart-question .option.selected {
+  background:#f4d5e1!important;border-color:#a9587b!important;color:#74334f;
+  box-shadow:inset 3px 0 #a9587b;font-weight:650;
+}
+#screen .hu-omr-bubble.hu-filled {
+  color:#fff;background:#a9587b;border-color:#a9587b;
+}
+#screen .hu-omr-row.hu-answered .hu-omr-number,
+#screen .hu-smart-jump.hu-answered {background:#f4d5e1;color:#74334f;}
+#screen .hu-omr-row.hu-flagged .hu-omr-number {background:#fbe8b4;color:#795615;}
+#screen .hu-smart-legend i.done {background:#f4d5e1;border-color:#c991a7;}
+#screen .hu-smart-sheet .hu-smart-nav-head {background:#f8e4ed;padding:10px;border-radius:8px;}
+#screen .hu-smart-sheet .hu-smart-nav-title,#screen .hu-smart-sheet .hu-smart-nav-title small {color:#843e59;}
+#screen .hu-smart-jump.hu-current {outline-color:#356b53;}
+#screen .hu-review-option.correct {background:#e1f0e3;color:#386647;border-color:#9ac3a3;}
+#screen .hu-review-option.wrong {background:#f9e0e0;color:#a34646;border-color:#e2b2b2;}
+/* Consistent practice-type cards. Their original buttons and strategies stay intact. */
+#screen > .panel:has(> .grid) > .grid {
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;
+}
+#screen > .panel:has(> .grid) > .grid > .panel {
+  display:flex;flex-direction:column;align-items:flex-start;gap:8px;
+  padding:18px 14px;border:1px solid #d5e2d8;border-radius:16px;
+  background:linear-gradient(145deg,#fffdfa,#f0f7f1);box-shadow:0 3px 12px #28463408;
+}
+#screen > .panel:has(> .grid) > .grid > .panel > h2,
+#screen > .panel:has(> .grid) > .grid > .panel > h3 {
+  font-size:clamp(.98rem,1.5vw,1.2rem);line-height:1.5;margin:0;color:#244e3e;
+}
+#screen > .panel:has(> .grid) > .grid > .panel > p {
+  font-size:.86rem;line-height:1.6;color:#66756b;margin:0;
+}
+#screen > .panel:has(> .grid) > .grid > .panel > button:last-child {
+  background:#f8e4ed;color:#843e59;border:1px solid #e5c7d6;padding:8px 10px;
+  min-height:44px;width:100%;border-radius:10px;font-weight:650;margin-top:auto;
+}
+@media(max-width:650px) {
+  #screen > .panel:has(> .grid) > .grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+  #screen > .panel:has(> .grid) > .grid > .panel {padding:12px 9px;}
+  #screen > .panel:has(> .grid) > .grid > .panel > h2,
+  #screen > .panel:has(> .grid) > .grid > .panel > h3 {font-size:.92rem;overflow-wrap:anywhere;}
+  #screen > .panel:has(> .grid) > .grid > .panel > p {font-size:.78rem;}
+}
