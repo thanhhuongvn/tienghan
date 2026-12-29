@@ -240,3 +240,175 @@ body:has(.hu-smart-live) #workspace,body:has(.hu-smart-live) #screen{flex:1;disp
     margin-bottom:calc(76px + 1rem + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* LIVE VIEWPORT HOTFIX — the member-state footer is appended to <body>.
+   Keep the exam shell anchored to the viewport, even when the document was
+   scrolled before entering an attempt. The member bar's sync service remains
+   active; only its duplicate visual footer is hidden during an actual attempt. */
+html:has(body .hu-smart-live) {
+  height:100%;
+  overflow:hidden;
+  overscroll-behavior:none;
+}
+body:has(.hu-smart-live) {
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  overflow:hidden;
+}
+body:has(.hu-smart-live) > #huongiu-member-bar {
+  display:none!important;
+}
+body:has(.hu-smart-live) > main.exam-wrap {
+  position:fixed;
+  inset:0;
+  width:100%;
+  max-width:none;
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  margin:0;
+  overflow:hidden;
+  z-index:10;
+}
+body:has(.hu-smart-live) #workspace,
+body:has(.hu-smart-live) #screen,
+#screen .hu-smart-live,
+#screen .hu-smart-middle {
+  min-height:0;
+}
+body:has(.hu-smart-live) #workspace,
+body:has(.hu-smart-live) #screen {
+  overflow:hidden;
+}
+#screen .hu-smart-header {
+  position:relative;
+  flex:0 0 auto;
+  z-index:2;
+  padding-top:calc(10px + env(safe-area-inset-top, 0px));
+}
+#screen .hu-smart-bottom { flex:0 0 auto; }
+/* Wide screens also have the floating Netlify badge, visible on production.
+   Reserve space to its left without reducing the height of the reading pane. */
+@media (min-width:1100px) and (pointer:fine) {
+  #screen .hu-smart-bottom {
+    padding-inline-end:calc(245px + env(safe-area-inset-right, 0px));
+  }
+}
+@media (max-width:650px) {
+  #screen .hu-smart-header {
+    padding-top:calc(7px + env(safe-area-inset-top, 0px));
+  }
+}
+
+/* SMART READING — compact exam desk, HUONGIU pastel palette.
+   Three independent panes on desktop; one continuous paper on touch screens. */
+body:has(.hu-smart-live) > main.exam-wrap,
+body:has(.hu-smart-live) #workspace,
+body:has(.hu-smart-live) #screen,
+#screen .hu-smart-live {
+  overflow:clip;
+}
+#screen .hu-smart-header {
+  background:#fffdfa;
+  gap:6px 10px;
+  border-bottom:1px solid #d2e1d6;
+}
+#screen .hu-smart-timer {
+  background:#e7f1e8;
+  border:1px solid #cbded1;
+  padding:5px 12px;
+  border-radius:8px;
+  font-weight:800;
+}
+#screen .hu-smart-question-card {
+  background:#f1f7f2;
+  border-color:#cbded0;
+}
+#screen .hu-smart-shared {
+  background:#eaf3ed;
+  border:1px solid #bfd6c7;
+  border-top:4px solid #84ae94;
+}
+#screen .hu-smart-shared h3 {
+  color:#356b53;
+  padding-bottom:8px;
+  border-bottom:1px solid #cbded0;
+}
+#screen .hu-smart-shared .passage {
+  background:transparent;
+  border:0;
+  padding:0;
+  margin:10px 0;
+}
+#screen .hu-smart-question-card .passage,
+#screen .hu-smart-question-card .question-text {
+  background:#e5f0e8;
+  border:1px solid #cadfd1;
+  border-radius:8px;
+  padding:12px 15px;
+}
+#screen .hu-smart-question .option { background:#fff; }
+#screen .hu-smart-sidebar .hu-smart-nav-head {
+  background:#f8e4ed;
+  padding:9px 10px;
+  border-radius:8px;
+}
+#screen .hu-smart-sidebar .hu-smart-nav-title,
+#screen .hu-smart-sidebar .hu-smart-nav-title small {color:#843e59;}
+@media(min-width:1100px) and (pointer:fine) {
+  #screen .hu-smart-header { padding-block:6px; }
+  #screen .hu-smart-middle {
+    grid-template-columns:minmax(0,1fr) minmax(282px,clamp(282px,22vw,326px));
+    padding:10px;gap:10px;
+  }
+  #screen .hu-smart-focus .hu-smart-middle {grid-template-columns:minmax(0,1fr);}
+  #screen .hu-smart-paper.hu-smart-has-shared{
+    display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);
+    gap:10px;overflow:clip;scrollbar-gutter:auto;
+  }
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared,
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question {
+    min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;
+    padding:0;scrollbar-gutter:auto;margin:0;
+  }
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared {
+    padding:18px 16px;
+  }
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question-card {
+    max-width:none;min-height:100%;margin:0;padding:16px 14px;
+  }
+  #screen .hu-smart-paper:not(.hu-smart-has-shared) .hu-smart-question-card {
+    margin:0 auto;min-height:100%;padding:18px 24px;
+  }
+  #screen .hu-smart-paper:not(.hu-smart-has-shared) .hu-smart-question {
+    min-height:100%;padding:0;
+  }
+  #screen .hu-smart-question .option {min-height:44px;padding:9px 12px;}
+  #screen .hu-smart-options {gap:7px;margin:12px 0 6px;}
+  #screen .hu-smart-sidebar {padding:8px;}
+  #screen .hu-smart-sidebar .hu-smart-navigator {gap:6px;}
+  #screen .hu-smart-sidebar .hu-smart-nav-tabs {padding:2px;}
+  #screen .hu-smart-sidebar .hu-smart-tab {min-height:28px;padding:2px 4px;}
+  #screen .hu-smart-sidebar .hu-smart-omr {grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;}
+  #screen .hu-smart-sidebar .hu-smart-omr-head {padding-block:3px;}
+  #screen .hu-smart-sidebar .hu-omr-row {
+    --omr-row-size:clamp(20px,calc((100dvh - 238px)/25),29px);
+    height:var(--omr-row-size);min-height:var(--omr-row-size);padding:0 2px;gap:1px;
+  }
+  #screen .hu-smart-sidebar .hu-omr-number,
+  #screen .hu-smart-sidebar .hu-omr-bubble {
+    height:calc(var(--omr-row-size) - 3px);
+    min-height:0;width:calc(var(--omr-row-size) - 3px);max-width:100%;padding:0;margin:auto;
+    font-size:clamp(10px,calc(var(--omr-row-size)*.49),13px);
+    line-height:1;
+  }
+  #screen .hu-smart-sidebar .hu-smart-first-blank {min-height:34px;padding:4px;}
+  #screen .hu-smart-bottom { padding-block:6px; }
+}
+@media(max-width:1099px), (pointer:coarse) {
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared {padding:14px 12px;}
+  #screen .hu-smart-timer {padding:4px 7px;}
+  #screen .hu-smart-question-card .passage,
+  #screen .hu-smart-question-card .question-text {padding:10px 12px;}
+}
