@@ -585,6 +585,28 @@ function openSettings(){
   dlg.showModal()
 }
 
+// Reading layout only: remove soft PDF line wraps from ordinary prose.
+// Do not alter stored Korean text, real paragraphs, lists, tables or sentence-order markers.
+function formatExamFlow(value) {
+  const raw = String(value ?? '').replace(/\r\n?/g, '\n')
+  const keepBlank = text => text.replace(/\(([ \t\u00a0]{2,})\)/g,
+    (_, spaces) => '(' + spaces.replace(/[ \t]/g, '\u00a0') + ')')
+  if (!raw.includes('\n') && !/<br\b/i.test(raw)) return keepBlank(raw)
+  if (/<\/?(?:table|thead|tbody|tr|td|th|ul|ol|li|hr|pre)\b/i.test(raw)) return keepBlank(raw)
+  const lines = raw.replace(/<br\s*\/?>/gi, '\n').split('\n')
+  // Separate options, ordering items, verse/dialogue, labels, notices and headings.
+  const marker = /^\s*(?:[①②③④⑤⑥⑦⑧⑨⑩㉠㉡㉢㉣◆※▶•▪]|[（(]\s*[가나다라ㄱㄴㄷㄹ㉠㉡㉢㉣]\s*[）)]|[가나다라][.)]\s|\d+[.)]\s|[-+]\s|(?:남자|여자|보기|제목|조사 기관)\s*[:：]|<보기>|\[보기\])/
+  const substantive = lines.filter(line=>line.trim().length)
+  const ko = (raw.match(/[가-힣]/g) || []).length
+  // Short or structured non-prose displays retain their original line breaks.
+  if (ko < 24 || !/[.!?。？！]/.test(raw) || substantive.some(line=>marker.test(line))) return keepBlank(raw)
+  // Multiple hard breaks are actual paragraph separators; single PDF wraps are spaces.
+  const result = lines.join('\n').split(/\n(?:[ \t]*\n)+/).map(paragraph =>
+    paragraph.replace(/[ \t]*\n[ \t]*/g, ' ')
+  ).join('\n\n')
+  return keepBlank(result)
+}
+
 function renderQuestion({sharedScroll=0,skipShared=false}={}) {
   if (!attempt) return
   const q=attempt.questions[index]
@@ -651,7 +673,7 @@ function renderQuestion({sharedScroll=0,skipShared=false}={}) {
   function addGroup(parent){
     if(!group)return
     if(group.instruction_ko)parent.append(rich('p',group.instruction_ko,'hu-smart-instruction'))
-    if(group.passage_ko)parent.append(rich('div',group.passage_ko,'passage'))
+    if(group.passage_ko)parent.append(rich('div',formatExamFlow(group.passage_ko),'passage'))
     if(group.has_media)media(parent,attempt.attempt_id,'group',group.group_id,true)
   }
   if(shared){
@@ -661,12 +683,12 @@ function renderQuestion({sharedScroll=0,skipShared=false}={}) {
     addGroup(reading);paper.append(reading)
   }else addGroup(card)
   if(q.instruction_ko)card.append(rich('p',q.instruction_ko,'hu-smart-instruction'))
-  if(q.content_ko)card.append(rich('p',q.content_ko,'question-text'))
+  if(q.content_ko)card.append(rich('p',formatExamFlow(q.content_ko),'question-text'))
   if(q.has_media)media(card,attempt.attempt_id,'question',q.question_id,true)
   const options=el('div','','hu-smart-options')
   for(let n=1;n<=4;n++){
     const b=button('',()=>choose(q.question_id,n),'option')
-    setRich(b,q['option_'+n]||'',`${['①','②','③','④'][n-1]} `)
+    setRich(b,formatExamFlow(q['option_'+n]||''),`${['①','②','③','④'][n-1]} `)
     b.disabled=expired()||submitting
     options.append(b)
   }
@@ -839,15 +861,15 @@ async function review(id) {
     if(q){
       const g=paper.groups.find(g=>g.group_id===q.group_id)
       if(g?.instruction_ko)p.append(rich('p',g.instruction_ko))
-      if(g?.passage_ko)p.append(rich('div',g.passage_ko,'passage'))
+      if(g?.passage_ko)p.append(rich('div',formatExamFlow(g.passage_ko),'passage'))
       if(g?.has_media)media(p,id,'group',g.group_id)
       p.append(rich('p',q.instruction_ko||''))
-      p.append(rich('p',q.content_ko||'','question-text'))
+      p.append(rich('p',formatExamFlow(q.content_ko||''),'question-text'))
       if(q.has_media)media(p,id,'question',q.question_id)
       for(let n=1;n<=4;n++){
         const cls='hu-review-option '+(n===r.correct_option?'correct':n===r.selected_option?'wrong':'')
         const option=rich('div','',cls)
-        setRich(option,q['option_'+n]||'',`${['①','②','③','④'][n-1]} `)
+        setRich(option,formatExamFlow(q['option_'+n]||''),`${['①','②','③','④'][n-1]} `)
         if(n===r.correct_option)option.append(el('small','✓ Đáp án đúng'))
         if(n===r.selected_option)option.append(el('small','Bạn đã chọn'))
         p.append(option)

@@ -465,3 +465,31 @@ body:has(.hu-smart-live) #screen,
   #screen > .panel:has(> .grid) > .grid > .panel > h3 {font-size:.92rem;overflow-wrap:anywhere;}
   #screen > .panel:has(> .grid) > .grid > .panel > p {font-size:.78rem;}
 }
+
+/* Reading typography: reflow the original Korean prose to fit the panel. */
+#screen .hu-smart-live .passage,
+#screen .hu-review-content .passage {
+  line-height:1.78;
+  font-weight:400;
+  text-align:justify;
+  text-align-last:start;
+  word-break:normal;
+  line-break:strict;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+}
+#screen .hu-smart-live .question-text,
+#screen .hu-smart-question .option {
+  line-height:1.65;
+  word-break:normal;
+  line-break:strict;
+}
+#screen .hu-smart-live .passage p,
+#screen .hu-review-content .passage p {margin:.45em 0;}
+@media(max-width:1099px),(pointer:coarse) {
+  #screen .hu-smart-live .passage,
+  #screen .hu-review-content .passage {
+    text-align:start;
+    line-height:1.74;
+  }
+}

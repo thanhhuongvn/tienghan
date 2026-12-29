@@ -214,3 +214,86 @@ body:has(.listen-live) #listen-player .l36-toggle{padding:6px!important;margin:3
 
 .listen-live-sidebar .listen-omr{grid-template-columns:repeat(2,minmax(0,1fr));}
 .listen-live-sidebar .listen-omr:has(.listen-omr-block:only-child){grid-template-columns:minmax(0,1fr);}
+
+/* Review desk: the player has its own grid row and never overlays the answer
+   or the transcript. The review content is the independently scrollable area. */
+html:has(.listen-review-desk){height:100%;overflow:hidden;overscroll-behavior:none;}
+body:has(.listen-review-desk){height:100vh;height:100dvh;overflow:hidden;}
+body:has(.listen-review-desk) > .listen-header,
+body:has(.listen-review-desk) .listen-hero,
+body:has(.listen-review-desk) > #huongiu-member-bar {display:none!important;}
+body:has(.listen-review-desk) #listen-app{
+ position:fixed;inset:0;height:100vh;height:100dvh;max-width:none;width:100%;
+ margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);
+ grid-template-rows:auto auto auto minmax(0,1fr);
+ grid-template-areas:"nav" "notice" "audio" "review";
+ background:var(--bg);overflow:clip;z-index:10;
+}
+body:has(.listen-review-desk) #listen-nav{
+ grid-area:nav;margin:0;padding:6px max(12px,calc((100vw - 1220px)/2));background:#fffdfa;
+ border-bottom:1px solid var(--line);
+}
+body:has(.listen-review-desk) #listen-nav button{min-height:36px;padding:5px 10px;font-size:.83rem;border-radius:8px;}
+body:has(.listen-review-desk) #listen-notice{
+ grid-area:notice;margin:0;padding:5px 12px;background:#fff0e3;font-size:.82rem;
+}
+body:has(.listen-review-desk) #listen-notice:empty{display:none;}
+body:has(.listen-review-desk) #listen-player{
+ grid-area:audio;position:relative;top:auto;z-index:1;width:calc(100% - 20px);max-width:1220px;
+ min-width:0;max-height:min(33dvh,180px);overflow:auto;overscroll-behavior:contain;
+ margin:6px auto 0;padding:6px 10px;background:#fffdfa;box-shadow:none;
+}
+body:has(.listen-review-desk) #listen-player .l36-wrap{
+ padding:5px!important;gap:4px!important;border:0!important;
+}
+body:has(.listen-review-desk) #listen-player .l36-head{gap:7px;font-size:.85rem;}
+body:has(.listen-review-desk) #listen-player .l36-controls{
+ display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;
+ padding:5px 9px!important;gap:8px!important;border-radius:10px;
+}
+body:has(.listen-review-desk) #listen-player .l36-center{gap:4px;}
+body:has(.listen-review-desk) #listen-player .l36-icon{min-width:40px;min-height:40px;padding:5px;}
+body:has(.listen-review-desk) #listen-player .l36-play{width:40px;height:40px;}
+body:has(.listen-review-desk) #listen-player .l36-settings{gap:8px;font-size:.79rem;}
+body:has(.listen-review-desk) #listen-player .l36-settings select{min-width:68px;padding:4px;}
+body:has(.listen-review-desk) #listen-screen{
+ grid-area:review;min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;
+ padding:0 max(10px,calc((100vw - 1220px)/2)) 90px;
+}
+.listen-review-panel{margin:8px 0;padding:14px;}
+.listen-review-panel .listen-receipt{padding:12px 16px;text-align:left;}
+.listen-review-panel .listen-receipt p{margin:3px 0;line-height:1.5;}
+.listen-review-panel .listen-receipt strong{font-size:1.9rem;}
+.listen-review-panel .listen-filter{margin:10px 0;}
+.listen-review-panel .listen-filter button{min-height:36px;padding:5px 10px;font-size:.8rem;border-radius:8px;}
+.listen-review-panel details{margin:8px 0;}
+.listen-review-panel details summary{color:var(--brand);font-weight:650;cursor:pointer;}
+.listen-review-panel .listen-numbers{grid-template-columns:repeat(auto-fit,minmax(34px,1fr));margin:8px 0;gap:4px;}
+.listen-review-panel .listen-numbers button{min-height:34px;font-size:.77rem;border-radius:7px;}
+.listen-review-desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:12px;margin-top:12px;}
+.listen-review-question,.listen-review-subtitle{min-width:0;border-radius:14px;border:1px solid var(--line);padding:16px;}
+.listen-review-question{background:#fffdfa;}
+.listen-review-subtitle{background:#eaf3ed;border-color:#bfd6c7;border-top:4px solid #84ae94;}
+.listen-review-subtitle h3{color:var(--brand);font-size:1rem;margin:0 0 10px;}
+.listen-review-question .listen-option{margin:8px 0;}
+.listen-review-subtitle .l36-toggle{display:flex;align-items:center;justify-content:center;gap:7px;background:#fff;color:var(--brand);font-size:.84rem;border-radius:10px;padding:7px 12px;min-height:42px;width:100%;}
+.listen-review-subtitle .l36-toggle svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;}
+.listen-review-subtitle .l36-transcript{white-space:pre-wrap;line-height:1.75;padding:3px 0;color:var(--ink);overflow-wrap:anywhere;}
+.listen-review-subtitle .l41-toggle{width:100%;margin:9px 0 5px;padding:8px;border:1px solid #e5c7d6;background:#f8e4ed;color:var(--berry);border-radius:9px;font-size:.84rem;min-height:42px;white-space:normal;}
+.listen-review-subtitle .listen-transcript-content{padding:6px 2px;font-size:1.02rem;}
+.listen-review-subtitle .l41-turn{padding:9px 0;border-bottom:1px solid #cbded0;}
+.listen-review-subtitle .l41-vi{font-size:.92em;color:#765366;}
+.listen-review-foot{padding-top:4px;}
+@media(max-width:760px),(pointer:coarse){
+ .listen-review-desk{grid-template-columns:minmax(0,1fr);gap:10px;}
+ .listen-review-question,.listen-review-subtitle{padding:12px;}
+ .listen-review-panel{padding:10px;}
+ body:has(.listen-review-desk) #listen-player{max-height:min(36dvh,180px);padding:4px 6px;}
+ body:has(.listen-review-desk) #listen-player .l36-controls{grid-template-columns:auto minmax(0,1fr);gap:4px!important;}
+ body:has(.listen-review-desk) #listen-player .l36-settings{grid-column:1/-1;justify-content:space-between;}
+ body:has(.listen-review-desk) #listen-player .l36-center{gap:3px;}
+ body:has(.listen-review-desk) #listen-player .l36-icon{min-width:40px;min-height:40px;}
+ body:has(.listen-review-desk) #listen-screen{padding:0 8px calc(90px + env(safe-area-inset-bottom,0px));}
+ .listen-review-panel .listen-numbers{grid-template-columns:repeat(8,minmax(0,1fr));}
+ .listen-review-panel .listen-numbers button{min-height:38px;}
+}
