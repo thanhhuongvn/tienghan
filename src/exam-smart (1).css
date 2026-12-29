@@ -1,0 +1,414 @@
+/* HUONGIU Smart Exam 3.0, reading UI only.
+   Loaded after the existing shared styles; no overrides outside reading views. */
+#screen:has(.hu-smart-catalog), #screen:has(.hu-smart-live) {
+  --smart-bg:#f3f7f3;--smart-panel:#fffdfa;--smart-white:#fff;
+  --smart-green:#356b53;--smart-green-dark:#244e3e;--smart-green-soft:#dcebe0;
+  --smart-pink:#f8e4ed;--smart-berry:#843e59;--smart-line:#d5e2d8;
+  --smart-ink:#28352e;--smart-muted:#66756b;--smart-yellow:#fbe8b4;--smart-yellow-ink:#795615;
+}
+#screen .hu-smart-catalog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0}
+#screen .hu-smart-brand-mini{color:var(--smart-green);font-weight:800;font-size:.85rem;letter-spacing:.035em}
+#screen .hu-smart-catalog-intro{padding:24px 24px 20px;border:1px solid var(--smart-line);background:linear-gradient(115deg,#fcf5f7,#edf5ee);border-radius:18px;margin-bottom:20px}
+#screen .hu-smart-catalog-brand{font-size:.9rem;color:var(--smart-berry);font-weight:750;letter-spacing:.04em}
+#screen .hu-smart-catalog-intro h2{font-size:clamp(1.2rem,2.4vw,1.9rem);margin:.35rem 0;color:var(--smart-green-dark)}
+#screen .hu-smart-catalog-intro p{margin:0;color:var(--smart-muted);font-size:.88rem}
+#screen .hu-smart-exam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:16px}
+#screen .hu-smart-exam-card{display:flex;flex-direction:column;background:var(--smart-white);border:1px solid #e1dcd8;border-radius:17px;overflow:hidden;box-shadow:0 3px 13px #28463408}
+#screen .hu-smart-exam-cover{padding:24px 16px 20px;min-height:215px;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(145deg,#fffdfa,#f6f9f4)}
+#screen .hu-smart-exam-cover::before{content:"";width:34px;height:3px;background:#c57896;border-radius:5px;margin-bottom:19px}
+#screen .hu-smart-card-brand{font-size:.95rem;letter-spacing:.12em;font-weight:800;color:var(--smart-green)}
+#screen .hu-smart-card-ko{font-size:.78rem;color:var(--smart-muted);font-weight:600}
+#screen .hu-smart-exam-cover h3{font-size:clamp(1rem,1.9vw,1.34rem);margin:12px 0 4px;line-height:1.45;color:var(--smart-green-dark)}
+#screen .hu-smart-exam-cover p{font-size:.85rem;color:var(--smart-muted);margin:2px 0;overflow-wrap:anywhere}
+#screen .hu-smart-exam-info{padding:12px 14px;background:white;border-top:1px solid var(--smart-line)}
+#screen .hu-smart-card-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 12px;font-size:.77rem;color:var(--smart-muted);margin-bottom:12px}
+#screen .hu-smart-start{width:100%;border:1px solid #e5c7d6;background:var(--smart-pink);color:var(--smart-berry);font-weight:700;border-radius:10px;min-height:44px;padding:.6rem .4rem}
+#screen .hu-smart-start:hover{background:#f3d3e2}
+#screen .hu-smart-secondary{background:#fff;border:1px solid var(--smart-line);color:var(--smart-green);font-weight:600;border-radius:9px;min-height:44px;padding:8px 12px}
+#screen .hu-smart-primary{background:var(--smart-green);border:1px solid var(--smart-green);color:white;font-weight:650;border-radius:9px;min-height:44px;padding:8px 14px}
+#screen .hu-smart-primary:hover{background:var(--smart-green-dark)}
+#screen .hu-smart-secondary:hover{background:#eef5ef}
+
+/* Use a fixed-height app shell; all scrolling occurs in the middle. */
+body:has(.hu-smart-live){background:#f3f7f3;height:100vh;height:100dvh;overflow:hidden;margin:0}
+body:has(.hu-smart-live) .exam-header,body:has(.hu-smart-live) .exam-hero,
+body:has(.hu-smart-live) #navigation{display:none}
+body:has(.hu-smart-live) .exam-wrap{display:flex;flex-direction:column;width:100%;max-width:none;margin:0;padding:0;height:100%;min-height:0}
+body:has(.hu-smart-live) #notice{flex:none;margin:0;padding:7px 18px;color:#843e59;background:#fff0e3;font-size:.84rem;line-height:1.45}
+body:has(.hu-smart-live) #notice:empty{display:none}
+body:has(.hu-smart-live) #workspace,body:has(.hu-smart-live) #screen{flex:1;display:flex;flex-direction:column;min-height:0;width:100%}
+#screen .hu-smart-live{height:100%;min-height:0;min-width:0;display:flex;flex:1;flex-direction:column;overflow:hidden;color:var(--smart-ink);background:var(--smart-bg)}
+#screen .hu-smart-header{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:10px 18px;background:var(--smart-panel);border-bottom:1px solid var(--smart-line);flex:none}
+#screen .hu-smart-brand{display:flex;align-items:center;gap:8px;color:var(--smart-green-dark);font-size:13px;font-weight:800;letter-spacing:.05em;flex:none}
+#screen .hu-smart-brand-mark{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:var(--smart-pink);font-size:21px;color:var(--smart-berry)}
+#screen .hu-smart-brand-name{font-size:14px;line-height:1.25}
+#screen .hu-smart-session{display:flex;flex:1 1 140px;flex-direction:column;min-width:0;line-height:1.35}
+#screen .hu-smart-session small{font-size:.72rem;color:var(--smart-muted)}
+#screen .hu-smart-session strong{font-size:.86rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#screen .hu-smart-count{font-size:.87rem;white-space:nowrap;color:var(--smart-muted);font-weight:650}
+#screen .hu-smart-timer{font-size:1.16rem;line-height:1.3;font-variant-numeric:tabular-nums;color:var(--smart-green-dark);white-space:nowrap;min-width:57px;text-align:center}
+#screen .hu-smart-timer.hu-smart-urgent{background:var(--smart-yellow);color:var(--smart-yellow-ink);border-radius:8px;padding:7px}
+#screen .hu-smart-tool,#screen .hu-smart-save{border:1px solid var(--smart-line);padding:7px 11px;color:var(--smart-green);font-weight:650;background:var(--smart-white);border-radius:9px;font-size:.82rem;min-height:44px;white-space:nowrap}
+#screen .hu-smart-tool[aria-pressed=true]{background:var(--smart-green-soft)}
+#screen .hu-smart-save{border-color:transparent;background:transparent;padding:5px 2px;font-size:.74rem}
+#screen .hu-smart-save.hu-save-failed{color:#9a352f;background:#fff0e5;border-color:#d8a59f}
+#screen .hu-smart-progress{flex:none;height:4px;width:100%;border:0;border-radius:0;display:block;margin:0;background:#dce9de;accent-color:var(--smart-green)}
+#screen .hu-smart-progress::-webkit-progress-bar{background:#dce9de}
+#screen .hu-smart-progress::-webkit-progress-value{background:var(--smart-green)}
+#screen .hu-smart-progress::-moz-progress-bar{background:var(--smart-green)}
+#screen .hu-smart-middle{min-height:0;flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(296px,336px);gap:16px;padding:16px;overflow:hidden}
+#screen .hu-smart-paper{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+#screen .hu-smart-question{padding:0 4px 12px;min-width:0;scroll-margin-top:10px}
+#screen .hu-smart-question-card,#screen .hu-smart-shared{border:1px solid var(--smart-line);border-radius:14px;background:var(--smart-panel);padding:clamp(14px,2.2vw,28px);min-width:0}
+#screen .hu-smart-question-card{max-width:900px;margin:auto}
+#screen .hu-smart-question-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+#screen .hu-smart-question-title{display:flex;align-items:center;gap:10px;min-width:0}
+#screen .hu-smart-question-title h2{font-size:clamp(1.03rem,2.2vw,1.45rem);line-height:1.4;margin:0;color:var(--smart-green-dark)}
+#screen .hu-smart-number-badge{background:var(--smart-green-soft);border-radius:10px;display:grid;place-items:center;min-width:42px;height:42px;color:var(--smart-green-dark);font-size:22px;font-weight:750}
+#screen .hu-smart-flag{min-height:44px;flex:none;background:#fff;color:var(--smart-muted);border:1px solid var(--smart-line);font-size:.8rem;padding:7px 10px;border-radius:10px}
+#screen .hu-smart-flag[aria-pressed=true]{background:var(--smart-yellow);border-color:#d1ad52;color:var(--smart-yellow-ink)}
+#screen .hu-smart-muted{color:var(--smart-muted);font-size:.82rem;margin:.35em 0}
+#screen .hu-smart-instruction{font-size:.87rem;line-height:1.75;color:var(--smart-muted);margin:10px 0}
+#screen .hu-smart-live .question-text,#screen .hu-smart-live .passage{font-size:var(--smart-font,18px);line-height:1.95;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+#screen .hu-smart-live .question-text{margin:12px 0;color:var(--smart-ink);font-weight:600}
+#screen .hu-smart-live .passage{border-left:3px solid #8db39a;background:#eff6ef;padding:14px 17px;border-radius:5px;margin:12px 0;color:var(--smart-ink);overflow-x:auto}
+#screen .hu-smart-shared h3{font-size:.88rem;color:var(--smart-green);margin:0 0 12px}
+#screen .hu-smart-shared .passage{background:transparent;border:0;padding:0;margin:.75em 0}
+#screen .hu-smart-options{display:grid;gap:9px;margin:16px 0 10px}
+#screen .hu-smart-question .option{margin:0;padding:12px 15px;min-height:54px;white-space:pre-wrap;overflow-wrap:anywhere;word-break:keep-all;font-size:var(--smart-font,18px);font-weight:500;line-height:1.65;background:#fff;color:var(--smart-ink);border:1.5px solid var(--smart-line);border-radius:10px}
+#screen .hu-smart-question .option:hover{border-color:#8eae97}
+#screen .hu-smart-question .option.selected{background:var(--smart-green-soft)!important;border-color:var(--smart-green)!important;color:var(--smart-green-dark);font-weight:650}
+#screen .hu-smart-question .clear-answer{font-size:.82rem;min-height:40px;color:var(--smart-muted);border:0;background:transparent;text-decoration:underline}
+#screen .hu-smart-media{position:relative;background:#fff;border:1px solid var(--smart-line);border-radius:10px;padding:12px;margin:12px 0;min-height:45px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#screen .hu-smart-media img{max-width:100%;max-height:380px;height:auto;object-fit:contain;margin:0 auto}
+#screen .hu-smart-zoom{align-self:flex-end;border:1px solid var(--smart-line);background:white;color:var(--smart-green);font-size:.78rem;min-height:44px;padding:5px 11px;margin-top:8px}
+#screen .hu-smart-sidebar{min-height:0;min-width:0;overflow:auto;background:#fff;border:1px solid var(--smart-line);border-radius:14px;padding:12px;overscroll-behavior:contain}
+#screen .hu-smart-navigator{display:flex;flex-direction:column;gap:10px;min-width:0}
+#screen .hu-smart-nav-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#screen .hu-smart-nav-title{display:flex;align-items:baseline;gap:7px;color:var(--smart-green-dark);line-height:1.35}
+#screen .hu-smart-nav-title strong{font-size:1.18rem}
+#screen .hu-smart-nav-title small{font-size:.78rem;color:var(--smart-muted)}
+#screen .hu-smart-nav-tabs{display:grid;grid-template-columns:1fr 1fr;background:#f1f5f1;border:1px solid var(--smart-line);border-radius:9px;padding:3px;gap:3px}
+#screen .hu-smart-tab{background:transparent;color:var(--smart-muted);padding:5px 7px;font-size:.8rem;min-height:36px;border:1px solid transparent;border-radius:7px;font-weight:600}
+#screen .hu-smart-tab[aria-pressed=true]{background:#fff;color:var(--smart-green);border-color:var(--smart-line)}
+#screen .hu-smart-legend{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:.66rem;color:var(--smart-muted)}
+#screen .hu-smart-legend-item{display:flex;align-items:center;gap:3px}
+#screen .hu-smart-legend i{height:10px;width:10px;border-radius:3px;background:white;border:1px solid var(--smart-line)}
+#screen .hu-smart-legend i.done{background:var(--smart-green-soft)}
+#screen .hu-smart-legend i.flag{background:var(--smart-yellow)}
+#screen .hu-smart-omr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:5px}
+#screen .hu-smart-omr-block{overflow:hidden;border:1px solid var(--smart-line);border-radius:7px}
+#screen .hu-smart-omr-head,#screen .hu-omr-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;text-align:center;gap:1px;padding:1px 3px}
+#screen .hu-smart-omr-head{font-size:.66rem;background:#e7f1e7;color:var(--smart-green);font-weight:750;padding-block:6px}
+#screen .hu-omr-row{border-bottom:1px solid #edf2ed;position:relative;min-height:27px}
+#screen .hu-omr-row:nth-child(5n+1){border-bottom:1px solid #c5d7ca}
+#screen .hu-omr-row:last-child{border-bottom:0}
+#screen .hu-omr-row.hu-answered .hu-omr-number{background:var(--smart-green-soft);font-weight:750}
+#screen .hu-omr-row.hu-flagged .hu-omr-number{background:var(--smart-yellow);color:var(--smart-yellow-ink)}
+#screen .hu-omr-row.hu-current{box-shadow:inset 0 0 0 2px var(--smart-green);border-radius:3px;background:#f1f8f3}
+#screen .hu-omr-number,#screen .hu-omr-bubble{font-size:.7rem;color:var(--smart-green);padding:0;min-width:0;min-height:26px;width:100%;height:26px;border-radius:5px;border:0;background:transparent;white-space:nowrap}
+#screen .hu-omr-bubble{width:24px;height:24px;min-height:24px;max-width:100%;margin:auto;border:1px solid #c7d8cc;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:.68rem;line-height:1}
+#screen .hu-omr-bubble.hu-filled{background:var(--smart-green);border-color:var(--smart-green);color:#fff;font-weight:700}
+#screen .hu-omr-bubble:hover{border-color:var(--smart-green)}
+#screen .hu-smart-jump-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#screen .hu-smart-jump{background:white;border:1px solid var(--smart-line);padding:4px;color:var(--smart-green-dark);min-width:0;min-height:44px;border-radius:8px;font-size:.85rem}
+#screen .hu-smart-jump.hu-answered{background:var(--smart-green-soft)}
+#screen .hu-smart-jump.hu-flagged{box-shadow:inset 0 -5px #d7aa57}
+#screen .hu-smart-jump.hu-current{outline:2px solid var(--smart-green);outline-offset:-2px;font-weight:800}
+#screen .hu-smart-first-blank{font-size:.78rem;width:100%;min-height:40px}
+#screen .hu-smart-bottom{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--smart-panel);border-top:1px solid var(--smart-line);padding:9px 18px calc(9px + env(safe-area-inset-bottom))}
+#screen .hu-smart-key-hint{font-size:.77rem;color:var(--smart-muted)}
+#screen .hu-smart-open-sheet{background:var(--smart-green-soft);border:1px solid var(--smart-line);font-weight:650;color:var(--smart-green);font-size:.87rem;min-height:44px;padding:8px 12px;display:none}
+#screen .hu-smart-focus .hu-smart-middle{grid-template-columns:minmax(0,1fr)}
+#screen .hu-smart-focus .hu-smart-sidebar{display:none}
+#screen .hu-smart-focus .hu-smart-open-sheet{display:inline-block}
+
+#screen .hu-smart-dialog{border:1px solid var(--smart-line);border-radius:17px;background:var(--smart-panel);color:var(--smart-ink);width:min(94vw,560px);max-height:85vh;max-height:85dvh;overflow:auto;padding:18px;box-shadow:0 12px 40px #132d2533}
+#screen .hu-smart-dialog::backdrop{background:#14282070}
+#screen .hu-smart-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+#screen .hu-smart-dialog h2{font-size:1.1rem;color:var(--smart-green-dark);margin:0;line-height:1.5}
+#screen .hu-smart-dialog h3{font-size:.88rem;margin:14px 0 9px;color:var(--smart-muted)}
+#screen .hu-smart-confirm-body p{margin:8px 0;font-size:.88rem;color:var(--smart-muted)}
+#screen .hu-smart-confirm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:5px}
+#screen .hu-smart-confirm-grid button{padding:4px;min-height:44px;min-width:0}
+#screen .hu-smart-confirm-mark{background:var(--smart-yellow);border:1px solid #e0bd72;color:var(--smart-yellow-ink)}
+#screen .hu-smart-confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 0;position:sticky;bottom:0;padding:10px 0 0;background:var(--smart-panel)}
+#screen .hu-smart-settings{width:min(92vw,350px)}
+#screen .hu-smart-size-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#screen .hu-smart-size-options button[aria-pressed=true]{background:var(--smart-green-soft);border-color:var(--smart-green)}
+#screen .hu-smart-image-dialog{width:min(96vw,1100px);max-height:94dvh}
+#screen .hu-smart-image-dialog img{max-height:75dvh;max-width:100%;object-fit:contain}
+#screen .hu-smart-sheet .hu-smart-omr{grid-template-columns:minmax(0,1fr)}
+#screen .hu-smart-sheet .hu-omr-row{min-height:48px;gap:4px}
+#screen .hu-smart-sheet .hu-omr-number,#screen .hu-smart-sheet .hu-omr-bubble{width:44px;height:44px;min-height:44px;font-size:.86rem;max-width:100%;margin:auto}
+
+@media(min-width:1380px){
+  #screen .hu-smart-paper.hu-smart-has-shared{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;overflow:hidden}
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared,#screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question{overflow:auto;overscroll-behavior:contain;min-height:0;min-width:0}
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question{padding:0;scrollbar-gutter:stable}
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question-card{padding:18px}
+}
+@media(min-width:1100px) and (max-width:1379px){
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared{margin:0 4px 12px}
+}
+@media(max-width:1099px), (pointer:coarse){
+  #screen .hu-smart-middle{grid-template-columns:minmax(0,1fr);padding:10px;gap:0}
+  #screen .hu-smart-sidebar{display:none}
+  #screen .hu-smart-open-sheet{display:inline-block}
+  #screen .hu-smart-focus-toggle{display:none}
+  #screen .hu-smart-paper.hu-smart-has-shared{display:block;overflow:auto}
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared{margin:0 4px 12px;overflow:visible}
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question{overflow:visible}
+  #screen .hu-smart-key-hint{display:none}
+  #screen .hu-smart-sheet{margin:auto auto 0;width:min(100%,560px);border-radius:18px 18px 0 0;max-height:84dvh;padding:14px 16px calc(16px + env(safe-area-inset-bottom));}
+}
+@media(max-width:650px){
+  #screen .hu-smart-catalog-intro{padding:18px}
+  #screen .hu-smart-catalog-head{gap:6px}
+  #screen .hu-smart-brand-mini{font-size:.7rem}
+  #screen .hu-smart-exam-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  #screen .hu-smart-exam-cover{padding:13px 7px;min-height:170px}
+  #screen .hu-smart-exam-cover::before{margin-bottom:12px}
+  #screen .hu-smart-card-brand{font-size:.75rem;letter-spacing:.025em}
+  #screen .hu-smart-card-ko{font-size:.69rem}
+  #screen .hu-smart-exam-cover p{font-size:.72rem}
+  #screen .hu-smart-exam-info{padding:9px 6px}
+  #screen .hu-smart-card-meta{font-size:.69rem;gap:4px 6px}
+  #screen .hu-smart-start{font-size:.75rem;padding:6px 2px}
+  #screen .hu-smart-header{padding:7px 10px;gap:5px 9px;justify-content:space-between}
+  #screen .hu-smart-brand{flex:1;order:0;min-width:90px}
+  #screen .hu-smart-brand-mark{width:26px;height:26px;font-size:17px}
+  #screen .hu-smart-brand-name{font-size:12px}
+  #screen .hu-smart-session{flex:1 0 100%;order:5}
+  #screen .hu-smart-session strong{font-size:.72rem}
+  #screen .hu-smart-session small{display:none}
+  #screen .hu-smart-count{order:1;font-size:.78rem}
+  #screen .hu-smart-timer{order:2;font-size:1.07rem;min-width:48px}
+  #screen .hu-smart-save{order:6;padding:0;font-size:.69rem;min-height:20px}
+  #screen .hu-smart-tool{order:3;font-size:.78rem;padding:6px 9px;min-height:44px}
+  #screen .hu-smart-exit{order:7;padding:3px 8px;min-height:30px;font-size:.73rem}
+  #screen .hu-smart-submit{order:4;font-size:.78rem;padding:6px 9px;min-height:44px}
+  #screen .hu-smart-session{flex:1 1 42%;max-width:50%}
+  #screen .hu-smart-middle{padding:8px}
+  #screen .hu-smart-paper{scrollbar-gutter:auto}
+  #screen .hu-smart-question{padding:0 0 8px}
+  #screen .hu-smart-question-card,#screen .hu-smart-shared{padding:14px 12px;border-radius:12px}
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared{margin:0 0 10px}
+  #screen .hu-smart-number-badge{min-width:33px;height:33px;font-size:16px;border-radius:8px}
+  #screen .hu-smart-question-title{gap:6px}
+  #screen .hu-smart-question-title h2{font-size:1rem}
+  #screen .hu-smart-flag{font-size:.75rem;min-height:44px;padding:7px}
+  #screen .hu-smart-live .passage{padding:10px 12px}
+  #screen .hu-smart-question .option{padding:11px 12px}
+  #screen .hu-smart-bottom{padding:6px 8px calc(6px + env(safe-area-inset-bottom));gap:5px}
+  #screen .hu-smart-bottom button{flex:1;min-width:0;font-size:.76rem;line-height:1.3;padding:9px 4px}
+  #screen .hu-smart-jump-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+}
+@media(max-width:370px){
+  #screen .hu-smart-brand{min-width:0}
+  #screen .hu-smart-header{column-gap:6px}
+  #screen .hu-smart-brand-name{font-size:11px}
+  #screen .hu-smart-jump-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  #screen .hu-smart-exam-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){#screen .hu-smart-live *{scroll-behavior:auto!important;transition:none!important}}
+
+/* MOBILE FLOATING-BADGE SAFE ZONE
+   Hosting/feedback badges may sit above the page in the lower right.
+   Keep all critical controls above a dedicated 76px zone, plus the device safe
+   area. Do not hide the badge, guess its selector, or manipulate the host UI.
+   Scope to the reading room / its catalog and review only. */
+@media (max-width:1099px), (pointer:coarse) {
+  #screen { --hu-mobile-overlay-clearance:76px; }
+  #screen .hu-smart-bottom {
+    padding-bottom:calc(6px + var(--hu-mobile-overlay-clearance) + env(safe-area-inset-bottom, 0px));
+  }
+  #screen .hu-smart-bottom button { min-height:44px; }
+  #screen .hu-smart-sheet {
+    margin: auto auto calc(var(--hu-mobile-overlay-clearance) + env(safe-area-inset-bottom, 0px));
+    max-height:min(84dvh, calc(100dvh - var(--hu-mobile-overlay-clearance) - env(safe-area-inset-bottom, 0px) - 12px));
+    padding-bottom:16px;
+  }
+  #screen .hu-review-nav {
+    bottom:calc(var(--hu-mobile-overlay-clearance) + env(safe-area-inset-bottom, 0px));
+    padding-bottom:8px;
+  }
+  #screen .hu-review-content {
+    padding-bottom:calc(var(--hu-mobile-overlay-clearance) + env(safe-area-inset-bottom, 0px));
+  }
+  body:has(#screen .hu-smart-catalog) .exam-wrap {
+    margin-bottom:calc(76px + 1rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* LIVE VIEWPORT HOTFIX — the member-state footer is appended to <body>.
+   Keep the exam shell anchored to the viewport, even when the document was
+   scrolled before entering an attempt. The member bar's sync service remains
+   active; only its duplicate visual footer is hidden during an actual attempt. */
+html:has(body .hu-smart-live) {
+  height:100%;
+  overflow:hidden;
+  overscroll-behavior:none;
+}
+body:has(.hu-smart-live) {
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  overflow:hidden;
+}
+body:has(.hu-smart-live) > #huongiu-member-bar {
+  display:none!important;
+}
+body:has(.hu-smart-live) > main.exam-wrap {
+  position:fixed;
+  inset:0;
+  width:100%;
+  max-width:none;
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  margin:0;
+  overflow:hidden;
+  z-index:10;
+}
+body:has(.hu-smart-live) #workspace,
+body:has(.hu-smart-live) #screen,
+#screen .hu-smart-live,
+#screen .hu-smart-middle {
+  min-height:0;
+}
+body:has(.hu-smart-live) #workspace,
+body:has(.hu-smart-live) #screen {
+  overflow:hidden;
+}
+#screen .hu-smart-header {
+  position:relative;
+  flex:0 0 auto;
+  z-index:2;
+  padding-top:calc(10px + env(safe-area-inset-top, 0px));
+}
+#screen .hu-smart-bottom { flex:0 0 auto; }
+/* Wide screens also have the floating Netlify badge, visible on production.
+   Reserve space to its left without reducing the height of the reading pane. */
+@media (min-width:1100px) and (pointer:fine) {
+  #screen .hu-smart-bottom {
+    padding-inline-end:calc(245px + env(safe-area-inset-right, 0px));
+  }
+}
+@media (max-width:650px) {
+  #screen .hu-smart-header {
+    padding-top:calc(7px + env(safe-area-inset-top, 0px));
+  }
+}
+
+/* SMART READING — compact exam desk, HUONGIU pastel palette.
+   Three independent panes on desktop; one continuous paper on touch screens. */
+body:has(.hu-smart-live) > main.exam-wrap,
+body:has(.hu-smart-live) #workspace,
+body:has(.hu-smart-live) #screen,
+#screen .hu-smart-live {
+  overflow:clip;
+}
+#screen .hu-smart-header {
+  background:#fffdfa;
+  gap:6px 10px;
+  border-bottom:1px solid #d2e1d6;
+}
+#screen .hu-smart-timer {
+  background:#e7f1e8;
+  border:1px solid #cbded1;
+  padding:5px 12px;
+  border-radius:8px;
+  font-weight:800;
+}
+#screen .hu-smart-question-card {
+  background:#f1f7f2;
+  border-color:#cbded0;
+}
+#screen .hu-smart-shared {
+  background:#eaf3ed;
+  border:1px solid #bfd6c7;
+  border-top:4px solid #84ae94;
+}
+#screen .hu-smart-shared h3 {
+  color:#356b53;
+  padding-bottom:8px;
+  border-bottom:1px solid #cbded0;
+}
+#screen .hu-smart-shared .passage {
+  background:transparent;
+  border:0;
+  padding:0;
+  margin:10px 0;
+}
+#screen .hu-smart-question-card .passage,
+#screen .hu-smart-question-card .question-text {
+  background:#e5f0e8;
+  border:1px solid #cadfd1;
+  border-radius:8px;
+  padding:12px 15px;
+}
+#screen .hu-smart-question .option { background:#fff; }
+#screen .hu-smart-sidebar .hu-smart-nav-head {
+  background:#f8e4ed;
+  padding:9px 10px;
+  border-radius:8px;
+}
+#screen .hu-smart-sidebar .hu-smart-nav-title,
+#screen .hu-smart-sidebar .hu-smart-nav-title small {color:#843e59;}
+@media(min-width:1100px) and (pointer:fine) {
+  #screen .hu-smart-header { padding-block:6px; }
+  #screen .hu-smart-middle {
+    grid-template-columns:minmax(0,1fr) minmax(282px,clamp(282px,22vw,326px));
+    padding:10px;gap:10px;
+  }
+  #screen .hu-smart-focus .hu-smart-middle {grid-template-columns:minmax(0,1fr);}
+  #screen .hu-smart-paper.hu-smart-has-shared{
+    display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);
+    gap:10px;overflow:clip;scrollbar-gutter:auto;
+  }
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared,
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question {
+    min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;
+    padding:0;scrollbar-gutter:auto;margin:0;
+  }
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared {
+    padding:18px 16px;
+  }
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-question-card {
+    max-width:none;min-height:100%;margin:0;padding:16px 14px;
+  }
+  #screen .hu-smart-paper:not(.hu-smart-has-shared) .hu-smart-question-card {
+    margin:0 auto;min-height:100%;padding:18px 24px;
+  }
+  #screen .hu-smart-paper:not(.hu-smart-has-shared) .hu-smart-question {
+    min-height:100%;padding:0;
+  }
+  #screen .hu-smart-question .option {min-height:44px;padding:9px 12px;}
+  #screen .hu-smart-options {gap:7px;margin:12px 0 6px;}
+  #screen .hu-smart-sidebar {padding:8px;}
+  #screen .hu-smart-sidebar .hu-smart-navigator {gap:6px;}
+  #screen .hu-smart-sidebar .hu-smart-nav-tabs {padding:2px;}
+  #screen .hu-smart-sidebar .hu-smart-tab {min-height:28px;padding:2px 4px;}
+  #screen .hu-smart-sidebar .hu-smart-omr {grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;}
+  #screen .hu-smart-sidebar .hu-smart-omr-head {padding-block:3px;}
+  #screen .hu-smart-sidebar .hu-omr-row {
+    --omr-row-size:clamp(20px,calc((100dvh - 238px)/25),29px);
+    height:var(--omr-row-size);min-height:var(--omr-row-size);padding:0 2px;gap:1px;
+  }
+  #screen .hu-smart-sidebar .hu-omr-number,
+  #screen .hu-smart-sidebar .hu-omr-bubble {
+    height:calc(var(--omr-row-size) - 3px);
+    min-height:0;width:calc(var(--omr-row-size) - 3px);max-width:100%;padding:0;margin:auto;
+    font-size:clamp(10px,calc(var(--omr-row-size)*.49),13px);
+    line-height:1;
+  }
+  #screen .hu-smart-sidebar .hu-smart-first-blank {min-height:34px;padding:4px;}
+  #screen .hu-smart-bottom { padding-block:6px; }
+}
+@media(max-width:1099px), (pointer:coarse) {
+  #screen .hu-smart-paper.hu-smart-has-shared .hu-smart-shared {padding:14px 12px;}
+  #screen .hu-smart-timer {padding:4px 7px;}
+  #screen .hu-smart-question-card .passage,
+  #screen .hu-smart-question-card .question-text {padding:10px 12px;}
+}
