@@ -2,6 +2,7 @@ import { attachStudentName } from './student-identity.js'
 import '@fontsource-variable/noto-sans-kr'
 import './exam.css'
 import './huongiu-ui.css'
+import './exam-smart.css'
 import { rich, setRich, richValue } from './rich-text.js'
 import { examAPI as api } from './exam-api.js'
 
@@ -18,6 +19,16 @@ let deadline = null
 let busy = false
 let submitting = false
 let flagged = new Set()
+let attemptLabel = ''
+let focusMode = false
+let confirming = false
+let saveFailed = false
+let navigatorMode = 'omr'
+let fontSize = 18
+try {
+  const saved = Number(localStorage.getItem('huongiu-reading-font'))
+  if ([16,18,21].includes(saved)) fontSize = saved
+} catch {}
 
 const el = (tag, text = '', cls = '') => {
   const n = document.createElement(tag)
@@ -79,6 +90,7 @@ function logout() {
   attempt = null
   pending.clear()
   answers.clear()
+  screen.querySelectorAll('dialog[open]').forEach(d=>d.close())
   screen.replaceChildren()
   $('workspace').hidden = true
   $('logout').hidden = true
@@ -213,29 +225,45 @@ function listTypes(types, collection) {
     const p=panel(title(t),grid)
     p.append(el('p',`Câu ${t.first_question}–${t.last_question} · ${t.question_count} câu`))
     if(t.strategy_vi)p.append(rich('p',t.strategy_vi))
-    p.append(button('Luyện tập',()=>start('practice',t.id)))
+    p.append(button('Luyện tập',()=>start('practice',t.id,title(t))))
   }
 }
 
 async function listExams(collection) {
   const data = await api.listExams(collection.id)
   screen.replaceChildren()
-  screen.append(button('Quay lại · 뒤로', catalog))
-  const p = panel(title(collection))
-  const grid = el('div', '', 'grid')
-  p.append(grid)
-
+  const official = collection.category === 'official'
+  const bar = el('div','','hu-smart-catalog-head')
+  bar.append(button('← Thư viện đề thi', catalog,'hu-smart-secondary'),
+    el('span','HUONGIU TOPIK II','hu-smart-brand-mini'))
+  screen.append(bar)
+  const p = el('section','','hu-smart-catalog')
+  const heading = el('div','','hu-smart-catalog-intro')
+  heading.append(el('div','HUONGIU TOPIK II '+(official?'기출문제':'모의고사'),'hu-smart-catalog-brand'),
+    el('h2',title(collection)),el('p',data.exams.length+' đề · 읽기'))
+  p.append(heading)
+  const grid = el('div','','hu-smart-exam-grid')
   for (const exam of data.exams) {
-    const card = panel(title(exam), grid)
-    card.append(el('p',
-      `${exam.total_questions} câu · ${exam.duration_minutes} phút · ${exam.total_score} điểm`
-    ))
-    card.append(button('Làm bài · 시험 시작',
-      () => start('exam', exam.id)))
+    const card = el('article','','hu-smart-exam-card')
+    const cover = el('div','','hu-smart-exam-cover')
+    cover.append(el('span','HUONGIU','hu-smart-card-brand'),
+      el('span','TOPIK II '+(official?'기출문제':'모의고사'),'hu-smart-card-ko'),
+      el('h3',exam.title_ko || exam.title_vi || 'TOPIK II 읽기'))
+    if(exam.title_vi && exam.title_vi!==exam.title_ko) cover.append(el('p',exam.title_vi))
+    const info = el('div','','hu-smart-exam-info')
+    const meta = el('div','','hu-smart-card-meta')
+    meta.append(el('span',exam.total_questions+' câu'),el('span',exam.duration_minutes+' phút'),
+      el('span',exam.total_score+' điểm'))
+    info.append(meta,button('Làm bài · 시험 시작 →',()=>start('exam',exam.id,title(exam)),'hu-smart-start'))
+    card.append(cover,info)
+    grid.append(card)
   }
+  if(!data.exams.length) p.append(el('p','Chưa có đề được mở.'))
+  p.append(grid)
+  screen.append(p)
 }
 
-async function start(mode, id) {
+async function start(mode, id, label = '') {
   if (busy) return
   if (!confirm('Bạn có muốn bắt đầu bài thi này?')) return
   busy = true
@@ -243,11 +271,11 @@ async function start(mode, id) {
     const result = mode === 'exam'
       ? await api.startExam(id)
       : await api.startPractice(id)
-    await loadAttempt(result.attempt_id)
+    await loadAttempt(result.attempt_id, label)
   } finally { busy = false }
 }
 
-async function loadAttempt(id) {
+async function loadAttempt(id, label = '') {
   await leaveAttempt()
   const data = await api.getAttempt(id)
   if (data.status === 'submitted') {
@@ -255,6 +283,12 @@ async function loadAttempt(id) {
     return
   }
   attempt = data
+  attemptLabel = label || title(data) || 'TOPIK II 읽기'
+  focusMode = false
+  confirming = false
+  navigatorMode = 'omr'
+  saveFailed = false
+  message('')
   flagged = new Set()
   index = 0
   answers = new Map(data.questions.map(
@@ -280,47 +314,73 @@ function tick() {
   const timer = $('timer')
   if (!timer || !attempt) return
   if (deadline === null) {
-    timer.textContent = 'Không giới hạn thời gian'
+    timer.textContent = 'Không giới hạn'
     return
   }
-  const seconds = Math.max(0,
-    Math.ceil((deadline - performance.now()) / 1000))
-  timer.textContent =
-    `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`
+  const seconds = Math.max(0, Math.ceil((deadline - performance.now()) / 1000))
+  timer.textContent = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`
+  timer.classList.toggle('hu-smart-urgent', seconds <= 300)
   if (seconds === 0) {
-    screen.querySelectorAll('.option, .clear-answer')
+    screen.querySelectorAll('.option, .clear-answer, [data-smart-answer]')
       .forEach(b => b.disabled = true)
     clearInterval(clock)
     message('Hết giờ. Hãy nộp bài với đáp án đã lưu.')
   }
 }
-
 function choose(id, value) {
-  if (!attempt || expired() || submitting) return
+  if (!attempt || expired() || submitting || confirming) return
+  if (answers.get(id) === value) return
   answers.set(id, value)
   pending.set(id, value)
+  saveFailed = false
   clearTimeout(saveTimer)
-  saveTimer = setTimeout(() => {
-    flush().catch(error)
-  }, 600)
-  // Update selections in place so that loaded question images and scroll are preserved.
-  screen.querySelectorAll('.option').forEach((b,i)=>{
-    b.classList.toggle('selected',value===i+1)
-    b.setAttribute('aria-pressed',String(value===i+1))
-  })
+  saveTimer = setTimeout(() => { flush().catch(error) }, 600)
   updateLiveSummary()
 }
+
+function updateSaveStatus() {
+  const b = $('hu-save-status')
+  if(!b || !attempt) return
+  b.textContent = saveFailed ? 'Lưu lại' : saving ? 'Đang lưu…' : pending.size ? 'Chờ lưu…' : '✓ Đã lưu'
+  b.classList.toggle('hu-save-failed',saveFailed)
+  b.title = saveFailed ? 'Chưa lưu được. Bấm để thử lại.' : 'Bấm để lưu ngay'
+}
 function updateLiveSummary(){
+  if(!attempt)return
   const total=attempt.questions.length
   const done=[...answers.values()].filter(v=>v!=null).length
   const label=$('hu-live-count')
-  if(label)label.textContent=`Đã trả lời ${done}/${total} câu`
+  if(label)label.textContent=`${done}/${total} câu`
   const meter=$('hu-live-progress')
   if(meter){meter.max=total;meter.value=done}
-  screen.querySelectorAll('.exam-toolbar .numbers button').forEach((b,i)=>{
-    b.classList.toggle('selected',answers.get(attempt.questions[i].question_id)!=null)
-    b.classList.toggle('hu-flagged',flagged.has(attempt.questions[i].question_id))
+  const q=attempt.questions[index]
+  screen.querySelectorAll('.hu-smart-question .option').forEach((b,i)=>{
+    const selected=answers.get(q.question_id)===i+1
+    b.classList.toggle('selected',selected)
+    b.setAttribute('aria-pressed',String(selected))
   })
+  screen.querySelectorAll('[data-smart-row]').forEach(row=>{
+    const i=Number(row.dataset.smartRow)
+    const item=attempt.questions[i]
+    if(!item)return
+    const value=answers.get(item.question_id)
+    row.classList.toggle('hu-answered',value!=null)
+    row.classList.toggle('hu-flagged',flagged.has(item.question_id))
+    row.classList.toggle('hu-current',i===index)
+    const jump=row.matches('button')?row:row.querySelector('.hu-omr-number')
+    if(jump){
+      jump.setAttribute('aria-current',i===index?'true':'false')
+      jump.setAttribute('aria-label',`Câu ${i+1}${value!=null?', đã chọn '+value:', chưa làm'}${flagged.has(item.question_id)?', xem lại':''}`)
+    }
+    row.querySelectorAll('[data-smart-answer]').forEach(b=>{
+      const selected=value===Number(b.dataset.smartAnswer)
+      b.classList.toggle('hu-filled',selected)
+      b.setAttribute('aria-pressed',String(selected))
+      b.disabled=expired()||submitting
+    })
+  })
+  screen.querySelectorAll('.hu-smart-first-blank').forEach(b=>b.disabled=done===total)
+  updateSaveStatus()
 }
 
 async function flush() {
@@ -349,173 +409,343 @@ async function flush() {
       }
     }
 
-    message('Đã lưu đáp án · 저장 완료')
+    saveFailed=false
+    if(!expired()) message('')
   })
 
+  updateSaveStatus()
   try {
     await saving
+  } catch(e) {
+    saveFailed=true
+    throw e
   } finally {
     saving = null
+    updateSaveStatus()
   }
 }
 
-function media(parent, id, kind, mediaId) {
-  const load = button('Hiển thị ảnh · 이미지 보기',
-    async () => {
-      const data = await api.media(id, kind, mediaId)
-      const img = el('img')
-      img.alt = 'Hình ảnh câu hỏi'
-      img.referrerPolicy = 'no-referrer'
-      img.addEventListener('error', () => {
-        img.replaceWith(load)
-        message('Không tải được ảnh. Hãy thử lại.')
-      })
-      img.src = data.signed_url
-      load.replaceWith(img)
-    })
-  parent.append(load)
+function smartDialog(title, cls='') {
+  const dlg=el('dialog','','hu-smart-dialog '+cls)
+  const head=el('div','','hu-smart-dialog-head')
+  const heading=el('h2',title)
+  heading.id='hu-smart-dialog-title'
+  dlg.setAttribute('aria-labelledby',heading.id)
+  head.append(heading,button('Đóng',()=>dlg.close(),'hu-smart-secondary'))
+  dlg.append(head)
+  dlg.addEventListener('close',()=>dlg.remove(),{once:true})
+  screen.append(dlg)
+  return dlg
 }
 
-function renderQuestion() {
-  if (!attempt) return
-  const q = attempt.questions[index]
-  if (!q) return
+function media(parent, id, kind, mediaId, automatic=false) {
+  if(!automatic){
+    const load=button('Hiển thị ảnh · 이미지 보기',async()=>{
+      const data=await api.media(id,kind,mediaId)
+      if(!load.isConnected)return
+      const img=el('img')
+      img.alt='Hình ảnh câu hỏi'
+      img.referrerPolicy='no-referrer'
+      img.addEventListener('error',()=>{if(img.isConnected){img.replaceWith(load);message('Không tải được ảnh. Hãy thử lại.')}})
+      img.src=data.signed_url
+      load.replaceWith(img)
+    })
+    parent.append(load)
+    return
+  }
+  const host=el('div','','hu-smart-media')
+  const failure=()=>{if(!host.isConnected)return;host.replaceChildren(
+    el('p','Không tải được ảnh.'),button('Thử lại',load,'hu-smart-secondary'))}
+  async function load(){
+    if(!host.isConnected)return
+    host.replaceChildren(el('p','Đang tải ảnh…','hu-smart-muted'))
+    try{
+      const data=await api.media(id,kind,mediaId)
+      if(!host.isConnected)return // response from an old question must not enter the next
+      const img=el('img')
+      img.alt='Hình ảnh câu hỏi'
+      img.referrerPolicy='no-referrer'
+      img.addEventListener('error',failure,{once:true})
+      img.src=data.signed_url
+      const zoom=button('Phóng to ↗',()=>{
+        if(screen.querySelector('dialog[open]'))return
+        const dlg=smartDialog('Hình ảnh câu hỏi','hu-smart-image-dialog')
+        const large=el('img')
+        large.alt=img.alt
+        large.referrerPolicy='no-referrer'
+        large.src=img.src
+        dlg.append(large)
+        dlg.showModal()
+      },'hu-smart-zoom')
+      host.replaceChildren(img,zoom)
+    }catch(e){ if(host.isConnected){failure();error(e)} }
+  }
+  host.append(button('Hiển thị ảnh · 이미지 보기',load,'hu-smart-secondary'))
+  parent.append(host)
+  if(automatic) queueMicrotask(()=>{if(host.isConnected)void load()})
+}
 
-  screen.replaceChildren()
-  const bar = el('div', '', 'exam-toolbar')
-  const timer = el('strong')
-  timer.id = 'timer'
-  bar.append(timer)
-  const answered = [...answers.values()]
-    .filter(v => v != null).length
-  const count=el('p',`Đã trả lời ${answered}/${attempt.questions.length} câu`)
-  count.id='hu-live-count'
-  const track=el('progress')
-  track.id='hu-live-progress';track.max=attempt.questions.length;track.value=answered
-  track.setAttribute('aria-label','Tiến độ làm bài')
-  bar.append(count,track)
-  const numbers = el('div', '', 'numbers')
-  attempt.questions.forEach((item, i) => {
-    const b = button(String(i + 1), () => {
-      index = i
-      renderQuestion()
-      if (window.matchMedia('(max-width: 768px)').matches) {
-        screen.scrollIntoView({ block: 'start' })
+// Same answer Map and save queue in both views. No new API or data.
+function navigateQuestion(i){
+  if(!attempt || !Number.isInteger(i) || i<0 || i>=attempt.questions.length || submitting || confirming)return
+  if(i===index)return
+  const old=attempt.questions[index]
+  const next=attempt.questions[i]
+  const same=old.group_id!=null && old.group_id===next.group_id
+  const sharedScroll=same?(screen.querySelector('.hu-smart-shared')?.scrollTop||0):0
+  index=i
+  renderQuestion({sharedScroll,skipShared:same})
+}
+
+function makeNavigator(mode, onToggle, onJump, inDialog=false) {
+  const total=attempt.questions.length
+  const host=el('section','','hu-smart-navigator')
+  const head=el('div','','hu-smart-nav-head')
+  const titleBlock=el('div','','hu-smart-nav-title')
+  titleBlock.append(el('strong','답안지'),el('small','Phiếu trả lời'))
+  head.append(titleBlock)
+  const tabs=el('div','','hu-smart-nav-tabs')
+  for(const [v,label] of [['grid','Số câu'],['omr','OMR']]){
+    const b=button(label,()=>onToggle(v),'hu-smart-tab')
+    b.setAttribute('aria-pressed',String(v===mode));tabs.append(b)
+  }
+  host.append(head,tabs)
+  const legend=el('div','','hu-smart-legend')
+  for(const [cls,label] of [['done','Đã làm'],['blank','Chưa làm'],['flag','Xem lại']]){
+    const val=el('span','','hu-smart-legend-item')
+    val.append(el('i','',cls),el('span',label));legend.append(val)
+  }
+  host.append(legend)
+  const list=el('div','',mode==='grid'?'hu-smart-jump-grid':'hu-smart-omr')
+  if(mode==='grid'){
+    attempt.questions.forEach((item,i)=>{
+      const b=button(String(i+1),()=>onJump(i),'hu-smart-jump')
+      b.dataset.smartRow=String(i)
+      list.append(b)
+    })
+  }else{
+    // Desktop: two blocks to resemble an answer sheet. Touch sheet: one wide block.
+    const half=(inDialog || total<25)?total:Math.ceil(total/2)
+    for(let start=0;start<total;start+=half){
+      const block=el('div','','hu-smart-omr-block')
+      const headings=el('div','','hu-smart-omr-head')
+      for(const col of ['#','1','2','3','4'])headings.append(el('span',col))
+      block.append(headings)
+      for(let i=start;i<Math.min(start+half,total);i++){
+        const item=attempt.questions[i]
+        const row=el('div','','hu-omr-row')
+        row.dataset.smartRow=String(i)
+        row.append(button(String(i+1),()=>onJump(i),'hu-omr-number'))
+        for(let a=1;a<=4;a++){
+          const b=button(String(a),()=>{
+            choose(item.question_id,a)
+            if(i!==index)onJump(i)
+          },'hu-omr-bubble')
+          b.dataset.smartAnswer=String(a)
+          b.setAttribute('aria-label',`Câu ${i+1}, phương án ${a}`)
+          row.append(b)
+        }
+        block.append(row)
       }
-    }, answers.get(item.question_id) != null
-      ? 'selected' : '')
-    b.setAttribute('aria-current',
-      i === index ? 'true' : 'false')
-    b.classList.toggle('hu-flagged',flagged.has(item.question_id))
-    numbers.append(b)
-  })
-  const toggle = button(
-    `Danh sách câu (${attempt.questions.length}) ▾`,
-    () => {
-      const opened = bar.classList.toggle('numbers-open')
-      toggle.setAttribute('aria-expanded', String(opened))
-      toggle.textContent = opened
-        ? 'Thu gọn danh sách câu ▴'
-        : `Danh sách câu (${attempt.questions.length}) ▾`
-    },
-    'mobile-number-toggle'
-  )
-  numbers.id = 'exam-question-numbers'
-  toggle.setAttribute('aria-controls', numbers.id)
-  toggle.setAttribute('aria-expanded', 'false')
-  bar.append(toggle, numbers)
-  screen.append(bar)
+      list.append(block)
+    }
+  }
+  host.append(list)
+  const firstBlank=button('Đến câu chưa làm →',()=>{
+    const i=attempt.questions.findIndex(q=>answers.get(q.question_id)==null)
+    if(i>=0)onJump(i)
+  },'hu-smart-secondary hu-smart-first-blank')
+  host.append(firstBlank)
+  return host
+}
+function openAnswerSheet(){
+  if(screen.querySelector('dialog[open]'))return
+  const dlg=smartDialog('Phiếu trả lời · 답안지','hu-smart-sheet')
+  const holder=el('div','','hu-smart-sheet-body')
+  dlg.append(holder)
+  function jump(i){dlg.close();navigateQuestion(i)}
+  function draw(mode){holder.replaceChildren(makeNavigator(mode,draw,jump,true));updateLiveSummary()}
+  draw('grid')
+  dlg.showModal()
+}
+function openSettings(){
+  if(screen.querySelector('dialog[open]'))return
+  const dlg=smartDialog('Cỡ chữ','hu-smart-settings')
+  const sizes=el('div','','hu-smart-size-options')
+  for(const size of [16,18,21]){
+    const b=button(size+' px',()=>{
+      fontSize=size
+      try{localStorage.setItem('huongiu-reading-font',String(fontSize))}catch{}
+      screen.querySelector('.hu-smart-live')?.style.setProperty('--smart-font',fontSize+'px')
+      sizes.querySelectorAll('button').forEach((btn,i)=>btn.setAttribute('aria-pressed',String([16,18,21][i]===fontSize)))
+    },'hu-smart-secondary')
+    b.setAttribute('aria-pressed',String(size===fontSize));sizes.append(b)
+  }
+  dlg.append(sizes)
+  dlg.showModal()
+}
 
-  const p = panel(
-    `Câu ${index + 1} · 문항 ${q.question_number}`
-  )
+function renderQuestion({sharedScroll=0,skipShared=false}={}) {
+  if (!attempt) return
+  const q=attempt.questions[index]
+  if(!q)return
+  screen.replaceChildren()
+  const live=el('div','','hu-smart-live')
+  live.style.setProperty('--smart-font',fontSize+'px')
+  live.classList.toggle('hu-smart-focus',focusMode)
+  const header=el('header','','hu-smart-header')
+  const brand=el('div','','hu-smart-brand')
+  brand.append(el('span','✿','hu-smart-brand-mark'),el('div','HUONGIU','hu-smart-brand-name'))
+  const name=el('div','','hu-smart-session')
+  name.append(el('small','TOPIK II · 읽기'),el('strong',attemptLabel))
+  const count=el('span','','hu-smart-count')
+  count.id='hu-live-count'
+  const timer=el('strong','','hu-smart-timer');timer.id='timer'
+  timer.setAttribute('aria-label','Thời gian còn lại')
+  const settings=button('Aa',openSettings,'hu-smart-tool')
+  settings.setAttribute('aria-label','Đổi cỡ chữ')
+  const focus=button(focusMode?'Hiện phiếu':'Tập trung',()=>{
+    focusMode=!focusMode
+    live.classList.toggle('hu-smart-focus',focusMode)
+    focus.textContent=focusMode?'Hiện phiếu':'Tập trung'
+    focus.setAttribute('aria-pressed',String(focusMode))
+  },'hu-smart-tool hu-smart-focus-toggle')
+  focus.setAttribute('aria-pressed',String(focusMode))
+  const save=button('✓ Đã lưu',flush,'hu-smart-save');save.id='hu-save-status'
+  save.setAttribute('aria-live','polite')
+  const submit=button('Nộp bài',submitAttempt,'hu-smart-primary hu-smart-submit')
+  submit.disabled=submitting
+  const exit=button('Thoát',async()=>{
+    if(submitting||confirming)return
+    if(confirm('Rời phòng thi? Bạn có thể tiếp tục từ lịch sử làm bài. Thời gian thi vẫn chạy.'))await catalog()
+  },'hu-smart-tool hu-smart-exit')
+  header.append(brand,name,count,timer,save,settings,focus,exit,submit)
+  const track=el('progress','','hu-smart-progress');track.id='hu-live-progress'
+  track.setAttribute('aria-label','Tiến độ làm bài')
+  live.append(header,track)
+
+  const middle=el('div','','hu-smart-middle')
+  const paper=el('div','','hu-smart-paper')
+  const group=attempt.groups.find(g=>g.group_id===q.group_id)
+  // Only split a genuine shared passage, never separate normal isolated question content.
+  const shared=!!group?.passage_ko && attempt.questions.filter(item=>item.group_id===q.group_id).length>1
+  paper.classList.toggle('hu-smart-has-shared',shared)
+  const question=el('article','','hu-smart-question')
+  const card=el('div','','hu-smart-question-card')
+  const heading=el('div','','hu-smart-question-head')
+  const num=el('div','','hu-smart-question-title')
+  num.append(el('span',String(index+1).padStart(2,'0'),'hu-smart-number-badge'),
+    el('h2',`Câu ${index+1} · 문항 ${q.question_number}`))
   const flag=button('',()=>{
     if(flagged.has(q.question_id))flagged.delete(q.question_id)
     else flagged.add(q.question_id)
-    updateFlag()
-    updateLiveSummary()
-  },'hu-flag')
-  function updateFlag(){
+    paintFlag();updateLiveSummary()
+  },'hu-smart-flag')
+  function paintFlag(){
     const active=flagged.has(q.question_id)
-    flag.textContent=active?'⚑ Đã đánh dấu':'⚐ Đánh dấu xem lại'
+    flag.textContent=active?'⚑ Đã đánh dấu':'⚐ Xem lại'
     flag.setAttribute('aria-pressed',String(active))
   }
-  updateFlag()
-  p.append(flag)
-  if (q.exam_number) {
-    p.append(el('p', `TOPIK ${q.exam_number}회`))
+  paintFlag();heading.append(num,flag);card.append(heading)
+  if(q.exam_number)card.append(el('p',`TOPIK ${q.exam_number}회`,'hu-smart-muted'))
+  function addGroup(parent){
+    if(!group)return
+    if(group.instruction_ko)parent.append(rich('p',group.instruction_ko,'hu-smart-instruction'))
+    if(group.passage_ko)parent.append(rich('div',group.passage_ko,'passage'))
+    if(group.has_media)media(parent,attempt.attempt_id,'group',group.group_id,true)
   }
-  const group = attempt.groups.find(
-    g => g.group_id === q.group_id
-  )
-  if (group) {
-    if (group.instruction_ko)
-      p.append(rich('p', group.instruction_ko))
-    if (group.passage_ko)
-      p.append(rich('div', group.passage_ko, 'passage'))
-    if (group.has_media)
-      media(p, attempt.attempt_id, 'group', group.group_id)
+  if(shared){
+    const reading=el('section','','hu-smart-shared')
+    const members=attempt.questions.map((item,i)=>item.group_id===q.group_id?i+1:null).filter(v=>v!==null)
+    reading.append(el('h3',`Đoạn văn chung · Câu ${members[0]}–${members.at(-1)}`))
+    addGroup(reading);paper.append(reading)
+  }else addGroup(card)
+  if(q.instruction_ko)card.append(rich('p',q.instruction_ko,'hu-smart-instruction'))
+  if(q.content_ko)card.append(rich('p',q.content_ko,'question-text'))
+  if(q.has_media)media(card,attempt.attempt_id,'question',q.question_id,true)
+  const options=el('div','','hu-smart-options')
+  for(let n=1;n<=4;n++){
+    const b=button('',()=>choose(q.question_id,n),'option')
+    setRich(b,q['option_'+n]||'',`${['①','②','③','④'][n-1]} `)
+    b.disabled=expired()||submitting
+    options.append(b)
   }
-  if (q.instruction_ko)
-    p.append(rich('p', q.instruction_ko))
-  if (q.content_ko)
-    p.append(rich('p', q.content_ko, 'question-text'))
-  if (q.has_media)
-    media(p, attempt.attempt_id, 'question', q.question_id)
-
-  for (let n = 1; n <= 4; n++) {
-    const selected = answers.get(q.question_id) === n
-    const b = button(
-      `${['①','②','③','④'][n - 1]} `,
-      () => choose(q.question_id, n),
-      `option ${selected ? 'selected' : ''}`
-    )
-    setRich(b, q['option_' + n] || '',
-      `${['①','②','③','④'][n - 1]} `)
-    b.setAttribute('aria-pressed', String(selected))
-    b.disabled = expired() || submitting
-    p.append(b)
+  card.append(options)
+  const clear=button('Bỏ chọn',()=>choose(q.question_id,null),'clear-answer hu-smart-secondary')
+  clear.disabled=expired()||submitting
+  card.append(clear)
+  question.append(card);paper.append(question)
+  const sidebar=el('aside','','hu-smart-sidebar')
+  function drawDesktop(mode){
+    navigatorMode=mode
+    sidebar.replaceChildren(makeNavigator(mode,drawDesktop,navigateQuestion))
+    updateLiveSummary()
   }
-
-  const clear = button('Bỏ chọn · 선택 취소',
-    () => choose(q.question_id, null), 'clear-answer')
-  clear.disabled = expired() || submitting
-  p.append(clear)
-
-  const actions = el('div', '', 'actions exam-live-actions')
-  const prev = button('Câu trước · 이전', () => {
-    index--
-    renderQuestion()
-    if (window.matchMedia('(max-width: 768px)').matches) {
-      screen.scrollIntoView({ block: 'start' })
-    }
-  })
-  prev.disabled = index === 0
-  const next = button('Câu sau · 다음', () => {
-    index++
-    renderQuestion()
-    if (window.matchMedia('(max-width: 768px)').matches) {
-      screen.scrollIntoView({ block: 'start' })
-    }
-  })
-  next.disabled = index === attempt.questions.length - 1
-  actions.append(prev, next,
-    button('Lưu bài', flush),
-    button('Nộp bài', submitAttempt,'hu-submit'))
-  p.append(actions)
+  middle.append(paper,sidebar)
+  live.append(middle)
+  const bottom=el('footer','','hu-smart-bottom')
+  const prev=button('← Câu trước',()=>navigateQuestion(index-1),'hu-smart-secondary')
+  prev.disabled=index===0
+  const next=button('Câu tiếp theo →',()=>navigateQuestion(index+1),'hu-smart-primary')
+  next.disabled=index===attempt.questions.length-1
+  const open=button('Phiếu đáp án',openAnswerSheet,'hu-smart-open-sheet')
+  const key=el('span','Phím 1–4 để chọn · ← → để chuyển câu','hu-smart-key-hint')
+  bottom.append(prev,open,key,next)
+  live.append(bottom)
+  screen.append(live)
+  drawDesktop(navigatorMode)
+  updateLiveSummary()
   tick()
+  if(shared){
+    const reading=screen.querySelector('.hu-smart-shared')
+    if(reading)reading.scrollTop=sharedScroll
+    // On a narrow viewport, the passage stays above; continuing the same group
+    // moves to the question, not the beginning of the passage again.
+    if(skipShared && window.matchMedia('(max-width:1379px), (pointer:coarse)').matches) question.scrollIntoView({block:'start'})
+  }
+}
+
+function confirmSmartSubmission(){
+  const missing=attempt.questions.map((q,i)=>answers.get(q.question_id)==null?i+1:null).filter(v=>v!=null)
+  const marks=attempt.questions.map((q,i)=>flagged.has(q.question_id)?i+1:null).filter(v=>v!=null)
+  const total=attempt.questions.length
+  if(typeof HTMLDialogElement==='undefined'||!HTMLDialogElement.prototype.showModal){
+    return Promise.resolve(confirm(`Đã làm ${total-missing.length}/${total} câu. Chưa làm: ${missing.join(', ')}. Nộp bài?`))
+  }
+  const dlg=smartDialog(`Nộp bài khi đã làm ${total-missing.length}/${total} câu?`,'hu-smart-confirm')
+  let approved=false, jumpTo=null
+  const body=el('div','','hu-smart-confirm-body')
+  body.append(el('p',missing.length?`Còn ${missing.length} câu bỏ trống. Bấm vào số để làm tiếp.`:'Bạn đã trả lời tất cả câu hỏi.'))
+  function section(label,items,cls){
+    if(!items.length)return
+    body.append(el('h3',label))
+    const grid=el('div','','hu-smart-confirm-grid')
+    for(const n of items)grid.append(button(String(n),()=>{jumpTo=n-1;dlg.close()},cls))
+    body.append(grid)
+  }
+  section('Chưa làm',missing,'hu-smart-secondary')
+  section('Đã đánh dấu xem lại',marks,'hu-smart-confirm-mark')
+  const actions=el('div','','hu-smart-confirm-actions')
+  actions.append(button('Làm tiếp',()=>dlg.close(),'hu-smart-primary'),
+    button('Nộp bài',()=>{approved=true;dlg.close()},'hu-smart-secondary'))
+  dlg.append(body,actions)
+  return new Promise(resolve=>{
+    dlg.addEventListener('close',()=>{
+      resolve(approved)
+      if(jumpTo!==null)queueMicrotask(()=>navigateQuestion(jumpTo))
+    },{once:true})
+    dlg.showModal()
+  })
 }
 
 async function submitAttempt() {
   if (!attempt || submitting) return
-  const missing=attempt.questions.map((q,i)=>answers.get(q.question_id)==null?i+1:null).filter(v=>v!=null)
-  const summary=`Đã trả lời ${attempt.questions.length-missing.length}/${attempt.questions.length} câu.
-`+
-    (missing.length?`Chưa trả lời: ${missing.join(', ')}.
-`:'')+
-    `Đánh dấu xem lại: ${flagged.size} câu.
-Bạn chắc chắn muốn nộp bài?`
-  if (!confirm(summary)) return
+  if(confirming)return
+  confirming=true
+  let approved=false
+  try { approved=await confirmSmartSubmission() }
+  finally { confirming=false }
+  if(!approved||!attempt)return
   submitting = true
   const id = attempt.attempt_id
   clearTimeout(saveTimer)
@@ -665,7 +895,7 @@ async function history(offset = 0) {
           () => review(a.attempt_id)))
     } else if (a.status === 'in_progress' && a.content_available) {
       card.append(button('Tiếp tục · 이어서 풀기',
-        () => loadAttempt(a.attempt_id)))
+        () => loadAttempt(a.attempt_id,title(a))))
     } else {
       card.append(el('p', 'Bài thi không còn khả dụng.'))
     }
@@ -721,6 +951,20 @@ $('logout').addEventListener('click', async () => {
     logout()
     message('Đã đăng xuất.')
   } catch (e) { error(e) }
+})
+
+window.addEventListener('keydown',e=>{
+  if(!attempt || !screen.querySelector('.hu-smart-live') || screen.querySelector('dialog[open]') ||
+    submitting || confirming || e.repeat || e.ctrlKey || e.metaKey || e.altKey ||
+    e.target?.closest?.('input,textarea,select,[contenteditable]'))return
+  if(['1','2','3','4'].includes(e.key)){
+    e.preventDefault()
+    choose(attempt.questions[index].question_id,Number(e.key))
+  }else if(e.key==='ArrowLeft'&&index>0){
+    e.preventDefault(); navigateQuestion(index-1)
+  }else if(e.key==='ArrowRight'&&index<attempt.questions.length-1){
+    e.preventDefault(); navigateQuestion(index+1)
+  }
 })
 
 window.addEventListener('beforeunload', e => {
