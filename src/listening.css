@@ -297,3 +297,116 @@ body:has(.listen-review-desk) #listen-screen{
  .listen-review-panel .listen-numbers{grid-template-columns:repeat(8,minmax(0,1fr));}
  .listen-review-panel .listen-numbers button{min-height:38px;}
 }
+
+/* Common exam typography — keep Korean words together; let speech wrap
+   naturally within each turn in practice and submitted review. */
+#listen-app .listen-instruction,
+#listen-app .listen-prompt,
+#listen-app .listen-option {
+ font-weight:650;line-height:1.65;
+ word-break:keep-all;line-break:strict;overflow-wrap:anywhere;
+}
+#listen-app .listen-transcript-content {
+ font-weight:650;line-height:1.72;
+ white-space:pre-line;word-break:keep-all;line-break:strict;overflow-wrap:anywhere;
+}
+#listen-app .listen-transcript-content .l41-ko {
+ font-weight:650;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;
+}
+#listen-app .listen-transcript-content .l41-vi {
+ font-weight:400;white-space:normal;word-break:normal;overflow-wrap:anywhere;
+}
+
+/* Luyện nghe: audio, study controls and content occupy separate grid rows.
+   Controls remain reachable while the current question/subtitle scrolls. */
+body:has(.listen-practice-live) #listen-app {
+ grid-template-rows:auto auto auto auto minmax(0,1fr) auto;
+ grid-template-areas:"header header" "notice notice" "audio aside" "tools aside" "paper aside" "footer footer";
+}
+body:has(.listen-practice-live) #listen-player {
+ max-height:none;margin:6px 0 0 10px;padding:4px 8px;
+}
+body:has(.listen-practice-live) #listen-player .l36-wrap {
+ padding:4px!important;gap:4px!important;border:0!important;
+}
+body:has(.listen-practice-live) #listen-player .l36-head {font-size:.82rem;gap:6px;}
+body:has(.listen-practice-live) #listen-player .l36-controls {
+ display:grid;grid-template-columns:auto minmax(0,1fr) auto;
+ align-items:center;padding:5px 8px!important;gap:6px!important;border-radius:9px;
+}
+body:has(.listen-practice-live) #listen-player .l36-center {gap:2px!important;}
+body:has(.listen-practice-live) #listen-player .l36-icon {
+ min-width:40px;min-height:40px;padding:5px;
+}
+body:has(.listen-practice-live) #listen-player .l36-play {width:40px;height:40px;}
+body:has(.listen-practice-live) #listen-player .l36-settings {gap:5px;font-size:.78rem;}
+body:has(.listen-practice-live) #listen-player .l36-settings select {min-width:60px;padding:4px;}
+body:has(.listen-practice-live) #listen-player .l36-auto {font-size:.75rem;margin:2px 0;}
+.listen-study-toolbar {
+ grid-area:tools;min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:6px;margin:6px 0 0 10px;padding:6px;background:#fffdfa;
+ border:1px solid var(--line);border-radius:12px;align-items:stretch;
+}
+#listen-app .listen-study-toolbar .listen-study-action {
+ display:flex!important;align-items:center;justify-content:center;text-align:center;
+ margin:0;min-width:0;width:100%;min-height:42px;white-space:normal;
+ font-size:.84rem;line-height:1.25;padding:6px 8px!important;
+ border:1px solid #d1e1d5;border-radius:9px;
+ background:#eef5ee;color:#356b53;font-weight:650;
+}
+#listen-app .listen-study-toolbar .listen-study-action[aria-expanded=true],
+#listen-app .listen-study-toolbar .listen-study-action[aria-pressed=true] {
+ background:#f7e1eb;color:#843e59;border-color:#d7abc0;
+}
+#listen-app .listen-study-toolbar .listen-study-action:disabled {opacity:.7;}
+.listen-practice-paper {
+ min-width:0;min-height:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);
+ margin:6px 0 8px 10px;gap:8px;
+}
+.listen-practice-question-pane,.listen-practice-caption {
+ min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;
+ scrollbar-gutter:stable;
+}
+.listen-practice-question-pane .listen-live-card {max-width:none;margin:0;min-height:100%;}
+.listen-practice-caption {
+ background:#eaf3ed;border:1px solid #bfd6c7;border-top:4px solid #84ae94;
+ border-radius:14px;padding:14px 16px;
+}
+.listen-practice-caption[hidden],.listen-translation-status[hidden] {display:none!important;}
+.listen-practice-caption h3 {color:#356b53;margin:0 0 10px;font-size:1rem;}
+.listen-practice-caption .listen-transcript-content {padding:2px;font-size:1rem;}
+.listen-translation-status {
+ font-size:.85rem;font-weight:500;color:#765366;background:#fff5f7;
+ border-radius:8px;padding:8px 10px;margin:8px 0;
+}
+@media(min-width:1280px) and (pointer:fine) {
+ .listen-practice-paper.has-subtitle {grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+}
+@media(max-width:1279px),(pointer:coarse) {
+ /* Single-pane mode. The fixed subtitle toggle closes it and restores the question. */
+ .listen-practice-paper.has-subtitle .listen-practice-question-pane {display:none;}
+ .listen-practice-caption {padding:12px;}
+}
+@media(max-width:1099px),(pointer:coarse) {
+ body:has(.listen-practice-live) #listen-app {
+  grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"header" "notice" "audio" "tools" "paper" "footer";
+ }
+ body:has(.listen-practice-live) #listen-player {margin:5px 8px 0;}
+ .listen-study-toolbar {margin:5px 8px 0;}
+ .listen-practice-paper {margin:5px 8px 6px;}
+}
+@media(max-width:650px) {
+ body:has(.listen-practice-live) #listen-player .l36-controls {
+  grid-template-columns:auto minmax(0,1fr);
+ }
+ body:has(.listen-practice-live) #listen-player .l36-settings {
+  grid-column:1/-1;justify-content:space-between;flex-wrap:nowrap;
+ }
+ body:has(.listen-practice-live) .listen-live-header {padding:5px 6px 0;}
+ #listen-app .listen-study-toolbar .listen-study-action {
+  min-height:40px;font-size:.74rem;padding:5px 3px!important;
+ }
+ .listen-study-toolbar {padding:4px;gap:4px;}
+ .listen-practice-question-pane .listen-live-card {padding:12px;}
+}
