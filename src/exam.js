@@ -3,6 +3,8 @@ import '@fontsource-variable/noto-sans-kr'
 import './exam.css'
 import './huongiu-ui.css'
 import './exam-smart.css'
+import './exam-reading-master.css'
+import { readMasterReview, renderMasterReview } from './exam-reading-master.js'
 import { normalizeBilingual, alignBilingual, checkedBilingualPairs, parseReadingBilingual } from './exam-bilingual.js'
 import { rich, setRich, richValue } from './rich-text.js'
 import { examAPI as api } from './exam-api.js'
@@ -1021,6 +1023,11 @@ async function review(id) {
     const r=subset[current]
     const q=paper.questions.find(q=>q.question_id===r.question_id)
     const p=panel(`Câu ${r.display_order} · ${labels[state(r)]}`,content)
+    const master = q && readMasterReview(r.translation_vi, q.question_id)
+    if(master){
+      const g=paper.groups.find(g=>g.group_id===q.group_id)
+      p.append(renderMasterReview({p:master,q,g,r,attemptId:id,rich,media}))
+    } else {
     if(q){
       const g=paper.groups.find(g=>g.group_id===q.group_id)
       if(g?.instruction_ko)p.append(rich('p',g.instruction_ko,'hu-smart-instruction'))
@@ -1050,6 +1057,7 @@ async function review(id) {
         ?renderReadingTranslation(r[key],q,paper.groups.find(g=>g.group_id===q.group_id))
         :richValue(r[key],key==='explanation_vi'?'question-text legacy-explanation':'question-text'))
       p.append(detail)
+    }
     }
     const nav=el('div','','hu-review-nav')
     const prev=button('← Trước',()=>go(current-1))
