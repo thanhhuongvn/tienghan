@@ -424,7 +424,7 @@ body:has(.hu-smart-live) #screen,
 }
 #screen .hu-smart-question .option.selected {
   background:#f4d5e1!important;border-color:#a9587b!important;color:#74334f;
-  box-shadow:inset 3px 0 #a9587b;font-weight:650;
+  box-shadow:inset 3px 0 #a9587b;font-weight:700;
 }
 #screen .hu-omr-bubble.hu-filled {
   color:#fff;background:#a9587b;border-color:#a9587b;
@@ -466,30 +466,44 @@ body:has(.hu-smart-live) #screen,
   #screen > .panel:has(> .grid) > .grid > .panel > p {font-size:.78rem;}
 }
 
-/* Reading typography: reflow the original Korean prose to fit the panel. */
+/* Reading typography — consistent exam-only weight and natural line flow. */
 #screen .hu-smart-live .passage,
-#screen .hu-review-content .passage {
-  line-height:1.78;
-  font-weight:400;
+#screen .hu-smart-live .question-text,
+#screen .hu-review-content > .panel > .passage,
+#screen .hu-review-content > .panel > .question-text {
+  font-weight:650;
+  line-height:1.72;
   text-align:justify;
   text-align-last:start;
-  word-break:normal;
+  word-break:keep-all;
   line-break:strict;
   overflow-wrap:anywhere;
   white-space:pre-wrap;
+  max-width:none;
+  width:100%;
+  box-sizing:border-box;
 }
-#screen .hu-smart-live .question-text,
-#screen .hu-smart-question .option {
+#screen .hu-smart-instruction,
+#screen .hu-smart-question .option,
+#screen .hu-review-content .hu-review-option {
+  font-weight:700;
   line-height:1.65;
-  word-break:normal;
+  word-break:keep-all;
   line-break:strict;
+  overflow-wrap:anywhere;
 }
 #screen .hu-smart-live .passage p,
-#screen .hu-review-content .passage p {margin:.45em 0;}
+#screen .hu-smart-live .question-text p,
+#screen .hu-review-content > .panel > .passage p,
+#screen .hu-review-content > .panel > .question-text p {margin:.45em 0;}
+@media(min-width:1100px) and (pointer:fine) {
+  #screen .hu-smart-paper:not(.hu-smart-has-shared) .hu-smart-question-card {
+    max-width:none;width:100%;margin:0;box-sizing:border-box;
+  }
+}
 @media(max-width:1099px),(pointer:coarse) {
   #screen .hu-smart-live .passage,
-  #screen .hu-review-content .passage {
-    text-align:start;
-    line-height:1.74;
-  }
+  #screen .hu-smart-live .question-text,
+  #screen .hu-review-content > .panel > .passage,
+  #screen .hu-review-content > .panel > .question-text {text-align:start;}
 }

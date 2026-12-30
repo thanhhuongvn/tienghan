@@ -206,7 +206,7 @@ async function clipPlayer(q,mode='clip',subtitleHost=null){
   let viVisible=false;
   viToggle.onclick=async()=>{
    if(!still())return;
-   if(viVisible){transcriptContent.textContent=formatTranscript(text)||'Chưa có phụ đề.';viVisible=false;viToggle.textContent='Hiện bản dịch phụ đề';viToggle.setAttribute('aria-expanded','false');return}
+   if(viVisible){renderKoreanTranscript(transcriptContent,text);viVisible=false;viToggle.textContent='Hiện bản dịch phụ đề';viToggle.setAttribute('aria-expanded','false');return}
    viToggle.disabled=true;
    try{const d=await bilingual(q);if(!still())return;renderBilingualTranscript(transcriptContent,d);viVisible=true;viToggle.textContent='Ẩn bản dịch phụ đề';viToggle.setAttribute('aria-expanded','true')}
    catch(e){if(still())fail(e)}finally{if(still())viToggle.disabled=false}
@@ -218,13 +218,13 @@ async function clipPlayer(q,mode='clip',subtitleHost=null){
    toggle.disabled=true;
    try{
     if(text===null){label.textContent='Đang tải phụ đề…';const result=await rpc('transcript',{id:capturedRun,question_id:q.id});if(!still())return;if(result.group_id!==q.audio_group.id)throw Error('Phụ đề không khớp đoạn nghe.');text=result.transcript_ko||''}
-    if(!still())return;if(!viVisible)transcriptContent.textContent=formatTranscript(text)||'Chưa có phụ đề.';sub.hidden=false;label.textContent='Ẩn phụ đề';toggle.setAttribute('aria-expanded','true')
+    if(!still())return;if(!viVisible)renderKoreanTranscript(transcriptContent,text);sub.hidden=false;label.textContent='Ẩn phụ đề';toggle.setAttribute('aria-expanded','true')
    }catch(e){if(still()){fail(e);label.textContent='Hiện phụ đề'}}finally{if(still())toggle.disabled=false}
   };
   // A submitted review may display the Korean transcript already provided by the
   // review RPC. No automatic fetch and no automatic translation request.
   if(subtitleHost&&run?.submitted_at&&text!==null){
-   transcriptContent.textContent=formatTranscript(text)||'Chưa có phụ đề.';
+   renderKoreanTranscript(transcriptContent,text);
    sub.hidden=false;label.textContent='Ẩn phụ đề';toggle.setAttribute('aria-expanded','true');
   }
  }else if(subtitleHost){
@@ -330,7 +330,7 @@ function mountPracticeTools(toolbar,paper,questionPane,p,q,caption){
      text=result.transcript_ko||'';
      if(run?.id===rid)practiceTranscriptCache.set(key,text);
     }
-    if(still()&&job===request)content.textContent=formatTranscript(text)||'Chưa có phụ đề.';
+    if(still()&&job===request)renderKoreanTranscript(content,text);
    }
   }catch(e){if(still()&&job===request){content.textContent='Không tải được phụ đề. Ẩn rồi mở lại để thử lại.';fail(e)}}
  };
@@ -353,10 +353,29 @@ function mountPracticeTools(toolbar,paper,questionPane,p,q,caption){
 function reflowSpokenLine(value){
  return String(value??'').replace(/\r\n?/g,'\n').replace(/[ \t\u00a0]*\n[ \t\u00a0]*/g,' ').trim();
 }
+// PDF transcripts may contain double breaks or Unicode line separators
+// within a single spoken turn. Only a speaker label starts a new row.
+function normalizeTranscriptBreaks(value){
+ return String(value??'').replace(/\r\n?|[\u0085\u2028\u2029\u000b\u000c]/g,'\n')
+  .replace(/[\u00a0\u2007\u202f]/g,' ');
+}
+function reflowTranscriptTurn(value){
+ return normalizeTranscriptBreaks(value).replace(/\s+/g,' ').trim();
+}
 function formatTranscript(value){
- const raw=String(value??'').replace(/\r\n?/g,'\n');
- return raw.split(/\n(?=[ \t]*(?:남자|여자)(?:\s*\d+)?\s*(?:[:：]|-{3,}))|\n[ \t]*\n+/)
-  .map(reflowSpokenLine).filter(Boolean).join('\n');
+ const raw=normalizeTranscriptBreaks(value);
+ const markers=[...raw.matchAll(/(?<!\S)(?:남자|여자)(?:[ \t]*\d+)?[ \t]*(?:[:：]|(?=-{3,}))/g)];
+ if(!markers.length)return reflowTranscriptTurn(raw);
+ const lines=[reflowTranscriptTurn(raw.slice(0,markers[0].index))];
+ markers.forEach((m,i)=>lines.push(reflowTranscriptTurn(raw.slice(m.index,markers[i+1]?.index??raw.length))));
+ return lines.filter(Boolean).join('\n');
+}
+function renderKoreanTranscript(p,value){
+ const text=formatTranscript(value);
+ p.textContent='';
+ if(!text){p.textContent='Chưa có phụ đề.';return}
+ // Render real block rows per speaker instead of preformatted PDF whitespace.
+ for(const line of text.split('\n'))add(p,'div',line,'l41-ko');
 }
 // Question text is plain text. Keep labeled/list/ordering fragments separate.
 function reflowListeningQuestion(value){
@@ -371,14 +390,50 @@ function splitKorean(t){
  ms.forEach((m,i)=>rows.push([m[1]==='남자'?'M':'F',t.slice(m.index+m[0].length,ms[i+1]?.index??t.length).trim()]));
  return rows;
 }
+// The bilingual source is stored per speaker turn, not per individual sentence.
+ // Pair by order only when sentence counts and question boundaries agree.
+ // Otherwise retain the original complete turn; never invent or omit a translation.
+function splitSubtitleSentences(value){
+ const text=reflowTranscriptTurn(value);
+ if(!text)return [];
+ const parts=[];let start=0;
+ const ends=[...text.matchAll(/[.!?。！？]+["'’”」』)\]]*(?=\s|$)/g)];
+ for(const m of ends){
+  const end=m.index+m[0].length;
+  const marks=m[0].match(/^[.!?。！？]+/)?.[0]||'';
+  // Ellipses may indicate a pause within the same sentence.
+  if(/^\.{2,}$/.test(marks)&&end<text.length)continue;
+  // Ignore initials and common abbreviations instead of splitting them.
+  if(marks==='.'&&end<text.length&&/(?:\b[A-Z]|\b(?:TP|TS|PGS|GS|ThS|Mr|Mrs|Dr|Ms|v\.v))$/.test(text.slice(0,m.index)))continue;
+  const part=text.slice(start,end).trim();
+  if(part)parts.push(part);
+  start=end;
+ }
+ const tail=text.slice(start).trim();
+ if(tail)parts.push(tail);
+ return parts;
+}
+function alignSubtitleSentences(ko,vi){
+ const korean=reflowTranscriptTurn(ko),vietnamese=reflowTranscriptTurn(vi);
+ const k=splitSubtitleSentences(korean),v=splitSubtitleSentences(vietnamese);
+ const question=s=>/[?？]["'’”」』)\]]*$/.test(s);
+ if(k.length===v.length&&k.length>0&&k.every((sentence,i)=>question(sentence)===question(v[i]))){
+  return k.map((sentence,i)=>({ko:sentence,vi:v[i],grouped:false}));
+ }
+ return [{ko:korean,vi:vietnamese,grouped:Math.max(k.length,v.length)>1}];
+}
 function renderBilingualTranscript(p,d){
- const k=splitKorean(d.transcript_ko||''),v=d.turns_vi;
+ const k=splitKorean(normalizeTranscriptBreaks(d.transcript_ko)),v=d.turns_vi;
  if(!Array.isArray(v)||k.length!==v.length||k.some((x,i)=>x[0]!==v[i]?.[0]))throw Error('Bản dịch phụ đề không khớp lời thoại.');
- p.replaceChildren();
+ p.textContent='';
  k.forEach(([sp,t],i)=>{
   const row=add(p,'div','','l41-turn');
-  add(row,'div',({M:'남자: ',F:'여자: ',D:''}[sp])+reflowSpokenLine(t),'l41-ko');
-  add(row,'div',({M:'Nam: ',F:'Nữ: ',D:''}[sp])+reflowSpokenLine(v[i][1]),'l41-vi');
+  for(const [j,pair] of alignSubtitleSentences(t,v[i][1]).entries()){
+   const block=add(row,'div','','l41-pair');
+   if(pair.grouped)add(block,'div','Bản dịch theo cụm câu','l41-group-note');
+   add(block,'div',(j===0?{M:'남자: ',F:'여자: ',D:''}[sp]:'')+pair.ko,'l41-ko');
+   if(pair.vi)add(block,'div',(j===0?{M:'Nam: ',F:'Nữ: ',D:''}[sp]:'')+pair.vi,'l41-vi');
+  }
  });
 }
 const l41Style=document.createElement('style');
