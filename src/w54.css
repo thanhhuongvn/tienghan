@@ -71,15 +71,15 @@
 .w54-map-words{padding:0 11px;flex:1;min-width:0}
 .w54-map-words>p{padding:10px 0}
 .w54-map-words>.action{margin-bottom:10px;width:100%}
-.w54-map-word{display:flex;align-items:flex-start;gap:7px;padding:9px 0;border-bottom:1px solid var(--map-line);min-width:0}
+.w54-map-word{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;padding:5px 0;border-bottom:1px solid var(--map-line);min-width:0}
 .w54-map-word:last-child{border-bottom:0}
 .w54-word-no{min-width:24px;padding:2px 4px;margin-top:1px;border-radius:5px;text-align:center;font-size:10px;color:var(--map-ink);background:var(--map-fill);font-weight:750;flex-shrink:0;font-variant-numeric:tabular-nums}
-.w54-map-word-copy{min-width:0;flex:1;display:grid;gap:3px}
+.w54-map-word-copy{min-width:0;flex:0 1 auto;max-width:calc(100% - 30px);display:grid;gap:3px}
 .w54-map-ko{font-size:14px;font-weight:750;color:#283e34;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
 .w54-map-vi{font-size:12px;color:#79556c;line-height:1.5;overflow-wrap:anywhere}
-.w54-map-word-actions{display:flex;flex-shrink:0;align-items:center;gap:3px;flex-wrap:wrap;max-width:65px;justify-content:flex-end}
-.w54-map-word-actions .w54-audio,.w54-map-reveal,.w54-map-mark{border-radius:7px;background:#fff;border:1px solid var(--map-border);color:var(--map-ink);font-weight:750;font-size:11px;padding:3px 5px;min-width:29px;min-height:29px;line-height:1.2}
-.w54-map-word-actions .w54-audio{width:100%;height:30px;min-width:29px;max-width:30px;display:grid;place-items:center;font-size:13px}
+.w54-map-word-actions{display:flex;flex:0 0 auto;align-items:center;gap:4px;flex-wrap:wrap;max-width:100%;justify-content:flex-start}
+.w54-map-word-actions .w54-audio,.w54-map-reveal,.w54-map-mark{border-radius:7px;background:#fff;border:1px solid var(--map-border);color:var(--map-ink);font-weight:750;font-size:11px;padding:3px 5px;min-width:32px;min-height:32px;line-height:1.2}
+.w54-map-word-actions .w54-audio{width:32px;height:32px;min-width:32px;max-width:32px;display:grid;place-items:center;font-size:13px}
 .w54-map-word-actions .w54-audio[aria-pressed=true],.w54-map-mark.known{background:#d8eddf;color:#236746;border-color:#a9d2b7}
 .w54-map-mark.missed{background:#f9e0dc;color:#a34d49;border-color:#e8bab4}
 .w54-map-reveal{font-size:10px;min-width:40px}
@@ -130,13 +130,13 @@
  .w54-map-node-head{gap:5px;padding:8px 6px;border-radius:9px 9px 0 0}
  .w54-map-no{min-width:21px;height:23px;font-size:10px;border-radius:5px}
  .w54-map-label strong{font-size:12px}.w54-map-label span{font-size:11px}
- .w54-map-words{padding:0 6px}.w54-map-word{gap:4px;flex-wrap:wrap;padding:8px 0}
- .w54-word-no{min-width:18px;padding:2px 3px;font-size:9px}
+ .w54-map-words{padding:0 6px}.w54-map-word{gap:3px 4px;flex-wrap:wrap;padding:5px 0}
+ .w54-word-no{min-width:18px;padding:2px 3px;font-size:9px}.w54-map-word-copy{max-width:calc(100% - 22px)}
  .w54-map-ko{font-size:12px;line-height:1.5}.w54-map-vi{font-size:11px;line-height:1.5}
- .w54-map-word-actions{width:100%;max-width:none;gap:4px}
- .w54-map-word-actions .w54-audio,.w54-map-reveal,.w54-map-mark{min-width:31px;min-height:34px}
- .w54-map-word-actions .w54-audio{width:33px;max-width:33px}
+ .w54-map-word-actions{width:auto;max-width:100%;gap:4px;margin-left:22px;flex-basis:calc(100% - 22px);justify-content:flex-start}
+ .w54-map-word-actions .w54-audio,.w54-map-reveal,.w54-map-mark{min-width:34px;min-height:36px}
+ .w54-map-word-actions .w54-audio{width:34px;max-width:34px}
  .w54-map-foot{padding:6px;gap:4px}.w54-map-count{font-size:10px}.w54-map-link{font-size:10px;min-height:34px;padding:4px 5px}
  .w54-map-node::after{height:15px}.w54-map-color-0::after,.w54-map-color-1::after{bottom:-14px}.w54-map-color-2::after,.w54-map-color-3::after,.w54-map-board.two .w54-map-node::after{top:-14px}
 }
-@media(max-width:360px){.w54-catalog-grid{grid-template-columns:1fr}.w54-map-node-head{padding:7px 5px}.w54-map-ko{font-size:11.5px}.w54-map-vi{font-size:10.5px}.w54-map-word-actions .w54-audio,.w54-map-reveal,.w54-map-mark{min-width:28px}}
+@media(max-width:360px){.w54-catalog-grid{grid-template-columns:1fr}.w54-map-node-head{padding:7px 5px}.w54-map-ko{font-size:11.5px}.w54-map-vi{font-size:10.5px}.w54-map-word-actions .w54-audio,.w54-map-reveal,.w54-map-mark{min-width:34px}}
