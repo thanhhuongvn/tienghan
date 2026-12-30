@@ -3,6 +3,7 @@ import '@fontsource-variable/noto-sans-kr'
 import './exam.css'
 import './huongiu-ui.css'
 import './exam-smart.css'
+import { normalizeBilingual, alignBilingual, checkedBilingualPairs, parseReadingBilingual } from './exam-bilingual.js'
 import { rich, setRich, richValue } from './rich-text.js'
 import { examAPI as api } from './exam-api.js'
 
@@ -585,26 +586,48 @@ function openSettings(){
   dlg.showModal()
 }
 
-// Reading layout only: remove soft PDF line wraps from ordinary prose.
-// Do not alter stored Korean text, real paragraphs, lists, tables or sentence-order markers.
+// Display-only reflow of PDF/OCR line wraps. Keep source words, semantic
+// paragraph breaks, inline emphasis/underlining and structured exam material.
 function formatExamFlow(value) {
   const raw = String(value ?? '').replace(/\r\n?/g, '\n')
   const keepBlank = text => text.replace(/\(([ \t\u00a0]{2,})\)/g,
     (_, spaces) => '(' + spaces.replace(/[ \t]/g, '\u00a0') + ')')
-  if (!raw.includes('\n') && !/<br\b/i.test(raw)) return keepBlank(raw)
   if (/<\/?(?:table|thead|tbody|tr|td|th|ul|ol|li|hr|pre)\b/i.test(raw)) return keepBlank(raw)
-  const lines = raw.replace(/<br\s*\/?>/gi, '\n').split('\n')
-  // Separate options, ordering items, verse/dialogue, labels, notices and headings.
+  const visible = line => line.replace(/<[^>]*>/g, '').trim()
   const marker = /^\s*(?:[①②③④⑤⑥⑦⑧⑨⑩㉠㉡㉢㉣◆※▶•▪]|[（(]\s*[가나다라ㄱㄴㄷㄹ㉠㉡㉢㉣]\s*[）)]|[가나다라][.)]\s|\d+[.)]\s|[-+]\s|(?:남자|여자|보기|제목|조사 기관)\s*[:：]|<보기>|\[보기\])/
-  const substantive = lines.filter(line=>line.trim().length)
+  let text = raw
+    .replace(/&#(?:0*13|x0*d);(?:&#(?:0*10|x0*a);)?/gi,'\n')
+    .replace(/&#(?:0*10|x0*a);|&NewLine;/gi,'\n')
+    .replace(/<br\b[^>]*>/gi,'\n')
+    .replace(/&nbsp;|&#0*160;|&#x0*a0;|\u00a0/gi,' ')
+
+  // Some imports store each visual PDF line as a separate paragraph/div.
+  // Only unwrap a complete, flat sequence; retain genuine paragraph boundaries.
+  const blocks = [...text.matchAll(/<(p|div)\b[^>]*>([\s\S]*?)<\/\1\s*>/gi)]
+  let flat = false
+  if (blocks.length && blocks.map(m=>m[0]).join('').replace(/\s/g,'') === text.replace(/\s/g,'')
+      && blocks.every(m=>!/<\/?(?:p|div)\b/i.test(m[2]))) {
+    if (blocks.some(m=>marker.test(visible(m[2])))) return keepBlank(raw)
+    let joined = ''
+    for (let i=0;i<blocks.length;i++) {
+      const line = blocks[i][2].trim()
+      const prev = i ? visible(blocks[i-1][2]) : ''
+      if(i) joined += !prev || !visible(line) || /[.!?。？！]["'”’)]?$/.test(prev) ? '\n\n' : ' '
+      joined += line
+    }
+    text=joined
+    flat=true
+  }
+  const lines = text.split('\n')
+  const substantive = lines.filter(line=>visible(line).length)
   const ko = (raw.match(/[가-힣]/g) || []).length
-  // Short or structured non-prose displays retain their original line breaks.
-  if (ko < 24 || !/[.!?。？！]/.test(raw) || substantive.some(line=>marker.test(line))) return keepBlank(raw)
-  // Multiple hard breaks are actual paragraph separators; single PDF wraps are spaces.
-  const result = lines.join('\n').split(/\n(?:[ \t]*\n)+/).map(paragraph =>
+  if (ko < 24 || !/[.!?。？！]/.test(raw)
+      || substantive.some(line=>marker.test(line.trim())||marker.test(visible(line)))) return keepBlank(raw)
+  // Do not rewrite complex block structures, even if their text looks like prose.
+  if(!flat && /<\/?(?:p|div)\b/i.test(text)) return keepBlank(raw)
+  return keepBlank(lines.join('\n').split(/\n(?:[ \t]*\n)+/).map(paragraph =>
     paragraph.replace(/[ \t]*\n[ \t]*/g, ' ')
-  ).join('\n\n')
-  return keepBlank(result)
+  ).join('\n\n'))
 }
 
 function renderQuestion({sharedScroll=0,skipShared=false}={}) {
@@ -790,6 +813,146 @@ async function submitAttempt() {
   }
 }
 
+// Translation view is only constructed from the already authorized review RPC.
+// Decode sanitized legacy HTML as text and keep visual line breaks for headings.
+function readingTranslationText(value){
+  return rich('div',String(value??'')
+    .replace(/<br\b[^>]*>/gi,'\n')
+    .replace(/<\/(?:p|div|li)\s*>/gi,'$&\n')).textContent
+}
+function readingPairSource(value){
+  return rich('div',formatExamFlow(value)
+    .replace(/<br\b[^>]*>/gi,'\n')
+    .replace(/<\/(?:p|div|li)\s*>/gi,'$&\n'))
+}
+
+// Preserve underlining on the Korean duplicate as well as in the original
+// question above. Offsets are measured without layout whitespace.
+function readingUnderlineOffsets(node){
+  let offset=0;const spans=[]
+  function walk(n,underlined=false){
+    if(n.nodeType===3){
+      const start=offset;offset+=n.textContent.replace(/\s/g,'').length
+      if(underlined&&offset>start)spans.push([start,offset])
+      return
+    }
+    for(const child of n.childNodes||[])walk(child,underlined||n.nodeName==='U')
+  }
+  walk(node)
+  return spans
+}
+function readingKoPair(parent,text,spans,start){
+  const node=el('div','','hu-bilingual-ko')
+  if(!spans.length){node.textContent=text;parent.append(node);return}
+  let offset=start,buffer='',active=false
+  const flush=()=>{
+    if(!buffer)return
+    if(active)node.append(el('u',buffer))
+    else node.append(document.createTextNode(buffer))
+    buffer=''
+  }
+  for(const char of text){
+    const mark=spans.some(([a,b])=>offset>=a&&offset<b)
+    if(mark!==active){flush();active=mark}
+    buffer+=char
+    if(!/\s/u.test(char))offset+=char.length
+  }
+  flush();parent.append(node)
+}
+function readingPairBlock(root,label,source,translation,pairs=null){
+  if(!translation&&!pairs)return false
+  const sourceNode=readingPairSource(source||'')
+  const ko=normalizeBilingual(sourceNode.textContent)
+  const vi=readingTranslationText(translation||'')
+  const verified=checkedBilingualPairs(ko,pairs)
+  const fallback=vi||(Array.isArray(pairs)?pairs.map(x=>x?.vi||'').filter(Boolean).join(' '):'')
+  if(!fallback&&!verified)return false
+  const section=el('div','','hu-bilingual-section')
+  if(label)section.append(el('h4',label,'hu-bilingual-label'))
+  const structured=/<(?:table|ul|ol|li)\b/i.test(String(source||''))||
+    /^\s*(?:[（(][가나다라ㄱㄴㄷㄹ][）)]|[①②③④])/m.test(sourceNode.textContent)
+  // Do not flatten tables, numbered fragments or ordering questions.
+  const rows=verified||(structured?[{ko,vi:fallback,grouped:true}]:alignBilingual(ko,fallback))
+  const spans=readingUnderlineOffsets(sourceNode);let offset=0
+  for(const row of rows){
+    const pair=el('div','','hu-bilingual-pair')
+    if(structured&&!verified){
+      const original=readingPairSource(source)
+      original.classList.add('hu-bilingual-ko');pair.append(original)
+    } else if(row.ko) readingKoPair(pair,row.ko,spans,offset)
+    if(row.vi)pair.append(el('div',row.vi,'hu-bilingual-vi'))
+    if(row.grouped)pair.append(el('small','Bản dịch theo cụm câu','hu-bilingual-note'))
+    section.append(pair);offset+=row.ko.replace(/\s/g,'').length
+  }
+  root.append(section)
+  return true
+}
+function renderReadingTranslation(value,q,g){
+  const root=el('div','','hu-bilingual-review')
+  const keepOriginal=()=>{
+    root.replaceChildren(richValue(value,'question-text'))
+    return root
+  }
+  let structured=value
+  if(typeof structured==='string'&&structured.trim().startsWith('{')){
+    try{structured=JSON.parse(structured)}catch{}
+  }
+  let data
+  if(structured&&typeof structured==='object'&&!Array.isArray(structured)){
+    // Future authoring contract: explicit checked sentence pairs, never
+    // reconstruct missing source or invent a translation.
+    const allowed=new Set(['instruction_vi','group_instruction_vi','passage_vi','content_vi','options_vi','instruction_pairs','passage_pairs','content_pairs'])
+    if(!Object.keys(structured).length||Object.keys(structured).some(k=>!allowed.has(k)))return keepOriginal()
+    data={instruction:structured.instruction_vi||'',groupInstruction:structured.group_instruction_vi||'',
+      passage:structured.passage_vi||'',content:structured.content_vi||'',options:structured.options_vi||[],
+      instructionPairs:structured.instruction_pairs,passagePairs:structured.passage_pairs,contentPairs:structured.content_pairs,body:''}
+    if(data.options&&!Array.isArray(data.options))return keepOriginal()
+    if([data.instruction,data.groupInstruction,data.passage,data.content].some(v=>typeof v!=='string'))return keepOriginal()
+  }else{
+    data=parseReadingBilingual(readingTranslationText(value))
+    if(!data)return keepOriginal()
+  }
+  const instruction=q.instruction_ko||g?.instruction_ko||''
+  const passage=g?.passage_ko||''
+  const content=q.content_ko||''
+  if(!passage&&content&&!data.content&&!data.contentPairs&&(data.passage||data.passagePairs)){
+    data.content=data.passage;data.contentPairs=data.passagePairs;data.passage='';data.passagePairs=null
+  }
+  if(data.body){
+    if(passage&&!data.passage&&!data.content && content.trim()){
+      // An unlabeled old translation may contain both the shared passage and
+      // the insertion sentence: do not split by guessed lengths.
+      data.passage=data.body
+      data.combinedSource=passage+'\n\n'+content
+    }else if(passage&&!data.passage)data.passage=data.body
+    else if(content&&!data.content)data.content=data.body
+    else if(!passage&&!content&&!data.instruction)data.instruction=data.body
+    else return keepOriginal()
+  }
+  let drawn=false
+  drawn=readingPairBlock(root,'Yêu cầu',g?.instruction_ko,data.groupInstruction)||drawn
+  drawn=readingPairBlock(root,'Câu hỏi',instruction,data.instruction,data.instructionPairs)||drawn
+  drawn=readingPairBlock(root,'Đoạn văn',data.combinedSource||passage,data.passage,data.passagePairs)||drawn
+  drawn=readingPairBlock(root,'Nội dung',content,data.content,data.contentPairs)||drawn
+  if(data.options?.length){
+    if(data.options.length!==4||data.options.some(v=>typeof v!=='string'))return keepOriginal()
+    const section=el('div','','hu-bilingual-section hu-bilingual-options')
+    section.append(el('h4','Phương án','hu-bilingual-label'))
+    for(let i=0;i<4;i++){
+      const pair=el('div','','hu-bilingual-pair')
+      const ko=rich('div','','hu-bilingual-ko')
+      // Number belongs to the Korean option only. No correct-answer cue is
+      // added by this translation view.
+      setRich(ko,formatExamFlow(q['option_'+(i+1)]||''),['①','②','③','④'][i]+' ')
+      pair.append(ko)
+      if(data.options[i])pair.append(el('div',readingTranslationText(data.options[i]),'hu-bilingual-vi'))
+      section.append(pair)
+    }
+    root.append(section);drawn=true
+  }
+  return drawn?root:keepOriginal()
+}
+
 async function review(id) {
   await leaveAttempt()
   const [data, paper] = await Promise.all([api.review(id), api.getAttempt(id)])
@@ -860,10 +1023,10 @@ async function review(id) {
     const p=panel(`Câu ${r.display_order} · ${labels[state(r)]}`,content)
     if(q){
       const g=paper.groups.find(g=>g.group_id===q.group_id)
-      if(g?.instruction_ko)p.append(rich('p',g.instruction_ko))
+      if(g?.instruction_ko)p.append(rich('p',g.instruction_ko,'hu-smart-instruction'))
       if(g?.passage_ko)p.append(rich('div',formatExamFlow(g.passage_ko),'passage'))
       if(g?.has_media)media(p,id,'group',g.group_id)
-      p.append(rich('p',q.instruction_ko||''))
+      if(q.instruction_ko)p.append(rich('p',q.instruction_ko,'hu-smart-instruction'))
       p.append(rich('p',formatExamFlow(q.content_ko||''),'question-text'))
       if(q.has_media)media(p,id,'question',q.question_id)
       for(let n=1;n<=4;n++){
@@ -883,7 +1046,9 @@ async function review(id) {
       if(!r[key])continue
       const detail=el('details','','hu-review-detail')
       detail.open=key==='explanation_vi'
-      detail.append(el('summary',label),richValue(r[key],key==='explanation_vi'?'question-text legacy-explanation':'question-text'))
+      detail.append(el('summary',label),key==='translation_vi'&&q
+        ?renderReadingTranslation(r[key],q,paper.groups.find(g=>g.group_id===q.group_id))
+        :richValue(r[key],key==='explanation_vi'?'question-text legacy-explanation':'question-text'))
       p.append(detail)
     }
     const nav=el('div','','hu-review-nav')

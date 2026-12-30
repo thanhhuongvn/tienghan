@@ -419,3 +419,22 @@ body:has(.listen-practice-live) #listen-player .l36-auto {font-size:.75rem;margi
 #listen-app .listen-transcript-content .l41-group-note {
  font-size:.77rem;font-weight:400;color:#765366;line-height:1.5;margin-bottom:.35em;
 }
+
+/* HUONGIU song ngữ: one Korean sentence followed by its Vietnamese sentence. */
+#listen-app .listen-transcript-content .l41-pair {
+  display:flex;flex-direction:column;gap:3px;min-width:0;
+  white-space:normal; text-align:start; overflow-wrap:anywhere;
+}
+#listen-app .listen-transcript-content .l41-ko {
+  font-weight:700;color:#243b31;line-height:1.65;text-align:start;
+}
+#listen-app .listen-transcript-content .l41-vi,
+#listen-app .listen-instruction .l41-vi,
+#listen-app .listen-option .l41-vi,
+#listen-app .listen-prompt .l41-vi {
+  color:#875169;font-weight:400;line-height:1.6;font-size:.93em;
+  word-break:normal;white-space:normal;text-align:start;
+}
+#listen-app .listen-transcript-content .l41-pair + .l41-pair {
+  margin-top:.65em;padding-top:.65em;border-top:1px solid #c7dbce;
+}

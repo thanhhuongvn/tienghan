@@ -2,6 +2,7 @@ import {ensureExamMember} from './exam-api.js'
 import { attachStudentName } from './student-identity.js'
 import '@fontsource-variable/noto-sans-kr'
 import './listening.css'
+import { bilingualSentences, alignBilingual, checkedBilingualPairs } from './exam-bilingual.js'
 import { supabase } from './supabase-client.js'
 import { getExamSession, activateExamCode } from './exam-api.js'
 import './content-protection.js'
@@ -393,44 +394,19 @@ function splitKorean(t){
 // The bilingual source is stored per speaker turn, not per individual sentence.
  // Pair by order only when sentence counts and question boundaries agree.
  // Otherwise retain the original complete turn; never invent or omit a translation.
-function splitSubtitleSentences(value){
- const text=reflowTranscriptTurn(value);
- if(!text)return [];
- const parts=[];let start=0;
- const ends=[...text.matchAll(/[.!?。！？]+["'’”」』)\]]*(?=\s|$)/g)];
- for(const m of ends){
-  const end=m.index+m[0].length;
-  const marks=m[0].match(/^[.!?。！？]+/)?.[0]||'';
-  // Ellipses may indicate a pause within the same sentence.
-  if(/^\.{2,}$/.test(marks)&&end<text.length)continue;
-  // Ignore initials and common abbreviations instead of splitting them.
-  if(marks==='.'&&end<text.length&&/(?:\b[A-Z]|\b(?:TP|TS|PGS|GS|ThS|Mr|Mrs|Dr|Ms|v\.v))$/.test(text.slice(0,m.index)))continue;
-  const part=text.slice(start,end).trim();
-  if(part)parts.push(part);
-  start=end;
- }
- const tail=text.slice(start).trim();
- if(tail)parts.push(tail);
- return parts;
-}
-function alignSubtitleSentences(ko,vi){
- const korean=reflowTranscriptTurn(ko),vietnamese=reflowTranscriptTurn(vi);
- const k=splitSubtitleSentences(korean),v=splitSubtitleSentences(vietnamese);
- const question=s=>/[?？]["'’”」』)\]]*$/.test(s);
- if(k.length===v.length&&k.length>0&&k.every((sentence,i)=>question(sentence)===question(v[i]))){
-  return k.map((sentence,i)=>({ko:sentence,vi:v[i],grouped:false}));
- }
- return [{ko:korean,vi:vietnamese,grouped:Math.max(k.length,v.length)>1}];
-}
+function splitSubtitleSentences(value){return bilingualSentences(value)}
+function alignSubtitleSentences(ko,vi){return alignBilingual(ko,vi)}
 function renderBilingualTranscript(p,d){
  const k=splitKorean(normalizeTranscriptBreaks(d.transcript_ko)),v=d.turns_vi;
  if(!Array.isArray(v)||k.length!==v.length||k.some((x,i)=>x[0]!==v[i]?.[0]))throw Error('Bản dịch phụ đề không khớp lời thoại.');
  p.textContent='';
  k.forEach(([sp,t],i)=>{
   const row=add(p,'div','','l41-turn');
-  for(const [j,pair] of alignSubtitleSentences(t,v[i][1]).entries()){
+  const verified=checkedBilingualPairs(t,Array.isArray(v[i][1])?v[i][1]:v[i][2]);
+  const translation=typeof v[i][1]==='string'?v[i][1]:Array.isArray(v[i][1])?v[i][1].map(x=>x?.vi||'').join(' '):'';
+  for(const [j,pair] of (verified||alignSubtitleSentences(t,translation)).entries()){
    const block=add(row,'div','','l41-pair');
-   if(pair.grouped)add(block,'div','Bản dịch theo cụm câu','l41-group-note');
+   if(pair.grouped&&pair.vi)add(block,'div','Bản dịch theo cụm câu','l41-group-note');
    add(block,'div',(j===0?{M:'남자: ',F:'여자: ',D:''}[sp]:'')+pair.ko,'l41-ko');
    if(pair.vi)add(block,'div',(j===0?{M:'Nam: ',F:'Nữ: ',D:''}[sp]:'')+pair.vi,'l41-vi');
   }

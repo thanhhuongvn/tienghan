@@ -507,3 +507,38 @@ body:has(.hu-smart-live) #screen,
   #screen .hu-review-content > .panel > .passage,
   #screen .hu-review-content > .panel > .question-text {text-align:start;}
 }
+
+/* HUONGIU bilingual reading review — shared sentence-by-sentence style. */
+#screen .hu-bilingual-review {
+  display:grid;gap:14px;padding:8px 0;min-width:0;max-width:100%;
+  text-align:start;
+}
+#screen .hu-bilingual-section {
+  border:1px solid #c7dbce;border-radius:12px;background:#e9f3ed;
+  padding:12px 14px;min-width:0;
+}
+#screen .hu-bilingual-label {
+  font-size:.88rem;font-weight:700;color:#32664f;margin:0 0 10px;
+}
+#screen .hu-bilingual-pair {
+  display:grid;gap:4px;min-width:0;
+}
+#screen .hu-bilingual-pair + .hu-bilingual-pair {
+  border-top:1px solid #c7dbce;padding-top:12px;margin-top:12px;
+}
+#screen .hu-bilingual-ko {
+  font-weight:700;color:#243b31;font-size:1.04rem;line-height:1.7;
+  text-align:start;word-break:keep-all;overflow-wrap:anywhere;
+}
+#screen .hu-bilingual-ko u {text-decoration:underline;text-underline-offset:3px}
+#screen .hu-bilingual-vi {
+  font-size:.98rem;font-weight:400;color:#875169;line-height:1.65;
+  text-align:start;word-break:normal;overflow-wrap:anywhere;
+  white-space:pre-wrap;
+}
+#screen .hu-bilingual-note {font-size:.75rem;color:#765366;font-weight:400}
+#screen .hu-bilingual-options {background:#fff8fa;border-color:#ead0da}
+@media(max-width:640px) {
+  #screen .hu-bilingual-section {padding:10px}
+  #screen .hu-bilingual-ko,#screen .hu-bilingual-vi {font-size:.96rem}
+}
